@@ -38,7 +38,7 @@ function list(el, places, { lang, t }) {
       <div class="chips" role="group" aria-label="${esc(t('common.categories'))}">
         ${['all', ...CATS].map((c) => `<button type="button" class="chip" data-cat="${c}" aria-pressed="${c === cat}">${esc(c === 'all' ? t('common.all') : t('category.' + c))}</button>`).join('')}
       </div>
-      <div class="plist">${shown.map((p) => placeCard(p, lang, t)).join('')}</div>`;
+      <div class="plist">${shown.map((p) => placeCard(p, lang, t, { level: 2 })).join('')}</div>`;
     fillDistances(el, lang, t);
     el.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => { cat = b.dataset.cat; draw(); el.querySelector(`.chip[data-cat="${cat}"]`).focus(); }));
   };
@@ -50,7 +50,7 @@ function detail(el, places, id, { lang, t }) {
   if (!p) throw Object.assign(new Error('place not found'), { notFound: true });
   const approx = p.entry.verified ? '' : `<span class="badge warn">${esc(t('common.verify'))}</span>`;
   const name = loc(p.name, lang);
-  const tile = (ic, label, body, extra = '') => `<div class="info"><span class="info-ic">${icon(ic)}</span><div><h3>${esc(label)} ${extra}</h3><p>${body}</p></div></div>`;
+  const tile = (ic, label, body, extra = '') => `<div class="info"><span class="info-ic">${icon(ic)}</span><div><h2 class="ct">${esc(label)} ${extra}</h2><p>${body}</p></div></div>`;
   const dir = p.coords ? `https://www.google.com/maps/dir/?api=1&destination=${p.coords[0]},${p.coords[1]}` : '';
   el.innerHTML = `
     <a class="back" href="#/places">${icon('arrow-left')} ${esc(t('places.title'))}</a>

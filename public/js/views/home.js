@@ -1,7 +1,7 @@
 import { esc, loc } from '../util.js';
 import { defaultCity, loadCityFile, loadCities, setCity } from '../data.js';
 import { icon } from '../lib/icons.js';
-import { photo, placeCard, placeImg, foodImg, cityImg, section, skeleton } from '../lib/ui.js';
+import { photo, placeCard, placeThumb, foodThumb, cityImg, section, skeleton } from '../lib/ui.js';
 import { sortSponsored } from '../lib/sponsor.js';
 import { fillDistances } from '../lib/where.js';
 
@@ -22,11 +22,11 @@ export async function render(el, _route, { lang, t, stale }) {
   const list = cities.cities;
   const cur = list.find((c) => c.id === city);
   const featured = sortSponsored(places).slice(0, 8);
-  const foodCards = food.filter((f) => f.local).slice(0, 8).map((f) => `<a class="pcard mini" href="#/food">${photo(foodImg(f.id), '', 'food')}<span class="pbody"><h3>${esc(loc(f.name, lang))}</h3></span></a>`).join('');
-  const routeCards = routes.slice(0, 8).map((r) => `<a class="pcard mini wide" href="#/route/${esc(r.id)}">${photo(placeImg(r.stops[0]?.place), '', 'route')}<span class="pbody"><h3>${esc(loc(r.title, lang))}</h3><p class="oz">${esc(loc(r.duration_label, lang))} · ${esc(t('routes.stops', { n: r.stops.length }))}</p></span></a>`).join('');
+  const foodCards = food.filter((f) => f.local).slice(0, 8).map((f) => `<a class="pcard mini" href="#/food">${photo(foodThumb(f.id), '', 'food')}<span class="pbody"><h3>${esc(loc(f.name, lang))}</h3></span></a>`).join('');
+  const routeCards = routes.slice(0, 8).map((r) => `<a class="pcard mini wide" href="#/route/${esc(r.id)}">${photo(placeThumb(r.stops[0]?.place), '', 'route')}<span class="pbody"><h3>${esc(loc(r.title, lang))}</h3><p class="oz">${esc(loc(r.duration_label, lang))} · ${esc(t('routes.stops', { n: r.stops.length }))}</p></span></a>`).join('');
   el.innerHTML = `
     <section class="hero2">
-      ${photo(cityImg(city), '', 'city', 'hero-ph')}
+      ${photo(cityImg(city), '', 'city', 'hero-ph', true)}
       <div class="hero-in">
         <p class="eyebrow">${esc(loc(cur.name, lang))}</p>
         <h1>${esc(loc(cur.intro, lang))}</h1>

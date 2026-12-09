@@ -30,10 +30,10 @@ export const SECTIONS = [
 const CAT_ICON = { history: 'landmark', nature: 'trees', beach: 'umbrella', museum: 'building-2', neighborhood: 'map-pin', town: 'house', activity: 'compass', restaurant: 'utensils', tour: 'ship', food: 'utensils', route: 'route', city: 'map-pin' };
 
 /** Photo with a graceful placeholder: if the file is missing the <img> is removed and the tinted box with an icon stays. */
-export function photo(src, alt = '', cat = 'city', cls = '') {
-  const m = /^img\/(\w+)\/(.+)\.webp$/.exec(src);
+export function photo(src, alt = '', cat = 'city', cls = '', eager = false) {
+  const m = /^img\/(\w+)\/(?:s\/)?(.+)\.webp$/.exec(src);
   const have = !m || !HAVE || (HAVE[m[1]] || []).includes(m[2]);
-  return `<span class="ph ${cls}">${icon(CAT_ICON[cat] || 'image')}${have ? `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async">` : ''}</span>`;
+  return `<span class="ph ${cls}">${icon(CAT_ICON[cat] || 'image')}${have ? `<img src="${esc(src)}" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">` : ''}</span>`;
 }
 let HAVE = null;
 /** Load the list of existing photos (img/manifest.json). Without it every photo is tried and a missing one is removed. */
@@ -42,6 +42,9 @@ export async function loadImageManifest() {
 }
 export const placeImg = (id) => `img/places/${id}.webp`;
 export const foodImg = (id) => `img/food/${id}.webp`;
+/** Small versions (420 px) for cards and strips; the large ones are used on detail screens. */
+export const placeThumb = (id) => `img/places/s/${id}.webp`;
+export const foodThumb = (id) => `img/food/s/${id}.webp`;
 export const cityImg = (id) => `img/cities/${id}.webp`;
 
 /** Remove broken images (placeholder underneath stays visible). Call once at start. */
@@ -49,13 +52,13 @@ export function watchImages() {
   document.addEventListener('error', (e) => { if (e.target?.tagName === 'IMG' && e.target.closest('.ph')) e.target.remove(); }, true);
 }
 
-export function placeCard(p, lang, t, { compact = false } = {}) {
+export function placeCard(p, lang, t, { compact = false, level = 3 } = {}) {
   const name = loc(p.name, lang);
   return `<a class="pcard${compact ? ' compact' : ''}" href="#/place/${esc(p.id)}">
-    ${photo(placeImg(p.id), '', p.category)}
+    ${photo(placeThumb(p.id), '', p.category)}
     <span class="pbody">
       ${isSponsored(p) ? `<span class="badge sponsor">${esc(t('sponsor.label'))}</span>` : ''}
-      <h3>${esc(name)}</h3>
+      <h${level}>${esc(name)}</h${level}>
       <p class="oz">${esc(loc(p.ozet, lang))}</p>
       <span class="tags"><span class="badge">${esc(t('category.' + p.category))}</span><span class="badge ${p.entry?.fee === 'free' ? '' : 'warn'}">${esc(t('fee.' + p.entry?.fee))}</span></span>
       ${p.coords ? `<span class="dist" data-km="${p.coords[0]},${p.coords[1]}" hidden></span>` : ''}

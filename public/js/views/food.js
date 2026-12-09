@@ -1,4 +1,4 @@
-import { photo, foodImg } from '../lib/ui.js';
+import { photo, foodThumb } from '../lib/ui.js';
 import { esc, loc } from '../util.js';
 import { defaultCity, loadCityFile } from '../data.js';
 
@@ -15,7 +15,7 @@ export async function render(el, _route, { lang, t, stale }) {
     <h1>${esc(t('food.title'))}</h1>
     <p class="note">${esc(t('food.intro'))}</p>
     ${food.map((f) => `<article class="card fcard">
-      ${photo(foodImg(f.id), '', 'food', 'fph')}
+      ${photo(foodThumb(f.id), '', 'food', 'fph')}
       ${f.local ? `<span class="badge local">${esc(t('food.local'))}</span>` : ''}
       ${f.vegetarian ? `<span class="badge">${esc(t('food.vegetarian'))}</span>` : ''}
       <h2 class="ct">${esc(loc(f.name, lang))}</h2>

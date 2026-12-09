@@ -1,6 +1,6 @@
 from i18n_add import add
 add({
-'nav.restaurants': ("Dining","Essen","Рестораны","Restoran"),
+'nav.restaurants': ("Dining","Essen","Еда","Restoran"),
 'nav.tours': ("Tours","Touren","Туры","Turlar"),
 'biz.badge': ("Partner business","Partnerbetrieb","Партнёр","Anlaşmalı işletme"),
 'biz.empty': ("No recommendations here yet. Please check back soon.","Hier gibt es noch keine Empfehlungen. Schauen Sie bald wieder vorbei.","Пока здесь нет рекомендаций. Загляните позже.","Burada henüz öneri yok. Lütfen daha sonra tekrar bakın."),

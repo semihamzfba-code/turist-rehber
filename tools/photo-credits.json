@@ -215,5 +215,75 @@
   "license": "Pixabay Content License",
   "author": "PublicDomainPictures",
   "title": "2802"
+ },
+ "food/ayran-tea": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/pastry-tartar-cooking-cast-iron-10485938/",
+  "license": "Pixabay Content License",
+  "author": "FernandoZ",
+  "title": "10485938"
+ },
+ "cities/istanbul": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Skyline_-_Istanbul,_Turkey_-_October_11,_2025.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Giorgio Galeotti",
+  "title": "File:Skyline - Istanbul, Turkey - October 11, 2025.jpg"
+ },
+ "places/sultanahmet": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Sultanahmet_ferry_on_the_Bosphorus_in_Istanbul,_Turkey_001.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Moonik",
+  "title": "File:Sultanahmet ferry on the Bosphorus in Istanbul, Turkey 001.jpg"
+ },
+ "places/hagia-sophia": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Arild Vågen",
+  "title": "File:Hagia Sophia Mars 2013.jpg"
+ },
+ "places/blue-mosque": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Benh LIEU SONG (Flickr)",
+  "title": "File:Blue Mosque Courtyard Dusk Wikimedia Commons.jpg"
+ },
+ "places/topkapi-palace": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Palacio_de_Topkap%C4%B1,_Estambul,_Turqu%C3%ADa,_2024-09-30,_DD_90-92_HDR.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Diego Delso",
+  "title": "File:Palacio de Topkapı, Estambul, Turquía, 2024-09-30, DD 90-92 HDR.jpg"
+ },
+ "places/basilica-cistern": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Istanbul_Basilica_Cistern_2009.JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "Bjørn Christian Tørrissen",
+  "title": "File:Istanbul Basilica Cistern 2009.JPG"
+ },
+ "places/grand-bazaar": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Sample_of_Tee_-_Grand_Bazaar.JPG",
+  "license": "CC BY-SA 4.0",
+  "author": "Martin Falbisoner",
+  "title": "File:Sample of Tee - Grand Bazaar.JPG"
+ },
+ "places/suleymaniye-mosque": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Courtyard_of_the_S%C3%BCleymaniye_Mosque_in_Istanbul,_Turkey_004.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Moonik",
+  "title": "File:Courtyard of the Süleymaniye Mosque in Istanbul, Turkey 004.jpg"
+ },
+ "places/galata-tower": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Taksim,_Istanbul,_Turkey_(9603563963).jpg",
+  "license": "CC BY 2.0",
+  "author": "l0da_ralta",
+  "title": "File:Taksim, Istanbul, Turkey (9603563963).jpg"
  }
 }

@@ -9,11 +9,11 @@ const KIND = { restaurants: 'restoran', tours: 'tur' };
 
 const bphoto = (url, cls = '') => `<span class="ph ${cls}">${icon('image')}${url ? `<img src="${esc(url)}" alt="" loading="lazy" decoding="async">` : ''}</span>`;
 
-export function bizCard(b, lang, t) {
+export function bizCard(b, lang, t, level = 3) {
   const sub = b.tur === 'restoran' ? [b.semt, b.mutfak].filter(Boolean).join(' · ') : [b.sure, b.semt].filter(Boolean).join(' · ');
   return `<a class="pcard biz" href="#/biz/${esc(b.id)}">${bphoto(first(b))}<span class="pbody">
     <span class="tags"><span class="badge partner">${esc(t('biz.badge'))}</span>${b.tur === 'restoran' && b.fiyat_seviyesi ? `<span class="badge">${esc(levelText(b.fiyat_seviyesi))}</span>` : ''}${bt(b.uye_indirimi, lang) ? `<span class="badge sponsor">${esc(t('disc.title'))}</span>` : ''}</span>
-    <h3>${esc(b.ad)}</h3>${sub ? `<p class="oz">${esc(sub)}</p>` : ''}</span></a>`;
+    <h${level}>${esc(b.ad)}</h${level}>${sub ? `<p class="oz">${esc(sub)}</p>` : ''}</span></a>`;
 }
 
 export async function render(el, route, ctx) {
@@ -28,7 +28,7 @@ export async function render(el, route, ctx) {
     <h1>${esc(t(kind === 'restoran' ? 'home.restaurants' : 'home.tours'))}</h1>
     <p class="lead">${esc(t(kind === 'restoran' ? 'biz.intro.restaurant' : 'biz.intro.tour'))}</p>
     ${data.cached ? `<p class="note">${esc(t('biz.offline'))}</p>` : ''}
-    ${list.length ? `<div class="plist">${list.map((b) => bizCard(b, lang, t)).join('')}</div>` : `<p class="empty">${esc(t('biz.empty'))}</p>`}
+    ${list.length ? `<div class="plist">${list.map((b) => bizCard(b, lang, t, 2)).join('')}</div>` : `<p class="empty">${esc(t('biz.empty'))}</p>`}
     <p class="foot">${esc(t('home.disclaimer'))}</p>`;
 }
 
@@ -40,7 +40,7 @@ async function detail(el, id, { lang, t, stale }) {
   track(b.id, 'goruntuleme');
   const isTour = b.tur === 'tur';
   const photos = (b.fotograflar || []).slice(0, 6);
-  const tile = (ic, label, body) => (body ? `<div class="info"><span class="info-ic">${icon(ic)}</span><div><h3>${esc(label)}</h3><p class="multi">${esc(body)}</p></div></div>` : '');
+  const tile = (ic, label, body) => (body ? `<div class="info"><span class="info-ic">${icon(ic)}</span><div><h2 class="ct">${esc(label)}</h2><p class="multi">${esc(body)}</p></div></div>` : '');
   const price = isTour && b.fiyat ? `${t('biz.price_from', { price: `${new Intl.NumberFormat(lang).format(b.fiyat)} ${b.fiyat_para || 'EUR'}` })}${b.fiyat_tarihi ? ` (${t('biz.price_date', { date: b.fiyat_tarihi })})` : ''}` : '';
   const hasWa = digits(b.whatsapp).length >= 8;
   const hasTel = digits(b.telefon).length >= 6;

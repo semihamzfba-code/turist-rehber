@@ -180,7 +180,7 @@ h2.first{margin-top:.6em}
 .pcard{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;color:inherit;text-decoration:none;min-width:0}
 .pcard .ph{height:128px}
 .pcard .pbody{padding:10px 12px 12px;display:flex;flex-direction:column;gap:3px;min-width:0}
-.pcard h3{margin:0;font-size:1rem;line-height:1.25}
+.pcard h3,.pcard h2{margin:0;font-size:1rem;line-height:1.25}
 .pcard .oz{margin:0;color:var(--muted);font-size:.875rem;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .pcard .tags{margin-top:4px}
 .pcard .dist{font-size:.8125rem;color:var(--primary);font-weight:600}
@@ -195,7 +195,7 @@ h2.first{margin-top:.6em}
 .actions.three .btn:first-child{grid-column:1/-1}
 .infos{display:grid;gap:10px;margin:14px 0}
 .info{display:flex;gap:12px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:12px}
-.info h3{margin:0 0 2px;font-size:.9375rem}.info p{margin:0}
+.info h3,.info h2.ct{margin:0 0 2px;font-size:.9375rem}.info p{margin:0}
 .info-ic{flex:none;width:40px;height:40px;border-radius:12px;background:var(--tint);color:var(--tint-ink);display:flex;align-items:center;justify-content:center}
 .toast{position:fixed;left:50%;bottom:calc(var(--tabbar-h) + 18px);transform:translateX(-50%);background:#16313b;color:#fff;padding:10px 16px;border-radius:24px;z-index:80;box-shadow:var(--shadow)}
 .sk{background:linear-gradient(90deg,var(--tint) 25%,var(--tint-press) 37%,var(--tint) 63%);background-size:400% 100%;animation:sk 1.4s ease infinite;border-radius:12px}

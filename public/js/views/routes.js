@@ -1,5 +1,5 @@
 import { esc, loc } from '../util.js';
-import { photo, placeImg } from '../lib/ui.js';
+import { photo, placeImg, placeThumb } from '../lib/ui.js';
 import { defaultCity, loadCityFile } from '../data.js';
 
 export async function render(el, route, ctx) {
@@ -26,7 +26,7 @@ export async function render(el, route, ctx) {
     <h1>${esc(t('routes.title'))}</h1>
     <p class="lead">${esc(t('routes.desc'))}</p>
     ${routes.map((r) => `<a class="card fcard" href="#/route/${esc(r.id)}">
-      ${photo(placeImg(r.stops[0]?.place), '', 'route', 'fph')}
+      ${photo(placeThumb(r.stops[0]?.place), '', 'route', 'fph')}
       <span class="badge">${esc(t('routes.kind.' + r.kind))}</span><span class="badge">${esc(loc(r.duration_label, lang))}</span>
       <h2 class="ct">${esc(loc(r.title, lang))}</h2><p>${esc(loc(r.summary, lang))}</p></a>`).join('')}`;
 }
