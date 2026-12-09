@@ -23,6 +23,12 @@
       "ru": "Крепость иоаннитов XV века на мысе между двумя бухтами. В ней размещён Музей подводной археологии с находками с затонувших кораблей и амфорами; с башен открывается вид на гавань и марину.",
       "tr": "Johannitler Şövalyeleri'nin 15. yüzyılda iki koyun arasındaki burunda yaptığı kale. İçinde batık buluntuları ve amforaların sergilendiği Sualtı Arkeoloji Müzesi bulunur; kulelerinden liman ve marina manzarası görülür."
     },
+    "ozet": {
+      "en": "Fifteenth-century Knights' castle housing the Museum of Underwater Archaeology.",
+      "de": "Burg der Johanniter aus dem 15. Jh. mit Museum für Unterwasserarchäologie.",
+      "ru": "Замок рыцарей XV века с Музеем подводной археологии.",
+      "tr": "15. yüzyıldan Şövalyeler kalesi; içinde Sualtı Arkeoloji Müzesi."
+    },
     "best_time": {
       "en": "Morning, before the midday heat; allow time for the museum sections.",
       "de": "Vormittags vor der Mittagshitze; Zeit für die Museumsbereiche einplanen.",
@@ -79,6 +85,12 @@
       "de": "Das restaurierte antike Theater am Hang über der Stadt mit freiem Blick über die Bucht. Ein ruhiger Aussichtspunkt, der im Sommer manchmal für Veranstaltungen genutzt wird.",
       "ru": "Восстановленный античный театр на склоне над городом с открытым видом на бухту. Тихая смотровая площадка, летом иногда проводятся мероприятия.",
       "tr": "Kasabanın üzerinde yamaca oturan, koyun geniş manzarasına bakan restore edilmiş antik tiyatro. Sakin bir manzara noktasıdır; yazın bazen etkinliklere ev sahipliği yapar."
+    },
+    "ozet": {
+      "en": "Restored ancient theatre above the town with a clear view across the bay.",
+      "de": "Restauriertes antikes Theater über der Stadt mit Blick über die Bucht.",
+      "ru": "Восстановленный античный театр над городом с видом на бухту.",
+      "tr": "Kasabanın üstünde restore edilmiş antik tiyatro; körfeze açık manzara."
     },
     "best_time": {
       "en": "Late afternoon for the light over the bay.",
@@ -137,6 +149,12 @@
       "ru": "Место гробницы карийского правителя Мавсола, одного из семи чудес античного мира. На земле сохранилось немного: фундамент, небольшой музей и выставка – приезжайте ради истории, а не зрелища.",
       "tr": "Karya hükümdarı Mausolos'un mezarının, Antik Dünya'nın Yedi Harikası'ndan birinin bulunduğu yer. Yerde az şey kalmıştır: bir temel, küçük bir müze ve bir sergi; gösteri için değil, tarih için gidin."
     },
+    "ozet": {
+      "en": "Site of the tomb of Mausolos, one of the Seven Wonders; little remains.",
+      "de": "Ort des Grabmals des Mausolos, eines der Sieben Weltwunder; wenig erhalten.",
+      "ru": "Место гробницы Мавзола, одного из семи чудес света; сохранилось мало.",
+      "tr": "Yedi Harika'dan Mausolos Anıt Mezarı'nın yeri; geriye az şey kalmış."
+    },
     "best_time": {
       "en": "Any time of the day; short visit.",
       "de": "Zu jeder Tageszeit; kurzer Besuch.",
@@ -193,6 +211,12 @@
       "de": "Eine weiß getünchte Hafenstadt mit Fußgängerbasar, Boutiquen, Restaurants und einer Yachtmarina. Von Bougainvillea überwachsene Gassen führen vom Hafen hinauf; das Nachtleben ist im Sommer lebhaft.",
       "ru": "Белоснежный портовый город с пешеходным базаром, бутиками, ресторанами и яхтенной маринoй. От гавани вверх ведут улочки, увитые бугенвиллеей; ночная жизнь летом оживлённая.",
       "tr": "Yaya çarşısı, butikleri, restoranları ve yat limanıyla beyaz badanalı bir liman kasabası. Limandan begonvillerle kaplı sokaklar yukarı çıkar; gece hayatı yazın hareketlidir."
+    },
+    "ozet": {
+      "en": "Whitewashed harbour town with a bazaar, restaurants and a yacht marina.",
+      "de": "Weiß getünchte Hafenstadt mit Basar, Restaurants und Yachthafen.",
+      "ru": "Белый портовый город с базаром, ресторанами и яхтенной мариной.",
+      "tr": "Çarşısı, restoranları ve yat limanıyla beyaz badanalı liman kasabası."
     },
     "best_time": {
       "en": "Morning and evening; the town is hot and crowded at midday in summer.",
@@ -251,6 +275,12 @@
       "ru": "Небольшая тихая рыбацкая деревня в бухте с рыбными ресторанами у воды и косой к скалистому островку. Остатки древнего города Миндос частично под водой. Знаменита закатами.",
       "tr": "Bir koyda sakin küçük bir balıkçı köyü; kıyıda balık restoranları ve kayalık bir adacığa giden bir yol var. Antik Myndos kentinin kalıntıları kısmen suyun altındadır. Gün batımlarıyla ünlüdür."
     },
+    "ozet": {
+      "en": "Calm fishing village with seafront fish restaurants and a causeway to an islet.",
+      "de": "Ruhiges Fischerdorf mit Fischlokalen am Wasser und Damm zu einer Felseninsel.",
+      "ru": "Тихая рыбацкая деревня с рыбными ресторанами у воды и дамбой к островку.",
+      "tr": "Sahilde balık lokantaları ve adacığa uzanan yolla sakin balıkçı köyü."
+    },
     "best_time": {
       "en": "Late afternoon to sunset; reserve a seaside table for popular evenings.",
       "de": "Später Nachmittag bis Sonnenuntergang; für beliebte Abende einen Tisch am Wasser reservieren.",
@@ -307,6 +337,12 @@
       "de": "Ein Hafendorf im Nordwesten der Halbinsel mit großer Marina, Restaurants und einem Samstagsmarkt. Eine gehobenere, ruhigere Alternative zum Zentrum von Bodrum.",
       "ru": "Портовая деревня на северо-западе полуострова с большой маринoй, ресторанами и субботним рынком. Более респектабельная и тихая альтернатива центру Бодрума.",
       "tr": "Yarımadanın kuzeybatısında büyük bir marinası, restoranları ve cumartesi pazarı olan limanlı bir köy. Bodrum merkezine göre daha lüks ve sakin bir seçenek."
+    },
+    "ozet": {
+      "en": "Quieter, upmarket harbour village with a large marina and a Saturday market.",
+      "de": "Ruhigeres, gehobenes Hafendorf mit großer Marina und Samstagsmarkt.",
+      "ru": "Тихая респектабельная гавань с большой мариной и субботним рынком.",
+      "tr": "Büyük marinalı, cumartesi pazarlı sakin ve şık liman köyü."
     },
     "best_time": {
       "en": "Morning for the market; evening for dinner by the water.",
@@ -365,6 +401,12 @@
       "ru": "Две песчаные бухты к западу от Бодрума. В Гюмбете оживлённее: бары и водные виды спорта; Битез спокойнее и популярен у виндсёрфингистов и семей. Состояние моря меняется изо дня в день.",
       "tr": "Bodrum'un batısında iki kumlu koy. Gümbet barları ve su sporlarıyla daha hareketlidir; Bitez daha sakindir, rüzgâr sörfçüleri ve ailelerce sevilir. Deniz koşulları günden güne değişir."
     },
+    "ozet": {
+      "en": "Two sandy bays west of Bodrum: lively Gümbet and calmer Bitez.",
+      "de": "Zwei Sandbuchten westlich von Bodrum: lebhaftes Gümbet, ruhigeres Bitez.",
+      "ru": "Две песчаные бухты к западу от Бодрума: шумный Гюмбет и тихий Битез.",
+      "tr": "Bodrum'un batısında iki kumlu koy: hareketli Gümbet, sakin Bitez."
+    },
     "best_time": {
       "en": "Morning for calm water; afternoon winds can pick up.",
       "de": "Vormittags ruhiges Wasser; nachmittags kann der Wind auffrischen.",
@@ -421,6 +463,12 @@
       "de": "Tagesboote und Gulet-Kreuzfahrten steuern Buchten und Inseln an der Küste an, mit Badestopps und Mittagessen an Bord. Vergleichen Sie Routen, Gruppengröße und Leistungen und prüfen Sie, ob das Boot Schwimmwesten und eine Lizenz hat.",
       "ru": "Дневные катера и гулеты заходят в бухты и на острова вдоль побережья, с остановками для купания и обедом на борту. Сравнивайте маршруты, размер группы и что входит в цену, а также проверяйте, есть ли на борту спасательные жилеты и лицензия.",
       "tr": "Günübirlik tekneler ve gulet gezileri kıyıdaki koylara ve adalara uğrar; yüzme molaları ve teknede öğle yemeği vardır. Güzergâhları, grup büyüklüğünü ve nelerin dahil olduğunu karşılaştırın; teknede can yeleği ve ruhsat olup olmadığına bakın."
+    },
+    "ozet": {
+      "en": "Day boats and gulet cruises with swimming stops and lunch on board.",
+      "de": "Tagesboote und Gulet-Fahrten mit Badestopps und Mittagessen an Bord.",
+      "ru": "Дневные катера и гулеты с остановками для купания и обедом на борту.",
+      "tr": "Yüzme molaları ve yemekli günübirlik tekne ve gulet turları."
     },
     "best_time": {
       "en": "Between late spring and early autumn; calm mornings are best.",

@@ -22,6 +22,12 @@
       "ru": "Старый город Антальи в крепостных стенах: узкие улочки, отреставрированные османские дома, небольшие отели, кафе и старая гавань под скалами. Римская, византийская, сельджукская и османская эпохи соседствуют рядом – здесь лучше просто гулять.",
       "tr": "Antalya'nın surlarla çevrili eski şehri: dar sokaklar, restore edilmiş Osmanlı evleri, küçük oteller, kafeler ve falezlerin altında eski bir liman. Roma, Bizans, Selçuklu ve Osmanlı izleri yan yana; yürüyerek keşfetmek en iyisi."
     },
+    "ozet": {
+      "en": "Walled old town with Ottoman houses, small hotels and a harbour below the cliffs.",
+      "de": "Ummauerte Altstadt mit osmanischen Häusern, kleinen Hotels und Hafen unter den Klippen.",
+      "ru": "Старый город в стенах: османские дома, небольшие отели и гавань под скалами.",
+      "tr": "Surlarla çevrili eski şehir: Osmanlı evleri, butik oteller ve falez altında liman."
+    },
     "best_time": {
       "en": "Early morning or evening, when it is cooler and the lanes are calm.",
       "de": "Früh am Morgen oder am Abend – kühler und ruhiger.",
@@ -78,6 +84,12 @@
       "de": "Ein marmornes Triumphtor mit drei Bögen aus dem 2. Jahrhundert n. Chr., errichtet zu Ehren des Besuchs von Kaiser Hadrian. Der klassische Eingang nach Kaleiçi, flankiert von Türmen der Stadtmauer.",
       "ru": "Мраморная триумфальная арка с тремя проёмами, построенная во II веке н. э. в честь визита римского императора Адриана. Классический вход в Калеичи, по бокам – башни городской стены.",
       "tr": "MS 2. yüzyılda Roma İmparatoru Hadrianus'un ziyareti onuruna yapılmış, üç kemerli mermer bir zafer takı. Kaleiçi'nin klasik girişidir; iki yanında sur kuleleri bulunur."
+    },
+    "ozet": {
+      "en": "Marble triumphal gate with three arches, the classic entrance to Kaleiçi.",
+      "de": "Dreibogiges Triumphtor aus Marmor, klassischer Eingang nach Kaleiçi.",
+      "ru": "Мраморная триумфальная арка с тремя пролётами, главный вход в Калеичи.",
+      "tr": "Üç gözlü mermer zafer takı, Kaleiçi'nin klasik girişi."
     },
     "best_time": {
       "en": "Morning for photos without crowds; evening when it is lit.",
@@ -136,6 +148,12 @@
       "ru": "Рифлёный кирпичный минарет сельджукской эпохи (XIII век) – символ Антальи. Он стоит рядом с мечетью и бывшей обителью дервишей в самом сердце Калеичи.",
       "tr": "Selçuklu döneminden (13. yüzyıl) kalma yivli tuğla minare, Antalya'nın simgesidir. Kaleiçi'nin kalbinde, bir cami ve eski bir derviş tekkesinin yanında yer alır."
     },
+    "ozet": {
+      "en": "Fluted brick Seljuk minaret, the symbol of Antalya.",
+      "de": "Kannelliertes Backstein-Minarett der Seldschuken, Wahrzeichen Antalyas.",
+      "ru": "Кирпичный сельджукский минарет с рёбрами, символ Антальи.",
+      "tr": "Selçuklu dönemi tuğla yivli minare, Antalya'nın simgesi."
+    },
     "best_time": {
       "en": "Any time; the surroundings are quietest in the morning.",
       "de": "Jederzeit; am ruhigsten ist es morgens.",
@@ -192,6 +210,12 @@
       "de": "Ein runder Turm aus römischer Zeit am Klippenrand im Südwesten von Kaleiçi. Gut für Meerblick und Sonnenuntergang, neben dem Park über dem Mittelmeer.",
       "ru": "Круглая башня римской эпохи на краю скал в юго-западной части Калеичи. Хорошее место для видов на море и заката, рядом с парком над Средиземным морем.",
       "tr": "Kaleiçi'nin güneybatı ucunda, falezlerin kenarında Roma dönemine ait yuvarlak bir kule. Deniz manzarası ve gün batımı için iyi bir nokta; Akdeniz'e bakan parkın hemen yanında."
+    },
+    "ozet": {
+      "en": "Round Roman-era tower on the cliff edge with sea views and sunsets.",
+      "de": "Runder römischer Turm an der Klippe mit Meerblick und Sonnenuntergang.",
+      "ru": "Круглая римская башня на краю скалы: вид на море и закаты.",
+      "tr": "Falez kenarında yuvarlak Roma dönemi kule; deniz manzarası ve gün batımı."
     },
     "best_time": {
       "en": "Late afternoon to sunset.",
@@ -250,6 +274,12 @@
       "ru": "Один из крупных археологических музеев Турции: статуи, саркофаги и находки из Перге, Аспендоса и окрестностей. Хороший вариант в дождь или полуденную жару и полезное введение перед посещением античных городов.",
       "tr": "Türkiye'nin önemli arkeoloji müzelerinden biri; Perge, Aspendos ve çevresinden heykeller, lahitler ve buluntular sergiler. Yağmurlu günler ve öğle sıcağı için iyi bir seçenek; antik kentlere gitmeden önce güzel bir hazırlık."
     },
+    "ozet": {
+      "en": "Major archaeology museum with statues and sarcophagi from Perge and Aspendos.",
+      "de": "Großes Archäologiemuseum mit Statuen und Sarkophagen aus Perge und Aspendos.",
+      "ru": "Крупный археологический музей: статуи и саркофаги из Перге и Аспендоса.",
+      "tr": "Perge ve Aspendos'tan heykeller ve lahitler sergileyen büyük arkeoloji müzesi."
+    },
     "best_time": {
       "en": "Midday heat or a rainy day; arrive early to avoid tour groups.",
       "de": "Mittagshitze oder Regentag; früh kommen, um Reisegruppen zu meiden.",
@@ -306,6 +336,12 @@
       "de": "Der Düden-Bach stürzt in einem schattigen Park nördlich der Stadt herab, mit Wegen am Wasser und einem kühlen Ort gegen die Sommerhitze. Die unteren Fälle stürzen auf der Lara-Seite ins Meer.",
       "ru": "Ручей Дюден падает каскадами в тенистом парке к северу от города, вдоль воды проложены дорожки – прохладное место в летнюю жару. Нижний водопад падает в море со стороны Лары.",
       "tr": "Düden Çayı, şehrin kuzeyindeki gölgeli bir parkta akarak şelaleler oluşturur; suyun kenarında yürüyüş yolları ve yaz sıcağından kaçmak için serin bir köşe sunar. Aşağı şelale Lara tarafında denize dökülür."
+    },
+    "ozet": {
+      "en": "Shaded park where the Düden stream tumbles over cascades, cool in summer.",
+      "de": "Schattiger Park mit den Düden-Kaskaden, im Sommer angenehm kühl.",
+      "ru": "Тенистый парк с каскадами реки Дюден, летом здесь прохладно.",
+      "tr": "Düden Çayı'nın şelalelerinin aktığı gölgeli park; yazın serin bir mola."
     },
     "best_time": {
       "en": "Morning or late afternoon; weekends can be busy with local families.",
@@ -364,6 +400,12 @@
       "ru": "Крупный город античной Памфилии к востоку от Антальи. Колоннада главной улицы, эллинистические городские ворота с двумя башнями, большой стадион и термы. Территория в основном открытая, тени мало.",
       "tr": "Antalya'nın doğusunda, antik Pamphylia'nın önemli şehirlerinden biri. Sütunlu ana cadde, iki kuleli Helenistik şehir kapısı, büyük stadyum ve hamamlar gezilir. Alanın büyük kısmı açık ve gölgesizdir."
     },
+    "ozet": {
+      "en": "Ancient Pamphylian city with a colonnaded street, city gate and large stadium.",
+      "de": "Antike Stadt Pamphyliens mit Säulenstraße, Stadttor und großem Stadion.",
+      "ru": "Античный город Памфилии: улица с колоннадой, городские ворота и стадион.",
+      "tr": "Sütunlu cadde, şehir kapısı ve büyük stadyumu olan antik Pamfilya kenti."
+    },
     "best_time": {
       "en": "Right at opening or late afternoon in summer; bring water, a hat and sun protection.",
       "de": "Im Sommer gleich zur Öffnung oder am späten Nachmittag; Wasser, Hut und Sonnenschutz mitnehmen.",
@@ -421,6 +463,12 @@
       "ru": "Римский театр II века н. э., один из лучше всего сохранившихся с античности: сценическое здание до сих пор стоит. Рядом – римский акведук. Иногда здесь проходят концерты и спектакли.",
       "tr": "MS 2. yüzyıldan kalma, antik çağdan günümüze en iyi korunmuş Roma tiyatrolarından biri; sahne binası hâlâ ayakta. Yakınında bir Roma su kemeri de vardır. Zaman zaman konser ve gösteriler yapılır."
     },
+    "ozet": {
+      "en": "Roman theatre of the 2nd century AD, among the best preserved from antiquity.",
+      "de": "Römisches Theater aus dem 2. Jh. n. Chr., eines der besterhaltenen der Antike.",
+      "ru": "Римский театр II века, один из лучших сохранившихся театров античности.",
+      "tr": "İ.S. 2. yüzyıldan Roma tiyatrosu; antik çağın en iyi korunmuşlarından."
+    },
     "best_time": {
       "en": "Early morning or late afternoon; the stone seats get very hot in summer.",
       "de": "Früh am Morgen oder am späten Nachmittag; die Steinsitze werden im Sommer sehr heiß.",
@@ -477,6 +525,12 @@
       "de": "Ein langer Kieselstrand westlich des Zentrums mit dem Taurusgebirge im Hintergrund. Es gibt freie Abschnitte und organisierte Bereiche mit Liegen sowie eine Promenade mit Cafés. Die Badebedingungen hängen vom Wetter ab – achten Sie auf die Flaggenfarben.",
       "ru": "Длинный галечный пляж к западу от центра, на фоне гор Тавр. Есть свободные участки и организованные зоны с лежаками, а также набережная с кафе. Условия для купания зависят от погоды – следите за цветом флагов.",
       "tr": "Merkezin batısında, arkasında Toros Dağları olan uzun çakıl bir plaj. Ücretsiz bölümler ve şezlonglu düzenli bölümler ile kafelerin bulunduğu bir yürüyüş yolu vardır. Yüzme koşulları havaya bağlıdır; bayrak renklerine uyun."
+    },
+    "ozet": {
+      "en": "Long pebble beach with the Taurus mountains behind and a seaside promenade.",
+      "de": "Langer Kiesstrand mit Taurusgebirge im Rücken und Uferpromenade.",
+      "ru": "Длинный галечный пляж на фоне гор Тавр и набережная.",
+      "tr": "Torosların eteğinde uzun çakıllı plaj ve sahil yürüyüş yolu."
     },
     "best_time": {
       "en": "Mornings in summer; evenings for the promenade and sunset.",
@@ -536,6 +590,12 @@
       "ru": "Здесь ручей Дюден падает со скал прямо в Средиземное море, на стороне Лары. В парке над обрывом есть смотровые площадки; прогулочные лодки тоже проходят под водопадом.",
       "tr": "Düden Çayı burada, şehrin Lara tarafında, falezlerden doğrudan Akdeniz'e dökülür. Falezin üstündeki parkta manzara noktaları vardır; tekne turları da şelalenin altından geçer."
     },
+    "ozet": {
+      "en": "The Düden stream drops over cliffs straight into the Mediterranean.",
+      "de": "Der Düden stürzt von den Klippen direkt ins Mittelmeer.",
+      "ru": "Река Дюден падает со скал прямо в Средиземное море.",
+      "tr": "Düden Çayı falezlerden doğrudan Akdeniz'e dökülür."
+    },
     "best_time": {
       "en": "Late afternoon, when the light on the cliff is soft; the sea is calmer in the morning.",
       "de": "Später Nachmittag, wenn das Licht an der Klippe weich ist; morgens ist das Meer ruhiger.",
@@ -589,6 +649,12 @@
       "de": "Ein bewaldeter Naturpark im Bezirk Aksu nordöstlich von Antalya mit Wasserfall und schattigen Wanderwegen. Ein kühler, grüner Halt, der sich gut mit Perge verbinden lässt.",
       "ru": "Лесной природный парк в районе Аксу к северо-востоку от Антальи с водопадом и тенистыми тропами. Прохладная зелёная остановка, которую удобно совместить с Перге.",
       "tr": "Antalya'nın kuzeydoğusunda, Aksu ilçesinde, şelale ve gölgeli yürüyüş yollarının çevresinde kurulmuş ormanlık bir tabiat parkı. Serin, yeşil bir mola; Perge ile birlikte gezmek kolaydır."
+    },
+    "ozet": {
+      "en": "Wooded nature park around a waterfall with shaded walking paths.",
+      "de": "Waldiger Naturpark um einen Wasserfall mit schattigen Wanderwegen.",
+      "ru": "Лесной природный парк с водопадом и тенистыми тропами.",
+      "tr": "Şelale çevresinde ormanlık tabiat parkı ve gölgeli yürüyüş yolları."
     },
     "best_time": {
       "en": "Morning or late afternoon; avoid the middle of hot summer days.",
@@ -647,6 +713,12 @@
       "ru": "Широкий невысокий водопад на реке Манавгат в нескольких километрах к северу от города Манавгат, популярная остановка на однодневных экскурсиях. Кафе на берегу выходят на воду; прогулки на лодках по реке начинаются в Манавгате.",
       "tr": "Manavgat ilçe merkezinin birkaç kilometre kuzeyinde, Manavgat Irmağı üzerinde geniş ve alçak bir şelale; günübirlik gezilerin sevilen durağıdır. Kıyıdaki kafeler suya bakar; nehir tekne turları Manavgat'tan kalkar."
     },
+    "ozet": {
+      "en": "Wide, low waterfall on the Manavgat River with riverside cafés.",
+      "de": "Breiter, niedriger Wasserfall am Manavgat mit Cafés am Ufer.",
+      "ru": "Широкий невысокий водопад на реке Манавгат с кафе на берегу.",
+      "tr": "Manavgat Nehri üzerinde geniş, alçak şelale; kıyıda kafeler."
+    },
     "best_time": {
       "en": "Morning, before tour buses arrive.",
       "de": "Vormittags, bevor die Reisebusse eintreffen.",
@@ -703,6 +775,12 @@
       "de": "Ein antiker pamphylischer Hafen auf einer kleinen Halbinsel mit dem Apollontempel am Meer, einem römischen Theater, einer Agora und einem Museum – mitten in einem lebhaften Ferienort mit Läden und Hafenrestaurants.",
       "ru": "Античный памфилийский порт на небольшом полуострове: храм Аполлона у моря, римский театр, агора и музей – всё это внутри оживлённого курортного городка с магазинами и ресторанами в гавани.",
       "tr": "Küçük bir yarımadada antik bir Pamphylia limanı: denizin yanında Apollon Tapınağı, Roma tiyatrosu, agora ve müze; hepsi dükkânlar ve liman restoranlarıyla canlı bir tatil kasabasının içinde."
+    },
+    "ozet": {
+      "en": "Ancient port town with the Temple of Apollo by the sea and a lively resort.",
+      "de": "Antike Hafenstadt mit Apollontempel am Meer und lebhaftem Urlaubsort.",
+      "ru": "Древний портовый город с храмом Аполлона у моря и оживлённым курортом.",
+      "tr": "Deniz kenarında Apollon Tapınağı olan antik liman kenti ve canlı tatil beldesi."
     },
     "best_time": {
       "en": "Evening for the temple at sunset; ruins are best before midday in summer.",
@@ -761,6 +839,12 @@
       "ru": "Горный город Писидии высоко в национальном парке к северо-западу от Антальи. Крутые тропы ведут мимо театра на фоне гор, гробниц и руин в сосновом лесу. Прохладнее, чем на побережье, но это настоящий поход.",
       "tr": "Antalya'nın kuzeybatısında, bir milli parkın yüksek kesiminde Pisidia'nın dağ şehri. Dik patikalar, dağ manzaralı tiyatronun, mezarların ve çam ormanına dağılmış kalıntıların yanından geçer. Kıyıdan serindir ama gerçek bir yürüyüştür."
     },
+    "ozet": {
+      "en": "Mountain city of Pisidia in a national park, with a theatre set against peaks.",
+      "de": "Bergstadt Pisidiens im Nationalpark mit Theater vor Berggipfeln.",
+      "ru": "Горный город Писидии в нацпарке, театр на фоне вершин.",
+      "tr": "Milli parkta Pisidya dağ kenti; zirvelere bakan tiyatro."
+    },
     "best_time": {
       "en": "Early morning; allow a full half-day. Wear proper shoes.",
       "de": "Früh am Morgen; einen halben Tag einplanen. Feste Schuhe tragen.",
@@ -817,6 +901,12 @@
       "de": "Eine Ruinenstadt auf einem kiefernbewachsenen Kap mit drei Häfen, einer Säulenstraße und einem Aquädukt. In den Buchten neben den Ruinen kann man baden – ein guter Geschichts-und-Strand-Tag.",
       "ru": "Руины портового города на покрытом соснами мысе с тремя гаванями, колоннадой и акведуком. В бухтах рядом с руинами можно купаться – хороший день для истории и пляжа.",
       "tr": "Çam ormanıyla kaplı bir burunda, üç limanlı, sütunlu caddeli ve su kemerli antik bir liman kenti. Kalıntıların yanındaki koylarda yüzülebilir; tarih ve plaj için güzel bir gün."
+    },
+    "ozet": {
+      "en": "Ruined port city on a pine-covered cape with three harbours and bays to swim.",
+      "de": "Ruinenstadt auf einem Kiefern-Kap mit drei Häfen und Badebuchten.",
+      "ru": "Руины порта на сосновом мысу с тремя гаванями и бухтами для купания.",
+      "tr": "Çam kaplı burunda üç limanlı antik kent; koylarında yüzülebilir."
     },
     "best_time": {
       "en": "Morning for the ruins, then swim in the afternoon.",
@@ -875,6 +965,12 @@
       "ru": "Руины ликийского города вдоль ручья в лесистой долине, которая заканчивается галечным пляжем, в национальном парке. Неподалёку на склоне горы в Янарташе (легендарная Химера) горят природные газовые огни – лучше смотреть после наступления темноты.",
       "tr": "Milli park içinde, çakıl bir plajda biten ormanlık bir vadide dere boyunca uzanan Likya kenti kalıntıları. Yakınında Yanartaş'ta (efsanevi Khimaira) dağ yamacından doğal gaz alevleri yanar; karanlıkta izlemek en iyisidir."
     },
+    "ozet": {
+      "en": "Lycian ruins in a forested valley that ends at a pebble beach.",
+      "de": "Lykische Ruinen in einem Waldtal, das an einem Kieselstrand endet.",
+      "ru": "Ликийские руины в лесной долине, выходящей к галечному пляжу.",
+      "tr": "Çakıl plaja inen ormanlık vadide Likya kalıntıları."
+    },
     "best_time": {
       "en": "Ruins in the morning; Chimaera after dusk.",
       "de": "Ruinen am Vormittag; Chimaira nach Einbruch der Dämmerung.",
@@ -931,6 +1027,12 @@
       "de": "Das antike Myra hat in die Felswand gehauene lykische Gräber und ein großes römisches Theater. In der Stadt Demre kann die byzantinische Kirche besichtigt werden, die mit dem heiligen Nikolaus, dem Bischof von Myra im 4. Jahrhundert, verbunden ist.",
       "ru": "В древней Мире – ликийские гробницы, высеченные в скале, и большой римский театр. В городе Демре можно посетить византийскую церковь, связанную со святым Николаем, епископом Миры IV века.",
       "tr": "Antik Myra'da kaya yüzeyine oyulmuş Likya mezarları ve büyük bir Roma tiyatrosu bulunur. Demre'de, 4. yüzyılda Myra piskoposu olan Aziz Nikolaos ile ilişkilendirilen Bizans kilisesi ziyaret edilebilir."
+    },
+    "ozet": {
+      "en": "Lycian rock tombs, a Roman theatre and the church linked to Saint Nicholas.",
+      "de": "Lykische Felsgräber, römisches Theater und Kirche des heiligen Nikolaus.",
+      "ru": "Ликийские скальные гробницы, римский театр и церковь св. Николая.",
+      "tr": "Likya kaya mezarları, Roma tiyatrosu ve Aziz Nikolaos'la anılan kilise."
     },
     "best_time": {
       "en": "Morning, before the heat and the tour buses.",
@@ -989,6 +1091,12 @@
       "ru": "Лодочные прогулки из деревень вокруг Учагыза идут вдоль берега с остатками ликийского города, частично ушедшего под воду после землетрясений, и к селению Калекёй (Симена) под замком. Руины лучше всего видны с лодки.",
       "tr": "Üçağız çevresindeki köylerden kalkan tekne turları, depremlerden sonra kısmen denize gömülen bir Likya kentinin kalıntılarının bulunduğu kıyıya ve kalesinin altındaki Kaleköy (Simena) köyüne gider. Kalıntılar en iyi tekneden görülür."
     },
+    "ozet": {
+      "en": "Boat trips to a coast with a Lycian city partly sunk into the sea.",
+      "de": "Bootsfahrten zu einer Küste mit einer teilweise versunkenen lykischen Stadt.",
+      "ru": "Лодочные поездки к берегу с частично затонувшим ликийским городом.",
+      "tr": "Kısmen denize gömülmüş Likya kentinin olduğu kıyıya tekne turları."
+    },
     "best_time": {
       "en": "Morning departures give calmer water; spring and autumn are cooler.",
       "de": "Morgendliche Abfahrten bieten ruhigeres Wasser; Frühling und Herbst sind kühler.",
@@ -1046,6 +1154,12 @@
       "ru": "Глубокий речной каньон в национальном парке к северо-востоку от Антальи, через который перекинут старый римский мост. Известен рафтингом в сезон, ресторанами на берегу и более прохладным горным воздухом.",
       "tr": "Antalya'nın kuzeydoğusunda, bir milli park içinde, eski bir Roma köprüsünün geçtiği derin nehir kanyonu. Sezonda rafting, nehir kenarı restoranları ve daha serin dağ havasıyla bilinir."
     },
+    "ozet": {
+      "en": "Deep river canyon with an old Roman bridge, known for rafting.",
+      "de": "Tiefe Flussschlucht mit alter römischer Brücke, bekannt für Rafting.",
+      "ru": "Глубокий каньон с древним римским мостом, известен рафтингом.",
+      "tr": "Eski Roma köprüsü olan derin kanyon; rafting ile ünlü."
+    },
     "best_time": {
       "en": "Spring to autumn; rafting depends on the water level and season.",
       "de": "Frühling bis Herbst; Rafting hängt von Wasserstand und Saison ab.",
@@ -1099,6 +1213,12 @@
       "de": "Eine Seilbahn bringt Besucher zu einem Gipfel-Aussichtspunkt über der Bucht von Antalya, mit Blick auf Küste und Taurusgebirge. Ein guter Ort für den Sonnenuntergang, mit einem Café oben.",
       "ru": "Канатная дорога поднимает посетителей на вершину со смотровой площадкой над заливом Анталья, с видом на побережье и горы Тавр. Хорошее место для заката, наверху есть кафе.",
       "tr": "Teleferik, ziyaretçileri Antalya Körfezi'ne bakan bir zirve seyir noktasına çıkarır; kıyı ve Toros Dağları manzarası sunar. Gün batımı için iyi bir yer; tepede kafe vardır."
+    },
+    "ozet": {
+      "en": "Cable car to a summit viewpoint over Antalya Bay, good at sunset.",
+      "de": "Seilbahn zu einem Gipfel-Aussichtspunkt über der Bucht von Antalya.",
+      "ru": "Канатная дорога на смотровую вершину над заливом Антальи.",
+      "tr": "Antalya Körfezi'ne bakan zirve seyir noktasına teleferik."
     },
     "best_time": {
       "en": "Around sunset; clear days give the best views.",
@@ -1157,6 +1277,12 @@
       "ru": "Длинный пляж с более мелким песком к востоку от города, за ним – ряд больших курортных отелей. Часть участков общественная, часть принадлежит отелям; вход в воду пологий.",
       "tr": "Şehrin doğusunda, arkasında büyük tatil otellerinin sıralandığı uzun, ince kumlu bir plaj. Bazı bölümler halka açık, bazıları otellere aittir; denize giriş yavaş derinleşir."
     },
+    "ozet": {
+      "en": "Long fine-sand beach east of the city, lined with resort hotels.",
+      "de": "Langer Feinsandstrand östlich der Stadt, gesäumt von Resorthotels.",
+      "ru": "Длинный пляж с мелким песком к востоку от города, вдоль курортных отелей.",
+      "tr": "Şehrin doğusunda ince kumlu uzun plaj; arkasında tatil otelleri."
+    },
     "best_time": {
       "en": "Mornings in summer; the sun is strong from late morning.",
       "de": "Im Sommer vormittags; die Sonne ist ab dem späten Vormittag stark.",
@@ -1213,6 +1339,12 @@
       "de": "Ein Ferienort an der Küste südwestlich von Antalya zwischen Meer und bewaldeten Bergen, mit Yachthafen, Kieselstränden und einer Seilbahn auf den Berg Tahtalı in der Nähe.",
       "ru": "Курортный город на побережье к юго-западу от Антальи между морем и лесистыми горами: марина, галечные пляжи и канатная дорога на гору Тахталы поблизости.",
       "tr": "Antalya'nın güneybatısında, deniz ile ormanlık dağlar arasında bir sahil tatil kasabası; marina, çakıl plajlar ve yakında Tahtalı Dağı'na çıkan bir teleferik vardır."
+    },
+    "ozet": {
+      "en": "Resort town between sea and forested mountains, with a marina and a cable car.",
+      "de": "Urlaubsort zwischen Meer und Wäldern mit Yachthafen und Seilbahn.",
+      "ru": "Курорт между морем и лесистыми горами: марина и канатная дорога.",
+      "tr": "Deniz ile ormanlık dağlar arasında marinalı ve teleferikli tatil kasabası."
     },
     "best_time": {
       "en": "Summer mornings for beaches; evenings for the waterfront.",
@@ -1271,6 +1403,12 @@
       "ru": "Спокойный портовый городок в Ликии с белёными домами, небольшими магазинами и кафе. В городе стоит высеченная в скале ликийская гробница, через воду виден греческий остров Мейс, а район известен дайвингом и морскими прогулками.",
       "tr": "Likya'da beyaza boyalı evleri, küçük dükkânları ve kafeleriyle sakin bir liman kasabası. Kasabada kayaya oyulmuş bir Likya mezarı bulunur, denizin karşısında Yunan adası Meis görünür; çevre dalış ve tekne turlarıyla bilinir."
     },
+    "ozet": {
+      "en": "Relaxed Lycian harbour town with whitewashed houses and a rock-cut tomb.",
+      "de": "Entspannter lykischer Hafenort mit weißen Häusern und einem Felsgrab.",
+      "ru": "Спокойный ликийский порт с белыми домами и скальной гробницей.",
+      "tr": "Beyaz evleri ve kaya mezarıyla sakin Likya liman kasabası."
+    },
     "best_time": {
       "en": "Late spring and early autumn are comfortable; evenings are lovely on the harbour.",
       "de": "Später Frühling und früher Herbst sind angenehm; abends ist der Hafen besonders schön.",
@@ -1327,6 +1465,12 @@
       "de": "Eine kleine Bucht mit Sand und Kieseln und türkisfarbenem Wasser zwischen steilen Klippen, an der Küstenstraße zwischen Kalkan und Kaş. Der Strand liegt unterhalb der Straße und ist über eine lange Treppe erreichbar.",
       "ru": "Небольшая песчано-галечная бухта с бирюзовой водой между крутыми скалами, на прибрежной дороге между Калканом и Кашем. Пляж расположен ниже дороги, к нему ведёт длинная лестница.",
       "tr": "Kalkan ile Kaş arasındaki sahil yolunda, dik kayalıklar arasında turkuaz sulu, kum ve çakıllı küçük bir koy. Plaj yolun altında yer alır ve uzun bir merdivenle inilir."
+    },
+    "ozet": {
+      "en": "Small turquoise cove between steep cliffs on the Kalkan–Kaş coast road.",
+      "de": "Kleine türkisfarbene Bucht zwischen Steilklippen an der Küstenstraße Kalkan–Kaş.",
+      "ru": "Небольшая бирюзовая бухта между скал у дороги Калкан–Каш.",
+      "tr": "Kalkan–Kaş sahil yolunda dik kayalar arasında turkuaz küçük koy."
     },
     "best_time": {
       "en": "Early morning or late afternoon – it fills up fast in summer.",
