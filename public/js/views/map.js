@@ -32,7 +32,7 @@ export async function render(el, route, { lang, t, stale }) {
     <h1>${esc(t('map.title'))}</h1>
     <div id="map" role="application" aria-label="${esc(t('map.title'))}"></div>
     <p class="foot" id="map-attr">${esc(t('map.attribution'))}</p>
-    <section class="card" aria-labelledby="om-h"${offline.isNative() ? ' hidden' : ''}>
+    <section class="card" aria-labelledby="om-h"${offline.isNative() || !city.pmtiles ? ' hidden' : ''}>
       <h2 id="om-h" style="margin-top:0">${esc(t('map.offline.title'))}</h2>
       <p id="om-text">${esc(t('map.offline.desc'))}</p>
       <progress id="om-progress" max="100" value="0" hidden aria-label="${esc(t('map.offline.title'))}"></progress>
@@ -86,10 +86,10 @@ export async function render(el, route, { lang, t, stale }) {
     if (stale()) { alive = false; return () => {}; }
     const [min, max] = [city.bounds[0], city.bounds[1]];
     map = L.map('map', { zoomControl: true, zoomAnimation: false, fadeAnimation: false, markerZoomAnimation: false, minZoom: 8, maxZoom: 18, maxBounds: [[min[0] - 0.3, min[1] - 0.3], [max[0] + 0.3, max[1] + 0.3]] })
-      .setView(city.center, 11, { animate: false });
+      .setView(city.center, city.zoom ?? 11, { animate: false });
 
     let baseOk = false;
-    try {
+    if (city.pmtiles) try {
       const [pm, pl] = await Promise.all([loadScript(vendor('pmtiles/pmtiles.js'), 'pmtiles'), loadScript(vendor('protomaps-leaflet/protomaps-leaflet.js'), 'protomapsL')]);
       const archive = (await offline.offlineArchive(pm.PMTiles)) || new pm.PMTiles(offline.MAP_URL);
       await archive.getHeader(); // fails (404 / network) if the archive is unreachable

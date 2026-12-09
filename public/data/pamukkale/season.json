@@ -1,0 +1,212 @@
+{
+  "disclaimer": {
+    "en": "Typical ranges from general climate knowledge, not forecasts or official statistics. Check the forecast before you travel.",
+    "de": "Typische Spannen aus allgemeinem Klimawissen, keine Vorhersage und keine amtliche Statistik. Prüfen Sie vor der Reise die Wettervorhersage.",
+    "ru": "Типичные диапазоны по общим климатическим сведениям, а не прогноз и не официальная статистика. Перед поездкой посмотрите прогноз погоды.",
+    "tr": "Genel iklim bilgisine dayanan tipik aralıklardır; tahmin veya resmî istatistik değildir. Yolculuktan önce hava tahminine bakın."
+  },
+  "profiles": {
+    "winter": {
+      "title": {
+        "en": "Winter",
+        "de": "Winter",
+        "ru": "Зима",
+        "tr": "Kış"
+      },
+      "expect": {
+        "en": "Cool to cold and sometimes rainy; the terraces are quiet and the thermal water feels especially good. Some nights are near freezing and the paths can be wet and slippery.",
+        "de": "Kühl bis kalt und manchmal regnerisch; die Terrassen sind ruhig und das Thermalwasser fühlt sich besonders gut an. Manche Nächte sind nahe dem Gefrierpunkt und die Wege können nass und rutschig sein.",
+        "ru": "От прохладной до холодной, иногда дождливо; террасы тихие, а термальная вода особенно приятна. Некоторые ночи близки к нулю, а тропы могут быть мокрыми и скользкими.",
+        "tr": "Serinden soğuğa, bazen yağışlı; teraslar sakindir ve termal su özellikle iyi gelir. Bazı geceler donma noktasına yakındır, yollar ıslak ve kaygan olabilir."
+      },
+      "wear": {
+        "en": "Warm layers, a rain jacket and non-slip shoes.",
+        "de": "Warme Schichten, eine Regenjacke und rutschfeste Schuhe.",
+        "ru": "Тёплая многослойная одежда, дождевик и нескользящая обувь.",
+        "tr": "Sıcak katmanlar, yağmurluk ve kaymaz ayakkabı."
+      }
+    },
+    "spring": {
+      "title": {
+        "en": "Spring",
+        "de": "Frühling",
+        "ru": "Весна",
+        "tr": "İlkbahar"
+      },
+      "expect": {
+        "en": "Mild and fresh, with green surroundings; one of the most comfortable times to walk the terraces and the ruins. Showers are possible.",
+        "de": "Mild und frisch, mit grüner Umgebung; eine der angenehmsten Zeiten, um die Terrassen und die Ruinen zu begehen. Schauer sind möglich.",
+        "ru": "Мягко и свежо, вокруг зелено; одно из самых комфортных времён для прогулок по террасам и руинам. Возможны ливни.",
+        "tr": "Ilıman ve ferah, çevre yeşil; terasları ve kalıntıları yürümek için en rahat zamanlardan biri. Sağanak mümkündür."
+      },
+      "wear": {
+        "en": "Layers, a light rain jacket and shoes you can take off easily.",
+        "de": "Schichten, eine leichte Regenjacke und leicht auszuziehende Schuhe.",
+        "ru": "Многослойная одежда, лёгкий дождевик и обувь, которую легко снять.",
+        "tr": "Katmanlı giyim, hafif yağmurluk ve kolay çıkan ayakkabılar."
+      }
+    },
+    "summer": {
+      "title": {
+        "en": "Summer",
+        "de": "Sommer",
+        "ru": "Лето",
+        "tr": "Yaz"
+      },
+      "expect": {
+        "en": "Hot and dry, and the white surface reflects the sun strongly. Visit early or late, take water and a hat, and expect crowds at midday.",
+        "de": "Heiß und trocken, und die weiße Fläche reflektiert die Sonne stark. Besuchen Sie sie früh oder spät, nehmen Sie Wasser und Hut mit und rechnen Sie mittags mit Gedränge.",
+        "ru": "Жарко и сухо, белая поверхность сильно отражает солнце. Приходите рано или поздно, возьмите воду и шляпу и ждите толп в полдень.",
+        "tr": "Sıcak ve kuru; beyaz yüzey güneşi güçlü yansıtır. Erken veya geç gidin, su ve şapka alın, öğlen kalabalık bekleyin."
+      },
+      "wear": {
+        "en": "Light clothes, sunglasses, hat, sunscreen, swimwear and water.",
+        "de": "Leichte Kleidung, Sonnenbrille, Hut, Sonnencreme, Badebekleidung und Wasser.",
+        "ru": "Лёгкая одежда, солнцезащитные очки, шляпа, крем, купальник и вода.",
+        "tr": "Hafif giysiler, güneş gözlüğü, şapka, güneş kremi, mayo ve su."
+      }
+    },
+    "autumn": {
+      "title": {
+        "en": "Autumn",
+        "de": "Herbst",
+        "ru": "Осень",
+        "tr": "Sonbahar"
+      },
+      "expect": {
+        "en": "Warm days and cool evenings; a very good season for the site with fewer people. Rain returns later in the season.",
+        "de": "Warme Tage und kühle Abende; eine sehr gute Zeit für die Stätte mit weniger Besuchern. Später in der Saison kehrt der Regen zurück.",
+        "ru": "Тёплые дни и прохладные вечера; очень хороший сезон для посещения, людей меньше. Позже возвращаются дожди.",
+        "tr": "Sıcak günler ve serin akşamlar; alanı daha az kalabalıkla gezmek için çok iyi bir mevsim. Mevsimin ilerleyen kısmında yağmur geri döner."
+      },
+      "wear": {
+        "en": "Light layers, a jacket for the evening and swimwear for the pool.",
+        "de": "Leichte Schichten, abends eine Jacke und Badebekleidung für den Pool.",
+        "ru": "Лёгкая многослойная одежда, куртка на вечер и купальник для бассейна.",
+        "tr": "Hafif katmanlar, akşam için ceket ve havuz için mayo."
+      }
+    }
+  },
+  "months": [
+    {
+      "month": 1,
+      "day_c": [
+        9,
+        11
+      ],
+      "sea_c": null,
+      "crowds": "low",
+      "profile": "winter"
+    },
+    {
+      "month": 2,
+      "day_c": [
+        10,
+        13
+      ],
+      "sea_c": null,
+      "crowds": "low",
+      "profile": "winter"
+    },
+    {
+      "month": 3,
+      "day_c": [
+        14,
+        17
+      ],
+      "sea_c": null,
+      "crowds": "low",
+      "profile": "spring"
+    },
+    {
+      "month": 4,
+      "day_c": [
+        18,
+        22
+      ],
+      "sea_c": null,
+      "crowds": "medium",
+      "profile": "spring"
+    },
+    {
+      "month": 5,
+      "day_c": [
+        23,
+        27
+      ],
+      "sea_c": null,
+      "crowds": "high",
+      "profile": "spring"
+    },
+    {
+      "month": 6,
+      "day_c": [
+        28,
+        32
+      ],
+      "sea_c": null,
+      "crowds": "high",
+      "profile": "summer"
+    },
+    {
+      "month": 7,
+      "day_c": [
+        32,
+        36
+      ],
+      "sea_c": null,
+      "crowds": "high",
+      "profile": "summer"
+    },
+    {
+      "month": 8,
+      "day_c": [
+        32,
+        36
+      ],
+      "sea_c": null,
+      "crowds": "high",
+      "profile": "summer"
+    },
+    {
+      "month": 9,
+      "day_c": [
+        27,
+        31
+      ],
+      "sea_c": null,
+      "crowds": "high",
+      "profile": "autumn"
+    },
+    {
+      "month": 10,
+      "day_c": [
+        21,
+        25
+      ],
+      "sea_c": null,
+      "crowds": "medium",
+      "profile": "autumn"
+    },
+    {
+      "month": 11,
+      "day_c": [
+        14,
+        18
+      ],
+      "sea_c": null,
+      "crowds": "low",
+      "profile": "autumn"
+    },
+    {
+      "month": 12,
+      "day_c": [
+        9,
+        13
+      ],
+      "sea_c": null,
+      "crowds": "low",
+      "profile": "winter"
+    }
+  ]
+}

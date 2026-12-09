@@ -103,7 +103,19 @@ Biçim: `- [ ] [alan] bilgi — neden belirsiz — nasıl doğrulanır`. Doğrul
 - [ ] [Play politikaları] Yeni kişisel hesaplar için "12 test kullanıcısı / 14 gün" koşulu Play'in güncel kurallarıyla teyit edilmeli
 
 ## Faz 7 – iOS
-- [ ] [simülatör derlemesi] `ios.yml` ilk PR çalıştırmasının sonucu ILERLEME.md'de izlenmeli
+- [ ] [simülatör derlemesi] `ios.yml` ilk PR çalıştırması (PR #7) macOS koşucusu kuyruğunda uzun süre beklediği ve PR birleşince iptal edildiği için sonuç YOK; iOS derlemesi henüz hiç doğrulanmadı. `ios.yml` elle (workflow_dispatch) çalıştırılıp sonucu buraya yazılmalı
 - [ ] [ios-release.yml] Yazıldı ama hiç çalıştırılmadı; Apple hesabı/sertifika olunca denenmeli (küçük düzeltme gerekebilir)
 - [ ] [gerçek cihaz] iOS uygulaması (WKWebView) denenmedi: konum izni, harita, dış bağlantılar
 - [ ] [paket kimliği] `com.YERTUTUCU.turistrehber` yer tutucu; Apple'da gerçek kimlikle kayıt gerekir
+
+## Faz 8 – yeni şehirler
+- [ ] [koordinatlar] İstanbul, Kapadokya, Bodrum, Fethiye/Ölüdeniz, İzmir/Efes ve Pamukkale mekan koordinatları yaklaşık değerlerdir (`coords_approx: true`); haritada "yaklaşık" olarak gösterilir. Yayından önce resmî/haritacılık kaynaklarıyla teyit edilmeli
+- [ ] [giriş ücretleri ve saatler] Yeni şehirlerdeki hiçbir mekan için ücret veya çalışma saati yazılmadı; hepsi `verified:false` ve uygulamada "kontrol edin" notuyla gösterilir (örn. Ayasofya, Topkapı, Efes, Hierapolis, Göreme Açık Hava Müzesi, Bodrum Kalesi)
+- [ ] [iklim aralıkları] Şehir başına aylık sıcaklık/deniz aralıkları genel iklim bilgisine dayanan kaba aralıklardır; resmî iklim verisiyle (MGM) karşılaştırılmalı. Kapadokya ve Pamukkale iç bölge olduğu için deniz sıcaklığı yok (`–`)
+- [ ] [ulaşım bilgisi] Havalimanı mesafeleri, süreler ve hat türleri (İstanbul metro/vapur, İzmir banliyö/metro, dolmuş hatları) yaklaşık verilmiştir; sefer saatleri ve ücretler yazılmadı, güncel kaynaktan kontrol edilmeli
+- [ ] [İstanbul / Kapadokya / Bodrum özel konular] Kapadokya balon uçuşu, Fethiye yamaç paraşütü ve tekne turları için "lisanslı işletmeci, sigorta, hava durumu" uyarıları genel tavsiyedir; işletmeci/fiyat önerisi yapılmadı. Mevzuat ve güvenlik kayıtları kontrol edilmeli
+- [ ] [dinî / anıt yerler] Meryem Ana Evi'nin tarihsel kanıtı tartışmalıdır (metinde belirtildi); Kayaköy mübadele anlatımı ve diğer tarih ifadeleri tarihçi/kaynak ile gözden geçirilmeli
+- [ ] [paylaşılan içerik] Yeni şehirler `phrases` ve `tipping` dosyalarını Antalya'dan paylaşır (`cities.json` → `shared`); şehre özgü bahşiş/pazarlık alışkanlıklarında fark varsa ayrı dosya yazılmalı
+- [ ] [kültür/güvenlik/pratik kartları] Yeni şehirlerde genel Türkiye kartları Antalya ile ortaktır, üzerine şehre özgü kartlar eklendi; acil durum ve "adil fiyat" dosyaları şablondan üretildi, gerçek telefon/fiyat yok (yalnızca 112/155/110 gibi ulusal numaralar)
+- [ ] [harita] Antalya dışındaki şehirlerde çevrimdışı vektör harita yok; OSM raster karoları kullanılıyor ve ekranda not gösteriliyor. İnternetsiz kullanım için şehir başına PMTiles üretimi gerekir (dosya boyutu/lisans değerlendirilmeli)
+- [ ] [uygulama adı] Uygulama adı hâlâ "Antalya Guide/Antalya Rehberi"; çok şehirli yapıya geçildiği için mağaza adı ve paket adı kararı sahibine ait (ILERLEME.md → BENDEN BEKLENEN)

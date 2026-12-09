@@ -1,0 +1,155 @@
+[
+  {
+    "id": "money",
+    "icon": "₺",
+    "verify": false,
+    "title": {
+      "en": "Money",
+      "de": "Geld",
+      "ru": "Деньги",
+      "tr": "Para"
+    },
+    "body": {
+      "en": "The currency is the Turkish lira (TRY, ₺). Cards are widely accepted in cities and tourist areas; keep some cash for small shops, markets and minibuses. Exchange money at banks or licensed exchange offices, not with street offers.",
+      "de": "Die Währung ist die Türkische Lira (TRY, ₺). Karten werden in Städten und Touristengebieten meist akzeptiert; etwas Bargeld ist für kleine Läden, Märkte und Minibusse sinnvoll. Wechseln Sie Geld bei Banken oder zugelassenen Wechselstuben, nicht bei Angeboten auf der Straße.",
+      "ru": "Валюта – турецкая лира (TRY, ₺). В городах и туристических зонах карты принимают широко; немного наличных пригодится для небольших магазинов, рынков и маршруток. Меняйте деньги в банках или лицензированных обменных пунктах, а не с рук на улице.",
+      "tr": "Para birimi Türk lirasıdır (TRY, ₺). Şehirlerde ve turistik bölgelerde kartlar yaygın olarak kabul edilir; küçük dükkânlar, pazarlar ve dolmuşlar için biraz nakit bulundurun. Parayı bankalarda veya ruhsatlı döviz bürolarında bozdurun, sokaktaki tekliflerle değil."
+    }
+  },
+  {
+    "id": "power",
+    "icon": "🔌",
+    "verify": false,
+    "title": {
+      "en": "Electricity",
+      "de": "Strom",
+      "ru": "Электричество",
+      "tr": "Elektrik"
+    },
+    "body": {
+      "en": "230 V, 50 Hz. Sockets take the standard European two-round-pin plug (types C and F). Visitors from the UK, US and other regions usually need an adapter.",
+      "de": "230 V, 50 Hz. Die Steckdosen nehmen den europäischen Standardstecker mit zwei runden Stiften (Typ C und F). Gäste aus Großbritannien, den USA und anderen Regionen brauchen meist einen Adapter.",
+      "ru": "230 В, 50 Гц. Розетки рассчитаны на стандартную европейскую вилку с двумя круглыми штырями (типы C и F). Гостям из Великобритании, США и других регионов обычно нужен переходник.",
+      "tr": "230 V, 50 Hz. Prizler standart Avrupa tipi, iki yuvarlak uçlu fişe uygundur (C ve F tipi). Birleşik Krallık, ABD ve diğer bölgelerden gelenlerin genellikle adaptöre ihtiyacı olur."
+    }
+  },
+  {
+    "id": "emergency",
+    "icon": "🚑",
+    "verify": false,
+    "title": {
+      "en": "Emergency number",
+      "de": "Notrufnummer",
+      "ru": "Номер экстренной помощи",
+      "tr": "Acil durum numarası"
+    },
+    "body": {
+      "en": "Dial 112 for ambulance, police and fire. Operators may not speak your language – stay calm, say where you are and the one word you need (“ambulance”, “police”, “fire”).",
+      "de": "Wählen Sie 112 für Rettungsdienst, Polizei und Feuerwehr. Die Mitarbeiter sprechen eventuell nicht Ihre Sprache – bleiben Sie ruhig, nennen Sie Ihren Standort und das eine nötige Wort („Ambulance“, „Police“, „Fire“).",
+      "ru": "Набирайте 112 – скорая, полиция и пожарные. Оператор может не говорить на вашем языке: сохраняйте спокойствие, назовите место и нужное слово («ambulance», «police», «fire»).",
+      "tr": "Ambulans, polis ve itfaiye için 112'yi arayın. Operatör dilinizi bilmeyebilir; sakin kalın, bulunduğunuz yeri ve ihtiyacınız olan kelimeyi söyleyin (“ambulance”, “police”, “fire”)."
+    }
+  },
+  {
+    "id": "water",
+    "icon": "💧",
+    "verify": true,
+    "title": {
+      "en": "Drinking water",
+      "de": "Trinkwasser",
+      "ru": "Питьевая вода",
+      "tr": "İçme suyu"
+    },
+    "body": {
+      "en": "Visitors are generally advised to drink bottled or filtered water rather than straight from the tap. Bottled water is cheap and sold everywhere. In summer drink more than you think you need.",
+      "de": "Gästen wird allgemein geraten, abgefülltes oder gefiltertes Wasser statt direkt aus dem Hahn zu trinken. Wasser in Flaschen ist günstig und überall erhältlich. Im Sommer trinken Sie mehr, als Sie meinen zu brauchen.",
+      "ru": "Туристам обычно советуют пить бутилированную или фильтрованную воду, а не из-под крана. Бутилированная вода недорога и продаётся везде. Летом пейте больше, чем кажется нужным.",
+      "tr": "Ziyaretçilere genellikle musluktan değil, şişe veya filtrelenmiş su içmeleri önerilir. Şişe suyu ucuzdur ve her yerde satılır. Yazın ihtiyacınız olduğunu düşündüğünüzden fazla için."
+    }
+  },
+  {
+    "id": "sun",
+    "icon": "☀️",
+    "verify": false,
+    "title": {
+      "en": "Sun and heat",
+      "de": "Sonne und Hitze",
+      "ru": "Солнце и жара",
+      "tr": "Güneş ve sıcak"
+    },
+    "body": {
+      "en": "Summers are hot. Use sun cream, a hat and sunglasses, rest in shade around midday, and plan outdoor sightseeing for the morning or late afternoon. Dizziness, headache or nausea can be signs of heat illness – move to shade, cool down and drink.",
+      "de": "Die Sommer sind heiß. Verwenden Sie Sonnencreme, Hut und Sonnenbrille, ruhen Sie mittags im Schatten und legen Sie Besichtigungen im Freien auf den Vormittag oder späten Nachmittag. Schwindel, Kopfschmerz oder Übelkeit können Anzeichen einer Hitzeerkrankung sein – gehen Sie in den Schatten, kühlen Sie sich ab und trinken Sie.",
+      "ru": "Лето жаркое. Пользуйтесь солнцезащитным кремом, головным убором и очками, в полдень отдыхайте в тени, а осмотр на открытом воздухе планируйте на утро или поздний день. Головокружение, головная боль или тошнота могут быть признаками перегрева – уйдите в тень, охладитесь и пейте.",
+      "tr": "Yazlar sıcaktır. Güneş kremi, şapka ve güneş gözlüğü kullanın, öğle saatlerinde gölgede dinlenin, açık hava gezilerini sabaha veya geç öğleden sonraya planlayın. Baş dönmesi, baş ağrısı veya mide bulantısı sıcak çarpmasının belirtisi olabilir; gölgeye geçin, serinleyin ve su için."
+    }
+  },
+  {
+    "id": "mosque",
+    "icon": "🕌",
+    "verify": false,
+    "title": {
+      "en": "Visiting mosques",
+      "de": "Moscheen besuchen",
+      "ru": "Посещение мечетей",
+      "tr": "Camileri ziyaret"
+    },
+    "body": {
+      "en": "Cover shoulders and knees, and women usually carry a scarf to cover their hair. Take off your shoes at the entrance, speak quietly, and avoid visiting during prayer times. Ask before taking photos of people praying.",
+      "de": "Bedecken Sie Schultern und Knie; Frauen haben meist ein Tuch für das Haar dabei. Schuhe am Eingang ausziehen, leise sprechen und Gebetszeiten meiden. Fragen Sie, bevor Sie betende Menschen fotografieren.",
+      "ru": "Закройте плечи и колени; женщинам обычно нужен платок для волос. Снимайте обувь у входа, говорите тихо и избегайте времени молитвы. Спрашивайте разрешения, прежде чем фотографировать молящихся.",
+      "tr": "Omuz ve dizleri örtün; kadınlar genellikle saçlarını örtmek için bir eşarp taşır. Girişte ayakkabıları çıkarın, sessiz konuşun ve namaz vakitlerinden kaçının. Namaz kılanları fotoğraflamadan önce izin isteyin."
+    }
+  },
+  {
+    "id": "visa",
+    "icon": "🛂",
+    "verify": true,
+    "title": {
+      "en": "Entry rules",
+      "de": "Einreise",
+      "ru": "Въезд",
+      "tr": "Giriş kuralları"
+    },
+    "body": {
+      "en": "Visa and passport rules depend on your nationality and change. Check the official government e-visa and foreign ministry pages before you travel.",
+      "de": "Visa- und Passregeln hängen von Ihrer Staatsangehörigkeit ab und ändern sich. Prüfen Sie vor der Reise die offiziellen Seiten der Regierung (E-Visum) und des Auswärtigen Amts.",
+      "ru": "Правила визы и паспорта зависят от вашего гражданства и меняются. Перед поездкой проверьте официальные государственные страницы по электронной визе и сайт МИД.",
+      "tr": "Vize ve pasaport kuralları uyruğunuza göre değişir ve güncellenir. Seyahatten önce resmî e-vize ve dışişleri sayfalarını kontrol edin."
+    }
+  },
+  {
+    "id": "time",
+    "icon": "🕒",
+    "verify": false,
+    "title": {
+      "en": "Time and language",
+      "de": "Zeit und Sprache",
+      "ru": "Время и язык",
+      "tr": "Saat ve dil"
+    },
+    "body": {
+      "en": "Turkey uses UTC+3 all year (no daylight saving time). Turkish is the official language; in tourist areas many people also speak English, German or Russian.",
+      "de": "Die Türkei nutzt das ganze Jahr UTC+3 (keine Sommerzeit). Amtssprache ist Türkisch; in Touristengebieten sprechen viele auch Englisch, Deutsch oder Russisch.",
+      "ru": "В Турции круглый год время UTC+3 (перехода на летнее время нет). Государственный язык – турецкий; в туристических зонах многие говорят также по-английски, по-немецки или по-русски.",
+      "tr": "Türkiye tüm yıl UTC+3 saatini kullanır (yaz saati uygulaması yok). Resmî dil Türkçedir; turistik bölgelerde birçok kişi İngilizce, Almanca veya Rusça da konuşur."
+    }
+  },
+  {
+    "id": "layout",
+    "icon": "🗺️",
+    "title": {
+      "en": "Where things are",
+      "de": "Wo was liegt",
+      "ru": "Что где находится",
+      "tr": "Neler nerede"
+    },
+    "body": {
+      "en": "Pamukkale is an inland site about 20 km north of Denizli. The terraces and Hierapolis sit together on a hillside above Pamukkale village, with Karahayıt a few kilometres to the north and Laodikeia a few kilometres south. There is no sea here, so plan for heat in summer.",
+      "de": "Pamukkale ist eine Stätte im Landesinneren, etwa 20 km nördlich von Denizli. Die Terrassen und Hierapolis liegen gemeinsam an einem Hang über dem Dorf Pamukkale, Karahayıt einige Kilometer nördlich und Laodikeia einige Kilometer südlich. Hier gibt es kein Meer; planen Sie im Sommer mit Hitze.",
+      "ru": "Памуккале – внутренний район примерно в 20 км к северу от Денизли. Террасы и Иераполис находятся вместе на склоне над деревней Памуккале, Карахайыт – в нескольких километрах к северу, Лаодикея – в нескольких километрах к югу. Моря здесь нет, летом готовьтесь к жаре.",
+      "tr": "Pamukkale, Denizli'nin yaklaşık 20 km kuzeyinde iç bölgede bir yerdir. Teraslar ve Hierapolis, Pamukkale köyünün üstündeki yamaçta birlikte yer alır; Karahayıt birkaç kilometre kuzeyde, Laodikeia birkaç kilometre güneydedir. Burada deniz yoktur; yazın sıcağa göre planlayın."
+    },
+    "verify": true
+  }
+]

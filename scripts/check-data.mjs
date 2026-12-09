@@ -48,12 +48,22 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
     const dir = city.id;
     loc(`${dir}: city name`, city.name);
     const [[s, w], [n, e]] = city.bounds;
-    for (const f of ['places', 'routes', 'food', 'phrases', 'practical', 'season', 'culture', 'safety', 'tipping', 'fairprice', 'emergency', 'transport']) {
-      if (!existsSync(path.join(dataDir, dir, `${f}.json`))) err(`${dir}/${f}.json missing`);
+    const FILES = ['places', 'routes', 'food', 'phrases', 'practical', 'season', 'culture', 'safety', 'tipping', 'fairprice', 'emergency', 'transport'];
+    for (const [f, from] of Object.entries(city.shared || {})) {
+      if (!FILES.includes(f)) err(`${dir}: shared file "${f}" is not a known data file`);
+      if (f === 'places' || f === 'routes') err(`${dir}: "${f}" cannot be shared (it is city specific)`);
+      if (from === dir || !cities.cities.some((c) => c.id === from)) err(`${dir}: shared.${f} must name another existing city`);
     }
+    const file = (f) => `${city.shared?.[f] || dir}/${f}.json`;
+    for (const f of FILES) {
+      if (!existsSync(path.join(dataDir, file(f)))) err(`${file(f)} missing`);
+    }
+    if (typeof city.pmtiles === 'string' && !existsSync(path.join(dataDir, city.pmtiles))) err(`${dir}: pmtiles file ${city.pmtiles} missing`);
+    if (typeof city.zoom !== 'number') err(`${dir}: zoom must be a number`);
+    if (!Array.isArray(city.center) || city.center.length !== 2 || city.center[0] < s || city.center[0] > n || city.center[1] < w || city.center[1] > e) err(`${dir}: center must lie inside bounds`);
     if (errors.length) continue;
 
-    const places = read(`${dir}/places.json`);
+    const places = read(file('places'));
     unique(`${dir}/places`, places.map((p) => p.id));
     for (const p of places) {
       const w0 = `${dir}/places/${p.id}`;
@@ -81,7 +91,7 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
     }
     const placeIds = new Set(places.map((p) => p.id));
 
-    const routes = read(`${dir}/routes.json`);
+    const routes = read(file('routes'));
     unique(`${dir}/routes`, routes.map((r) => r.id));
     for (const r of routes) {
       const w0 = `${dir}/routes/${r.id}`;
@@ -96,7 +106,7 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
       }
     }
 
-    const food = read(`${dir}/food.json`);
+    const food = read(file('food'));
     unique(`${dir}/food`, food.map((f) => f.id));
     for (const f of food) {
       const w0 = `${dir}/food/${f.id}`;
@@ -105,7 +115,7 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
       for (const a of f.allergens || []) if (!ALLERGENS.includes(a)) err(`${w0}: unknown allergen "${a}"`);
     }
 
-    const phrases = read(`${dir}/phrases.json`);
+    const phrases = read(file('phrases'));
     unique(`${dir}/phrases`, phrases.map((p) => p.id));
     for (const p of phrases) {
       const w0 = `${dir}/phrases/${p.id}`;
@@ -115,10 +125,9 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
       loc(`${w0}.meaning`, p.meaning, ['en', 'de', 'ru']);
     }
 
-    checkCards(dir, 'culture', read, loc, unique, err);
-    for (const n of ['safety', 'tipping', 'fairprice', 'emergency', 'transport']) checkCards(dir, n, read, loc, unique, err);
+    for (const n of ['culture', 'safety', 'tipping', 'fairprice', 'emergency', 'transport']) checkCards(dir, n, file(n), read, loc, unique, err);
 
-    const season = read(`${dir}/season.json`);
+    const season = read(file('season'));
     loc(`${dir}/season.disclaimer`, season.disclaimer);
     for (const [id, p] of Object.entries(season.profiles)) for (const f of ['title', 'expect', 'wear']) loc(`${dir}/season/${id}.${f}`, p[f]);
     if (season.months.length !== 12) err(`${dir}/season: needs 12 months`);
@@ -126,22 +135,25 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
       const w0 = `${dir}/season/month ${m.month}`;
       if (!season.profiles[m.profile]) err(`${w0}: unknown profile "${m.profile}"`);
       if (!['low', 'medium', 'high'].includes(m.crowds)) err(`${w0}: bad crowds`);
-      for (const k of ['day_c', 'sea_c']) if (!Array.isArray(m[k]) || m[k].length !== 2 || m[k][0] > m[k][1]) err(`${w0}: bad ${k}`);
+      if (!Array.isArray(m.day_c) || m.day_c.length !== 2 || m.day_c[0] > m.day_c[1]) err(`${w0}: bad day_c`);
+      if (m.sea_c !== null && (!Array.isArray(m.sea_c) || m.sea_c.length !== 2 || m.sea_c[0] > m.sea_c[1])) err(`${w0}: sea_c must be [min,max] or null (no sea)`);
     }
     if (new Set(season.months.map((m) => m.month)).size !== 12) err(`${dir}/season: months must be 1..12 once each`);
 
-    const practical = read(`${dir}/practical.json`);
+    const practical = read(file('practical'));
     unique(`${dir}/practical`, practical.map((c) => c.id));
     for (const c of practical) {
       loc(`${dir}/practical/${c.id}.title`, c.title); loc(`${dir}/practical/${c.id}.body`, c.body);
       if (typeof c.verify !== 'boolean') err(`${dir}/practical/${c.id}: verify must be boolean`);
     }
   }
+  const allIds = cities.cities.flatMap((c) => (existsSync(path.join(dataDir, c.id, 'places.json')) ? read(`${c.id}/places.json`).map((p) => p.id) : []));
+  unique('all cities: place ids', allIds);
   return errors;
 }
 
-function checkCards(dir, name, read, loc, unique, err) {
-  const cards = read(`${dir}/${name}.json`);
+function checkCards(dir, name, rel, read, loc, unique, err) {
+  const cards = read(rel);
   unique(`${dir}/${name}`, cards.map((c) => c.id));
   for (const c of cards) {
     loc(`${dir}/${name}/${c.id}.title`, c.title); loc(`${dir}/${name}/${c.id}.body`, c.body);

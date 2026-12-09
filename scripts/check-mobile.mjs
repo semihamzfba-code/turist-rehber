@@ -12,6 +12,14 @@ const shots = process.env.SHOTS;
 const LANGS = ['en', 'de', 'ru', 'tr'];
 const ROUTES = ['', 'places', 'place/kaleici', 'place/aspendos', 'map', 'map?place=perge', 'routes', 'route/old-town-walk', 'route/ancient-cities-day', 'route/three-days', 'route/five-days', 'route/family', 'route/budget', 'route/nature', 'place/kas', 'place/tunektepe', 'more', 'practical', 'phrases', 'food', 'season', 'culture', 'safety', 'currency', 'tips', 'emergency', 'transport', 'search', 'mine', 'nearby', 'settings', 'add-business', 'premium', 'privacy', 'terms', 'contact', 'map?mine=1', 'nope'];
 const MIN_FONT = 12;
+// One entry per non-default city, with a real place id and route id read from its own data.
+import fs from 'node:fs';
+const cityList = JSON.parse(fs.readFileSync(path.join(dir, 'data', 'cities.json'), 'utf8')).cities;
+const CITIES = cityList.map((c) => {
+  const d = (f) => JSON.parse(fs.readFileSync(path.join(dir, 'data', c.id, f), 'utf8'));
+  return { id: c.id, place: d('places.json')[0].id, route: d('routes.json')[0].id };
+});
+
 
 const server = await serve(dir, 0);
 const base = `http://localhost:${server.address().port}/`;
@@ -180,6 +188,26 @@ for (const lang of LANGS) {
     await native.waitForSelector('#map canvas', { timeout: 15000, state: 'attached' }).catch(() => problems.push('native shell: bundled map did not render'));
     if (await native.locator('#om-btn').isVisible()) problems.push('native shell: offline map card should be hidden');
     await native.close();
+  }
+  // Every city: the selected city drives home, places, a place, a route, map, season and the shared cards
+  for (const c of CITIES) {
+    const cp = await ctx.newPage();
+    await cp.addInitScript((id) => { try { localStorage.setItem('city', id); } catch {} }, c.id);
+    const cerr = [];
+    cp.on('pageerror', (e) => cerr.push(String(e)));
+    cp.on('console', (m) => { if (m.type() === 'error' && !/tile\.openstreetmap|ERR_FAILED/.test(m.text())) cerr.push(m.text()); });
+    for (const r of ['', 'places', `place/${c.place}`, `route/${c.route}`, 'routes', 'map', 'season', 'food', 'culture', 'safety', 'practical', 'transport', 'emergency', 'phrases', 'mine']) {
+      const where = `${lang} [${c.id}] #/${r}`;
+      cerr.length = 0;
+      await cp.goto(`${base}#/${r}`);
+      await cp.waitForSelector('main h1', { timeout: 5000 }).catch(() => problems.push(`${where}: no h1 rendered`));
+      await cp.waitForTimeout(100);
+      const o = await cp.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+      if (o > 0) problems.push(`${where}: horizontal overflow ${o}px`);
+      if (cerr.length) problems.push(`${where}: console errors: ${cerr.slice(0, 2).join(' | ')}`);
+      checked++;
+    }
+    await cp.close();
   }
   // Display settings: dark theme and large text apply, persist across reload and keep layout intact
   const baseFont = await page.evaluate(() => parseFloat(getComputedStyle(document.documentElement).fontSize));

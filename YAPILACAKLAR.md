@@ -60,16 +60,16 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 
 ## FAZ 7 – iOS hazırlığı
 - [x] Capacitor iOS projesi ve bulutta derleme (GitHub Actions macOS veya Codemagic) kurulumu, Apple hesabı olmadan çalıştırmadan; gerekenler "BENDEN BEKLENEN"e
-- [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
+- [x] Faz sonu: build + test, PR #7, main'e birleştirme, yayın linki (iOS simülatör derlemesi macOS kuyruğunda beklerken birleştirildi; sonucu ILERLEME.md'de izlenecek)
 
 ## FAZ 8 – Yeni şehirler (Faz 2'deki tüm içerik başlıklarıyla)
-- [ ] Veri yapısını çok şehirli hale getir
-- [ ] İstanbul
-- [ ] Kapadokya
-- [ ] Bodrum
-- [ ] Fethiye ve Ölüdeniz
-- [ ] İzmir ve Efes
-- [ ] Pamukkale
+- [x] Veri yapısını çok şehirli hale getir
+- [x] İstanbul
+- [x] Kapadokya
+- [x] Bodrum
+- [x] Fethiye ve Ölüdeniz
+- [x] İzmir ve Efes
+- [x] Pamukkale
 - [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
 
 ## FAZ 9 – Kalite kontrol

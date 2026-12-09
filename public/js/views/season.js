@@ -7,7 +7,7 @@ export async function render(el, _route, { lang, t, stale }) {
   if (stale()) return;
   const now = new Date().getMonth() + 1;
   const monthName = (m, style = 'long') => new Date(2024, m - 1, 1).toLocaleString(lang, { month: style });
-  const range = ([a, b]) => `${a}–${b}`;
+  const range = (r) => (r ? `${r[0]}–${r[1]}` : '–');
   const cur = data.months.find((m) => m.month === now);
   el.innerHTML = `
     <a class="back" href="#/more">← ${esc(t('more.title'))}</a>

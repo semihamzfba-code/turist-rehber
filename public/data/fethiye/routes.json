@@ -1,0 +1,206 @@
+[
+  {
+    "id": "one-day",
+    "kind": "itinerary",
+    "duration_label": {
+      "en": "One day",
+      "de": "Ein Tag",
+      "ru": "Один день",
+      "tr": "Bir gün"
+    },
+    "title": {
+      "en": "Fethiye and Ölüdeniz in One Day",
+      "de": "Fethiye und Ölüdeniz an einem Tag",
+      "ru": "Фетхие и Олюдениз за один день",
+      "tr": "Bir Günde Fethiye ve Ölüdeniz"
+    },
+    "summary": {
+      "en": "A coastal day: the harbour and the rock tombs in the morning, the ghost village of Kayaköy, then the lagoon and beach at Ölüdeniz for the afternoon.",
+      "de": "Ein Küstentag: Hafen und Felsgräber am Vormittag, das Geisterdorf Kayaköy, dann Lagune und Strand von Ölüdeniz am Nachmittag.",
+      "ru": "Береговой день: гавань и скальные гробницы утром, деревня-призрак Каякёй, затем лагуна и пляж Олюдениза во второй половине дня.",
+      "tr": "Kıyıda bir gün: sabah liman ve kaya mezarları, Kayaköy hayalet köyü, öğleden sonra Ölüdeniz'de lagün ve plaj."
+    },
+    "tips": {
+      "en": "Dolmuş services run often in summer and rarely in winter; ask for the last return time.",
+      "de": "Dolmuş-Verbindungen fahren im Sommer oft, im Winter selten; erkundigen Sie sich nach der letzten Rückfahrt.",
+      "ru": "Долмуши летом ходят часто, зимой редко; уточните время последнего обратного рейса.",
+      "tr": "Dolmuşlar yazın sık, kışın seyrek çalışır; son dönüş saatini sorun."
+    },
+    "stops": [
+      {
+        "place": "fethiye-harbour",
+        "note": {
+          "en": "Start with the harbour and a Turkish breakfast.",
+          "de": "Mit dem Hafen und einem türkischen Frühstück beginnen.",
+          "ru": "Начните с гавани и турецкого завтрака.",
+          "tr": "Limanda ve Türk kahvaltısıyla başlayın."
+        }
+      },
+      {
+        "place": "amyntas-tombs",
+        "note": {
+          "en": "Climb to the rock tombs while it is cool.",
+          "de": "Zu den Felsgräbern aufsteigen, solange es kühl ist.",
+          "ru": "Поднимитесь к скальным гробницам, пока прохладно.",
+          "tr": "Serinken kaya mezarlarına çıkın."
+        }
+      },
+      {
+        "place": "kayakoy",
+        "note": {
+          "en": "Walk through the abandoned village.",
+          "de": "Durch das verlassene Dorf gehen.",
+          "ru": "Пройдитесь по заброшенной деревне.",
+          "tr": "Terk edilmiş köyde yürüyün."
+        }
+      },
+      {
+        "place": "oludeniz-beach",
+        "note": {
+          "en": "Swim and watch the paragliders land.",
+          "de": "Baden und den landenden Gleitschirmen zusehen.",
+          "ru": "Искупайтесь и посмотрите на приземление парапланов.",
+          "tr": "Yüzün ve inen yamaç paraşütlerini izleyin."
+        }
+      }
+    ]
+  },
+  {
+    "id": "three-days",
+    "kind": "itinerary",
+    "duration_label": {
+      "en": "3 days",
+      "de": "3 Tage",
+      "ru": "3 дня",
+      "tr": "3 gün"
+    },
+    "title": {
+      "en": "Fethiye in Three Days",
+      "de": "Fethiye in drei Tagen",
+      "ru": "Фетхие за три дня",
+      "tr": "Üç Günde Fethiye"
+    },
+    "summary": {
+      "en": "Town and history on day one, a boat day on day two and the gorge and ancient Tlos on day three.",
+      "de": "Stadt und Geschichte an Tag eins, ein Bootstag an Tag zwei und Schlucht und das antike Tlos an Tag drei.",
+      "ru": "Город и история в первый день, морская прогулка во второй и ущелье с древним Тлосом в третий.",
+      "tr": "Birinci gün kent ve tarih, ikinci gün tekne günü, üçüncü gün kanyon ve antik Tlos."
+    },
+    "tips": {
+      "en": "Book boat and paragliding with licensed operators; keep a spare day for bad weather.",
+      "de": "Boot und Gleitschirm bei lizenzierten Anbietern buchen; einen Reservetag für schlechtes Wetter einplanen.",
+      "ru": "Бронируйте лодку и параплан у лицензированных операторов; оставьте запасной день на плохую погоду.",
+      "tr": "Tekne ve yamaç paraşütünü lisanslı işletmecilerden ayırtın; kötü hava için yedek bir gün bırakın."
+    },
+    "stops": [
+      {
+        "place": "fethiye-harbour",
+        "note": {
+          "en": "Harbour, market and fish for lunch.",
+          "de": "Hafen, Markt und Fisch zum Mittagessen.",
+          "ru": "Гавань, рынок и рыба на обед.",
+          "tr": "Liman, pazar ve öğle yemeğinde balık."
+        },
+        "day": 1
+      },
+      {
+        "place": "amyntas-tombs",
+        "note": {
+          "en": "Rock tombs above the town.",
+          "de": "Felsgräber über der Stadt.",
+          "ru": "Скальные гробницы над городом.",
+          "tr": "Kentin üzerindeki kaya mezarları."
+        },
+        "day": 1
+      },
+      {
+        "place": "kayakoy",
+        "note": {
+          "en": "Late afternoon in the ghost village.",
+          "de": "Später Nachmittag im Geisterdorf.",
+          "ru": "Вторая половина дня в деревне-призраке.",
+          "tr": "Öğleden sonra geç hayalet köyde."
+        },
+        "day": 1
+      },
+      {
+        "place": "twelve-islands",
+        "note": {
+          "en": "A day at sea with swimming stops.",
+          "de": "Ein Tag auf See mit Badestopps.",
+          "ru": "День в море с остановками для купания.",
+          "tr": "Yüzme molalı bir gün denizde."
+        },
+        "day": 2
+      },
+      {
+        "place": "oludeniz-beach",
+        "note": {
+          "en": "Lagoon and beach time.",
+          "de": "Lagune und Strandzeit.",
+          "ru": "Лагуна и пляжное время.",
+          "tr": "Lagün ve plaj keyfi."
+        },
+        "day": 3
+      },
+      {
+        "place": "butterfly-valley",
+        "note": {
+          "en": "A boat trip to the valley, if you like.",
+          "de": "Eine Bootsfahrt ins Tal, wenn Sie möchten.",
+          "ru": "Поездка на лодке в долину, если хотите.",
+          "tr": "İsterseniz vadiye tekne gezisi."
+        },
+        "day": 3
+      }
+    ]
+  },
+  {
+    "id": "gorge-and-ruins",
+    "kind": "ancient",
+    "duration_label": {
+      "en": "1 day",
+      "de": "1 Tag",
+      "ru": "1 день",
+      "tr": "1 gün"
+    },
+    "title": {
+      "en": "Gorge and Lycian Ruins",
+      "de": "Schlucht und lykische Ruinen",
+      "ru": "Ущелье и ликийские руины",
+      "tr": "Kanyon ve Likya Kalıntıları"
+    },
+    "summary": {
+      "en": "A day inland: the ancient Lycian city of Tlos in the morning, then Saklıkent Gorge and a trout lunch by the river.",
+      "de": "Ein Tag im Landesinneren: die antike lykische Stadt Tlos am Vormittag, dann die Saklıkent-Schlucht und ein Forellenessen am Fluss.",
+      "ru": "День вглубь суши: древний ликийский город Тлос утром, затем ущелье Саклыкент и обед с форелью у реки.",
+      "tr": "İç bölgede bir gün: sabah antik Likya kenti Tlos, sonra Saklıkent Kanyonu ve nehir kıyısında alabalık öğle yemeği."
+    },
+    "tips": {
+      "en": "Bring water shoes, a towel and a change of clothes. Do not enter the gorge after heavy rain.",
+      "de": "Wasserschuhe, Handtuch und Wechselkleidung mitbringen. Die Schlucht nach starkem Regen nicht betreten.",
+      "ru": "Возьмите обувь для воды, полотенце и сменную одежду. Не заходите в ущелье после сильного дождя.",
+      "tr": "Su ayakkabısı, havlu ve yedek kıyafet alın. Şiddetli yağıştan sonra kanyona girmeyin."
+    },
+    "stops": [
+      {
+        "place": "tlos",
+        "note": {
+          "en": "Start early at the ruins.",
+          "de": "Früh bei den Ruinen beginnen.",
+          "ru": "Начните рано у руин.",
+          "tr": "Kalıntılarda erken başlayın."
+        }
+      },
+      {
+        "place": "saklikent-gorge",
+        "note": {
+          "en": "Walk the gorge in the heat of the day.",
+          "de": "Die Schlucht in der Tageshitze durchwandern.",
+          "ru": "Пройдите ущелье в жаркое время дня.",
+          "tr": "Günün sıcağında kanyonu yürüyün."
+        }
+      }
+    ]
+  }
+]

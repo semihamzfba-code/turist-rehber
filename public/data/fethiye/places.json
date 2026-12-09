@@ -1,0 +1,515 @@
+[
+  {
+    "id": "oludeniz-beach",
+    "category": "beach",
+    "coords": [
+      36.55,
+      29.1167
+    ],
+    "coords_approx": true,
+    "duration": [
+      3,
+      7
+    ],
+    "name": {
+      "en": "Ölüdeniz and the Blue Lagoon",
+      "de": "Ölüdeniz und die Blaue Lagune",
+      "ru": "Олюдениз и Голубая лагуна",
+      "tr": "Ölüdeniz ve Mavi Lagün"
+    },
+    "summary": {
+      "en": "A sheltered turquoise lagoon backed by pine-covered mountains, among the best-known beaches in Turkey. The lagoon area is a protected nature park, while the main beach and promenade have restaurants, loungers and water sports.",
+      "de": "Eine geschützte türkisfarbene Lagune vor kiefernbewachsenen Bergen, einer der bekanntesten Strände der Türkei. Das Lagunengebiet ist ein geschützter Naturpark, am Hauptstrand und an der Promenade gibt es Restaurants, Liegen und Wassersport.",
+      "ru": "Защищённая бирюзовая лагуна на фоне покрытых сосной гор – один из самых известных пляжей Турции. Территория лагуны – охраняемый природный парк, а на главном пляже и набережной есть рестораны, лежаки и водные развлечения.",
+      "tr": "Çam kaplı dağların önünde korunaklı turkuaz bir lagün; Türkiye'nin en bilinen plajlarından biri. Lagün bölgesi korunan bir tabiat parkıdır; ana plajda ve gezi yolunda restoranlar, şezlonglar ve su sporları vardır."
+    },
+    "best_time": {
+      "en": "Mornings for calm water and fewer people; peak summer afternoons are crowded.",
+      "de": "Vormittags für ruhiges Wasser und weniger Leute; an Sommernachmittagen ist es voll.",
+      "ru": "Утром вода спокойнее и людей меньше; летом во второй половине дня многолюдно.",
+      "tr": "Sakin su ve az kişi için sabahlar; yaz öğleden sonraları kalabalıktır."
+    },
+    "getting_there": {
+      "en": "Dolmuş from Fethiye (about 25 minutes in season) or taxi. Park entry rules and fees are not confirmed – check locally.",
+      "de": "Dolmuş ab Fethiye (in der Saison etwa 25 Minuten) oder Taxi. Regeln und Gebühren für den Park sind nicht bestätigt – vor Ort prüfen.",
+      "ru": "Долмуш из Фетхие (в сезон около 25 минут) или такси. Правила и плата за вход в парк не подтверждены – уточните на месте.",
+      "tr": "Fethiye'den dolmuş (sezonda yaklaşık 25 dakika) veya taksi. Park giriş kuralları ve ücretleri doğrulanmadı; yerinde kontrol edin."
+    },
+    "entry": {
+      "fee": "varies",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Access and costs depend on what you choose (entry, tours, activities). Nothing is confirmed here – check locally and compare offers.",
+        "de": "Zugang und Kosten hängen davon ab, was Sie wählen (Eintritt, Touren, Aktivitäten). Nichts ist hier bestätigt – vor Ort prüfen und Angebote vergleichen.",
+        "ru": "Доступ и расходы зависят от выбора (вход, экскурсии, активности). Здесь ничего не подтверждено – уточните на месте и сравните предложения.",
+        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın."
+      }
+    },
+    "accessibility": {
+      "en": "Mostly flat, paved and easy to walk. Check locally for step-free routes and facilities.",
+      "de": "Überwiegend flach, befestigt und leicht begehbar. Stufenlose Wege und Einrichtungen vor Ort prüfen.",
+      "ru": "В основном ровная, мощёная и удобная для прогулок местность. Пути без ступеней и удобства уточните на месте.",
+      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "babadag-paragliding",
+    "category": "activity",
+    "coords": [
+      36.5167,
+      29.18
+    ],
+    "coords_approx": true,
+    "duration": [
+      2,
+      4
+    ],
+    "name": {
+      "en": "Babadağ paragliding",
+      "de": "Gleitschirmfliegen am Babadağ",
+      "ru": "Парапланеризм на Бабадаге",
+      "tr": "Babadağ yamaç paraşütü"
+    },
+    "summary": {
+      "en": "Tandem paragliding from the slopes of Babadağ, landing on the beach at Ölüdeniz, is one of the area's signature activities. Choose a licensed operator, ask about pilot certification and insurance, and do not fly if the weather looks wrong.",
+      "de": "Tandem-Gleitschirmfliegen von den Hängen des Babadağ mit Landung am Strand von Ölüdeniz gehört zu den typischen Aktivitäten der Gegend. Wählen Sie einen lizenzierten Anbieter, fragen Sie nach Pilotenzertifikat und Versicherung und fliegen Sie nicht, wenn das Wetter nicht passt.",
+      "ru": "Тандемный парапланеризм со склонов Бабадага с посадкой на пляже Олюдениза – одно из главных развлечений региона. Выбирайте лицензированного оператора, спрашивайте о сертификации пилота и страховке и не летите при плохой погоде.",
+      "tr": "Babadağ yamaçlarından kalkıp Ölüdeniz plajına inen tandem yamaç paraşütü, yöreye özgü başlıca etkinliklerdendir. Lisanslı bir işletmeci seçin, pilot sertifikasını ve sigortayı sorun, hava uygun değilse uçmayın."
+    },
+    "best_time": {
+      "en": "Mornings and early afternoons in clear, calm weather.",
+      "de": "Vormittags und am frühen Nachmittag bei klarem, ruhigem Wetter.",
+      "ru": "Утром и в начале дня в ясную спокойную погоду.",
+      "tr": "Açık, sakin havada sabahlar ve erken öğleden sonra."
+    },
+    "getting_there": {
+      "en": "Operators collect you from your hotel and drive up the mountain. Prices, rules and safety records are not confirmed here – research carefully.",
+      "de": "Die Anbieter holen Sie am Hotel ab und fahren Sie den Berg hinauf. Preise, Regeln und Sicherheitsbilanz sind hier nicht bestätigt – sorgfältig recherchieren.",
+      "ru": "Операторы забирают вас из отеля и отвозят на гору. Цены, правила и статистика безопасности здесь не подтверждены – изучите вопрос внимательно.",
+      "tr": "İşletmeciler sizi otelinizden alıp dağa çıkarır. Fiyat, kurallar ve güvenlik sicili burada doğrulanmadı; dikkatlice araştırın."
+    },
+    "entry": {
+      "fee": "varies",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Access and costs depend on what you choose (entry, tours, activities). Nothing is confirmed here – check locally and compare offers.",
+        "de": "Zugang und Kosten hängen davon ab, was Sie wählen (Eintritt, Touren, Aktivitäten). Nichts ist hier bestätigt – vor Ort prüfen und Angebote vergleichen.",
+        "ru": "Доступ и расходы зависят от выбора (вход, экскурсии, активности). Здесь ничего не подтверждено – уточните на месте и сравните предложения.",
+        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın."
+      }
+    },
+    "accessibility": {
+      "en": "Mixed surfaces with some steps and slopes. Accessibility varies – check locally before you go.",
+      "de": "Gemischte Untergründe mit einigen Stufen und Steigungen. Die Barrierefreiheit ist unterschiedlich – vorher vor Ort prüfen.",
+      "ru": "Покрытие разное, есть ступени и подъёмы. Доступность различается – уточните на месте перед поездкой.",
+      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "butterfly-valley",
+    "category": "nature",
+    "coords": [
+      36.4989,
+      29.1331
+    ],
+    "coords_approx": true,
+    "duration": [
+      3,
+      5
+    ],
+    "name": {
+      "en": "Butterfly Valley",
+      "de": "Schmetterlingstal",
+      "ru": "Долина бабочек",
+      "tr": "Kelebekler Vadisi"
+    },
+    "summary": {
+      "en": "A narrow canyon opening onto a small beach that is reachable mainly by boat. A waterfall and simple beach cafés lie inside. Hiking trails to it are steep and rough; most people take a boat from Ölüdeniz.",
+      "de": "Eine schmale Schlucht, die sich zu einem kleinen Strand öffnet, der hauptsächlich per Boot erreichbar ist. Im Inneren gibt es einen Wasserfall und einfache Strandcafés. Wanderwege dorthin sind steil und rau; die meisten nehmen ein Boot ab Ölüdeniz.",
+      "ru": "Узкий каньон, выходящий к небольшому пляжу, добраться до которого можно в основном на лодке. Внутри водопад и простые пляжные кафе. Пешие тропы туда крутые и тяжёлые; большинство едет на лодке из Олюдениза.",
+      "tr": "Çoğunlukla tekneyle ulaşılan küçük bir plaja açılan dar bir kanyon. İçeride bir şelale ve basit plaj kafeleri vardır. Yürüyüş yolları dik ve engebelidir; çoğu kişi Ölüdeniz'den tekneyle gider."
+    },
+    "best_time": {
+      "en": "Morning boats; leave before the last boat back.",
+      "de": "Morgens mit dem Boot hin; vor dem letzten Boot zurück wieder abreisen.",
+      "ru": "Утренние лодки; уезжайте до последней обратной лодки.",
+      "tr": "Sabah teknelerle gidin; son dönüş teknesinden önce ayrılın."
+    },
+    "getting_there": {
+      "en": "Boats from the Ölüdeniz seafront in season; timetables and fares are not confirmed – check locally.",
+      "de": "Boote ab der Strandpromenade von Ölüdeniz in der Saison; Fahrpläne und Preise sind nicht bestätigt – vor Ort prüfen.",
+      "ru": "Лодки от набережной Олюдениза в сезон; расписание и цены не подтверждены – уточните на месте.",
+      "tr": "Sezonda Ölüdeniz sahilinden tekneler; sefer saatleri ve ücretler doğrulanmadı, yerinde kontrol edin."
+    },
+    "entry": {
+      "fee": "varies",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Access and costs depend on what you choose (entry, tours, activities). Nothing is confirmed here – check locally and compare offers.",
+        "de": "Zugang und Kosten hängen davon ab, was Sie wählen (Eintritt, Touren, Aktivitäten). Nichts ist hier bestätigt – vor Ort prüfen und Angebote vergleichen.",
+        "ru": "Доступ и расходы зависят от выбора (вход, экскурсии, активности). Здесь ничего не подтверждено – уточните на месте и сравните предложения.",
+        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın."
+      }
+    },
+    "accessibility": {
+      "en": "Natural terrain: paths can be rough, steep or slippery. Not step-free; check conditions locally and take water.",
+      "de": "Naturgelände: Wege können uneben, steil oder rutschig sein. Nicht stufenlos; Bedingungen vor Ort prüfen und Wasser mitnehmen.",
+      "ru": "Природная местность: тропы могут быть неровными, крутыми или скользкими. Без ступеней не обойтись; уточните условия на месте и возьмите воду.",
+      "tr": "Doğal arazi: patikalar engebeli, dik veya kaygan olabilir. Basamaksız değildir; koşulları yerinde kontrol edin, su alın."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "kayakoy",
+    "category": "history",
+    "coords": [
+      36.5681,
+      29.0803
+    ],
+    "coords_approx": true,
+    "duration": [
+      1,
+      2
+    ],
+    "name": {
+      "en": "Kayaköy (Karmylassos)",
+      "de": "Kayaköy (Karmylassos)",
+      "ru": "Каякёй (Кармилассос)",
+      "tr": "Kayaköy (Karmylassos)"
+    },
+    "summary": {
+      "en": "A hillside village of hundreds of roofless stone houses, abandoned after the 1923 population exchange between Greece and Türkiye. It is a quiet, moving place to walk through; show respect and stay on the paths.",
+      "de": "Ein Dorf am Hang mit Hunderten dachlosen Steinhäusern, verlassen nach dem Bevölkerungsaustausch zwischen Griechenland und der Türkei 1923. Ein stiller, bewegender Ort zum Durchwandern; zeigen Sie Respekt und bleiben Sie auf den Wegen.",
+      "ru": "Деревня на склоне с сотнями каменных домов без крыш, оставленная после обмена населением между Грецией и Турцией в 1923 году. Тихое, трогательное место для прогулки; проявляйте уважение и не сходите с троп.",
+      "tr": "Yunanistan ile Türkiye arasındaki 1923 nüfus mübadelesinden sonra terk edilmiş, yüzlerce çatısız taş evin bulunduğu bir yamaç köyü. İçinde yürümek için sakin ve dokunaklı bir yer; saygılı olun, patikalarda kalın."
+    },
+    "best_time": {
+      "en": "Morning or late afternoon; hot and exposed at midday.",
+      "de": "Vormittags oder später Nachmittag; mittags heiß und schattenlos.",
+      "ru": "Утром или ближе к вечеру; в полдень жарко и нет тени.",
+      "tr": "Sabah ya da öğleden sonra geç; öğlen sıcak ve gölgesizdir."
+    },
+    "getting_there": {
+      "en": "About 8 km from Fethiye by dolmuş or taxi. Paths are uneven and rocky.",
+      "de": "Etwa 8 km von Fethiye per Dolmuş oder Taxi. Die Wege sind uneben und steinig.",
+      "ru": "Около 8 км от Фетхие на долмуше или такси. Тропы неровные и каменистые.",
+      "tr": "Fethiye'den yaklaşık 8 km; dolmuş veya taksi. Patikalar düzensiz ve taşlıdır."
+    },
+    "entry": {
+      "fee": "paid",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
+        "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
+        "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
+      "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
+      "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "fethiye-harbour",
+    "category": "town",
+    "coords": [
+      36.6214,
+      29.1164
+    ],
+    "coords_approx": false,
+    "duration": [
+      3,
+      5
+    ],
+    "name": {
+      "en": "Fethiye harbour and town",
+      "de": "Hafen und Stadt Fethiye",
+      "ru": "Гавань и город Фетхие",
+      "tr": "Fethiye limanı ve kent merkezi"
+    },
+    "summary": {
+      "en": "A busy harbour town on a wide bay with a marina, a fish market, a seafront promenade and a Tuesday market. It is the practical hub for the region, with the best choice of food and onward transport.",
+      "de": "Eine lebhafte Hafenstadt an einer weiten Bucht mit Marina, Fischmarkt, Uferpromenade und Dienstagsmarkt. Sie ist der praktische Knotenpunkt der Region mit der besten Auswahl an Essen und Weiterreisemöglichkeiten.",
+      "ru": "Оживлённый портовый город на широкой бухте с маринoй, рыбным рынком, набережной и рынком по вторникам. Практичный центр региона с лучшим выбором еды и транспорта.",
+      "tr": "Geniş bir koyda marinası, balık pazarı, sahil yolu ve salı pazarıyla hareketli bir liman kasabası. Yemek ve devam eden ulaşım seçenekleriyle bölgenin pratik merkezidir."
+    },
+    "best_time": {
+      "en": "Morning for the market and harbour; evening for dinner on the water.",
+      "de": "Vormittags für Markt und Hafen; abends zum Essen am Wasser.",
+      "ru": "Утром – рынок и гавань; вечером – ужин у воды.",
+      "tr": "Sabah pazar ve liman için; akşam suyun kıyısında yemek için."
+    },
+    "getting_there": {
+      "en": "The central bus station and dolmuş stops are a short ride away; the harbour is walkable. Market days can change – check locally.",
+      "de": "Der zentrale Busbahnhof und die Dolmuş-Haltestellen sind eine kurze Fahrt entfernt; der Hafen ist zu Fuß erreichbar. Markttage können sich ändern – vor Ort prüfen.",
+      "ru": "Центральная автостанция и остановки долмушей рядом; гавань доступна пешком. Дни рынка могут меняться – уточните на месте.",
+      "tr": "Merkez otogar ve dolmuş durakları kısa bir mesafededir; liman yürüyerek gezilir. Pazar günleri değişebilir; yerinde kontrol edin."
+    },
+    "entry": {
+      "fee": "free",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
+        "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
+        "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Mostly flat, paved and easy to walk. Check locally for step-free routes and facilities.",
+      "de": "Überwiegend flach, befestigt und leicht begehbar. Stufenlose Wege und Einrichtungen vor Ort prüfen.",
+      "ru": "В основном ровная, мощёная и удобная для прогулок местность. Пути без ступеней и удобства уточните на месте.",
+      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "amyntas-tombs",
+    "category": "history",
+    "coords": [
+      36.6283,
+      29.1181
+    ],
+    "coords_approx": true,
+    "duration": [
+      0.5,
+      1
+    ],
+    "name": {
+      "en": "Amyntas Rock Tombs",
+      "de": "Amyntas-Felsgräber",
+      "ru": "Скальные гробницы Аминты",
+      "tr": "Amyntas Kaya Mezarları"
+    },
+    "summary": {
+      "en": "Lycian tombs carved into the cliff above Fethiye, with a temple-like façade of the best-known one and views over the town. A short climb up steps makes a good early-morning or late-day visit.",
+      "de": "Lykische Gräber in der Felswand über Fethiye, mit der tempelartigen Fassade des bekanntesten und Aussicht über die Stadt. Ein kurzer Aufstieg über Stufen macht einen guten Besuch am frühen Morgen oder späten Tag.",
+      "ru": "Ликийские гробницы, высеченные в скале над Фетхие; у самой известной храмоподобный фасад, открывается вид на город. Короткий подъём по ступеням – хорошая идея рано утром или к вечеру.",
+      "tr": "Fethiye'nin üzerindeki kayalığa oyulmuş Likya mezarları; en bilinenin tapınağa benzeyen cephesi ve kent manzarası. Basamakla kısa bir tırmanış; sabah erken ya da günün sonunda iyi bir ziyaret."
+    },
+    "best_time": {
+      "en": "Early morning or late afternoon; steps are hot at midday.",
+      "de": "Früh am Morgen oder später Nachmittag; die Stufen sind mittags heiß.",
+      "ru": "Рано утром или ближе к вечеру; в полдень ступени раскаляются.",
+      "tr": "Sabah erken ya da öğleden sonra geç; öğlen basamaklar sıcaktır."
+    },
+    "getting_there": {
+      "en": "A 10–15 minute walk from the harbour, then a staircase. Ticket and hours are not confirmed – check locally.",
+      "de": "10–15 Gehminuten vom Hafen, dann eine Treppe. Ticket und Öffnungszeiten sind nicht bestätigt – vor Ort prüfen.",
+      "ru": "10–15 минут пешком от гавани, затем лестница. Билет и часы работы не подтверждены – уточните на месте.",
+      "tr": "Limandan 10–15 dakikalık yürüyüş, sonra merdiven. Bilet ve saatler doğrulanmadı; yerinde kontrol edin."
+    },
+    "entry": {
+      "fee": "paid",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
+        "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
+        "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
+      "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
+      "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "saklikent-gorge",
+    "category": "nature",
+    "coords": [
+      36.4658,
+      29.3917
+    ],
+    "coords_approx": true,
+    "duration": [
+      3,
+      5
+    ],
+    "name": {
+      "en": "Saklıkent Gorge",
+      "de": "Saklıkent-Schlucht",
+      "ru": "Ущелье Саклыкент",
+      "tr": "Saklıkent Kanyonu"
+    },
+    "summary": {
+      "en": "A deep limestone gorge fed by a cold river. Walkways lead in, and in season you can wade further with suitable footwear. Trout restaurants stand on the river nearby. Never enter the gorge after heavy rain.",
+      "de": "Eine tiefe Kalksteinschlucht, gespeist von einem kalten Fluss. Stege führen hinein, und in der Saison kann man mit geeignetem Schuhwerk weiter hineinwaten. In der Nähe liegen Forellenrestaurants am Fluss. Betreten Sie die Schlucht nie nach starkem Regen.",
+      "ru": "Глубокое известняковое ущелье, питаемое холодной рекой. Внутрь ведут мостки, а в сезон можно пройти дальше вброд в подходящей обуви. Рядом на реке стоят рестораны с форелью. Никогда не заходите в ущелье после сильного дождя.",
+      "tr": "Soğuk bir nehrin beslediği derin kireçtaşı kanyonu. İçeri geçitler gider; sezonda uygun ayakkabıyla suda daha ileri yürünebilir. Yakında nehir kıyısında alabalık restoranları var. Şiddetli yağıştan sonra kanyona asla girmeyin."
+    },
+    "best_time": {
+      "en": "Summer, when the water is lower and the day is hot; midday for the coolest feel.",
+      "de": "Sommer, wenn der Wasserstand niedriger und der Tag heiß ist; mittags fühlt es sich am kühlsten an.",
+      "ru": "Летом, когда вода ниже, а день жаркий; в полдень здесь прохладнее всего.",
+      "tr": "Su seviyesinin düşük ve havanın sıcak olduğu yaz; öğlen en serin hissedilir."
+    },
+    "getting_there": {
+      "en": "About 45–50 km from Fethiye by dolmuş or tour. Suitable water shoes can be rented on site. Ticket and rules are not confirmed.",
+      "de": "Etwa 45–50 km von Fethiye per Dolmuş oder Tour. Geeignete Wasserschuhe lassen sich vor Ort mieten. Ticket und Regeln sind nicht bestätigt.",
+      "ru": "Около 45–50 км от Фетхие на долмуше или в туре. Подходящую обувь для воды можно взять напрокат на месте. Билет и правила не подтверждены.",
+      "tr": "Fethiye'den yaklaşık 45–50 km; dolmuş veya turla. Uygun su ayakkabıları yerinde kiralanabilir. Bilet ve kurallar doğrulanmadı."
+    },
+    "entry": {
+      "fee": "paid",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
+        "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
+        "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Natural terrain: paths can be rough, steep or slippery. Not step-free; check conditions locally and take water.",
+      "de": "Naturgelände: Wege können uneben, steil oder rutschig sein. Nicht stufenlos; Bedingungen vor Ort prüfen und Wasser mitnehmen.",
+      "ru": "Природная местность: тропы могут быть неровными, крутыми или скользкими. Без ступеней не обойтись; уточните условия на месте и возьмите воду.",
+      "tr": "Doğal arazi: patikalar engebeli, dik veya kaygan olabilir. Basamaksız değildir; koşulları yerinde kontrol edin, su alın."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "tlos",
+    "category": "history",
+    "coords": [
+      36.5594,
+      29.4228
+    ],
+    "coords_approx": true,
+    "duration": [
+      1,
+      2
+    ],
+    "name": {
+      "en": "Tlos",
+      "de": "Tlos",
+      "ru": "Тлос",
+      "tr": "Tlos"
+    },
+    "summary": {
+      "en": "One of the oldest Lycian cities, set on a rocky height with rock tombs, a theatre, an acropolis with an Ottoman fortress on top, and wide views over the valley. Often combined with Saklıkent.",
+      "de": "Eine der ältesten lykischen Städte, auf einer felsigen Anhöhe gelegen, mit Felsgräbern, Theater, Akropolis mit osmanischer Festung oben und weitem Blick über das Tal. Wird oft mit Saklıkent kombiniert.",
+      "ru": "Один из древнейших ликийских городов на скалистой возвышенности: скальные гробницы, театр, акрополь с османской крепостью на вершине и широкие виды на долину. Часто сочетается с Саклыкентом.",
+      "tr": "En eski Likya kentlerinden biri; kayalık bir yükseltide kaya mezarları, tiyatro, üstünde Osmanlı kalesi olan akropol ve vadiye geniş manzara. Çoğu kez Saklıkent ile birleştirilir."
+    },
+    "best_time": {
+      "en": "Morning, before the heat; wear shoes with grip on the rock.",
+      "de": "Vormittags vor der Hitze; auf dem Fels Schuhe mit Profil tragen.",
+      "ru": "Утром, до жары; на скале нужна обувь с протектором.",
+      "tr": "Sıcaktan önce sabah; kayada tutuşlu ayakkabı giyin."
+    },
+    "getting_there": {
+      "en": "About 40 km from Fethiye towards Saklıkent; tour, rental car or dolmuş with a walk. Hours and fee are not confirmed.",
+      "de": "Etwa 40 km von Fethiye Richtung Saklıkent; Tour, Mietwagen oder Dolmuş mit Fußweg. Zeiten und Gebühr sind nicht bestätigt.",
+      "ru": "Около 40 км от Фетхие в сторону Саклыкента; тур, арендованная машина или долмуш с пешим участком. Часы работы и плата не подтверждены.",
+      "tr": "Fethiye'den Saklıkent yönünde yaklaşık 40 km; tur, kiralık araç veya yürüyüşlü dolmuş. Saatler ve ücret doğrulanmadı."
+    },
+    "entry": {
+      "fee": "paid",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
+        "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
+        "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
+      "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
+      "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "twelve-islands",
+    "category": "activity",
+    "coords": [
+      36.62,
+      29.11
+    ],
+    "coords_approx": true,
+    "duration": [
+      6,
+      8
+    ],
+    "name": {
+      "en": "Twelve Islands boat tour",
+      "de": "Zwölf-Inseln-Bootstour",
+      "ru": "Морская прогулка «Двенадцать островов»",
+      "tr": "12 Adalar tekne turu"
+    },
+    "summary": {
+      "en": "A day boat tour of islands and bays in the Gulf of Fethiye with several swimming stops, lunch on board and sometimes a visit to a sunken-city viewpoint. Compare operators, group size and what is included.",
+      "de": "Eine Tagesbootstour zu Inseln und Buchten im Golf von Fethiye mit mehreren Badestopps, Mittagessen an Bord und manchmal einem Aussichtspunkt zur versunkenen Stadt. Vergleichen Sie Anbieter, Gruppengröße und Leistungen.",
+      "ru": "Однодневная морская прогулка по островам и бухтам залива Фетхие с несколькими остановками для купания, обедом на борту и иногда посещением точки обзора «затонувшего города». Сравнивайте операторов, размер группы и состав услуг.",
+      "tr": "Fethiye Körfezi'ndeki adalara ve koylara birkaç yüzme molalı, teknede öğle yemekli, bazen batık kent seyir noktasına uğrayan günübirlik tekne turu. İşletmecileri, grup büyüklüğünü ve nelerin dahil olduğunu karşılaştırın."
+    },
+    "best_time": {
+      "en": "Between late spring and early autumn; calm mornings are best.",
+      "de": "Zwischen Spätfrühling und Frühherbst; ruhige Vormittage sind am besten.",
+      "ru": "С конца весны до начала осени; лучше спокойные утра.",
+      "tr": "Geç ilkbahardan erken sonbahara; sakin sabahlar en iyisidir."
+    },
+    "getting_there": {
+      "en": "Boats leave from Fethiye harbour in the morning and return in the afternoon. Prices and rules are not confirmed here.",
+      "de": "Die Boote fahren morgens im Hafen von Fethiye ab und kehren nachmittags zurück. Preise und Regeln sind hier nicht bestätigt.",
+      "ru": "Лодки отходят утром из гавани Фетхие и возвращаются во второй половине дня. Цены и правила здесь не подтверждены.",
+      "tr": "Tekneler sabah Fethiye limanından kalkar, öğleden sonra döner. Fiyat ve kurallar burada doğrulanmadı."
+    },
+    "entry": {
+      "fee": "varies",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Access and costs depend on what you choose (entry, tours, activities). Nothing is confirmed here – check locally and compare offers.",
+        "de": "Zugang und Kosten hängen davon ab, was Sie wählen (Eintritt, Touren, Aktivitäten). Nichts ist hier bestätigt – vor Ort prüfen und Angebote vergleichen.",
+        "ru": "Доступ и расходы зависят от выбора (вход, экскурсии, активности). Здесь ничего не подтверждено – уточните на месте и сравните предложения.",
+        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın."
+      }
+    },
+    "accessibility": {
+      "en": "Mixed surfaces with some steps and slopes. Accessibility varies – check locally before you go.",
+      "de": "Gemischte Untergründe mit einigen Stufen und Steigungen. Die Barrierefreiheit ist unterschiedlich – vorher vor Ort prüfen.",
+      "ru": "Покрытие разное, есть ступени и подъёмы. Доступность различается – уточните на месте перед поездкой.",
+      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "id": "airport",
+    "icon": "✈️",
+    "title": {
+      "en": "Dalaman Airport and transfers",
+      "de": "Flughafen Dalaman und Transfers",
+      "ru": "Аэропорт Даламан и трансферы",
+      "tr": "Dalaman Havalimanı ve transferler"
+    },
+    "body": {
+      "en": "Dalaman Airport (DLM) is roughly 50 km from Fethiye. Airport shuttle buses, taxis and pre-booked transfers connect it with Fethiye and Ölüdeniz. Journey times and fares change, so check them before you travel and agree taxi prices in advance.",
+      "de": "Der Flughafen Dalaman (DLM) liegt rund 50 km von Fethiye entfernt. Flughafenshuttles, Taxis und vorgebuchte Transfers verbinden ihn mit Fethiye und Ölüdeniz. Fahrzeiten und Preise ändern sich; prüfen Sie sie vor der Reise und vereinbaren Sie Taxipreise vorab.",
+      "ru": "Аэропорт Даламан (DLM) находится примерно в 50 км от Фетхие. Шаттлы, такси и заранее заказанные трансферы связывают его с Фетхие и Олюденизом. Время в пути и цены меняются, проверьте их перед поездкой и заранее договаривайтесь о цене такси.",
+      "tr": "Dalaman Havalimanı (DLM) Fethiye'ye yaklaşık 50 km uzaklıktadır. Havalimanı servisleri, taksiler ve önceden ayrılmış transferler onu Fethiye ve Ölüdeniz ile bağlar. Süreler ve ücretler değişir; seyahatten önce kontrol edin, taksi fiyatını önceden konuşun."
+    },
+    "verify": true
+  },
+  {
+    "id": "dolmus",
+    "icon": "🚐",
+    "title": {
+      "en": "Dolmuş minibuses",
+      "de": "Dolmuş-Minibusse",
+      "ru": "Долмуши",
+      "tr": "Dolmuşlar"
+    },
+    "body": {
+      "en": "Dolmuşes run from Fethiye to Ölüdeniz, Çalış, Kayaköy, Saklıkent and other places, and are the cheapest way to get around. Frequency is high in summer and low in winter. Say where you want to get off and check the last return.",
+      "de": "Dolmuşe fahren von Fethiye nach Ölüdeniz, Çalış, Kayaköy, Saklıkent und weiteren Orten und sind die günstigste Art der Fortbewegung. Im Sommer fahren sie oft, im Winter selten. Sagen Sie, wo Sie aussteigen möchten, und prüfen Sie die letzte Rückfahrt.",
+      "ru": "Долмуши идут из Фетхие в Олюдениз, Чалыш, Каякёй, Саклыкент и другие места и являются самым дешёвым способом передвижения. Летом они ходят часто, зимой редко. Скажите, где выйти, и уточните последний обратный рейс.",
+      "tr": "Dolmuşlar Fethiye'den Ölüdeniz, Çalış, Kayaköy, Saklıkent ve diğer yerlere gider; gezinmenin en ucuz yoludur. Yazın sık, kışın seyrek çalışır. Nerede ineceğinizi söyleyin, son dönüşü kontrol edin."
+    },
+    "verify": true
+  },
+  {
+    "id": "boats",
+    "icon": "⛴️",
+    "title": {
+      "en": "Boats and water taxis",
+      "de": "Boote und Wassertaxis",
+      "ru": "Лодки и водные такси",
+      "tr": "Tekneler ve deniz taksileri"
+    },
+    "body": {
+      "en": "Day boats leave from Fethiye harbour, and water taxis and boats link Ölüdeniz with Butterfly Valley. Prices are set by the operator; compare and check the return time before boarding.",
+      "de": "Tagesboote fahren im Hafen von Fethiye ab, und Wassertaxis und Boote verbinden Ölüdeniz mit dem Schmetterlingstal. Die Preise legt der Anbieter fest; vergleichen Sie und prüfen Sie die Rückfahrzeit, bevor Sie einsteigen.",
+      "ru": "Дневные лодки отходят из гавани Фетхие, а водные такси и лодки связывают Олюдениз с Долиной бабочек. Цены устанавливает оператор; сравнивайте и перед посадкой уточняйте время возвращения.",
+      "tr": "Günübirlik tekneler Fethiye limanından kalkar; deniz taksileri ve tekneler Ölüdeniz'i Kelebekler Vadisi'ne bağlar. Fiyatları işletmeci belirler; karşılaştırın, binmeden önce dönüş saatini kontrol edin."
+    },
+    "verify": true
+  },
+  {
+    "id": "taxis",
+    "icon": "🚕",
+    "title": {
+      "en": "Taxis",
+      "de": "Taxis",
+      "ru": "Такси",
+      "tr": "Taksiler"
+    },
+    "body": {
+      "en": "Taxis use a meter in town; for longer trips such as the airport or Saklıkent a fixed price is often agreed beforehand. Ask the price first, compare with another driver if unsure and keep your hotel address written down.",
+      "de": "In der Stadt benutzen Taxis ein Taxameter; für längere Fahrten wie zum Flughafen oder nach Saklıkent wird oft vorab ein Festpreis vereinbart. Fragen Sie zuerst nach dem Preis, vergleichen Sie bei Unsicherheit mit einem anderen Fahrer und halten Sie Ihre Hotelanschrift schriftlich bereit.",
+      "ru": "В городе такси работают по счётчику; для дальних поездок, например в аэропорт или Саклыкент, цену часто согласуют заранее. Сначала спросите цену, при сомнениях сравните с другим водителем и держите адрес отеля записанным.",
+      "tr": "Kentte taksiler taksimetre kullanır; havalimanı veya Saklıkent gibi uzun yolculuklarda fiyat çoğu kez önceden konuşulur. Önce fiyatı sorun, emin değilseniz başka bir şoförle karşılaştırın, otel adresinizi yazılı bulundurun."
+    },
+    "verify": true
+  }
+]

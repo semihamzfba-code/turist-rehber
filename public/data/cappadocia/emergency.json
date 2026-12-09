@@ -1,0 +1,87 @@
+[
+  {
+    "id": "hospital",
+    "icon": "🏥",
+    "verify": true,
+    "title": {
+      "en": "Hospitals and medical help",
+      "de": "Krankenhäuser und ärztliche Hilfe",
+      "ru": "Больницы и медицинская помощь",
+      "tr": "Hastaneler ve tıbbi yardım"
+    },
+    "body": {
+      "en": "In an emergency call 112 for an ambulance. Use the buttons above to look for hospitals near your current position on your map app. Private hospitals are widely used by visitors; public university and training hospitals also take emergencies. Keep your travel-insurance details and passport number at hand.",
+      "de": "Im Notfall wählen Sie 112 für den Rettungswagen. Mit den Schaltflächen oben suchen Sie Krankenhäuser in Ihrer Nähe in Ihrer Karten-App. Private Krankenhäuser werden von Besuchern oft genutzt; auch staatliche Universitäts- und Ausbildungskliniken nehmen Notfälle auf. Halten Sie Ihre Reiseversicherungsdaten und Ihre Passnummer bereit.",
+      "ru": "В экстренной ситуации звоните 112 для скорой помощи. Кнопками выше найдите больницы рядом с вашим положением в картографическом приложении. Туристы часто пользуются частными больницами; государственные университетские и учебные клиники тоже принимают экстренных пациентов. Держите под рукой данные страховки и номер паспорта.",
+      "tr": "Acil durumda ambulans için 112'yi arayın. Yukarıdaki düğmelerle harita uygulamanızda bulunduğunuz yere yakın hastaneleri arayın. Özel hastaneler ziyaretçiler tarafından sık kullanılır; devlet üniversite ve eğitim hastaneleri de acil hasta kabul eder. Seyahat sigortası bilgilerinizi ve pasaport numaranızı yanınızda bulundurun."
+    }
+  },
+  {
+    "id": "police",
+    "icon": "👮",
+    "verify": true,
+    "title": {
+      "en": "Police and tourism police",
+      "de": "Polizei und Touristenpolizei",
+      "ru": "Полиция и туристическая полиция",
+      "tr": "Polis ve turizm polisi"
+    },
+    "body": {
+      "en": "For police help call 112. Tourist areas have tourism police units that can assist visitors; ask the operator or any police officer where the nearest one is. For theft or loss, report it at the nearest police station and get a copy of the report – insurers usually need it.",
+      "de": "Für Polizeihilfe rufen Sie 112 an. In Touristengebieten gibt es Touristenpolizei-Einheiten, die Besuchern helfen; fragen Sie die Leitstelle oder einen Polizisten nach der nächsten. Bei Diebstahl oder Verlust erstatten Sie Anzeige auf der nächsten Wache und lassen sich eine Kopie geben – Versicherungen verlangen sie meist.",
+      "ru": "За помощью полиции звоните 112. В туристических районах есть подразделения туристической полиции, которые помогают гостям; спросите у оператора или любого полицейского, где ближайшее. При краже или потере заявите в ближайший отдел полиции и возьмите копию заявления – страховщики обычно её требуют.",
+      "tr": "Polis yardımı için 112'yi arayın. Turistik bölgelerde ziyaretçilere yardım eden turizm polisi birimleri vardır; en yakınının nerede olduğunu operatöre veya bir polise sorun. Hırsızlık veya kayıpta en yakın karakola başvurun ve tutanağın bir kopyasını alın; sigortalar genellikle ister."
+    }
+  },
+  {
+    "id": "lost",
+    "icon": "🎒",
+    "verify": true,
+    "title": {
+      "en": "Lost belongings",
+      "de": "Verlorene Gegenstände",
+      "ru": "Потерянные вещи",
+      "tr": "Kayıp eşya"
+    },
+    "body": {
+      "en": "1. Retrace your steps and ask at the last place you were (hotel, restaurant, shop).\n2. If you lost something on a bus, tram, taxi or at the airport, contact that operator; keep ticket or booking details.\n3. Report the loss or theft at the nearest police station and keep the report.\n4. Lost passport: report it to the police, then contact your country's embassy or consulate for an emergency document.\n5. Block lost bank cards with your bank right away.",
+      "de": "1. Gehen Sie Ihren Weg zurück und fragen Sie am letzten Ort nach (Hotel, Restaurant, Geschäft).\n2. Haben Sie etwas in Bus, Straßenbahn, Taxi oder am Flughafen verloren, wenden Sie sich an den jeweiligen Betreiber; halten Sie Fahrschein- oder Buchungsdaten bereit.\n3. Melden Sie Verlust oder Diebstahl auf der nächsten Polizeiwache und bewahren Sie die Anzeige auf.\n4. Verlorener Pass: bei der Polizei melden, dann Botschaft oder Konsulat Ihres Landes für ein Notfalldokument kontaktieren.\n5. Sperren Sie verlorene Bankkarten sofort bei Ihrer Bank.",
+      "ru": "1. Вернитесь по своему маршруту и спросите в последнем месте (отель, ресторан, магазин).\n2. Если вы потеряли вещь в автобусе, трамвае, такси или аэропорту, свяжитесь с соответствующим оператором; сохраняйте данные билета или бронирования.\n3. Заявите о потере или краже в ближайшем отделе полиции и сохраните заявление.\n4. Потерян паспорт: сообщите в полицию, затем обратитесь в посольство или консульство своей страны за временным документом.\n5. Немедленно заблокируйте потерянные банковские карты в своём банке.",
+      "tr": "1. Geldiğiniz yolu tekrar gezin ve son bulunduğunuz yerde (otel, restoran, dükkân) sorun.\n2. Otobüs, tramvay, taksi veya havalimanında kaybettiyseniz ilgili işletmeyle iletişime geçin; bilet veya rezervasyon bilgilerini saklayın.\n3. Kayıp veya hırsızlığı en yakın karakola bildirin ve tutanağı saklayın.\n4. Pasaport kaybı: polise bildirin, sonra acil belge için ülkenizin büyükelçiliği veya konsolosluğuyla iletişime geçin.\n5. Kaybolan banka kartlarını hemen bankanıza bildirip bloke ettirin."
+    }
+  },
+  {
+    "id": "consulate",
+    "icon": "🏛️",
+    "verify": true,
+    "title": {
+      "en": "Your embassy or consulate",
+      "de": "Ihre Botschaft oder Ihr Konsulat",
+      "ru": "Посольство или консульство вашей страны",
+      "tr": "Büyükelçiliğiniz veya konsolosluğunuz"
+    },
+    "body": {
+      "en": "Contact details for foreign missions are not listed here because they change. Before you travel, look up your own country's official foreign ministry page for its embassy in Ankara and any consulate near Cappadocia (Göreme), and save the emergency number in your phone.",
+      "de": "Kontaktdaten ausländischer Vertretungen sind hier nicht aufgeführt, weil sie sich ändern. Suchen Sie vor der Reise auf der offiziellen Seite des Außenministeriums Ihres Landes nach der Botschaft in Ankara und nach einem Konsulat in der Nähe von Kappadokien (Göreme) und speichern Sie die Notrufnummer im Telefon.",
+      "ru": "Контакты зарубежных представительств здесь не приведены, так как они меняются. Перед поездкой найдите на официальной странице МИД своей страны посольство в Анкаре и консульство рядом с городом Каппадокии (Гёреме) и сохраните аварийный номер в телефоне.",
+      "tr": "Yabancı temsilciliklerin iletişim bilgileri değiştiği için burada verilmedi. Seyahatten önce ülkenizin dışişleri bakanlığı sayfasından Ankara'daki büyükelçiliği ve Kapadokya (Göreme) yakınındaki konsolosluğu bulun, acil numarayı telefonunuza kaydedin."
+    }
+  },
+  {
+    "id": "pharmacy",
+    "icon": "💊",
+    "verify": true,
+    "title": {
+      "en": "On-duty pharmacies",
+      "de": "Notdienst-Apotheken",
+      "ru": "Дежурные аптеки",
+      "tr": "Nöbetçi eczaneler"
+    },
+    "body": {
+      "en": "Pharmacies (eczane) rotate night and weekend duty. The list changes every day, so ask the local chamber of pharmacists (Nevşehir Chamber of Pharmacists) or look at the sign on any pharmacy door, which names the on-duty pharmacies nearby.",
+      "de": "Apotheken (eczane) haben abwechselnd Nacht- und Wochenenddienst. Die Liste ändert sich täglich: Fragen Sie die örtliche Apothekerkammer (Apothekerkammer Nevşehir) oder lesen Sie das Schild an einer beliebigen Apotheke, das die diensthabenden Apotheken in der Nähe nennt.",
+      "ru": "Аптеки (eczane) дежурят по очереди ночью и в выходные. Список меняется каждый день: спросите в местной палате фармацевтов (Палата фармацевтов Невшехира) или посмотрите на табличку на любой аптеке, где указаны дежурные аптеки поблизости.",
+      "tr": "Eczaneler gece ve hafta sonu nöbetleşe çalışır. Liste her gün değişir: yerel eczacı odasına (Nevşehir Eczacı Odası) sorun ya da herhangi bir eczanenin kapısındaki tabelaya bakın; yakındaki nöbetçi eczaneler orada yazılıdır."
+    }
+  }
+]

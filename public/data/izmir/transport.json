@@ -1,0 +1,70 @@
+[
+  {
+    "id": "airport",
+    "icon": "✈️",
+    "title": {
+      "en": "Adnan Menderes Airport",
+      "de": "Flughafen Adnan Menderes",
+      "ru": "Аэропорт Аднан Мендерес",
+      "tr": "Adnan Menderes Havalimanı"
+    },
+    "body": {
+      "en": "İzmir's Adnan Menderes Airport (ADB) is about 18 km south of the centre. Airport shuttle buses, the suburban train and taxis connect it with the city. Fares and timetables change – check before you travel.",
+      "de": "Der Flughafen Adnan Menderes (ADB) von İzmir liegt etwa 18 km südlich des Zentrums. Flughafenbusse, Vorortzug und Taxis verbinden ihn mit der Stadt. Preise und Fahrpläne ändern sich – vor der Reise prüfen.",
+      "ru": "Аэропорт Аднан Мендерес (ADB) находится примерно в 18 км к югу от центра. С городом его связывают шаттлы, пригородный поезд и такси. Цены и расписание меняются – проверьте перед поездкой.",
+      "tr": "İzmir Adnan Menderes Havalimanı (ADB) şehir merkezinin yaklaşık 18 km güneyindedir. Havalimanı servisleri, banliyö treni ve taksiler şehirle bağlar. Ücret ve saatler değişir; seyahatten önce kontrol edin."
+    },
+    "verify": true
+  },
+  {
+    "id": "metro",
+    "icon": "🚇",
+    "title": {
+      "en": "Metro, tram and ferries",
+      "de": "Metro, Straßenbahn und Fähren",
+      "ru": "Метро, трамвай и паромы",
+      "tr": "Metro, tramvay ve vapur"
+    },
+    "body": {
+      "en": "İzmir has a metro, two tram lines and ferries across the gulf, which together cover most of the city. A rechargeable travel card is normally the easiest way to pay; ask at stations for current rules.",
+      "de": "İzmir hat eine Metro, zwei Straßenbahnlinien und Fähren über den Golf, die zusammen den größten Teil der Stadt abdecken. Eine aufladbare Fahrkarte ist normalerweise die einfachste Zahlungsart; fragen Sie an den Stationen nach den aktuellen Regeln.",
+      "ru": "В Измире есть метро, две трамвайные линии и паромы через залив, которые вместе охватывают большую часть города. Проще всего платить пополняемой картой; актуальные правила уточняйте на станциях.",
+      "tr": "İzmir'de metro, iki tramvay hattı ve körfezi geçen vapurlar vardır; birlikte şehrin çoğunu kapsar. Ödeme için dolum yapılabilen bir kart genellikle en kolay yoldur; güncel kurallar için istasyonlarda sorun."
+    },
+    "verify": true
+  },
+  {
+    "id": "selcuk",
+    "icon": "🚆",
+    "title": {
+      "en": "Getting to Selçuk and Ephesus",
+      "de": "Anreise nach Selçuk und Ephesos",
+      "ru": "Как добраться до Сельчука и Эфеса",
+      "tr": "Selçuk ve Efes'e ulaşım"
+    },
+    "body": {
+      "en": "Suburban trains and coaches run from İzmir to Selçuk in about an hour to an hour and a half. From Selçuk, Ephesus is a short taxi or dolmuş ride. Check the last return time before you leave.",
+      "de": "Vorortzüge und Busse fahren von İzmir nach Selçuk in etwa ein bis anderthalb Stunden. Von Selçuk ist Ephesos eine kurze Taxi- oder Dolmuşfahrt entfernt. Prüfen Sie vor der Abfahrt die letzte Rückfahrt.",
+      "ru": "Пригородные поезда и автобусы идут из Измира в Сельчук примерно час–полтора. От Сельчука до Эфеса недолго на такси или долмуше. Перед отъездом уточните время последнего обратного рейса.",
+      "tr": "Banliyö trenleri ve otobüsler İzmir'den Selçuk'a yaklaşık bir–bir buçuk saatte gider. Selçuk'tan Efes kısa bir taksi veya dolmuş yolculuğudur. Yola çıkmadan önce son dönüş saatini kontrol edin."
+    },
+    "verify": true
+  },
+  {
+    "id": "taxis",
+    "icon": "🚕",
+    "title": {
+      "en": "Taxis",
+      "de": "Taxis",
+      "ru": "Такси",
+      "tr": "Taksiler"
+    },
+    "body": {
+      "en": "Taxis in İzmir use a meter. For long trips such as Ephesus or Çeşme, agree a price in advance. Keep your hotel address written down.",
+      "de": "Taxis in İzmir benutzen ein Taxameter. Bei langen Fahrten wie nach Ephesos oder Çeşme vereinbaren Sie den Preis im Voraus. Halten Sie Ihre Hotelanschrift schriftlich bereit.",
+      "ru": "Такси в Измире работают по счётчику. Для дальних поездок, например в Эфес или Чешме, заранее договаривайтесь о цене. Держите адрес отеля записанным.",
+      "tr": "İzmir'de taksiler taksimetre kullanır. Efes veya Çeşme gibi uzun yolculuklarda fiyatı önceden konuşun. Otel adresinizi yazılı bulundurun."
+    },
+    "verify": true
+  }
+]

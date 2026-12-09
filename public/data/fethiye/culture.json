@@ -1,0 +1,131 @@
+[
+  {
+    "id": "mosque",
+    "icon": "🕌",
+    "title": {
+      "en": "Visiting a mosque",
+      "de": "Eine Moschee besuchen",
+      "ru": "Посещение мечети",
+      "tr": "Camiyi ziyaret"
+    },
+    "body": {
+      "en": "Visitors are welcome outside prayer times. Cover shoulders and knees; women usually cover their hair with a scarf, which is often lent at the entrance. Take off your shoes before stepping on the carpet (shoe racks are provided) and carry them in a bag or leave them on the rack. Speak quietly, switch your phone to silent, and do not walk in front of people who are praying. Ask before photographing worshippers. On Fridays around midday the main prayer draws crowds – visit another time.",
+      "de": "Besucher sind außerhalb der Gebetszeiten willkommen. Schultern und Knie bedecken; Frauen bedecken meist das Haar mit einem Tuch, das am Eingang oft geliehen wird. Schuhe ausziehen, bevor man den Teppich betritt (Schuhregale sind vorhanden); man kann sie in einer Tasche tragen oder im Regal lassen. Leise sprechen, Handy stummschalten und nicht vor betenden Menschen entlanggehen. Vor dem Fotografieren von Betenden fragen. Freitags gegen Mittag zieht das Hauptgebet viele Menschen an – besuchen Sie die Moschee zu einer anderen Zeit.",
+      "ru": "Посетителей рады видеть вне времени молитвы. Закройте плечи и колени; женщины обычно покрывают волосы платком, который часто выдают у входа. Снимайте обувь перед тем, как ступить на ковёр (есть полки для обуви): её можно нести в сумке или оставить на полке. Говорите тихо, переведите телефон в беззвучный режим и не проходите перед молящимися. Спрашивайте разрешения, прежде чем фотографировать молящихся. В пятницу около полудня проходит главная молитва и бывает многолюдно – приходите в другое время.",
+      "tr": "Ziyaretçiler namaz vakitleri dışında memnuniyetle karşılanır. Omuz ve dizleri örtün; kadınlar genellikle saçlarını eşarpla örter, eşarp çoğu zaman girişte ödünç verilir. Halıya basmadan önce ayakkabıları çıkarın (ayakkabılık vardır); çantada taşıyabilir veya rafta bırakabilirsiniz. Sessiz konuşun, telefonu sessize alın ve namaz kılanların önünden geçmeyin. İbadet edenleri fotoğraflamadan önce izin isteyin. Cuma günleri öğle civarında ana namaz kalabalık olur; başka bir zaman ziyaret edin."
+    }
+  },
+  {
+    "id": "ramadan",
+    "icon": "🌙",
+    "title": {
+      "en": "Ramadan and holidays",
+      "de": "Ramadan und Feiertage",
+      "ru": "Рамадан и праздники",
+      "tr": "Ramazan ve bayramlar"
+    },
+    "body": {
+      "en": "During Ramadan many Muslims fast from dawn to sunset. Tourist areas stay open, but out of courtesy avoid eating, drinking or smoking openly in conservative neighbourhoods or near mosques in the daytime. After sunset the fast-breaking meal (iftar) is a festive time, and restaurants can be full. Opening hours may change. The holidays at the end of Ramadan and the Feast of Sacrifice are public holidays: transport and hotels get crowded and some shops close. Their dates move about 10–11 days earlier each year – check them before you book.",
+      "de": "Während des Ramadan fasten viele Muslime von der Morgendämmerung bis zum Sonnenuntergang. Touristengebiete bleiben geöffnet, aber aus Höflichkeit sollten Sie tagsüber in konservativen Vierteln oder in der Nähe von Moscheen nicht offen essen, trinken oder rauchen. Nach Sonnenuntergang ist das Fastenbrechen (Iftar) eine festliche Zeit, die Restaurants können voll sein. Öffnungszeiten können sich ändern. Die Feiertage am Ende des Ramadan und das Opferfest sind gesetzliche Feiertage: Verkehr und Hotels sind überfüllt, manche Geschäfte schließen. Die Termine verschieben sich jedes Jahr um etwa 10–11 Tage nach vorn – prüfen Sie sie vor der Buchung.",
+      "ru": "В Рамадан многие мусульмане постятся от рассвета до заката. В туристических зонах всё работает, но из уважения не ешьте, не пейте и не курите открыто днём в консервативных кварталах и около мечетей. После заката трапеза разговения (ифтар) – праздничное время, рестораны могут быть полны. Часы работы могут меняться. Праздники в конце Рамадана и Курбан-байрам – государственные выходные: транспорт и отели переполнены, часть магазинов закрыта. Даты сдвигаются примерно на 10–11 дней раньше каждый год – проверяйте их до бронирования.",
+      "tr": "Ramazan'da birçok Müslüman tan yerinden gün batımına kadar oruç tutar. Turistik bölgeler açık kalır; yine de nezaketen gündüz muhafazakâr mahallelerde veya camilerin yakınında açıkça yemek, içmek ya da sigara içmekten kaçının. Gün batımından sonra iftar şenlikli bir zamandır ve restoranlar dolu olabilir. Çalışma saatleri değişebilir. Ramazan Bayramı ve Kurban Bayramı resmî tatildir: ulaşım ve oteller kalabalıklaşır, bazı dükkânlar kapanır. Tarihleri her yıl yaklaşık 10–11 gün öne kayar; rezervasyondan önce kontrol edin."
+    }
+  },
+  {
+    "id": "greetings",
+    "icon": "🤝",
+    "title": {
+      "en": "Greetings",
+      "de": "Begrüßung",
+      "ru": "Приветствие",
+      "tr": "Selamlaşma"
+    },
+    "body": {
+      "en": "“Merhaba” (hello) works at any time of day. A handshake is common between men; with women, wait to see whether a hand is offered, and a smile and a nod is always fine. Friends greet with a kiss on each cheek. When someone says “Hoş geldiniz” (welcome), reply “Hoş bulduk”. “Teşekkür ederim” (thank you) and “Lütfen” (please) are always appreciated. Use a polite “-siniz” form with older people.",
+      "de": "„Merhaba“ (Hallo) passt zu jeder Tageszeit. Ein Händedruck ist unter Männern üblich; bei Frauen warten Sie ab, ob eine Hand gereicht wird – ein Lächeln und Nicken geht immer. Freunde begrüßen sich mit einem Kuss auf jede Wange. Sagt jemand „Hoş geldiniz“ (Willkommen), antworten Sie „Hoş bulduk“. „Teşekkür ederim“ (Danke) und „Lütfen“ (Bitte) kommen immer gut an. Bei älteren Menschen nutzen Sie die höfliche „-siniz“-Form.",
+      "ru": "«Merhaba» (здравствуйте) подходит в любое время суток. Рукопожатие обычно между мужчинами; с женщинами подождите, протянут ли они руку – улыбка и кивок всегда уместны. Друзья здороваются поцелуем в каждую щёку. Если вам говорят «Hoş geldiniz» (добро пожаловать), отвечайте «Hoş bulduk». «Teşekkür ederim» (спасибо) и «Lütfen» (пожалуйста) всегда ценятся. С пожилыми людьми используйте вежливую форму на «-siniz».",
+      "tr": "“Merhaba” günün her saatinde kullanılır. Erkekler arasında el sıkışmak yaygındır; kadınlarla elin uzatılıp uzatılmayacağına bakın, gülümseyip baş selamı her zaman uygundur. Dostlar her iki yanağından öpüşerek selamlaşır. Biri “Hoş geldiniz” derse “Hoş bulduk” diye karşılık verin. “Teşekkür ederim” ve “Lütfen” her zaman takdir edilir. Yaşlılarla nazik “-siniz” biçimini kullanın."
+    }
+  },
+  {
+    "id": "hospitality",
+    "icon": "🍵",
+    "title": {
+      "en": "Hospitality and tea",
+      "de": "Gastfreundschaft und Tee",
+      "ru": "Гостеприимство и чай",
+      "tr": "Misafirperverlik ve çay"
+    },
+    "body": {
+      "en": "Being offered tea in a shop is a courtesy, not an obligation to buy – you may accept or politely decline with a hand on your heart. If invited into a home, take off your shoes at the door and bring a small gift such as sweets. Accepting a second glass of tea is normal.",
+      "de": "Wird Ihnen in einem Geschäft Tee angeboten, ist das eine Höflichkeit und keine Kaufverpflichtung – Sie können annehmen oder höflich mit der Hand auf dem Herzen ablehnen. Bei einer Einladung nach Hause ziehen Sie an der Tür die Schuhe aus und bringen ein kleines Geschenk wie Süßigkeiten mit. Ein zweites Glas Tee anzunehmen ist normal.",
+      "ru": "Если в магазине предлагают чай, это любезность, а не обязательство покупать – можно принять или вежливо отказаться, приложив руку к сердцу. При приглашении в дом снимайте обувь у двери и приносите небольшой подарок, например сладости. Принять второй стакан чая – нормально.",
+      "tr": "Dükkânda çay ikram edilmesi bir nezakettir, satın alma zorunluluğu değildir; kabul edebilir veya elinizi kalbinize koyarak nazikçe reddedebilirsiniz. Eve davet edilirseniz kapıda ayakkabılarınızı çıkarın ve tatlı gibi küçük bir hediye götürün. İkinci bardak çayı kabul etmek olağandır."
+    }
+  },
+  {
+    "id": "bargaining",
+    "icon": "🛍️",
+    "title": {
+      "en": "Bargaining",
+      "de": "Handeln",
+      "ru": "Торг",
+      "tr": "Pazarlık"
+    },
+    "body": {
+      "en": "Bargaining is normal in bazaars and at some souvenir stalls, but not in supermarkets, restaurants or shops with fixed price tags. Stay friendly, decide what you want to pay before you start, and walk away politely if you do not agree – never haggle for something you do not intend to buy.",
+      "de": "Handeln ist auf Basaren und an manchen Souvenirständen üblich, aber nicht in Supermärkten, Restaurants oder Geschäften mit festen Preisschildern. Bleiben Sie freundlich, überlegen Sie vorher, was Sie zahlen wollen, und gehen Sie höflich weiter, wenn Sie sich nicht einigen – feilschen Sie nie um etwas, das Sie nicht kaufen wollen.",
+      "ru": "Торг уместен на базарах и у некоторых сувенирных лавок, но не в супермаркетах, ресторанах и магазинах с фиксированными ценниками. Оставайтесь дружелюбными, заранее решите, сколько готовы заплатить, и вежливо уходите, если не договорились; не торгуйтесь за то, что не собираетесь покупать.",
+      "tr": "Pazarlık çarşılarda ve bazı hediyelik eşya tezgâhlarında olağandır; süpermarketlerde, restoranlarda ve sabit fiyat etiketli dükkânlarda değil. Güler yüzlü kalın, başlamadan önce ne ödemek istediğinize karar verin; anlaşamazsanız nazikçe uzaklaşın. Almayı düşünmediğiniz şey için pazarlık etmeyin."
+    }
+  },
+  {
+    "id": "photos",
+    "icon": "📷",
+    "title": {
+      "en": "Photography",
+      "de": "Fotografieren",
+      "ru": "Фотосъёмка",
+      "tr": "Fotoğraf çekme"
+    },
+    "body": {
+      "en": "Always ask before photographing people, especially women, children and worshippers. Respect signs that forbid photos in museums, mosques and around official buildings.",
+      "de": "Fragen Sie immer, bevor Sie Menschen fotografieren, besonders Frauen, Kinder und Betende. Beachten Sie Schilder, die das Fotografieren in Museen, Moscheen und bei öffentlichen Gebäuden verbieten.",
+      "ru": "Всегда спрашивайте разрешения, прежде чем снимать людей, особенно женщин, детей и молящихся. Соблюдайте таблички, запрещающие съёмку в музеях, мечетях и около официальных зданий.",
+      "tr": "İnsanları, özellikle kadınları, çocukları ve ibadet edenleri fotoğraflamadan önce mutlaka izin isteyin. Müzelerde, camilerde ve resmî binaların çevresinde fotoğraf yasağı levhalarına uyun."
+    }
+  },
+  {
+    "id": "respect",
+    "icon": "🇹🇷",
+    "title": {
+      "en": "Respect and the law",
+      "de": "Respekt und Gesetz",
+      "ru": "Уважение и закон",
+      "tr": "Saygı ve yasa"
+    },
+    "body": {
+      "en": "Do not insult Atatürk, the Turkish flag or the state – this is taken very seriously and can be a criminal offence. Public displays of affection are best kept modest. Alcohol is sold in licensed places, but being drunk and loud in public is frowned upon. Drug laws are strict; do not take any risk.",
+      "de": "Beleidigen Sie weder Atatürk noch die türkische Flagge oder den Staat – das wird sehr ernst genommen und kann strafbar sein. Zärtlichkeiten in der Öffentlichkeit hält man besser dezent. Alkohol wird in lizenzierten Lokalen verkauft, aber betrunken und laut in der Öffentlichkeit zu sein, wird missbilligt. Die Drogengesetze sind streng; gehen Sie kein Risiko ein.",
+      "ru": "Не оскорбляйте Ататюрка, турецкий флаг и государство – к этому относятся очень серьёзно, это может быть уголовным преступлением. Проявления нежности на людях лучше сдерживать. Алкоголь продаётся в лицензированных заведениях, но пьяное и шумное поведение на публике осуждается. Законы о наркотиках строгие – не рискуйте.",
+      "tr": "Atatürk'e, Türk bayrağına veya devlete hakaret etmeyin; bu çok ciddiye alınır ve suç olabilir. Kamu içinde sevgi gösterilerini ölçülü tutmak iyidir. Alkol ruhsatlı yerlerde satılır, ancak halka açık yerde sarhoş ve gürültülü olmak hoş karşılanmaz. Uyuşturucu yasaları serttir; risk almayın."
+    }
+  },
+  {
+    "id": "dress",
+    "icon": "👗",
+    "title": {
+      "en": "Resort dress and village respect",
+      "de": "Urlaubskleidung und Respekt im Dorf",
+      "ru": "Одежда на курорте и уважение в деревне",
+      "tr": "Tatil kıyafeti ve köyde saygı"
+    },
+    "body": {
+      "en": "Beach resorts such as Ölüdeniz are relaxed, but in Fethiye town, villages and at mosques cover shoulders and knees. At Kayaköy, which is a place of memory for many families, dress modestly and behave quietly.",
+      "de": "Badeorte wie Ölüdeniz sind entspannt, doch in der Stadt Fethiye, in Dörfern und an Moscheen Schultern und Knie bedecken. In Kayaköy, für viele Familien ein Ort der Erinnerung, kleiden Sie sich zurückhaltend und verhalten Sie sich ruhig.",
+      "ru": "Пляжные курорты вроде Олюдениза спокойные, но в городе Фетхие, в деревнях и у мечетей закрывайте плечи и колени. В Каякёе, который для многих семей – место памяти, одевайтесь скромно и ведите себя тихо.",
+      "tr": "Ölüdeniz gibi plaj beldeleri rahattır; ancak Fethiye kentinde, köylerde ve camilerde omuz ve dizleri örtün. Birçok aile için anı yeri olan Kayaköy'de mütevazı giyinin, sessiz davranın."
+    },
+    "verify": false
+  }
+]

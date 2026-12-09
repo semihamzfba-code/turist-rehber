@@ -1,0 +1,133 @@
+[
+  {
+    "id": "heat",
+    "icon": "☀️",
+    "title": {
+      "en": "Sun, heat and heat stroke",
+      "de": "Sonne, Hitze und Hitzschlag",
+      "ru": "Солнце, жара и тепловой удар",
+      "tr": "Güneş, sıcak ve sıcak çarpması"
+    },
+    "body": {
+      "en": "Midday sun from June to September is intense. Drink water regularly, use high-factor sun cream and reapply after swimming, wear a hat and sunglasses, and plan outdoor visits for morning or late afternoon. Warning signs: heavy sweating, dizziness, headache, nausea, then hot dry skin and confusion. Move to shade, cool the body with water, and drink small sips. Call 112 if someone is confused, faints or stops sweating – heat stroke is an emergency. Children, older people and anyone drinking alcohol are at higher risk.",
+      "de": "Die Mittagssonne von Juni bis September ist intensiv. Trinken Sie regelmäßig Wasser, verwenden Sie Sonnencreme mit hohem Lichtschutzfaktor und cremen Sie nach dem Baden nach, tragen Sie Hut und Sonnenbrille und legen Sie Besichtigungen im Freien auf Morgen oder späten Nachmittag. Warnzeichen: starkes Schwitzen, Schwindel, Kopfschmerz, Übelkeit, später heiße trockene Haut und Verwirrtheit. Gehen Sie in den Schatten, kühlen Sie den Körper mit Wasser und trinken Sie in kleinen Schlucken. Rufen Sie 112, wenn jemand verwirrt ist, ohnmächtig wird oder aufhört zu schwitzen – ein Hitzschlag ist ein Notfall. Kinder, ältere Menschen und alle, die Alkohol trinken, sind stärker gefährdet.",
+      "ru": "Полуденное солнце с июня по сентябрь очень сильное. Регулярно пейте воду, пользуйтесь кремом с высоким фактором защиты и обновляйте его после купания, носите головной убор и очки, а осмотр на открытом воздухе планируйте на утро или поздний день. Признаки опасности: сильное потоотделение, головокружение, головная боль, тошнота, затем горячая сухая кожа и спутанность сознания. Уйдите в тень, охладите тело водой, пейте маленькими глотками. Звоните 112, если человек в замешательстве, теряет сознание или перестал потеть – тепловой удар требует неотложной помощи. Дети, пожилые люди и те, кто пьёт алкоголь, подвержены большему риску.",
+      "tr": "Haziran–eylül arasında öğle güneşi çok şiddetlidir. Düzenli su için, yüksek faktörlü güneş kremi kullanın ve yüzdükten sonra yenileyin, şapka ve güneş gözlüğü takın, açık hava gezilerini sabaha veya geç öğleden sonraya planlayın. Uyarı işaretleri: aşırı terleme, baş dönmesi, baş ağrısı, bulantı; ardından sıcak kuru cilt ve kafa karışıklığı. Gölgeye geçin, vücudu suyla serinletin, küçük yudumlarla su için. Biri kafası karışırsa, bayılırsa veya terlemeyi bırakırsa 112'yi arayın; sıcak çarpması acil durumdur. Çocuklar, yaşlılar ve alkol alanlar daha yüksek risk altındadır."
+    }
+  },
+  {
+    "id": "taxi",
+    "icon": "🚕",
+    "title": {
+      "en": "Taxis",
+      "de": "Taxis",
+      "ru": "Такси",
+      "tr": "Taksi"
+    },
+    "body": {
+      "en": "Ask the driver to use the meter (“Taksimetre, lütfen”). If there is no meter, agree the full price before you get in and confirm it is in lira and per car, not per person. Look for licensed (marked) taxis, avoid drivers who approach you in arrival halls, and photograph the plate if you feel uneasy. Have small notes ready for the fare.",
+      "de": "Bitten Sie den Fahrer, das Taxameter zu benutzen („Taksimetre, lütfen“). Gibt es keins, vereinbaren Sie den vollen Preis vor dem Einsteigen und bestätigen Sie, dass er in Lira und pro Fahrzeug gilt, nicht pro Person. Achten Sie auf lizenzierte (gekennzeichnete) Taxis, meiden Sie Fahrer, die Sie in der Ankunftshalle ansprechen, und fotografieren Sie das Kennzeichen, wenn Sie sich unwohl fühlen. Halten Sie Kleingeld bereit.",
+      "ru": "Попросите водителя включить счётчик («Taksimetre, lütfen»). Если счётчика нет, договоритесь о полной цене до посадки и уточните, что она в лирах и за машину, а не с человека. Выбирайте лицензированные (с опознавательными знаками) такси, избегайте водителей, которые подходят к вам в зале прилёта, и сфотографируйте номер, если чувствуете неладное. Приготовьте мелкие купюры.",
+      "tr": "Şoförden taksimetreyi açmasını isteyin (“Taksimetre, lütfen”). Taksimetre yoksa binmeden önce toplam ücreti konuşun ve liradan, kişi başı değil araç başı olduğunu doğrulayın. Ruhsatlı (işaretli) taksileri tercih edin, geliş salonunda size yaklaşan şoförlerden kaçının, tedirgin olursanız plakayı fotoğraflayın. Bozuk para hazır bulundurun."
+    }
+  },
+  {
+    "id": "scams",
+    "icon": "⚠️",
+    "title": {
+      "en": "Common tourist traps and scams",
+      "de": "Häufige Touristenfallen und Betrügereien",
+      "ru": "Типичные туристические ловушки и мошенничество",
+      "tr": "Sık görülen turist tuzakları ve dolandırıcılıklar"
+    },
+    "body": {
+      "en": "• Restaurants: ask for a menu with prices before ordering, ask the price of specials, fish and drinks, and check the bill line by line. Fish is often priced per kilo – have it weighed in front of you.\n• Touts and shops: people who invite you for “free” tea, a “closed” attraction detour or a carpet, leather or jewellery shop usually earn commission. You are free to say no and walk on.\n• Tours: buy from registered agencies and compare what is included before paying; be wary of very low prices.\n• Bars: be cautious of strangers who invite you to a bar or club – huge bills have been reported in tourist cities. Never leave drinks unattended.\n• Money: use bank ATMs, count change and notes, avoid street exchange offers, and when a card terminal asks whether to pay in your home currency or in lira, choose lira.\n• Fakes: counterfeit branded goods may be confiscated when you travel home.\n• Crowds: watch for pickpockets in busy markets and on public transport.",
+      "de": "• Restaurants: Verlangen Sie vor dem Bestellen eine Karte mit Preisen, fragen Sie nach dem Preis von Tagesgerichten, Fisch und Getränken und prüfen Sie die Rechnung Zeile für Zeile. Fisch wird oft pro Kilo berechnet – lassen Sie ihn vor Ihren Augen wiegen.\n• Schlepper und Geschäfte: Wer Sie zu „kostenlosem“ Tee, einem Umweg wegen einer „geschlossenen“ Sehenswürdigkeit oder in einen Teppich-, Leder- oder Schmuckladen einlädt, verdient meist Provision. Sie dürfen Nein sagen und weitergehen.\n• Touren: Buchen Sie bei registrierten Agenturen und vergleichen Sie vor der Zahlung die Leistungen; seien Sie bei sehr niedrigen Preisen misstrauisch.\n• Bars: Seien Sie vorsichtig bei Fremden, die Sie in eine Bar oder einen Club einladen – in Touristenstädten wurden riesige Rechnungen gemeldet. Lassen Sie Getränke nie unbeaufsichtigt.\n• Geld: Nutzen Sie Bankautomaten, zählen Sie Wechselgeld und Scheine, meiden Sie Wechselangebote auf der Straße, und wenn ein Kartenterminal fragt, ob in Heimatwährung oder Lira bezahlt werden soll, wählen Sie Lira.\n• Fälschungen: Gefälschte Markenwaren können bei der Heimreise beschlagnahmt werden.\n• Menschenmengen: Achten Sie auf Taschendiebe auf vollen Märkten und in öffentlichen Verkehrsmitteln.",
+      "ru": "• Рестораны: перед заказом попросите меню с ценами, уточняйте цену блюд дня, рыбы и напитков и проверяйте счёт по строчкам. Рыбу часто продают на вес – попросите взвесить её при вас.\n• Зазывалы и магазины: те, кто приглашает вас на «бесплатный» чай, в обход «закрытой» достопримечательности или в магазин ковров, кожи и ювелирных изделий, обычно получают комиссию. Вы вправе отказаться и идти дальше.\n• Экскурсии: покупайте в зарегистрированных агентствах и перед оплатой сравнивайте, что входит; будьте осторожны с очень низкими ценами.\n• Бары: осторожнее с незнакомцами, которые приглашают в бар или клуб – в туристических городах сообщали об огромных счетах. Не оставляйте напитки без присмотра.\n• Деньги: пользуйтесь банкоматами банков, пересчитывайте сдачу и купюры, избегайте предложений обмена на улице, а когда терминал спрашивает, платить в валюте вашей страны или в лирах, выбирайте лиры.\n• Подделки: поддельные брендовые товары могут конфисковать при возвращении домой.\n• Толпа: остерегайтесь карманников на людных рынках и в общественном транспорте.",
+      "tr": "• Restoranlar: sipariş vermeden önce fiyatlı menü isteyin, günün yemeği, balık ve içeceklerin fiyatını sorun, hesabı satır satır kontrol edin. Balık çoğunlukla kiloyla fiyatlandırılır; gözünüzün önünde tartılmasını isteyin.\n• Çağrıcılar ve dükkânlar: sizi “bedava” çaya, “kapalı” bir yerin yerine başka bir yere veya halı, deri, mücevher dükkânına çağıranlar genellikle komisyon alır. Hayır deyip yolunuza devam edebilirsiniz.\n• Turlar: kayıtlı acentalardan alın, ödemeden önce nelerin dâhil olduğunu karşılaştırın; çok düşük fiyatlara şüpheyle yaklaşın.\n• Barlar: sizi bara veya kulübe çağıran yabancılara karşı dikkatli olun; turistik şehirlerde çok yüksek hesaplar bildirilmiştir. İçeceğinizi başıboş bırakmayın.\n• Para: banka ATM'lerini kullanın, para üstünü ve banknotları sayın, sokaktaki döviz tekliflerinden kaçının; kart cihazı ülkenizin para biriminde mi lirada mı ödemek istediğinizi sorarsa lirayı seçin.\n• Sahte ürünler: sahte markalı ürünler ülkenize dönerken el konulabilir.\n• Kalabalık: kalabalık pazarlarda ve toplu taşımada yankesicilere dikkat edin."
+    }
+  },
+  {
+    "id": "traffic",
+    "icon": "🚦",
+    "title": {
+      "en": "Traffic and getting around",
+      "de": "Verkehr und Fortbewegung",
+      "ru": "Движение и передвижение",
+      "tr": "Trafik ve ulaşım"
+    },
+    "body": {
+      "en": "Drivers may not stop at pedestrian crossings – make eye contact and cross when it is clearly safe. Pavements can be uneven or blocked. If you rent a car or scooter, check the insurance and your licence requirements, wear a helmet, and drive defensively; mountain and coastal roads have sharp bends.",
+      "de": "Fahrer halten an Fußgängerüberwegen eventuell nicht an – suchen Sie Blickkontakt und queren Sie nur, wenn es klar sicher ist. Gehwege können uneben oder zugestellt sein. Wenn Sie ein Auto oder einen Roller mieten, prüfen Sie Versicherung und Führerscheinanforderungen, tragen Sie einen Helm und fahren Sie defensiv; Berg- und Küstenstraßen haben scharfe Kurven.",
+      "ru": "Водители могут не останавливаться на пешеходных переходах – встречайтесь взглядом и переходите, только когда это явно безопасно. Тротуары бывают неровными или занятыми. Если арендуете машину или скутер, проверьте страховку и требования к правам, надевайте шлем и ездите осторожно; горные и прибрежные дороги имеют крутые повороты.",
+      "tr": "Sürücüler yaya geçitlerinde durmayabilir; göz teması kurun ve yalnızca açıkça güvenliyken geçin. Kaldırımlar düzensiz veya kapalı olabilir. Araç ya da scooter kiralarsanız sigorta ve ehliyet gerekliliklerini kontrol edin, kask takın, savunmacı sürün; dağ ve sahil yollarında keskin virajlar vardır."
+    }
+  },
+  {
+    "id": "health",
+    "icon": "🩺",
+    "title": {
+      "en": "Health and insurance",
+      "de": "Gesundheit und Versicherung",
+      "ru": "Здоровье и страховка",
+      "tr": "Sağlık ve sigorta"
+    },
+    "body": {
+      "en": "Travel insurance that covers medical care is strongly recommended. For minor problems, a pharmacy (eczane) is a good first stop. Keep a photo or copy of your passport separately from the original. For emergencies call 112.",
+      "de": "Eine Reiseversicherung mit Krankenschutz wird dringend empfohlen. Bei kleineren Beschwerden ist eine Apotheke (eczane) eine gute erste Anlaufstelle. Bewahren Sie ein Foto oder eine Kopie Ihres Passes getrennt vom Original auf. Im Notfall rufen Sie 112 an.",
+      "ru": "Настоятельно рекомендуется туристическая страховка с медицинским покрытием. При мелких проблемах первой остановкой может стать аптека (eczane). Храните фото или копию паспорта отдельно от оригинала. В экстренных случаях звоните 112.",
+      "tr": "Tıbbi bakımı kapsayan seyahat sigortası şiddetle önerilir. Küçük sorunlarda eczane iyi bir ilk adımdır. Pasaportunuzun fotoğrafını veya kopyasını aslından ayrı tutun. Acil durumlarda 112'yi arayın."
+    }
+  },
+  {
+    "id": "crowds-pickpockets",
+    "icon": "👜",
+    "title": {
+      "en": "Crowds and pickpockets",
+      "de": "Gedränge und Taschendiebe",
+      "ru": "Толпа и карманники",
+      "tr": "Kalabalık ve yankesiciler"
+    },
+    "body": {
+      "en": "In crowded places such as trams, ferries, the bazaar and busy streets, keep bags closed in front of you and phones in inside pockets. Most visits are trouble-free; a little attention is enough.",
+      "de": "An überfüllten Orten wie Straßenbahnen, Fähren, im Basar und in belebten Straßen die Taschen geschlossen vor dem Körper tragen und Telefone in Innentaschen. Die meisten Besuche verlaufen problemlos; etwas Aufmerksamkeit genügt.",
+      "ru": "В людных местах – в трамваях, на паромах, на базаре, на оживлённых улицах – держите сумки закрытыми перед собой, а телефоны во внутренних карманах. Большинство поездок проходит спокойно: достаточно немного внимания.",
+      "tr": "Tramvay, vapur, çarşı ve kalabalık sokaklar gibi yerlerde çantanızı kapalı ve önünüzde, telefonunuzu iç cebinizde tutun. Çoğu ziyaret sorunsuz geçer; biraz dikkat yeter."
+    },
+    "verify": false
+  },
+  {
+    "id": "friendly-stranger",
+    "icon": "🍸",
+    "title": {
+      "en": "The “friendly stranger” and shoe-shine tricks",
+      "de": "Der „freundliche Fremde“ und der Schuhputzer-Trick",
+      "ru": "Уловки «дружелюбного незнакомца» и чистильщика обуви",
+      "tr": "“Dost canlısı yabancı” ve boya sandığı numarası"
+    },
+    "body": {
+      "en": "A common trick near the main sights: a stranger starts a friendly chat and invites you for a drink to a place where the bill is huge, or a shoe-shine man drops his brush and then asks to be paid. Politely decline, never go to a bar with a stranger, and check prices on the menu before ordering.",
+      "de": "Ein verbreiteter Trick bei den Hauptsehenswürdigkeiten: Ein Fremder beginnt ein freundliches Gespräch und lädt Sie zu einem Drink in ein Lokal mit horrender Rechnung ein, oder ein Schuhputzer lässt seine Bürste fallen und verlangt dann Geld. Lehnen Sie höflich ab, gehen Sie nie mit Fremden in eine Bar und prüfen Sie die Preise auf der Karte vor dem Bestellen.",
+      "ru": "Распространённая уловка у главных достопримечательностей: незнакомец заводит дружескую беседу и приглашает выпить в заведение с огромным счётом, или чистильщик обуви «роняет» щётку и потом просит плату. Вежливо откажитесь, никогда не идите с незнакомцем в бар и проверяйте цены в меню до заказа.",
+      "tr": "Ana turistik yerlerin yakınında yaygın bir numara: biri dostça sohbet başlatıp sizi hesabın çok yüksek geldiği bir yere içkiye çağırır ya da boyacı fırçasını düşürüp sonra para ister. Nazikçe reddedin, yabancıyla asla bara gitmeyin, sipariş vermeden önce menüdeki fiyatlara bakın."
+    },
+    "verify": true
+  },
+  {
+    "id": "hills-traffic",
+    "icon": "🚦",
+    "title": {
+      "en": "Hills, steps and traffic",
+      "de": "Hügel, Treppen und Verkehr",
+      "ru": "Холмы, лестницы и транспорт",
+      "tr": "Tepeler, merdivenler ve trafik"
+    },
+    "body": {
+      "en": "Istanbul is hilly and traffic is heavy and fast. Use crossings, watch for trams, and expect steep, uneven streets in Galata and the old city. Allow extra time for any journey.",
+      "de": "Istanbul ist hügelig, der Verkehr dicht und schnell. Nutzen Sie Übergänge, achten Sie auf Straßenbahnen und rechnen Sie in Galata und der Altstadt mit steilen, unebenen Straßen. Planen Sie für jede Strecke Zusatzzeit ein.",
+      "ru": "Стамбул холмистый, движение плотное и быстрое. Переходите по переходам, следите за трамваями и готовьтесь к крутым неровным улицам в Галате и Старом городе. Закладывайте на любую дорогу запас времени.",
+      "tr": "İstanbul tepelikir, trafik yoğun ve hızlıdır. Yaya geçitlerini kullanın, tramvaylara dikkat edin; Galata ve Tarihî Yarımada'da dik ve düzensiz sokaklar bekleyin. Her yolculuk için ek süre ayırın."
+    },
+    "verify": false
+  }
+]

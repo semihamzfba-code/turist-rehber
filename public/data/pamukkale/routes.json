@@ -1,0 +1,187 @@
+[
+  {
+    "id": "one-day",
+    "kind": "itinerary",
+    "duration_label": {
+      "en": "One day",
+      "de": "Ein Tag",
+      "ru": "Один день",
+      "tr": "Bir gün"
+    },
+    "title": {
+      "en": "Pamukkale in One Day",
+      "de": "Pamukkale an einem Tag",
+      "ru": "Памуккале за один день",
+      "tr": "Bir Günde Pamukkale"
+    },
+    "summary": {
+      "en": "Enter from the south gate, walk through Hierapolis and the theatre in the morning, swim at the antique pool, then walk down the terraces barefoot in the late afternoon.",
+      "de": "Betreten Sie die Anlage vom Südtor, gehen Sie am Vormittag durch Hierapolis und das Theater, schwimmen Sie im antiken Pool und gehen Sie am späten Nachmittag barfuß die Terrassen hinab.",
+      "ru": "Войдите с южных ворот, утром пройдитесь по Иераполису и театру, искупайтесь в античном бассейне и ближе к вечеру спуститесь по террасам босиком.",
+      "tr": "Güney kapıdan girin, sabah Hierapolis ve tiyatroyu gezin, antik havuzda yüzün, öğleden sonra geç terasları çıplak ayakla inin."
+    },
+    "tips": {
+      "en": "Bring swimwear, a towel, a hat and water; there is little shade. Wear shoes you can carry for the terraces.",
+      "de": "Badebekleidung, Handtuch, Hut und Wasser mitbringen; es gibt wenig Schatten. Tragen Sie Schuhe, die Sie auf den Terrassen tragen können.",
+      "ru": "Возьмите купальник, полотенце, шляпу и воду; тени мало. Для террас нужна обувь, которую удобно нести в руках.",
+      "tr": "Mayo, havlu, şapka ve su getirin; gölge azdır. Teraslar için elinizde taşıyabileceğiniz ayakkabılar giyin."
+    },
+    "stops": [
+      {
+        "place": "hierapolis",
+        "note": {
+          "en": "Start at the south gate, before the heat.",
+          "de": "Am Südtor beginnen, vor der Hitze.",
+          "ru": "Начните у южных ворот до жары.",
+          "tr": "Sıcaktan önce güney kapıdan başlayın."
+        }
+      },
+      {
+        "place": "cleopatra-pool",
+        "note": {
+          "en": "A warm swim among columns.",
+          "de": "Ein warmes Bad zwischen Säulen.",
+          "ru": "Тёплое купание среди колонн.",
+          "tr": "Sütunlar arasında ılık bir yüzüş."
+        }
+      },
+      {
+        "place": "travertines",
+        "note": {
+          "en": "Walk the terraces down barefoot at sunset light.",
+          "de": "Barfuß im Abendlicht die Terrassen hinabgehen.",
+          "ru": "Спуститесь по террасам босиком в закатном свете.",
+          "tr": "Gün batımı ışığında terasları çıplak ayakla inin."
+        }
+      }
+    ]
+  },
+  {
+    "id": "two-days",
+    "kind": "itinerary",
+    "duration_label": {
+      "en": "2 days",
+      "de": "2 Tage",
+      "ru": "2 дня",
+      "tr": "2 gün"
+    },
+    "title": {
+      "en": "Pamukkale and Laodikeia",
+      "de": "Pamukkale und Laodikeia",
+      "ru": "Памуккале и Лаодикея",
+      "tr": "Pamukkale ve Laodikeia"
+    },
+    "summary": {
+      "en": "Day one for the terraces and Hierapolis; day two for Laodikeia and a soak at the Karahayıt springs.",
+      "de": "Tag eins für die Terrassen und Hierapolis; Tag zwei für Laodikeia und ein Bad in den Quellen von Karahayıt.",
+      "ru": "Первый день – террасы и Иераполис; второй – Лаодикея и купание в источниках Карахайыт.",
+      "tr": "Birinci gün teraslar ve Hierapolis; ikinci gün Laodikeia ve Karahayıt kaynaklarında bir kaplıca keyfi."
+    },
+    "tips": {
+      "en": "Overnight in the village to see the terraces in morning and evening light.",
+      "de": "Übernachten Sie im Dorf, um die Terrassen im Morgen- und Abendlicht zu sehen.",
+      "ru": "Переночуйте в деревне, чтобы увидеть террасы утром и вечером.",
+      "tr": "Terasları sabah ve akşam ışığında görmek için köyde konaklayın."
+    },
+    "stops": [
+      {
+        "place": "travertines",
+        "note": {
+          "en": "Terraces and the evening light.",
+          "de": "Terrassen und das Abendlicht.",
+          "ru": "Террасы и вечерний свет.",
+          "tr": "Teraslar ve akşam ışığı."
+        },
+        "day": 1
+      },
+      {
+        "place": "hierapolis",
+        "note": {
+          "en": "The ancient city and necropolis.",
+          "de": "Die antike Stadt und die Nekropole.",
+          "ru": "Древний город и некрополь.",
+          "tr": "Antik kent ve nekropol."
+        },
+        "day": 1
+      },
+      {
+        "place": "pamukkale-village",
+        "note": {
+          "en": "Dinner and a quiet evening.",
+          "de": "Abendessen und ein ruhiger Abend.",
+          "ru": "Ужин и тихий вечер.",
+          "tr": "Akşam yemeği ve sakin bir akşam."
+        },
+        "day": 1
+      },
+      {
+        "place": "laodikeia",
+        "note": {
+          "en": "A calmer second ancient city.",
+          "de": "Eine ruhigere zweite antike Stadt.",
+          "ru": "Второй, более спокойный древний город.",
+          "tr": "Daha sakin ikinci bir antik kent."
+        },
+        "day": 2
+      },
+      {
+        "place": "karahayit",
+        "note": {
+          "en": "Soak in the springs.",
+          "de": "Ein Bad in den Quellen.",
+          "ru": "Купание в источниках.",
+          "tr": "Kaynaklarda kaplıca keyfi."
+        },
+        "day": 2
+      }
+    ]
+  },
+  {
+    "id": "half-day",
+    "kind": "itinerary",
+    "duration_label": {
+      "en": "Half a day",
+      "de": "Halber Tag",
+      "ru": "Полдня",
+      "tr": "Yarım gün"
+    },
+    "title": {
+      "en": "Terraces in a Few Hours",
+      "de": "Terrassen in wenigen Stunden",
+      "ru": "Террасы за несколько часов",
+      "tr": "Birkaç Saatte Teraslar"
+    },
+    "summary": {
+      "en": "A short visit for those on a tight schedule: the terraces and the first part of Hierapolis only.",
+      "de": "Ein kurzer Besuch für alle mit knappem Zeitplan: nur die Terrassen und der erste Teil von Hierapolis.",
+      "ru": "Короткий визит для тех, у кого мало времени: только террасы и первая часть Иераполиса.",
+      "tr": "Zamanı kısıtlı olanlar için kısa ziyaret: yalnızca teraslar ve Hierapolis'in ilk bölümü."
+    },
+    "tips": {
+      "en": "Go early to beat tour buses; the surface is very bright, so bring sunglasses.",
+      "de": "Gehen Sie früh, um den Reisebussen zuvorzukommen; die Fläche ist sehr hell, nehmen Sie eine Sonnenbrille mit.",
+      "ru": "Идите рано, чтобы опередить туристические автобусы; поверхность очень яркая, возьмите солнцезащитные очки.",
+      "tr": "Tur otobüslerinden önce erken gidin; yüzey çok parlaktır, güneş gözlüğü alın."
+    },
+    "stops": [
+      {
+        "place": "travertines",
+        "note": {
+          "en": "Walk up through the terraces.",
+          "de": "Durch die Terrassen hinaufgehen.",
+          "ru": "Поднимитесь по террасам.",
+          "tr": "Terasların arasından çıkın."
+        }
+      },
+      {
+        "place": "hierapolis",
+        "note": {
+          "en": "The theatre and the main street.",
+          "de": "Das Theater und die Hauptstraße.",
+          "ru": "Театр и главная улица.",
+          "tr": "Tiyatro ve ana cadde."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,149 @@
+[
+  {
+    "id": "simit",
+    "local": true,
+    "vegetarian": true,
+    "allergens": [
+      "sesame",
+      "gluten"
+    ],
+    "name": {
+      "en": "Simit",
+      "de": "Simit",
+      "ru": "Симит",
+      "tr": "Simit"
+    },
+    "description": {
+      "en": "A ring of bread covered in sesame seeds, sold by street vendors across the city. A cheap, quick breakfast, often with tea.",
+      "de": "Ein mit Sesam bedeckter Brotring, den Straßenhändler in der ganzen Stadt verkaufen. Ein günstiges, schnelles Frühstück, oft mit Tee.",
+      "ru": "Бубликообразный хлеб, обсыпанный кунжутом, который продают уличные торговцы по всему городу. Недорогой быстрый завтрак, часто с чаем.",
+      "tr": "Susamla kaplı, şehrin her yerinde seyyar satıcıların sattığı halka biçimli ekmek. Çayla birlikte ucuz ve hızlı bir kahvaltı."
+    }
+  },
+  {
+    "id": "balik-ekmek",
+    "local": true,
+    "vegetarian": false,
+    "allergens": [
+      "fish",
+      "gluten"
+    ],
+    "name": {
+      "en": "Balık ekmek (fish sandwich)",
+      "de": "Balık ekmek (Fischbrötchen)",
+      "ru": "Балык экмек (рыбный сэндвич)",
+      "tr": "Balık ekmek"
+    },
+    "description": {
+      "en": "Grilled fish in a roll with salad, traditionally eaten near the Eminönü waterfront. Ask where the fish is from and check that it looks and smells fresh.",
+      "de": "Gegrillter Fisch im Brötchen mit Salat, traditionell am Ufer bei Eminönü gegessen. Fragen Sie nach der Herkunft des Fisches und achten Sie darauf, dass er frisch aussieht und riecht.",
+      "ru": "Жареная рыба в булке с салатом; традиционно её едят на набережной Эминёню. Спросите, откуда рыба, и убедитесь, что она выглядит и пахнет свежей.",
+      "tr": "Salatayla birlikte ekmek arasında ızgara balık; geleneksel olarak Eminönü sahilinde yenir. Balığın nereden geldiğini sorun, taze görünüp kokmadığına dikkat edin."
+    }
+  },
+  {
+    "id": "menemen",
+    "local": false,
+    "vegetarian": true,
+    "allergens": [
+      "egg"
+    ],
+    "name": {
+      "en": "Menemen",
+      "de": "Menemen",
+      "ru": "Менемен",
+      "tr": "Menemen"
+    },
+    "description": {
+      "en": "Scrambled eggs cooked with tomatoes and green peppers, served in the pan with bread. A classic breakfast; ask for it with or without onion.",
+      "de": "Rührei mit Tomaten und grüner Paprika, in der Pfanne mit Brot serviert. Ein klassisches Frühstück; fragen Sie nach der Variante mit oder ohne Zwiebeln.",
+      "ru": "Яичница-болтунья с помидорами и зелёным перцем, подаётся на сковороде с хлебом. Классический завтрак; спросите вариант с луком или без.",
+      "tr": "Domates ve yeşil biberle pişirilen, tavada ekmekle servis edilen karışık yumurta. Klasik bir kahvaltı; soğanlı ya da soğansız isteyebilirsiniz."
+    }
+  },
+  {
+    "id": "manti",
+    "local": false,
+    "vegetarian": false,
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "name": {
+      "en": "Mantı",
+      "de": "Mantı",
+      "ru": "Манты",
+      "tr": "Mantı"
+    },
+    "description": {
+      "en": "Small dumplings with spiced minced meat, served with garlic yoghurt and melted butter with chilli. A filling dish found in many old-city restaurants.",
+      "de": "Kleine Teigtaschen mit gewürztem Hackfleisch, serviert mit Knoblauchjoghurt und zerlassener Chilibutter. Ein sättigendes Gericht in vielen Restaurants der Altstadt.",
+      "ru": "Маленькие пельмени с пряным фаршем, подаются с чесночным йогуртом и топлёным маслом с перцем. Сытное блюдо во многих ресторанах Старого города.",
+      "tr": "Baharatlı kıymalı küçük mantılar; sarımsaklı yoğurt ve pul biberli tereyağıyla servis edilir. Eski şehirdeki birçok restoranda bulunan doyurucu bir yemek."
+    }
+  },
+  {
+    "id": "borek",
+    "local": false,
+    "vegetarian": true,
+    "allergens": [
+      "gluten",
+      "dairy",
+      "egg"
+    ],
+    "name": {
+      "en": "Börek",
+      "de": "Börek",
+      "ru": "Бёрек",
+      "tr": "Börek"
+    },
+    "description": {
+      "en": "Layers of thin pastry baked or fried with cheese, spinach or meat. Sold in bakeries and börek shops as a snack; check the filling if you avoid meat.",
+      "de": "Dünne Teigschichten, gebacken oder frittiert, mit Käse, Spinat oder Fleisch gefüllt. In Bäckereien und Börek-Läden als Snack erhältlich; bei vegetarischer Ernährung die Füllung erfragen.",
+      "ru": "Слои тонкого теста, запечённые или жареные, с сыром, шпинатом или мясом. Продают в пекарнях и бёречных как закуску; если не едите мясо, уточняйте начинку.",
+      "tr": "İnce yufkadan peynirli, ıspanaklı veya kıymalı, fırında ya da kızartılarak yapılan börek. Fırın ve börekçilerde atıştırmalık olarak satılır; et yemiyorsanız içine bakın."
+    }
+  },
+  {
+    "id": "baklava",
+    "local": true,
+    "vegetarian": true,
+    "allergens": [
+      "nuts",
+      "gluten",
+      "dairy"
+    ],
+    "name": {
+      "en": "Baklava",
+      "de": "Baklava",
+      "ru": "Пахлава",
+      "tr": "Baklava"
+    },
+    "description": {
+      "en": "Thin layers of pastry with chopped pistachio or walnut, soaked in syrup. Buy a small portion from a specialist shop and eat it fresh with tea.",
+      "de": "Dünne Teigschichten mit gehackten Pistazien oder Walnüssen, in Sirup getränkt. Kaufen Sie eine kleine Portion in einem Fachgeschäft und essen Sie sie frisch mit Tee.",
+      "ru": "Тонкие слои теста с рублёными фисташками или грецкими орехами, пропитанные сиропом. Купите небольшую порцию в специализированной лавке и съешьте свежей с чаем.",
+      "tr": "Fıstık ya da cevizli, şerbete batırılmış ince yufka katmanları. Uzman bir dükkândan küçük bir porsiyon alın, çayla taze yiyin."
+    }
+  },
+  {
+    "id": "lokum",
+    "local": false,
+    "vegetarian": true,
+    "allergens": [
+      "nuts"
+    ],
+    "name": {
+      "en": "Turkish delight (lokum)",
+      "de": "Türkischer Honig (Lokum)",
+      "ru": "Рахат-лукум (локум)",
+      "tr": "Lokum"
+    },
+    "description": {
+      "en": "A soft, chewy sweet flavoured with rose, lemon or nuts. Choose a shop where you may taste first; packaged pieces can contain nuts.",
+      "de": "Eine weiche, zähe Süßigkeit mit Rose, Zitrone oder Nüssen. Wählen Sie ein Geschäft, in dem Sie vorher probieren dürfen; abgepackte Stücke können Nüsse enthalten.",
+      "ru": "Мягкая тягучая сладость со вкусом розы, лимона или орехов. Выбирайте лавку, где можно сначала попробовать; в упакованных кусочках могут быть орехи.",
+      "tr": "Gül, limon veya fındık aromalı yumuşak ve çiğnenebilir bir tatlı. Önce tadabileceğiniz bir dükkân seçin; paketlenmiş parçalarda kuruyemiş olabilir."
+    }
+  }
+]
