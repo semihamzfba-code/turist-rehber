@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
 const LANGS = ['en', 'de', 'ru', 'tr'];
+const NEW_LANGS = ['pl', 'uk', 'ar', 'nl']; // optional in long city content (falls back to English); required for phrases and food
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CATEGORIES = ['history', 'nature', 'beach', 'museum', 'neighborhood', 'town', 'activity'];
 const FEES = ['free', 'paid', 'varies'];
@@ -19,7 +20,7 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
   const loc = (where, obj, langs = LANGS) => {
     if (!obj || typeof obj !== 'object') return err(`${where}: missing localized text`);
     for (const l of langs) if (typeof obj[l] !== 'string' || !obj[l].trim()) err(`${where}: missing "${l}" text`);
-    for (const k of Object.keys(obj)) if (!langs.includes(k)) err(`${where}: unexpected language "${k}"`);
+    for (const k of Object.keys(obj)) if (!langs.includes(k) && !NEW_LANGS.includes(k)) err(`${where}: unexpected language "${k}"`);
   };
   const unique = (where, ids) => {
     const seen = new Set();
@@ -112,7 +113,8 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
     unique(`${dir}/food`, food.map((f) => f.id));
     for (const f of food) {
       const w0 = `${dir}/food/${f.id}`;
-      loc(`${w0}.name`, f.name); loc(`${w0}.description`, f.description);
+      const fl = dir === 'antalya' ? [...LANGS, ...NEW_LANGS] : LANGS;
+      loc(`${w0}.name`, f.name, fl); loc(`${w0}.description`, f.description, fl);
       if (typeof f.vegetarian !== 'boolean' || typeof f.local !== 'boolean') err(`${w0}: vegetarian/local must be boolean`);
       for (const a of f.allergens || []) if (!ALLERGENS.includes(a)) err(`${w0}: unknown allergen "${a}"`);
     }
@@ -124,7 +126,7 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
       if (!PHRASE_GROUPS.includes(p.group)) err(`${w0}: bad group`);
       if (!p.tr || !p.tr.trim()) err(`${w0}: missing Turkish phrase`);
       loc(`${w0}.pron`, p.pron, ['en', 'de', 'ru']);
-      loc(`${w0}.meaning`, p.meaning, ['en', 'de', 'ru']);
+      loc(`${w0}.meaning`, p.meaning, ['en', 'de', 'ru', ...NEW_LANGS]);
     }
 
     for (const n of ['culture', 'safety', 'tipping', 'fairprice', 'emergency', 'transport']) checkCards(dir, n, file(n), read, loc, unique, err);

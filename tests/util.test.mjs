@@ -34,3 +34,12 @@ test('firstSentence does not cut at ordinals or St.', () => {
   assert.equal(firstSentence('Only one sentence.'), 'Only one sentence');
   assert.equal(firstSentence('No full stop'), 'No full stop');
 });
+
+test('new languages are selectable and Arabic is right-to-left', async () => {
+  const { RTL_LANGS } = await import('../public/js/util.js');
+  assert.equal(pickLang(null, ['pl-PL']), 'pl');
+  assert.equal(pickLang(null, ['uk']), 'uk');
+  assert.equal(pickLang(null, ['ar-SA']), 'ar');
+  assert.equal(pickLang('nl', []), 'nl');
+  assert.deepEqual(RTL_LANGS, ['ar']);
+});

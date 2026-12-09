@@ -151,3 +151,8 @@ Uygulamaya hiçbir gerçek etkinlik elle yazılmadı; etkinlikleri siz admin pan
 - Otel için adres arama OpenStreetMap Nominatim'e (ücretsiz, anahtarsız) yazılan metni gönderir; kullanım koşulu (düşük hacim, kullanıcı tetiklemeli) uygundur, ancak ürün büyürse kendi geocoder'ınız veya anlaşmalı bir hizmet gerekir. Gizlilik politikasına bu not eklenmeli (aşağıda eklendi).
 - Taksi tahmini: resmî tarifeler `public/data/taxi.json` içinde boş; tarife girilene kadar uygulama yalnızca mesafeyi (kuş uçuşu × 1,3) gösterir, ücret uydurmaz.
 - "Şu an ne yapsam?" kuralları (sıcakta şelale/müze, 17–20 gün batımı noktaları, sabah erken kalabalık yerler) genel planlama ipuçlarıdır; açılış günü/saati verisi doğrulanmadığı için "pazartesi kapalı" kuralı uygulanmadı.
+
+## Faz 13b – Yeni diller (pl, uk, ar, nl)
+- Lehçe, Ukraynaca, Arapça ve Felemenkçe çevirileri (arayüz ~530 metin, sözlük 23 ifade, 10 yemek, menü sözlüğü) tarafımdan yazıldı; **her dil için anadili konuşan biri tarafından gözden geçirilmeli** (özellikle Arapça cümle düzeni ve sağlık/acil durum ifadeleri). Okunuş (pron) bu diller için henüz yok; sözlükte İngilizce okunuş gösterilir.
+- Uzun şehir içeriği (yer açıklamaları, rotalar, kültür, güvenlik, yasal metinler) bu dillerde **İngilizce** görünür; çevirisi ayrı bir iş.
+- Arapça RTL: haritalar, telefon/koordinat ve Türkçe metinler soldan sağa kalır; gerçek cihazda göz kontrolü önerilir.

@@ -6,7 +6,7 @@ export function normalize(s) {
     .toLowerCase();
 }
 
-const LANGS = ['en', 'de', 'ru', 'tr'];
+const LANGS = ['en', 'de', 'ru', 'tr', 'pl', 'uk', 'ar', 'nl'];
 const allLangs = (obj) => LANGS.map((l) => obj?.[l] ?? '').join(' ');
 
 export function buildIndex({ places = [], food = [], phrases = [] }, lang) {

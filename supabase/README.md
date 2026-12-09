@@ -59,3 +59,8 @@ Veri **silmez**; tekrar çalıştırmak güvenlidir. Sıra: önce (henüz çalı
 - Kullanıcı yalnızca kendi profilini, favorilerini ve indirim kodlarını görür.
 - `tiklamalar` tablosuna herkes yalnızca satır ekleyebilir, okuyamaz; kişisel veri tutulmaz.
 - **Hesabı sil** düğmesi `hesabimi_sil()` fonksiyonuyla hesabı ve bağlı tüm verileri siler.
+
+## 8b) Etkinlik takvimi (Faz 13b)
+- Çalıştırılacak dosya: **`supabase/guncelleme-003.sql`** (tekrar çalıştırmak güvenli; veri silmez). Yeni kurulumlarda `kurulum.sql` bunu zaten içerir.
+- Herkes yalnızca **aktif** etkinlikleri okur; yalnızca admin yazar. Panel → **Etkinlikler** → Yeni etkinlik (ad, şehir, mekan, tarih/saat, kategori, 4 dilde açıklama, fotoğraf, resmî bilgi/bilet linki, aktif/pasif). Telefondan fotoğraf seçilince otomatik küçültülür.
+- İki "örnek" kayıt pasif gelir (2099 tarihli); gerçek etkinlikleri kendin ekle, tarihleri resmî siteden doğrula.

@@ -1,4 +1,4 @@
-import { LANGS, DEFAULT_LANG, pickLang } from './util.js';
+import { LANGS, RTL_LANGS, DEFAULT_LANG, pickLang } from './util.js';
 
 const cache = {};
 let lang = DEFAULT_LANG;
@@ -27,6 +27,7 @@ export async function setLang(l, persist = true) {
   await loadLang(l);
   lang = l;
   document.documentElement.lang = l;
+  document.documentElement.dir = RTL_LANGS.includes(l) ? 'rtl' : 'ltr';
   if (persist) { try { localStorage.setItem('lang', l); } catch { /* ignore */ } }
 }
 
