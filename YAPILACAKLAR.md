@@ -56,10 +56,10 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] Mağaza ekran görüntüleri (telefon boyutu, 4-6 adet) ve özellik görseli
 - [x] Google Play "Veri güvenliği" formu cevap taslağı
 - [x] 12 kişilik 14 günlük kapalı test davet metni (4 dil)
-- [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
+- [x] Faz sonu: build + test, PR #6, main'e birleştirme, yayın linki
 
 ## FAZ 7 – iOS hazırlığı
-- [ ] Capacitor iOS projesi ve bulutta derleme (GitHub Actions macOS veya Codemagic) kurulumu, Apple hesabı olmadan çalıştırmadan; gerekenler "BENDEN BEKLENEN"e
+- [x] Capacitor iOS projesi ve bulutta derleme (GitHub Actions macOS veya Codemagic) kurulumu, Apple hesabı olmadan çalıştırmadan; gerekenler "BENDEN BEKLENEN"e
 - [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
 
 ## FAZ 8 – Yeni şehirler (Faz 2'deki tüm içerik başlıklarıyla)

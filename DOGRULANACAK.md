@@ -101,3 +101,9 @@ Biçim: `- [ ] [alan] bilgi — neden belirsiz — nasıl doğrulanır`. Doğrul
 - [ ] [mağaza metinleri] Özellik listesi uygulamayla eşleşiyor (yayından önce yeniden kontrol); DE/RU/TR metinleri anadili konuşan biri tarafından okunmalı
 - [ ] [ekran görüntüleri] Play ekran görüntüleri tarayıcıda 360×640 @3x üretildi (gerçek cihaz görüntüsü değil); gerekirse gerçek telefonla yenilenebilir
 - [ ] [Play politikaları] Yeni kişisel hesaplar için "12 test kullanıcısı / 14 gün" koşulu Play'in güncel kurallarıyla teyit edilmeli
+
+## Faz 7 – iOS
+- [ ] [simülatör derlemesi] `ios.yml` ilk PR çalıştırmasının sonucu ILERLEME.md'de izlenmeli
+- [ ] [ios-release.yml] Yazıldı ama hiç çalıştırılmadı; Apple hesabı/sertifika olunca denenmeli (küçük düzeltme gerekebilir)
+- [ ] [gerçek cihaz] iOS uygulaması (WKWebView) denenmedi: konum izni, harita, dış bağlantılar
+- [ ] [paket kimliği] `com.YERTUTUCU.turistrehber` yer tutucu; Apple'da gerçek kimlikle kayıt gerekir
