@@ -1,4 +1,5 @@
 import { esc, loc } from '../util.js';
+import { photo, placeImg } from '../lib/ui.js';
 import { defaultCity, loadCityFile } from '../data.js';
 
 export async function render(el, route, ctx) {
@@ -11,6 +12,7 @@ export async function render(el, route, ctx) {
     if (!r) throw Object.assign(new Error('route not found'), { notFound: true });
     el.innerHTML = `
       <a class="back" href="#/routes">← ${esc(t('routes.title'))}</a>
+      ${photo(placeImg(r.stops[0]?.place), '', 'route', 'rhero')}
       <h1>${esc(loc(r.title, lang))}</h1>
       <p><span class="badge">${esc(t('routes.kind.' + r.kind))}</span><span class="badge">${esc(loc(r.duration_label, lang))}</span></p>
       <p>${esc(loc(r.summary, lang))}</p>
@@ -23,7 +25,8 @@ export async function render(el, route, ctx) {
   el.innerHTML = `
     <h1>${esc(t('routes.title'))}</h1>
     <p class="lead">${esc(t('routes.desc'))}</p>
-    ${routes.map((r) => `<a class="card" href="#/route/${esc(r.id)}">
+    ${routes.map((r) => `<a class="card fcard" href="#/route/${esc(r.id)}">
+      ${photo(placeImg(r.stops[0]?.place), '', 'route', 'fph')}
       <span class="badge">${esc(t('routes.kind.' + r.kind))}</span><span class="badge">${esc(loc(r.duration_label, lang))}</span>
       <h2 class="ct">${esc(loc(r.title, lang))}</h2><p>${esc(loc(r.summary, lang))}</p></a>`).join('')}`;
 }

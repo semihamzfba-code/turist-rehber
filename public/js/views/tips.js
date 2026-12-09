@@ -1,3 +1,4 @@
+import { emojiIcon } from '../lib/ui.js';
 import { esc, loc } from '../util.js';
 import { defaultCity, loadCityFile } from '../data.js';
 import { tipTotals, formatMoney } from '../lib/currency.js';
@@ -7,7 +8,7 @@ export async function render(el, _route, { lang, t, stale }) {
   const [tipping, fair] = await Promise.all([loadCityFile(city, 'tipping'), loadCityFile(city, 'fairprice')]);
   if (stale()) return;
   let percent = 10;
-  const card = (c) => `<details class="acc"><summary><span aria-hidden="true">${esc(c.icon)}</span> ${esc(loc(c.title, lang))}</summary><div><p class="multi">${esc(loc(c.body, lang))}</p><span class="badge warn">${esc(t('common.verify'))}</span></div></details>`;
+  const card = (c) => `<details class="acc"><summary>${emojiIcon(c.icon)} ${esc(loc(c.title, lang))}</summary><div><p class="multi">${esc(loc(c.body, lang))}</p><span class="badge warn">${esc(t('common.verify'))}</span></div></details>`;
   el.innerHTML = `
     <a class="back" href="#/more">← ${esc(t('more.title'))}</a>
     <h1>${esc(t('tips.title'))}</h1>

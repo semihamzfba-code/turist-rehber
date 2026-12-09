@@ -47,6 +47,7 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
   for (const city of cities.cities) {
     const dir = city.id;
     loc(`${dir}: city name`, city.name);
+    loc(`${dir}: city intro`, city.intro);
     const [[s, w], [n, e]] = city.bounds;
     const FILES = ['places', 'routes', 'food', 'phrases', 'practical', 'season', 'culture', 'safety', 'tipping', 'fairprice', 'emergency', 'transport'];
     for (const [f, from] of Object.entries(city.shared || {})) {

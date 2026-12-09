@@ -1,0 +1,13 @@
+{
+  "note": "Fill in only verified values from the official tariff. null = not entered yet (the app then asks the user to type the numbers).",
+  "official_search": {
+    "antalya": "Antalya taksi ücret tarifesi",
+    "istanbul": "İstanbul taksi ücret tarifesi",
+    "cappadocia": "Nevşehir taksi ücret tarifesi",
+    "bodrum": "Bodrum taksi ücret tarifesi",
+    "fethiye": "Fethiye taksi ücret tarifesi",
+    "izmir": "İzmir taksi ücret tarifesi",
+    "pamukkale": "Denizli taksi ücret tarifesi"
+  },
+  "tariffs": {}
+}

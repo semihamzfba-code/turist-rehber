@@ -1,4 +1,7 @@
-import { esc, loc, formatDuration, osmLink, firstSentence } from '../util.js';
+import { esc, loc, formatDuration, osmLink } from '../util.js';
+import { icon } from '../lib/icons.js';
+import { photo, placeImg, placeCard, skeleton } from '../lib/ui.js';
+import { fillDistances } from '../lib/where.js';
 import { defaultCity, loadCityFile, loadAllPlaces, setCity } from '../data.js';
 import { isFav, inRoute, toggleFav, toggleRoute } from '../lib/store.js';
 import { isSponsored, sortSponsored, partnerUrl } from '../lib/sponsor.js';
@@ -6,6 +9,7 @@ import { isSponsored, sortSponsored, partnerUrl } from '../lib/sponsor.js';
 const CATS = ['history', 'nature', 'beach', 'museum', 'neighborhood', 'town', 'activity'];
 
 export async function render(el, route, ctx) {
+  el.innerHTML = skeleton();
   const city = await defaultCity();
   if (route.name === 'place') {
     // Look in the current city first (one small file); only if the place is not there, search the others.
@@ -34,13 +38,8 @@ function list(el, places, { lang, t }) {
       <div class="chips" role="group" aria-label="${esc(t('common.categories'))}">
         ${['all', ...CATS].map((c) => `<button type="button" class="chip" data-cat="${c}" aria-pressed="${c === cat}">${esc(c === 'all' ? t('common.all') : t('category.' + c))}</button>`).join('')}
       </div>
-      <div>${shown.map((p) => `
-        <a class="card" href="#/place/${esc(p.id)}">
-          ${isSponsored(p) ? `<span class="badge sponsor">${esc(t('sponsor.label'))}</span>` : ''}<span class="badge">${esc(t('category.' + p.category))}</span>
-          <span class="badge ${p.entry.fee === 'free' ? '' : 'warn'}">${esc(t('fee.' + p.entry.fee))}</span>
-          <h2 class="ct">${esc(loc(p.name, lang))}</h2>
-          <p>${esc(firstSentence(loc(p.summary, lang)))}.</p>
-        </a>`).join('')}</div>`;
+      <div class="plist">${shown.map((p) => placeCard(p, lang, t)).join('')}</div>`;
+    fillDistances(el, lang, t);
     el.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => { cat = b.dataset.cat; draw(); el.querySelector(`.chip[data-cat="${cat}"]`).focus(); }));
   };
   draw();
@@ -50,37 +49,56 @@ function detail(el, places, id, { lang, t }) {
   const p = places.find((x) => x.id === id);
   if (!p) throw Object.assign(new Error('place not found'), { notFound: true });
   const approx = p.entry.verified ? '' : `<span class="badge warn">${esc(t('common.verify'))}</span>`;
+  const name = loc(p.name, lang);
+  const tile = (ic, label, body, extra = '') => `<div class="info"><span class="info-ic">${icon(ic)}</span><div><h3>${esc(label)} ${extra}</h3><p>${body}</p></div></div>`;
+  const dir = p.coords ? `https://www.google.com/maps/dir/?api=1&destination=${p.coords[0]},${p.coords[1]}` : '';
   el.innerHTML = `
-    <a class="back" href="#/places">← ${esc(t('places.title'))}</a>
-    <h1>${esc(loc(p.name, lang))}</h1>
+    <a class="back" href="#/places">${icon('arrow-left')} ${esc(t('places.title'))}</a>
+    <div class="gallery" role="group" aria-label="${esc(name)}">${photo(placeImg(p.id), name, p.category, 'g-item')}</div>
+    <h1>${esc(name)}</h1>
     <p>${isSponsored(p) ? `<span class="badge sponsor">${esc(t('sponsor.label'))}</span>` : ''}<span class="badge">${esc(t('category.' + p.category))}</span><span class="badge ${p.entry.fee === 'free' ? '' : 'warn'}">${esc(t('fee.' + p.entry.fee))}</span></p>
     <p>${esc(loc(p.summary, lang))}</p>
-    <dl class="facts">
-      <dt>${esc(t('common.duration'))}</dt><dd>${esc(formatDuration(p.duration, t('common.hours_short'), lang))}</dd>
-      <dt>${esc(t('common.best_time'))}</dt><dd>${esc(loc(p.best_time, lang))}</dd>
-      <dt>${esc(t('common.getting_there'))} ${approx}</dt><dd>${esc(loc(p.getting_there, lang))}</dd>
-      <dt>${esc(t('common.entry'))} ${approx}</dt><dd>${esc(loc(p.entry.note, lang))}<br><small class="foot">${esc(t('common.written', { date: p.entry.written }))}</small></dd>
-      <dt>${esc(t('common.accessibility'))} ${approx}</dt><dd>${esc(loc(p.accessibility, lang))}</dd>
-    </dl>
-    <p class="note">${esc(t('common.approx'))}${p.coords && p.coords_approx ? ' ' + esc(t('common.coords_approx')) + '.' : ''}</p>
-    <div class="actions">
-      <button type="button" class="btn secondary" id="fav-btn" aria-pressed="${isFav(p.id)}">${esc(t(isFav(p.id) ? 'place.saved' : 'place.save'))}${isFav(p.id) ? ' ★' : ' ☆'}</button>
-      <button type="button" class="btn secondary" id="route-btn" aria-pressed="${inRoute(p.id)}">${esc(t(inRoute(p.id) ? 'place.in_route' : 'place.add_route'))}${inRoute(p.id) ? ' ✓' : ''}</button>
+    <div class="actions three">
+      ${dir ? `<a class="btn" href="${dir}" target="_blank" rel="noopener">${icon('navigation')}${esc(t('place.directions'))}</a>` : ''}
+      <button type="button" class="btn secondary" id="fav-btn" aria-pressed="${isFav(p.id)}"></button>
+      <button type="button" class="btn secondary" id="share-btn">${icon('share-2')}${esc(t('place.share'))}</button>
     </div>
+    <div class="infos">
+      ${tile('clock', t('common.duration'), esc(formatDuration(p.duration, t('common.hours_short'), lang)))}
+      ${tile('sun', t('common.best_time'), esc(loc(p.best_time, lang)))}
+      ${tile('bus', t('common.getting_there'), esc(loc(p.getting_there, lang)), approx)}
+      ${tile('ticket', t('common.entry'), `${esc(loc(p.entry.note, lang))}<br><small class="foot">${esc(t('common.written', { date: p.entry.written }))}</small>`, approx)}
+      ${tile('accessibility', t('common.accessibility'), esc(loc(p.accessibility, lang)), approx)}
+    </div>
+    <p class="note">${esc(t('common.approx'))}${p.coords && p.coords_approx ? ' ' + esc(t('common.coords_approx')) + '.' : ''}</p>
     ${partnerUrl(p) ? `<p><a class="btn secondary" href="${esc(partnerUrl(p))}" target="_blank" rel="sponsored nofollow noopener">${esc(t('partner.cta'))}</a><br><small class="foot">${esc(t('partner.note'))}</small></p>` : ''}
-    ${p.coords ? `<div class="actions">
-      <a class="btn" href="#/map?place=${esc(p.id)}">${esc(t('common.show_on_map'))}</a>
-      <a class="btn secondary" href="${osmLink(p.coords)}" target="_blank" rel="noopener">${esc(t('common.open_osm'))}</a>
-    </div>` : ''}`;
+    <div class="actions">
+      <button type="button" class="btn secondary" id="route-btn" aria-pressed="${inRoute(p.id)}"></button>
+      ${p.coords ? `<a class="btn secondary" href="#/map?place=${esc(p.id)}">${icon('map')}${esc(t('common.show_on_map'))}</a>
+      <a class="btn secondary" href="${osmLink(p.coords)}" target="_blank" rel="noopener">${icon('external-link')}${esc(t('common.open_osm'))}</a>` : ''}
+    </div>`;
 
   const fav = el.querySelector('#fav-btn');
   const rt = el.querySelector('#route-btn');
   const refresh = () => {
     fav.setAttribute('aria-pressed', String(isFav(p.id)));
-    fav.textContent = t(isFav(p.id) ? 'place.saved' : 'place.save') + (isFav(p.id) ? ' ★' : ' ☆');
+    fav.innerHTML = icon('heart', isFav(p.id) ? 'filled' : '') + esc(t(isFav(p.id) ? 'place.saved' : 'place.save'));
     rt.setAttribute('aria-pressed', String(inRoute(p.id)));
-    rt.textContent = t(inRoute(p.id) ? 'place.in_route' : 'place.add_route') + (inRoute(p.id) ? ' ✓' : '');
+    rt.innerHTML = icon(inRoute(p.id) ? 'check' : 'plus') + esc(t(inRoute(p.id) ? 'place.in_route' : 'place.add_route'));
   };
-  fav.addEventListener('click', () => { toggleFav(p.id); refresh(); });
-  rt.addEventListener('click', () => { toggleRoute(p.id); refresh(); });
+  refresh();
+  fav.addEventListener('click', () => { toggleFav(p.id); refresh(); import('../lib/sync.js').then((m) => m.push()).catch(() => {}); });
+  rt.addEventListener('click', () => { toggleRoute(p.id); refresh(); import('../lib/sync.js').then((m) => m.push()).catch(() => {}); });
+  el.querySelector('#share-btn').addEventListener('click', async () => {
+    const url = location.href;
+    try { if (navigator.share) { await navigator.share({ title: name, text: loc(p.ozet, lang), url }); return; } } catch { return; }
+    try { await navigator.clipboard.writeText(url); document.getElementById('announcer').textContent = t('place.link_copied'); toast(t('place.link_copied')); } catch { /* ignore */ }
+  });
+}
+
+function toast(msg) {
+  const d = document.createElement('div');
+  d.className = 'toast'; d.setAttribute('role', 'status'); d.textContent = msg;
+  document.body.appendChild(d);
+  setTimeout(() => d.remove(), 2200);
 }

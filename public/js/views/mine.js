@@ -9,6 +9,16 @@ export async function render(el, _route, { lang, t, stale }) {
   const byId = new Map(places.map((p) => [p.id, p]));
   const name = (id) => loc(byId.get(id).name, lang);
 
+  const shared = new URLSearchParams((location.hash.split('?')[1]) || '').get('r');
+  if (shared) {
+    const ids = shared.split(',').filter((id) => byId.has(id));
+    el.innerHTML = `<h1>${esc(t('mine.shared_title'))}</h1>
+      <ol class="stops">${ids.map((id) => `<li><h3><a href="#/place/${esc(id)}">${esc(name(id))}</a></h3></li>`).join('')}</ol>
+      <div class="actions"><button type="button" class="btn" id="imp">${esc(t('mine.import'))}</button><a class="btn secondary" href="#/mine">${esc(t('mine.title'))}</a></div>`;
+    el.querySelector('#imp').addEventListener('click', () => { const cur = myRoute(); ids.filter((id) => !cur.includes(id)).forEach((id) => toggleRoute(id)); location.hash = '#/mine'; });
+    return;
+  }
+
   function draw(focusSel) {
     const favs = favourites();
     const route = myRoute();
@@ -22,12 +32,17 @@ export async function render(el, _route, { lang, t, stale }) {
           <button type="button" class="chip" data-act="down" data-id="${esc(id)}" ${i === route.length - 1 ? 'disabled' : ''} aria-label="${esc(t('mine.down'))}: ${esc(name(id))}">↓</button>
           <button type="button" class="chip" data-act="rm" data-id="${esc(id)}" aria-label="${esc(t('mine.remove'))}: ${esc(name(id))}">✕</button>
         </div></li>`).join('')}</ol>
-        <div class="actions"><a class="btn" href="#/map?mine=1">${esc(t('mine.show_map'))}</a></div>` : `<p class="empty">${esc(t('mine.route_empty'))}</p>`}
+        <div class="actions"><a class="btn" href="#/map?mine=1">${esc(t('mine.show_map'))}</a><button type="button" class="btn secondary" id="share-route">${esc(t('mine.share'))}</button></div>` : `<p class="empty">${esc(t('mine.route_empty'))}</p>`}
       <h2>${esc(t('mine.favs'))}</h2>
       ${favs.length ? favs.map((id) => `<div class="card"><h3><a href="#/place/${esc(id)}">${esc(name(id))}</a></h3>
         <div class="row-actions"><button type="button" class="chip" data-act="unfav" data-id="${esc(id)}">${esc(t('mine.unsave'))}</button>
         <button type="button" class="chip" data-act="addroute" data-id="${esc(id)}" ${route.includes(id) ? 'disabled' : ''}>${esc(t('mine.add_route'))}</button></div></div>`).join('') : `<p class="empty">${esc(t('mine.favs_empty'))}</p>`}
       <p class="foot">${esc(t('mine.privacy'))}</p>`;
+    el.querySelector('#share-route')?.addEventListener('click', async () => {
+      const url = `${location.origin}${location.pathname}#/mine?r=${myRoute().join(',')}`;
+      try { if (navigator.share) { await navigator.share({ title: t('mine.title'), url }); return; } } catch { return; }
+      try { await navigator.clipboard.writeText(url); document.getElementById('announcer').textContent = t('place.link_copied'); } catch { /* ignore */ }
+    });
     el.querySelectorAll('button[data-act]').forEach((b) => b.addEventListener('click', () => {
       const { act, id } = b.dataset;
       if (act === 'up') moveInRoute(id, -1);

@@ -1,0 +1,79 @@
+{
+ "cities/antalya": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Antalya,_Turkey_skyline_19_February_2022.jpg",
+  "license": "CC BY 2.0",
+  "author": "Sharon Hahn Darlin",
+  "title": "File:Antalya, Turkey skyline 19 February 2022.jpg"
+ },
+ "places/kaleici": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Kalei%C3%A7i_Old_Town,_Antalya,_Turkey_2022_-_Mekan_M%C3%BCdavim.jpg",
+  "license": "CC BY 2.0",
+  "author": "Sharon Hahn Darlin",
+  "title": "File:Kaleiçi Old Town, Antalya, Turkey 2022 - Mekan Müdavim.jpg"
+ },
+ "places/hadrian-gate": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Hadrian%27s_Gate,_Antalya_01.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Bernard Gagnon",
+  "title": "File:Hadrian's Gate, Antalya 01.jpg"
+ },
+ "places/yivli-minare": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Yivli_Minaret_Mosque_Antalya.jpg",
+  "license": "CC BY 3.0",
+  "author": "Saffron Blaze",
+  "title": "File:Yivli Minaret Mosque Antalya.jpg"
+ },
+ "places/hidirlik-tower": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:H%C4%B1d%C4%B1rl%C4%B1k_Tower_01.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Bernard Gagnon",
+  "title": "File:Hıdırlık Tower 01.jpg"
+ },
+ "places/antalya-museum": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Dancing_Woman_Antalya_Museum_P9281518.jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Joe Wallace",
+  "title": "File:Dancing Woman Antalya Museum P9281518.jpg"
+ },
+ "places/upper-duden": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Uper_D%C3%BCden_Waterfalls_2018.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Azerifactory",
+  "title": "File:Uper Düden Waterfalls 2018.jpg"
+ },
+ "places/perge": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:The_ancient_city_%22Perge%22-2021_Antalya.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Emine Beyza Batyar",
+  "title": "File:The ancient city \"Perge\"-2021 Antalya.jpg"
+ },
+ "places/aspendos": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Antalya_Museum_Diorama_of_Aspendos_-_theatre_6471.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Dosseman",
+  "title": "File:Antalya Museum Diorama of Aspendos - theatre 6471.jpg"
+ },
+ "places/konyaalti": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Konyaalt%C4%B1_Beach,_Antalya,_Turkey,_March_2022_-_Cafe.jpg",
+  "license": "CC BY 2.0",
+  "author": "Sharon Hahn Darlin",
+  "title": "File:Konyaaltı Beach, Antalya, Turkey, March 2022 - Cafe.jpg"
+ },
+ "places/lower-duden": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Antalya,_Turkey_March_2022_-_D%C3%BCden_Park_-_Lower_D%C3%BCden_Waterfalls.jpg",
+  "license": "CC BY 2.0",
+  "author": "Sharon Hahn Darlin",
+  "title": "File:Antalya, Turkey March 2022 - Düden Park - Lower Düden Waterfalls.jpg"
+ }
+}
