@@ -47,6 +47,12 @@ Panel → **İstatistik**: işletme başına son 30 gün görüntülenme, WhatsA
 - **Yorumlar siz onaylayana kadar yayınlanmaz.** Panel → **Yorumlar**: *Onayla (yayınla)* ya da *Yorumu sil (puan kalır)*. Yayınlanan yorumlar isimsiz görünür.
 - Anlaşmalı restoran/turlarda puan veya yorum yoktur (yalnızca yerlerde).
 
+## 8) Güvenlik güncellemesi (`guncelleme-001.sql`) – telefondan nasıl çalıştırılır
+Veri **silmez**; tekrar çalıştırmak güvenlidir. Sıra: önce (henüz çalıştırmadıysanız) `geri_bildirim.sql`, sonra `guncelleme-001.sql`.
+1. Telefonda GitHub'da depoyu açın → `supabase` klasörü → `guncelleme-001.sql` → sağ üstte **Raw** → metni **tümünü seç → Kopyala**.
+2. Supabase'te projenize girin → sol menü **SQL Editor** → **New query** → yapıştırın → **Run**.
+3. "Success. No rows returned" görürseniz tamamdır. Hata görürseniz ekran görüntüsünü gönderin.
+
 ## Güvenlik özeti
 - Herkes yalnızca **aktif** ve süresi dolmamış işletmeleri okuyabilir; ekleme/düzenleme/silme ve fotoğraf yükleme yalnızca `adminler` tablosundaki e-postalara açıktır (Row Level Security).
 - Kullanıcı yalnızca kendi profilini, favorilerini ve indirim kodlarını görür.
