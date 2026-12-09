@@ -174,13 +174,21 @@
       "en": "City and sun safety",
       "de": "Sicherheit in der Stadt und vor der Sonne",
       "ru": "Безопасность в городе и от солнца",
-      "tr": "Şehir ve güneş güvenliği"
+      "tr": "Şehir ve güneş güvenliği",
+      "pl": "Bezpieczeństwo w mieście i przed słońcem",
+      "uk": "Безпека в місті та захист від сонця",
+      "ar": "السلامة في المدينة والشمس",
+      "nl": "Veiligheid in de stad en in de zon"
     },
     "body": {
       "en": "İzmir is a large city: watch your bag in crowded places such as Kemeraltı and on public transport. At Ephesus and in summer protect yourself from heat and sun and carry water.",
       "de": "İzmir ist eine große Stadt: Achten Sie an überfüllten Orten wie Kemeraltı und in öffentlichen Verkehrsmitteln auf Ihre Tasche. In Ephesos und im Sommer schützen Sie sich vor Hitze und Sonne und führen Sie Wasser mit.",
       "ru": "Измир – большой город: следите за сумкой в людных местах вроде Кемералты и в общественном транспорте. В Эфесе и летом защищайтесь от жары и солнца и носите с собой воду.",
-      "tr": "İzmir büyük bir kenttir: Kemeraltı gibi kalabalık yerlerde ve toplu taşımada çantanıza dikkat edin. Efes'te ve yazın sıcaktan ve güneşten korunun, yanınızda su taşıyın."
+      "tr": "İzmir büyük bir kenttir: Kemeraltı gibi kalabalık yerlerde ve toplu taşımada çantanıza dikkat edin. Efes'te ve yazın sıcaktan ve güneşten korunun, yanınızda su taşıyın.",
+      "pl": "İzmir to duże miasto: pilnuj torby w tłocznych miejscach, jak Kemeraltı, i w transporcie publicznym. W Efezie i latem chroń się przed upałem i słońcem oraz noś wodę.",
+      "uk": "Ізмір – велике місто: стежте за сумкою в людних місцях, як-от Кемеральти, і в громадському транспорті. В Ефесі та влітку захищайтеся від спеки й сонця та носіть воду.",
+      "ar": "إزمير مدينة كبيرة: انتبه لحقيبتك في الأماكن المزدحمة مثل كمرألتي وفي المواصلات العامة. في أفسس وفي الصيف احمِ نفسك من الحر والشمس واحمل ماءً.",
+      "nl": "İzmir is een grote stad: let op je tas op drukke plekken zoals Kemeraltı en in het openbaar vervoer. Bescherm je in Efeze en in de zomer tegen hitte en zon en neem water mee."
     },
     "verify": false
   }

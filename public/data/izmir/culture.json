@@ -174,13 +174,21 @@
       "en": "Religious and ancient sites",
       "de": "Religiöse und antike Stätten",
       "ru": "Религиозные и древние места",
-      "tr": "Dini ve antik yerler"
+      "tr": "Dini ve antik yerler",
+      "pl": "Miejsca religijne i starożytne",
+      "uk": "Релігійні та стародавні місця",
+      "ar": "المواقع الدينية والأثرية",
+      "nl": "Religieuze en oude plaatsen"
     },
     "body": {
       "en": "The House of the Virgin Mary and the Basilica of St John are places of faith; keep voices low and dress modestly. Do not climb on or take pieces from ancient stones at Ephesus, and follow the marked routes.",
       "de": "Das Haus der Jungfrau Maria und die Johannesbasilika sind Orte des Glaubens; sprechen Sie leise und kleiden Sie sich zurückhaltend. Klettern Sie in Ephesos nicht auf antike Steine und nehmen Sie keine Stücke mit; bleiben Sie auf den markierten Wegen.",
       "ru": "Дом Девы Марии и базилика св. Иоанна – места веры; говорите тихо и одевайтесь скромно. В Эфесе не лазьте по древним камням и не уносите фрагменты; придерживайтесь размеченных маршрутов.",
-      "tr": "Meryem Ana Evi ve St. Jean Bazilikası inanç yerleridir; sessiz konuşun, mütevazı giyinin. Efes'te antik taşlara tırmanmayın, parça almayın; işaretli yollarda kalın."
+      "tr": "Meryem Ana Evi ve St. Jean Bazilikası inanç yerleridir; sessiz konuşun, mütevazı giyinin. Efes'te antik taşlara tırmanmayın, parça almayın; işaretli yollarda kalın.",
+      "pl": "Dom Marii Panny i Bazylika św. Jana to miejsca wiary; mów cicho i ubieraj się skromnie. Nie wchodź na starożytne kamienie w Efezie i nie zabieraj ich fragmentów; trzymaj się oznaczonych tras.",
+      "uk": "Дім Діви Марії та базиліка святого Івана – місця віри; говоріть тихо й вдягайтеся скромно. Не залізайте на стародавнє каміння в Ефесі та не забирайте його уламки; тримайтеся позначених маршрутів.",
+      "ar": "بيت السيدة مريم وكنيسة القديس يوحنا أماكن إيمان؛ اخفض صوتك والبس بحشمة. لا تتسلق الحجارة القديمة في أفسس ولا تأخذ منها قطعاً، والتزم المسارات المعلّمة.",
+      "nl": "Het Huis van de Maagd Maria en de Basiliek van Johannes zijn plaatsen van geloof; praat zacht en kleed je bescheiden. Klim niet op oude stenen in Efeze, neem er geen stukken van mee en blijf op de aangegeven routes."
     },
     "verify": false
   }

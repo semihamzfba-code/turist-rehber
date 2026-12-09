@@ -16,7 +16,11 @@
       "en": "A flaky, pastry-like roll that is a speciality of İzmir, traditionally eaten for breakfast with a boiled egg and tea. Look for it in bakeries in the morning.",
       "de": "Ein blättriges, gebäckartiges Röllchen, eine Spezialität von İzmir, traditionell zum Frühstück mit gekochtem Ei und Tee. Morgens in Bäckereien zu finden.",
       "ru": "Слоёная булочка, фирменное блюдо Измира, традиционно к завтраку с варёным яйцом и чаем. Ищите её утром в пекарнях.",
-      "tr": "İzmir'e özgü, katmanlı hamurdan yapılan, geleneksel olarak sabah kahvaltıda haşlanmış yumurta ve çayla yenen bir hamur işi. Sabahları fırınlarda arayın."
+      "tr": "İzmir'e özgü, katmanlı hamurdan yapılan, geleneksel olarak sabah kahvaltıda haşlanmış yumurta ve çayla yenen bir hamur işi. Sabahları fırınlarda arayın.",
+      "pl": "Kruchy, przypominający ciasto francuskie rulonik, specjalność İzmiru, tradycyjnie jedzony na śniadanie z jajkiem na twardo i herbatą. Szukaj go rano w piekarniach.",
+      "uk": "Хрусткий, схожий на листкове тісто рулет – спеціалітет Ізміра, традиційно його їдять на сніданок із круто зваженим яйцем і чаєм. Шукайте його вранці в пекарнях.",
+      "ar": "لفّة هشّة تشبه المعجنات، من اختصاصات إزمير، تُؤكل تقليدياً في الفطور مع بيضة مسلوقة وشاي. ابحث عنها صباحاً في المخابز.",
+      "nl": "Een bladerdeegachtig broodje, een specialiteit van İzmir, traditioneel bij het ontbijt gegeten met een gekookt ei en thee. Zoek het 's ochtends in bakkerijen."
     }
   },
   {
@@ -30,13 +34,21 @@
       "en": "İzmir lokma",
       "de": "İzmir-Lokma",
       "ru": "Измирская локма",
-      "tr": "İzmir lokması"
+      "tr": "İzmir lokması",
+      "pl": "İzmir lokma",
+      "uk": "Ізмірська локма",
+      "ar": "لقمة إزمير",
+      "nl": "İzmir lokma"
     },
     "description": {
       "en": "Small fried dough balls soaked in syrup, sold hot from street stalls and shops. Sweet and filling; try a few before choosing a portion.",
       "de": "Kleine frittierte Teigbällchen in Sirup, heiß von Straßenständen und aus Läden. Süß und sättigend; probieren Sie ein paar, bevor Sie eine Portion wählen.",
       "ru": "Небольшие жареные шарики из теста в сиропе, продаются горячими с уличных лотков и в лавках. Сладкие и сытные; попробуйте несколько, прежде чем брать порцию.",
-      "tr": "Şerbete batırılmış küçük kızarmış hamur topları; sokak tezgâhlarında ve dükkânlarda sıcak satılır. Tatlı ve doyurucudur; porsiyon seçmeden önce birkaç tane deneyin."
+      "tr": "Şerbete batırılmış küçük kızarmış hamur topları; sokak tezgâhlarında ve dükkânlarda sıcak satılır. Tatlı ve doyurucudur; porsiyon seçmeden önce birkaç tane deneyin.",
+      "pl": "Małe smażone kulki ciasta nasączone syropem, sprzedawane na gorąco ze straganów i sklepów. Słodkie i sycące; spróbuj kilku, zanim wybierzesz porcję.",
+      "uk": "Маленькі смажені кульки тіста, просякнуті сиропом, їх продають гарячими зі вуличних лотків і крамниць. Солодкі й ситні; спробуйте кілька, перш ніж обирати порцію.",
+      "ar": "كرات عجين صغيرة مقلية منقوعة بالقطر تُباع ساخنة من الأكشاك والمحلات. حلوة ومشبعة؛ جرّب بضع حبات قبل أن تختار حصة.",
+      "nl": "Kleine gefrituurde deegballetjes gedrenkt in siroop, warm verkocht bij straatkraampjes en winkels. Zoet en machtig; proef er een paar voordat je een portie kiest."
     }
   },
   {
@@ -50,13 +62,21 @@
       "en": "Kumru sandwich",
       "de": "Kumru-Sandwich",
       "ru": "Сэндвич кумру",
-      "tr": "Kumru"
+      "tr": "Kumru",
+      "pl": "Sandwich kumru",
+      "uk": "Сендвіч кумру",
+      "ar": "ساندويتش كمرو",
+      "nl": "Kumru-broodje"
     },
     "description": {
       "en": "A toasted bun filled with sausage, cheese and tomato, a popular snack in İzmir and Çeşme. Ask what the filling contains if you avoid certain meats.",
       "de": "Ein getoastetes Brötchen mit Wurst, Käse und Tomate, ein beliebter Imbiss in İzmir und Çeşme. Fragen Sie nach der Füllung, wenn Sie bestimmte Fleischsorten meiden.",
       "ru": "Поджаренная булочка с колбасой, сыром и помидором, популярная закуска в Измире и Чешме. Спросите о начинке, если избегаете некоторых видов мяса.",
-      "tr": "Sucuk, peynir ve domatesli kızarmış çörek; İzmir ve Çeşme'de popüler bir atıştırmalık. Belirli etlerden kaçınıyorsanız içeriğini sorun."
+      "tr": "Sucuk, peynir ve domatesli kızarmış çörek; İzmir ve Çeşme'de popüler bir atıştırmalık. Belirli etlerden kaçınıyorsanız içeriğini sorun.",
+      "pl": "Opiekana bułka z kiełbasą, serem i pomidorem, popularna przekąska w İzmirze i Çeşme. Jeśli unikasz niektórych rodzajów mięsa, zapytaj, co jest w składzie.",
+      "uk": "Підсмажена булочка з ковбасою, сиром і помідором – популярна закуска в Ізмірі та Чешме. Якщо уникаєте певних видів м'яса, запитайте, що входить до складу.",
+      "ar": "خبز محمّص محشو بالنقانق والجبن والطماطم، وجبة خفيفة شائعة في إزمير وتشيشمه. اسأل عن الحشوة إن كنت تتجنب أنواعاً معينة من اللحوم.",
+      "nl": "Een geroosterd broodje met worst, kaas en tomaat, een populaire snack in İzmir en Çeşme. Vraag wat er in zit als je bepaalde soorten vlees vermijdt."
     }
   },
   {
@@ -68,13 +88,21 @@
       "en": "Aegean herbs and olive oil dishes",
       "de": "Gerichte mit ägäischen Kräutern und Olivenöl",
       "ru": "Блюда с эгейскими травами и оливковым маслом",
-      "tr": "Ege otları ve zeytinyağlılar"
+      "tr": "Ege otları ve zeytinyağlılar",
+      "pl": "Egejskie zioła i dania na oliwie",
+      "uk": "Егейські трави та страви на оливковій олії",
+      "ar": "أعشاب بحر إيجه وأطباق زيت الزيتون",
+      "nl": "Egeïsche kruiden en gerechten met olijfolie"
     },
     "description": {
       "en": "The Aegean coast is known for dishes of wild greens, artichokes and vegetables cooked in olive oil and served cold. Light, local and often vegetarian; ask about each dish.",
       "de": "Die Ägäisküste ist bekannt für Gerichte aus wildem Grün, Artischocken und Gemüse in Olivenöl, kalt serviert. Leicht, regional und oft vegetarisch; fragen Sie nach jedem Gericht.",
       "ru": "Эгейское побережье известно блюдами из дикой зелени, артишоков и овощей, приготовленных в оливковом масле и подаваемых холодными. Лёгкие, местные и часто вегетарианские; уточняйте состав каждого блюда.",
-      "tr": "Ege kıyısı; yabani otlar, enginar ve zeytinyağında pişirilip soğuk servis edilen sebze yemekleriyle tanınır. Hafif, yerel ve çoğu kez vejetaryen; her yemeği sorun."
+      "tr": "Ege kıyısı; yabani otlar, enginar ve zeytinyağında pişirilip soğuk servis edilen sebze yemekleriyle tanınır. Hafif, yerel ve çoğu kez vejetaryen; her yemeği sorun.",
+      "pl": "Wybrzeże Egejskie słynie z dań z dzikich ziół, karczochów i warzyw gotowanych na oliwie i podawanych na zimno. Lekkie, lokalne i często wegetariańskie; pytaj o każde danie.",
+      "uk": "Егейське узбережжя славиться стравами з дикої зелені, артишоків та овочів, приготованих на оливковій олії й поданих холодними. Легкі, місцеві й часто вегетаріанські; запитуйте про кожну страву.",
+      "ar": "يشتهر ساحل بحر إيجه بأطباق الأعشاب البرية والخرشوف والخضار المطبوخة بزيت الزيتون والمقدّمة باردة. خفيفة ومحلية وغالباً نباتية؛ اسأل عن كل طبق.",
+      "nl": "De Egeïsche kust staat bekend om gerechten met wilde groenten, artisjokken en groenten gekookt in olijfolie en koud geserveerd. Licht, lokaal en vaak vegetarisch; vraag naar elk gerecht."
     }
   }
 ]
