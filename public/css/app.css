@@ -37,12 +37,12 @@ a{color:var(--link)}
 main{max-width:760px;margin:0 auto;padding:16px 14px 24px;outline:none}
 h1{font-size:1.5rem;line-height:1.25;margin:.2em 0 .5em;overflow-wrap:anywhere}
 h2{font-size:1.1875rem;margin:1.4em 0 .5em}
-h3{font-size:1.0625rem;margin:0 0 .25em}
+h3,h2.ct{font-size:1.0625rem;margin:0 0 .25em}
 p{margin:.4em 0 .8em;overflow-wrap:anywhere}
 .lead{color:var(--muted);font-size:1.0625rem}
 .card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px;margin:0 0 12px;color:inherit;text-decoration:none}
 a.card:active{background:var(--tint-press)}
-.card h3{margin:0 0 4px}
+.card h3,.card h2.ct{margin:0 0 4px}
 .card p{margin:0;color:var(--muted)}
 .grid{display:grid;grid-template-columns:1fr;gap:10px}
 @media(min-width:480px){.grid.two{grid-template-columns:1fr 1fr}}
@@ -69,6 +69,10 @@ ol.stops li::after{content:"";position:absolute;left:15px;top:34px;bottom:2px;wi
 ol.stops li:last-child::after{display:none}
 #map{height:min(60vh,520px);min-height:300px;border-radius:var(--radius);border:1px solid var(--border);margin:10px 0}
 .leaflet-container{font:inherit}
+.pin{background:none;border:0}
+.pin span{position:absolute;left:10px;top:6px;width:24px;height:24px;box-sizing:border-box;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#0b6e8a;border:3px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.45)}
+.pin span::after{content:"";position:absolute;left:5px;top:5px;width:8px;height:8px;border-radius:50%;background:#fff}
+.pin:focus-visible span{outline:3px solid #f5a623;outline-offset:2px}
 .phrase{display:flex;gap:8px;align-items:stretch}
 .phrase button{flex:1;text-align:left;font:inherit;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:12px 14px;margin:0 0 10px;color:inherit;cursor:pointer;min-height:64px}
 .phrase .tr{font-size:1.125rem;font-weight:700;display:block}
@@ -137,6 +141,6 @@ progress{width:100%;height:12px;accent-color:var(--primary)}
 textarea.preview{font-size:.9375rem}
 ul.plain{padding-left:1.2em}
 .multi{white-space:pre-line}
-h3,summary,.btn,.chip,.badge{overflow-wrap:anywhere}
+h3,h2.ct,summary,.btn,.chip,.badge{overflow-wrap:anywhere}
 .tile>span:last-child{min-width:0}
 [hidden]{display:none!important}

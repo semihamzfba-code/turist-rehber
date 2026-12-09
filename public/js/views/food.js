@@ -16,7 +16,7 @@ export async function render(el, _route, { lang, t, stale }) {
     ${food.map((f) => `<article class="card">
       ${f.local ? `<span class="badge local">${esc(t('food.local'))}</span>` : ''}
       ${f.vegetarian ? `<span class="badge">${esc(t('food.vegetarian'))}</span>` : ''}
-      <h3>${esc(loc(f.name, lang))}</h3>
+      <h2 class="ct">${esc(loc(f.name, lang))}</h2>
       <p>${esc(loc(f.description, lang))}</p>
       ${f.allergens.length ? `<p><strong>${esc(t('food.allergens'))}:</strong> ${esc(f.allergens.map((a) => loc(ALLERGEN_KEYS[a], lang)).join(', '))}</p>` : ''}
     </article>`).join('')}`;

@@ -25,7 +25,7 @@ export async function render(el, route, ctx) {
     <p class="lead">${esc(t('routes.desc'))}</p>
     ${routes.map((r) => `<a class="card" href="#/route/${esc(r.id)}">
       <span class="badge">${esc(t('routes.kind.' + r.kind))}</span><span class="badge">${esc(loc(r.duration_label, lang))}</span>
-      <h3>${esc(loc(r.title, lang))}</h3><p>${esc(loc(r.summary, lang))}</p></a>`).join('')}`;
+      <h2 class="ct">${esc(loc(r.title, lang))}</h2><p>${esc(loc(r.summary, lang))}</p></a>`).join('')}`;
 }
 
 function stopItem(s, places, lang) {

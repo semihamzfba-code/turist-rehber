@@ -2,12 +2,12 @@
 
 - **Tarih:** 2026-12-09
 - **Son biten madde:** Faz 8 içeriği tamam – çok şehirli yapı + İstanbul, Kapadokya, Bodrum, Fethiye/Ölüdeniz, İzmir/Efes, Pamukkale (her biri: mekan, rota, yemek, mevsim, kültür, güvenlik, pratik, ulaşım, acil durum, adil fiyat)
-- **Şu an yapılan:** Faz 8 sonu – commit, PR, birleştirme
+- **Şu an yapılan:** Faz 9 – kalite kontrol
 - **Sıradaki adım:** Faz 9 – kalite kontrol (Lighthouse, kırık link/görsel/çeviri taraması)
-- **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (canlı; son birleşen: Faz 6, PR #6)
+- **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (canlı; son birleşen: Faz 8, PR #8 – 7 şehir)
 
 ## Faz özeti
-- Faz 8: çok şehirli veri yapısı (`cities.json`, `data.js` şehir seçimi, ortak `shared` dosyaları, anasayfada şehir seçici, mekan kimlikleri tüm şehirlerde tekil); 6 yeni şehir toplam 55 mekan/18 rota. Yerelde `build`, `test`, mobil test (572 ekran, her şehir için ayrı geçiş) ve çevrimdışı harita testi geçti. Antalya dışı şehirlerde harita OSM raster; yayın linki PR birleşince yazılacak.
+- Faz 8: çok şehirli veri yapısı (`cities.json`, `data.js` şehir seçimi, ortak `shared` dosyaları, anasayfada şehir seçici, mekan kimlikleri tüm şehirlerde tekil); 6 yeni şehir toplam 55 mekan/18 rota. Yerelde `build`, `test`, mobil test (572 ekran, her şehir için ayrı geçiş) ve çevrimdışı harita testi geçti. Antalya dışı şehirlerde harita OSM raster; PR #8 ile main'e birleşti, canlıda.
 - Faz 1 (PR #1): temel uygulama. Faz 2 (PR #2): 24 mekan, 9 rota, mevsim/kültür/güvenlik. Faz 3 (PR #3): döviz, bahşiş, acil durum, ulaşım, eczane.
 - Faz 7: `ios/` Capacitor projesi, ikon/açılış ekranı, konum izni metni, `ios.yml` (imzasız simülatör derlemesi), `ios-release.yml` (hesap gerekli, denenmedi), `IOS.md`.
 - Faz 6: Android projesi (`android/`), `.github/workflows/android.yml` (imzalı .aab, yalnızca GitHub Secrets), ikon/açılış ekranı, `store/` (4 dil metin, 20 ekran görüntüsü, 4 öne çıkan grafik, Veri güvenliği taslağı, test davetleri), `ANDROID.md`.

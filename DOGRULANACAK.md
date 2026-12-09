@@ -119,3 +119,10 @@ Biçim: `- [ ] [alan] bilgi — neden belirsiz — nasıl doğrulanır`. Doğrul
 - [ ] [kültür/güvenlik/pratik kartları] Yeni şehirlerde genel Türkiye kartları Antalya ile ortaktır, üzerine şehre özgü kartlar eklendi; acil durum ve "adil fiyat" dosyaları şablondan üretildi, gerçek telefon/fiyat yok (yalnızca 112/155/110 gibi ulusal numaralar)
 - [ ] [harita] Antalya dışındaki şehirlerde çevrimdışı vektör harita yok; OSM raster karoları kullanılıyor ve ekranda not gösteriliyor. İnternetsiz kullanım için şehir başına PMTiles üretimi gerekir (dosya boyutu/lisans değerlendirilmeli)
 - [ ] [uygulama adı] Uygulama adı hâlâ "Antalya Guide/Antalya Rehberi"; çok şehirli yapıya geçildiği için mağaza adı ve paket adı kararı sahibine ait (ILERLEME.md → BENDEN BEKLENEN)
+
+## Faz 9 – kalite kontrol
+- [ ] [Lighthouse] Ölçümler yerel sunucuda, Lighthouse'un mobil simülasyonuyla (4x CPU yavaşlatma) yapıldı; canlı sitede (GitHub Pages sıkıştırması, gerçek ağ) yeniden ölçülmeli. Güncel Lighthouse sürümünde ayrı bir "PWA" kategorisi yok; kurulabilirlik `scripts/check-links.mjs` ile (manifest, 192/512/maskable simge, hizmet işçisi denetimi) kontrol edilir
+- [ ] [harita ekranı performansı] Harita ekranı (vektör harita motoru yüzünden) performansta 87–91 aralığında dalgalanıyor, diğer ekranlar 98–100; erişilebilirlikte Eski Şehir'de üst üste binen işaretçiler "hedef boyutu" uyarısı veriyor (ekran 96). Mekanlar aynı ekranda liste olarak da bağlantılıdır
+- [ ] [mekan fotoğrafı] Uygulamada mekan fotoğrafı yok (telifsiz/kendi görselimiz olmadığı için); eksik görsel taraması bu yüzden boş geçer. Kendi çektiğiniz veya lisansı belli fotoğraflar eklenirse `alt` metniyle birlikte kullanılmalı
+- [ ] [dış bağlantılar] Dış bağlantıların (OSM, resmî siteler) canlı olup olmadığı otomatik denetlenmez (testler ağsız çalışır); yayından önce elle tıklanıp kontrol edilmeli
+
