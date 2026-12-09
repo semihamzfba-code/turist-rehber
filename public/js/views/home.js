@@ -1,4 +1,4 @@
-import { esc, loc, firstSentence } from '../util.js';
+import { esc, loc } from '../util.js';
 import { defaultCity, loadCityFile, loadCities, setCity } from '../data.js';
 
 const TILES = [
@@ -31,7 +31,7 @@ export async function render(el, _route, { lang, t, stale }) {
     ${cities.length > 1 ? `<div class="form"><label for="city-select">${esc(t('home.destination'))}</label>
       <select id="city-select">${cities.map((c) => `<option value="${esc(c.id)}"${c.id === city ? ' selected' : ''}>${esc(loc(c.name, lang))}</option>`).join('')}</select></div>` : ''}
     <h2>${esc(t('home.start'))}</h2>
-    ${start.map((p) => `<a class="card" href="#/place/${esc(p.id)}"><h3>${esc(loc(p.name, lang))}</h3><p>${esc(firstSentence(loc(p.summary, lang)))}.</p></a>`).join('')}
+    ${start.map((p) => `<a class="card" href="#/place/${esc(p.id)}"><h3>${esc(loc(p.name, lang))}</h3><p>${esc(loc(p.ozet, lang))}</p></a>`).join('')}
     <h2>${esc(t('home.explore'))}</h2>
     <div class="grid two">
       ${TILES.map(([href, ico, title, desc]) => `<a class="card tile${href === 'emergency' ? ' sos-tile' : ''}" href="#/${href}"><span class="ico" aria-hidden="true">${ico}</span><span><h3>${esc(t(title))}</h3><p>${esc(t(desc === 'places.title' ? 'places.count' : desc, { n: places.length }))}</p></span></a>`).join('')}

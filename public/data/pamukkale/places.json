@@ -23,6 +23,12 @@
       "ru": "Белые террасы из богатой кальцием минеральной воды, спускающиеся по склону; вместе с Иераполисом входят в список Всемирного наследия ЮНЕСКО. Ходить по террасам можно только босиком по разрешённым каналам; следуйте знакам и указаниям персонала.",
       "tr": "Yamaçtan aşağı süzülen, kalsiyum bakımından zengin mineralli sudan oluşan beyaz teraslar; Hierapolis ile birlikte UNESCO Dünya Mirası. Terasların üzerinde yalnızca izin verilen kanallarda ve çıplak ayakla yürünür; tabelalara ve görevlilere uyun."
     },
+    "ozet": {
+      "en": "White mineral terraces on a hillside, a UNESCO World Heritage site",
+      "de": "Weiße Mineralterrassen am Hang, UNESCO-Welterbe",
+      "ru": "Белые минеральные террасы на склоне, объект ЮНЕСКО",
+      "tr": "Yamaçta beyaz mineral teraslar; UNESCO Dünya Mirası"
+    },
     "best_time": {
       "en": "Early morning or late afternoon for light and fewer crowds; the white surface is very bright at midday.",
       "de": "Früh am Morgen oder später Nachmittag für Licht und weniger Gedränge; die weiße Fläche ist mittags sehr grell.",
@@ -79,6 +85,12 @@
       "de": "Eine griechisch-römische Kurstadt über den Terrassen mit einem großen Theater, einer langen Säulenstraße, einer Nekropole mit Tausenden Gräbern und dem Martyrion des heiligen Philippus. Planen Sie Zeit ein; die Stätte ist weitläufig und hat wenig Schatten.",
       "ru": "Греко-римский курортный город над террасами: большой театр, длинная улица с колоннадой, некрополь с тысячами гробниц и мартирион св. Филиппа. Заложите время; территория большая, тени мало.",
       "tr": "Terasların üzerinde Yunan-Roma dönemi bir kaplıca kenti; büyük bir tiyatro, uzun sütunlu cadde, binlerce mezarlı nekropol ve Aziz Filippus Martyrionu. Zaman ayırın; alan geniştir, gölge azdır."
+    },
+    "ozet": {
+      "en": "Greco-Roman spa city with a theatre, necropolis and colonnaded street",
+      "de": "Griechisch-römische Kurstadt mit Theater, Nekropole und Säulenstraße",
+      "ru": "Греко-римский курортный город с театром и некрополем",
+      "tr": "Tiyatro ve nekropollü Yunan-Roma dönemi kaplıca kenti"
     },
     "best_time": {
       "en": "Morning in the cooler hours; the theatre is good for late light.",
@@ -137,6 +149,12 @@
       "ru": "Термальный бассейн на территории Иераполиса, где можно плавать среди упавших античных колонн. Вода тёплая и богата минералами, обстановка необычная, но это платная и людная достопримечательность – решите, подходит ли она вам.",
       "tr": "Hierapolis alanında, devrilmiş antik sütunların arasında yüzülen bir termal havuz. Su ılık ve mineral açısından zengindir, ortam alışılmadıktır; ancak ücretli ve kalabalık bir mekândır, size uyup uymadığına karar verin."
     },
+    "ozet": {
+      "en": "Thermal pool where you swim among fallen ancient columns",
+      "de": "Thermalbecken, in dem man zwischen antiken Säulen schwimmt",
+      "ru": "Термальный бассейн с купанием среди упавших колонн",
+      "tr": "Devrik antik sütunlar arasında yüzülen termal havuz"
+    },
     "best_time": {
       "en": "Early or late in the day; the pool gets crowded at midday.",
       "de": "Früh oder spät am Tag; das Becken ist mittags voll.",
@@ -193,6 +211,12 @@
       "de": "Eine große antike Stadt bei Denizli, eine der sieben Gemeinden der Offenbarung, mit Stadion, Theatern, langer Säulenstraße und einer frühen Kirche. Die Ausgrabungen laufen noch, daher können Bereiche gesperrt sein.",
       "ru": "Большой древний город близ Денизли, одна из семи церквей Откровения, со стадионом, театрами, длинной улицей с колоннадой и ранней церковью. Раскопки продолжаются, поэтому некоторые зоны могут быть закрыты.",
       "tr": "Denizli yakınında, Vahiy'in Yedi Kilisesi'nden biri olan geniş bir antik kent; stadyum, tiyatrolar, uzun sütunlu cadde ve erken bir kilise bulunur. Kazılar sürmektedir; bazı bölümler kapalı olabilir."
+    },
+    "ozet": {
+      "en": "Large ancient city near Denizli with a stadium and theatres",
+      "de": "Große antike Stadt bei Denizli mit Stadion und Theatern",
+      "ru": "Большой древний город близ Денизли со стадионом и театрами",
+      "tr": "Denizli yakınında stadyum ve tiyatrolu geniş antik kent"
     },
     "best_time": {
       "en": "Morning or late afternoon; take water as there is little shade.",
@@ -251,6 +275,12 @@
       "ru": "Небольшой курортный район в нескольких километрах к северу от террас, известный красноватой железистой водой и красными травертинами. Источники используют несколько отелей и общественных бань.",
       "tr": "Terasların birkaç kilometre kuzeyinde, kırmızımsı, demir bakımından zengin suyu ve kızıla boyanan travertenleriyle bilinen küçük bir kaplıca bölgesi. Birkaç otel ve halk hamamı kaynakları kullanır."
     },
+    "ozet": {
+      "en": "Small spa area known for reddish, iron-rich spring water",
+      "de": "Kleiner Kurbereich mit rötlichem, eisenreichem Quellwasser",
+      "ru": "Небольшой курорт с красноватой железистой водой",
+      "tr": "Kırmızımsı, demirli kaynak suyuyla bilinen küçük kaplıca"
+    },
     "best_time": {
       "en": "Evening or cooler months for a soak.",
       "de": "Abend oder in kühleren Monaten für ein Bad.",
@@ -308,6 +338,12 @@
       "ru": "Небольшая деревня у подножия террас с пансионами, ресторанами и магазинами. Обычная база для ночёвки; вечером, когда уезжают дневные группы, здесь спокойно.",
       "tr": "Terasların eteğindeki pansiyonları, restoranları ve dükkânlarıyla küçük köy. Her zamanki konaklama üssüdür ve günübirlik gruplar gidince akşamları sakindir."
     },
+    "ozet": {
+      "en": "Small village at the foot of the terraces with pensions",
+      "de": "Kleines Dorf am Fuß der Terrassen mit Pensionen",
+      "ru": "Небольшая деревня у подножия террас с пансионами",
+      "tr": "Terasların eteğinde pansiyonlu küçük köy"
+    },
     "best_time": {
       "en": "Stay overnight to see the terraces in the early and late light.",
       "de": "Übernachten Sie, um die Terrassen im frühen und späten Licht zu sehen.",
@@ -364,6 +400,12 @@
       "de": "Die Regionalstadt in 20 km Entfernung mit dem Hauptbusbahnhof, einem Bahnhof und einem Flughafen, die Pamukkale bedienen. Eher ein Verkehrsknotenpunkt als ein Besichtigungsziel, mit den üblichen Läden, Hotels und Restaurants.",
       "ru": "Региональный город в 20 км с главным автовокзалом, железнодорожным вокзалом и аэропортом, обслуживающими Памуккале. Скорее транспортный узел, чем место для осмотра, с обычными магазинами, отелями и ресторанами.",
       "tr": "20 km uzaklıktaki, Pamukkale'ye hizmet veren ana otogarı, tren istasyonu ve havalimanıyla bölge kenti. Gezilecek yerden çok bir ulaşım merkezidir; olağan dükkânlar, oteller ve restoranlar vardır."
+    },
+    "ozet": {
+      "en": "Regional city with the main bus station, a railway station and airport",
+      "de": "Regionalstadt mit Busbahnhof, Bahnhof und Flughafen",
+      "ru": "Региональный город с автовокзалом, вокзалом и аэропортом",
+      "tr": "Otogarı, tren istasyonu ve havalimanı olan bölge kenti"
     },
     "best_time": {
       "en": "Transit; plan connections to the village before dark.",

@@ -23,6 +23,12 @@
       "ru": "Группа высеченных в скале церквей, часовен и монастырских помещений византийского периода, во многих сохранились фрески. Самая известная достопримечательность Каппадокии и хорошее начало знакомства с пещерной архитектурой региона.",
       "tr": "Bizans döneminden kayaya oyulmuş kiliseler, şapeller ve manastır odalarından oluşan bir grup; birçoğunda fresk var. Kapadokya'nın en bilinen yeri ve bölgenin kaya mimarisini anlamak için iyi bir ilk durak."
     },
+    "ozet": {
+      "en": "Rock-cut Byzantine churches and chapels with painted frescoes",
+      "de": "Byzantinische Felsenkirchen und Kapellen mit bemalten Fresken",
+      "ru": "Византийские пещерные церкви и часовни с фресками",
+      "tr": "Fresklı Bizans dönemi kaya kiliseleri ve şapelleri"
+    },
     "best_time": {
       "en": "Right at opening, before tour buses arrive.",
       "de": "Direkt zur Öffnung, bevor die Reisebusse eintreffen.",
@@ -79,6 +85,12 @@
       "de": "Das kleine Dorf im Herzen Kappadokiens, zwischen Feenkaminen gebaut, mit Höhlenhotels, Cafés und Restaurants. Es ist die übliche Basis für Besucher und ein guter Ort, um bei Sonnenaufgang die Ballons aufsteigen zu sehen.",
       "ru": "Небольшая деревня в самом сердце Каппадокии среди «каминов фей» с пещерными отелями, кафе и ресторанами. Обычная база для туристов и хорошее место, чтобы встретить рассвет и увидеть взлёт воздушных шаров.",
       "tr": "Kapadokya'nın kalbinde, peribacalarının arasına kurulmuş küçük bir köy; mağara oteller, kafeler ve restoranlar var. Ziyaretçilerin olağan üssüdür; şafakta balonların yükselişini izlemek için iyi bir yerdir."
+    },
+    "ozet": {
+      "en": "Village among fairy chimneys with cave hotels and cafés",
+      "de": "Dorf zwischen Feenkaminen mit Höhlenhotels und Cafés",
+      "ru": "Деревня среди «каминов фей» с пещерными отелями и кафе",
+      "tr": "Peri bacaları arasında mağara otelli ve kafeli köy"
     },
     "best_time": {
       "en": "Dawn for balloons; the rest of the day for strolling and viewpoints.",
@@ -137,6 +149,12 @@
       "ru": "Полёты на воздушных шарах на рассвете над долинами – визитная карточка Каппадокии. Они зависят от погоды и могут быть отменены в последний момент. Выбирайте лицензированного оператора, сравнивайте, что входит в цену, и читайте условия безопасности и отмены.",
       "tr": "Vadilerin üzerinde gün doğumunda balon uçuşları Kapadokya'nın simgesidir. Uçuşlar hava durumuna bağlıdır ve kısa sürede iptal edilebilir. Lisanslı bir işletmeci seçin, nelerin dahil olduğunu karşılaştırın, güvenlik ve iptal koşullarını okuyun."
     },
+    "ozet": {
+      "en": "Sunrise balloon flights over the valleys, weather permitting",
+      "de": "Ballonfahrten bei Sonnenaufgang über den Tälern, wetterabhängig",
+      "ru": "Рассветные полёты на шарах над долинами – при хорошей погоде",
+      "tr": "Vadiler üzerinde gün doğumunda balon uçuşu; hava durumuna bağlı"
+    },
     "best_time": {
       "en": "Before and around sunrise; allow a spare day in case of cancellation.",
       "de": "Vor und um den Sonnenaufgang; einen Reservetag für den Fall einer Absage einplanen.",
@@ -193,6 +211,12 @@
       "de": "Ein riesiger natürlicher Felsturm, durchzogen von Räumen und Gängen, mit einer der weitesten Aussichten der Region vom Gipfel. Im Dorf darunter gibt es Cafés und Aussichtspunkte.",
       "ru": "Огромный естественный скальный шпиль, изрезанный помещениями и ходами; сверху открываются одни из самых широких видов в регионе. В деревне внизу есть кафе и смотровые площадки.",
       "tr": "İçi odalar ve geçitlerle dolu dev bir doğal kaya kule; tepeden bölgenin en geniş manzaralarından biri görülür. Aşağıdaki köyde kafeler ve manzara noktaları var."
+    },
+    "ozet": {
+      "en": "Huge rock pinnacle full of rooms with wide views from the top",
+      "de": "Riesiger Felsturm voller Räume mit weitem Blick von oben",
+      "ru": "Огромная скала с комнатами внутри и широким видом сверху",
+      "tr": "İçi odalarla dolu dev kaya; tepeden geniş manzara"
     },
     "best_time": {
       "en": "Late afternoon for sunset light; midday can be hot and bright.",
@@ -251,6 +275,12 @@
       "ru": "Бывшая пещерная деревня в трёх долинах, жилая до середины XX века: жилища в скалах, мельница и часовни. Обычно здесь тише, чем в Гёреме.",
       "tr": "Üç vadide, yirminci yüzyılın ortasına kadar yaşanmış eski bir mağara köyü; kayaya oyulmuş evler, bir değirmen ve şapeller var. Genellikle Göreme'den daha sakindir."
     },
+    "ozet": {
+      "en": "Former cave village in three valleys with rock-cut homes",
+      "de": "Ehemaliges Höhlendorf in drei Tälern mit Felsenwohnungen",
+      "ru": "Бывшая пещерная деревня в трёх долинах",
+      "tr": "Üç vadide eski mağara köyü; kayaya oyulmuş evler"
+    },
     "best_time": {
       "en": "Morning or late afternoon; some paths can close for safety – check.",
       "de": "Vormittags oder später Nachmittag; einige Wege können aus Sicherheitsgründen gesperrt sein – prüfen.",
@@ -307,6 +337,12 @@
       "de": "Ein Tal mit hohen Feenkaminen mit Pilzkappen, in einigen sind kleine Eremitenzellen ausgehöhlt. Ein kurzer Halt mit guten Fotomotiven und Souvenirständen.",
       "ru": "Долина высоких «каминов фей» с грибообразными шляпками; в некоторых вырублены маленькие кельи отшельников. Короткая остановка с хорошими кадрами и сувенирными лотками.",
       "tr": "Mantar başlıklı yüksek peribacalarının bulunduğu bir vadi; bazılarının içine küçük keşiş odaları oyulmuş. Güzel fotoğraflar ve hediyelik eşya tezgâhlarıyla kısa bir durak."
+    },
+    "ozet": {
+      "en": "Valley of mushroom-capped fairy chimneys, a short photo stop",
+      "de": "Tal mit pilzförmigen Feenkaminen, kurzer Fotostopp",
+      "ru": "Долина «грибных» каминов фей – короткая остановка для фото",
+      "tr": "Mantar başlıklı peri bacaları vadisi; kısa fotoğraf molası"
     },
     "best_time": {
       "en": "Sunrise or sunset for the colours.",
@@ -365,6 +401,12 @@
       "ru": "Городок на реке Кызылырмак, веками известный керамикой из красной глины. Во многих мастерских показывают работу на гончарном круге; перед покупкой сравните ручную работу с массовой.",
       "tr": "Kızılırmak kıyısında, yüzyıllardır kırmızı kil çömleğiyle tanınan bir kasaba. Birçok atölye çarkta çömlek yapımını gösterir; almadan önce el yapımını seri üretimle karşılaştırın."
     },
+    "ozet": {
+      "en": "Riverside town known for centuries of red-clay pottery",
+      "de": "Flussstadt, seit Jahrhunderten für Töpferei aus rotem Ton bekannt",
+      "ru": "Городок у реки, веками известный красной глиняной керамикой",
+      "tr": "Yüzyıllardır kırmızı çömlekçilikle tanınan nehir kenarı kasaba"
+    },
     "best_time": {
       "en": "Morning to mid-afternoon, when workshops are open.",
       "de": "Vormittag bis zum frühen Nachmittag, wenn die Werkstätten geöffnet sind.",
@@ -421,6 +463,12 @@
       "de": "Eine mehrstöckige unterirdische Siedlung im weichen Vulkangestein, mit Lüftungsschächten, Ställen, Küchen und rollenden Steintüren. Die Gänge sind eng und niedrig; wer enge Räume nicht mag, könnte Schwierigkeiten haben.",
       "ru": "Многоуровневое подземное поселение в мягкой вулканической породе: вентиляционные шахты, конюшни, кухни и катящиеся каменные двери. Проходы узкие и низкие; тем, кто не любит замкнутые пространства, может быть тяжело.",
       "tr": "Yumuşak volkanik kayaya oyulmuş çok katlı bir yeraltı yerleşimi; havalandırma bacaları, ahırlar, mutfaklar ve yuvarlanan taş kapılar var. Geçitler dar ve alçaktır; kapalı alanlardan hoşlanmayanlar zorlanabilir."
+    },
+    "ozet": {
+      "en": "Multi-level underground city dug into soft volcanic rock",
+      "de": "Mehrstöckige unterirdische Stadt im weichen Vulkangestein",
+      "ru": "Многоэтажный подземный город в мягком вулканическом туфе",
+      "tr": "Yumuşak volkanik kayaya oyulmuş çok katlı yeraltı şehri"
     },
     "best_time": {
       "en": "Early, to beat the groups; it stays cool inside all year.",
@@ -479,6 +527,12 @@
       "ru": "Зелёный речной каньон с высеченными в стенах церквами и пешей тропой по дну долины. Спокойный день прогулок в тени вдали от главных туристических центров.",
       "tr": "Duvarlarında kayaya oyulmuş kiliseleri olan, vadi tabanında yürüyüş yolu bulunan yeşil bir nehir kanyonu. Ana turistik bölgelerden uzakta, gölgede rahat bir yürüyüş günü."
     },
+    "ozet": {
+      "en": "Green canyon with rock-cut churches and a riverside walk",
+      "de": "Grüne Schlucht mit Felsenkirchen und Weg am Fluss",
+      "ru": "Зелёный каньон с пещерными церквями и тропой вдоль реки",
+      "tr": "Kaya kiliseli yeşil kanyon; nehir boyunca yürüyüş yolu"
+    },
     "best_time": {
       "en": "Spring and autumn are most comfortable; start in the morning.",
       "de": "Frühling und Herbst sind am angenehmsten; morgens starten.",
@@ -535,6 +589,12 @@
       "de": "Wanderwege durch Täler mit rosafarbenem und rotem Gestein, vorbei an Felsenkirchen und Aussichtspunkten. Wanderungen zum Sonnenuntergang sind beliebt. Die Wege sind stellenweise markiert, aber nicht überall; nehmen Sie eine Karte und Wasser mit oder schließen Sie sich einer geführten Wanderung an.",
       "ru": "Пешие тропы по долинам розовых и красных скал мимо скальных церквей и смотровых площадок. Закатные прогулки популярны. Тропы размечены местами, но не везде; возьмите карту и воду или присоединитесь к экскурсии с гидом.",
       "tr": "Pembe ve kırmızı kayalı vadilerde, kaya kiliselerinin ve manzara noktalarının yanından geçen yürüyüş yolları. Gün batımı yürüyüşleri popülerdir. Yollar yer yer işaretlidir ama her yerde değil; harita ve su alın ya da rehberli bir yürüyüşe katılın."
+    },
+    "ozet": {
+      "en": "Hiking trails through rose-coloured rock, popular at sunset",
+      "de": "Wanderwege durch rosafarbenes Gestein, beliebt bei Sonnenuntergang",
+      "ru": "Тропы среди розоватых скал, популярны на закате",
+      "tr": "Pembe kayalar arasında yürüyüş yolları; gün batımında popüler"
     },
     "best_time": {
       "en": "Morning or the two hours before sunset; avoid midday heat.",

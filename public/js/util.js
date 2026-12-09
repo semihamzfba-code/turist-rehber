@@ -32,10 +32,3 @@ export function formatDuration(range, hoursShort, lang) {
 export function osmLink([lat, lng], zoom = 16) {
   return `https://www.openstreetmap.org/?mlat=${lat}&mlon=${lng}#map=${zoom}/${lat}/${lng}`;
 }
-
-/** First sentence of a text, without its final full stop. A full stop after a digit (Turkish/German
- *  ordinals such as "6. yüzyıl", "6. Jahrhundert") or after "St" is not the end of a sentence. */
-export function firstSentence(text) {
-  const parts = String(text).split(/(?<![\d])(?<!\bSt)\.\s+/);
-  return parts[0].replace(/\.$/, '');
-}

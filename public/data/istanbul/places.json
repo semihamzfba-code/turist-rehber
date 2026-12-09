@@ -23,6 +23,12 @@
       "ru": "Исторический центр Стамбула на холме между Босфором и Золотым Рогом. Святая София, Голубая мечеть, дворец Топкапы и цистерна Базилика находятся в пешей доступности – естественное начало первого дня.",
       "tr": "Boğaz ile Haliç arasındaki bir tepede İstanbul'un tarihî kalbi. Ayasofya, Sultanahmet Camii, Topkapı Sarayı ve Yerebatan Sarnıcı yürüme mesafesindedir; ilk gün için en doğal başlangıçtır."
     },
+    "ozet": {
+      "en": "Historic heart of Istanbul with the great mosques and palaces",
+      "de": "Historisches Herz Istanbuls mit den großen Moscheen und Palästen",
+      "ru": "Исторический центр Стамбула с главными мечетями и дворцами",
+      "tr": "İstanbul'un tarihî kalbi: büyük camiler ve saraylar"
+    },
     "best_time": {
       "en": "Go early; tour groups arrive from mid-morning.",
       "de": "Früh kommen; Reisegruppen treffen ab dem späten Vormittag ein.",
@@ -79,6 +85,12 @@
       "de": "Eine Kirche aus dem 6. Jahrhundert, die zur Moschee, dann zum Museum und heute wieder zur aktiven Moschee wurde. Die riesige Kuppel und die Schichten byzantinischer und osmanischer Ausstattung gehören zu den beeindruckendsten Innenräumen der Welt.",
       "ru": "Церковь VI века, ставшая мечетью, затем музеем и снова действующей мечетью. Огромный купол и слои византийского и османского убранства – один из самых впечатляющих интерьеров мира.",
       "tr": "6. yüzyılda yapılan, camiye, sonra müzeye dönüşen ve bugün yeniden ibadete açık olan bir yapı. Dev kubbe ve Bizans ile Osmanlı süslemelerinin katmanları dünyanın en etkileyici iç mekânlarından biridir."
+    },
+    "ozet": {
+      "en": "Sixth-century church with a huge dome, now a working mosque",
+      "de": "Kirche aus dem 6. Jahrhundert mit riesiger Kuppel, heute Moschee",
+      "ru": "Церковь VI века с огромным куполом, ныне действующая мечеть",
+      "tr": "Dev kubbeli altıncı yüzyıl yapısı; bugün ibadete açık cami"
     },
     "best_time": {
       "en": "Early morning; avoid prayer times and Friday midday.",
@@ -137,6 +149,12 @@
       "ru": "Императорская мечеть начала XVII века с шестью минаретами и тысячами голубых изникских изразцов внутри. Мечеть действующая: посетители допускаются вне времени молитв и должны быть скромно одеты.",
       "tr": "17. yüzyıl başından kalma, altı minareli ve içinde binlerce mavi İznik çinisi bulunan bir selatin camisi. İbadete açıktır; ziyaretçiler ibadet saatleri dışında gelebilir ve mütevazı giyinmelidir."
     },
+    "ozet": {
+      "en": "Imperial mosque with six minarets and blue İznik tiles",
+      "de": "Kaisermoschee mit sechs Minaretten und blauen İznik-Fliesen",
+      "ru": "Султанская мечеть с шестью минаретами и синими изникскими изразцами",
+      "tr": "Altı minareli, mavi İznik çinili imparatorluk camii"
+    },
     "best_time": {
       "en": "Between prayers; the mosque closes to visitors at prayer times.",
       "de": "Zwischen den Gebeten; zu den Gebetszeiten ist sie für Besucher geschlossen.",
@@ -193,6 +211,12 @@
       "de": "Hauptresidenz der osmanischen Sultane für rund vier Jahrhunderte, gebaut um vier Höfe mit Pavillons, Harem, Schatzkammern und Blick auf den Bosporus. Planen Sie einen halben Tag ein.",
       "ru": "Главная резиденция османских султанов примерно на четыре века: четыре двора, павильоны, гарем, сокровищницы и виды на Босфор. Заложите полдня.",
       "tr": "Yaklaşık dört yüzyıl Osmanlı padişahlarının ana ikametgâhı; dört avlu çevresinde köşkler, Harem, hazine odaları ve Boğaz manzarası. Yarım gün ayırın."
+    },
+    "ozet": {
+      "en": "Palace of the Ottoman sultans with courtyards, Harem and treasury",
+      "de": "Palast der osmanischen Sultane mit Höfen, Harem und Schatzkammer",
+      "ru": "Дворец османских султанов: дворы, гарем и сокровищница",
+      "tr": "Osmanlı padişahlarının sarayı: avlular, Harem ve hazine"
     },
     "best_time": {
       "en": "Right at opening, or late afternoon; weekly closing day – check.",
@@ -251,6 +275,12 @@
       "ru": "Огромный подземный византийский резервуар VI века с сотнями колонн, приглушённым светом и прохладной тихой атмосферой. Хорошая остановка в жару или дождь.",
       "tr": "6. yüzyıldan kalma, yüzlerce sütunlu, loş ışıklı, serin ve sakin devasa bir yeraltı Bizans su deposu. Sıcak ya da yağmurlu havada iyi bir durak."
     },
+    "ozet": {
+      "en": "Vast underground Byzantine cistern with hundreds of columns",
+      "de": "Riesige unterirdische byzantinische Zisterne mit Hunderten Säulen",
+      "ru": "Огромная подземная византийская цистерна с сотнями колонн",
+      "tr": "Yüzlerce sütunlu dev yeraltı Bizans sarnıcı"
+    },
     "best_time": {
       "en": "Early or late in the day to avoid queues.",
       "de": "Früh oder spät am Tag, um Schlangen zu vermeiden.",
@@ -307,6 +337,12 @@
       "de": "Einer der größten überdachten Märkte der Welt: ein Labyrinth gewölbter Gassen mit Läden für Schmuck, Keramik, Leder, Textilien und Lampen. Freundlicher Verkaufsdruck gehört dazu; Schauen kostet nichts.",
       "ru": "Один из крупнейших крытых рынков мира: лабиринт сводчатых проходов с лавками украшений, керамики, кожи, тканей и ламп. Продавцы настойчиво зовут покупать; смотреть можно бесплатно.",
       "tr": "Dünyanın en büyük kapalı pazarlarından biri: takı, seramik, deri, tekstil ve lamba dükkânlarıyla dolu kubbeli sokaklar labirenti. Alışveriş için nazik bir ısrar olur; gezmek ücretsizdir."
+    },
+    "ozet": {
+      "en": "One of the world's largest covered markets, a maze of vaulted lanes",
+      "de": "Einer der größten überdachten Märkte der Welt, ein Labyrinth von Gewölbegassen",
+      "ru": "Один из крупнейших крытых рынков мира – лабиринт сводчатых улочек",
+      "tr": "Dünyanın en büyük kapalı çarşılarından biri; tonozlu sokak labirenti"
     },
     "best_time": {
       "en": "Morning, on a weekday; closed on Sundays and public holidays – check.",
@@ -365,6 +401,12 @@
       "ru": "Великая мечеть XVI века архитектора Синана на одном из холмов Стамбула со спокойным двором и террасой с видом на Золотой Рог. Обычно здесь меньше людей, чем у мечетей Султанахмета.",
       "tr": "Mimar Sinan'ın İstanbul'un tepelerinden birinde yaptığı 16. yüzyıl külliyesi; sakin bir avlusu ve Haliç'e bakan bir terası var. Genellikle Sultanahmet camilerinden daha az kalabalıktır."
     },
+    "ozet": {
+      "en": "Sinan's great sixteenth-century mosque with a terrace view",
+      "de": "Sinans große Moschee aus dem 16. Jahrhundert mit Aussichtsterrasse",
+      "ru": "Великая мечеть Синана XVI века с террасой с видом",
+      "tr": "Sinan'ın on altıncı yüzyıl eseri büyük cami; manzaralı teras"
+    },
     "best_time": {
       "en": "Late afternoon for the light over the Golden Horn; avoid prayer times.",
       "de": "Später Nachmittag für das Licht über dem Goldenen Horn; Gebetszeiten meiden.",
@@ -421,6 +463,12 @@
       "de": "Ein mittelalterlicher Steinturm mit Aussichtsgalerie über dem alten genuesischen Viertel. Die Straßen ringsum haben Cafés, kleine Läden und Straßenmusik und führen hinunter zum Goldenen Horn.",
       "ru": "Средневековая каменная башня со смотровой галереей над бывшим генуэзским кварталом. На окрестных улицах кафе, небольшие лавки, уличная музыка; они спускаются к Золотому Рогу.",
       "tr": "Eski Ceneviz mahallesinin üzerinde, seyir galerisi olan ortaçağ taş kulesi. Çevresindeki sokaklarda kafeler, küçük dükkânlar ve sokak müziği var; sokaklar Haliç'e iner."
+    },
+    "ozet": {
+      "en": "Medieval stone tower with a viewing gallery over the old city",
+      "de": "Mittelalterlicher Steinturm mit Aussichtsgalerie über der Altstadt",
+      "ru": "Средневековая каменная башня со смотровой галереей над городом",
+      "tr": "Eski kente bakan seyir galerili ortaçağ taş kulesi"
     },
     "best_time": {
       "en": "Late afternoon to sunset; expect queues at the tower around dusk.",
@@ -479,6 +527,12 @@
       "ru": "Увидеть город с воды – один из главных моментов: дворцы, деревянные особняки, крепости и два моста. Можно взять короткий туристический круиз или обычные городские паромы: они медленнее, дешевле и ими пользуются местные.",
       "tr": "Şehri sudan görmek öne çıkan bir deneyimdir: saraylar, ahşap yalılar, kaleler ve iki köprü. Kısa bir turist gezisine çıkabilir ya da yerel halkın kullandığı, daha yavaş ve daha ucuz şehir hatları vapurlarına binebilirsiniz."
     },
+    "ozet": {
+      "en": "See palaces, mansions and bridges from the water",
+      "de": "Paläste, Villen und Brücken vom Wasser aus erleben",
+      "ru": "Дворцы, особняки и мосты – вид с воды",
+      "tr": "Saraylar, yalılar ve köprüleri denizden görün"
+    },
     "best_time": {
       "en": "Daytime in clear weather; the evening light is beautiful but it gets cool on deck.",
       "de": "Tagsüber bei klarem Wetter; das Abendlicht ist schön, an Deck wird es aber kühl.",
@@ -536,6 +590,12 @@
       "ru": "Дворец XIX века на европейском берегу Босфора с пышными залами, люстрами и садами. Осмотр обычно проходит в составе групп по заданным разделам.",
       "tr": "Boğaz'ın Avrupa yakasında 19. yüzyıldan kalma; gösterişli salonları, avizeleri ve bahçeleriyle bir saray. Ziyaretler çoğunlukla belirli bölümlerde rehberli gruplarla yapılır."
     },
+    "ozet": {
+      "en": "Ornate nineteenth-century palace on the Bosphorus shore",
+      "de": "Prunkvoller Palast des 19. Jahrhunderts am Bosporusufer",
+      "ru": "Роскошный дворец XIX века на берегу Босфора",
+      "tr": "Boğaz kıyısında görkemli on dokuzuncu yüzyıl sarayı"
+    },
     "best_time": {
       "en": "Weekday morning; check the weekly closing days.",
       "de": "Werktags vormittags; wöchentliche Ruhetage prüfen.",
@@ -592,6 +652,12 @@
       "de": "Ein lebendiger, einheimisch geprägter Stadtteil am asiatischen Ufer: überdachter Lebensmittelmarkt, Fischrestaurants, Cafés, Buchläden und ein Küstenspaziergang in Moda. Ein entspannter Kontrast zur Altstadt.",
       "ru": "Оживлённый район азиатского берега с местным колоритом: крытый продуктовый рынок, рыбные рестораны, кафе, книжные лавки и прогулка вдоль моря в Моде. Спокойный контраст со Старым городом.",
       "tr": "Anadolu yakasında canlı, yerel havası olan bir semt: kapalı yiyecek pazarı, balık restoranları, kafeler, kitapçılar ve Moda'da deniz kıyısı yürüyüşü. Eski şehre rahat bir tezat."
+    },
+    "ozet": {
+      "en": "Lively Asian-side district with a food market and seaside walks",
+      "de": "Lebendiger Stadtteil auf der asiatischen Seite mit Markt und Uferweg",
+      "ru": "Оживлённый район азиатской стороны: рынок и прогулки у моря",
+      "tr": "Anadolu yakasında canlı semt: yemek pazarı ve sahil yürüyüşü"
     },
     "best_time": {
       "en": "Late morning to evening; the market is busiest at midday and on weekends.",
