@@ -137,3 +137,5 @@ progress{width:100%;height:12px;accent-color:var(--primary)}
 textarea.preview{font-size:.9375rem}
 ul.plain{padding-left:1.2em}
 .multi{white-space:pre-line}
+h3,summary,.btn,.chip,.badge{overflow-wrap:anywhere}
+.tile>span:last-child{min-width:0}
