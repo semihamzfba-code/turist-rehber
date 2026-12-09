@@ -38,7 +38,7 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] "Yakınımdakiler": konum izniyle, izin verilmezse de çalışsın
 - [x] İnternetsiz harita: kendi barındırdığımız PMTiles/Protomaps Antalya bölge haritası (OSM karo sunucusundan toplu indirme YOK); lisans ve atıf metinleri
 - [x] Karanlık mod, büyük yazı seçeneği, ekran okuyucu uyumu
-- [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
+- [x] Faz sonu: build + test, PR #4, main'e birleştirme, yayın linki
 
 ## FAZ 5 – Ticari altyapı
 - [ ] Sponsorlu mekan sistemi: `one_cikan` alanı, "Sponsorlu" etiketi, listede üstte gösterim, bitiş tarihi alanı

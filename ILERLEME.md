@@ -1,10 +1,10 @@
 # İLERLEME
 
 - **Tarih:** 2026-12-09
-- **Son biten madde:** Faz 4 – çevrimdışı PMTiles haritası (24 MB, z0–z14), karanlık mod, büyük yazı, ekran okuyucu denetimi
-- **Şu an yapılan:** Faz 4 sonu – build + test, PR, birleştirme
+- **Son biten madde:** Faz 4 tamam (PR #4 birleşti) – çevrimdışı PMTiles haritası (24 MB, z0–z14), karanlık mod, büyük yazı, ekran okuyucu denetimi
+- **Şu an yapılan:** Faz 5 – ticari altyapı
 - **Sıradaki adım:** Faz 5 – ticari altyapı
-- **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (canlı; son birleşen: Faz 3, PR #3)
+- **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (canlı; son birleşen: Faz 4, PR #4)
 
 ## Faz özeti
 - Faz 1 (PR #1): temel uygulama. Faz 2 (PR #2): 24 mekan, 9 rota, mevsim/kültür/güvenlik. Faz 3 (PR #3): döviz, bahşiş, acil durum, ulaşım, eczane.
