@@ -73,5 +73,9 @@
   "notfound.body": "That page does not exist.",
   "a11y.skip": "Skip to content",
   "a11y.main_nav": "Main navigation",
-  "a11y.updated": "Content language changed"
+  "a11y.updated": "Content language changed",
+  "category.town": "Towns & coast",
+  "category.activity": "Activities",
+  "common.coords_approx": "Location on the map is approximate",
+  "common.written": "Info written: {date}"
 }

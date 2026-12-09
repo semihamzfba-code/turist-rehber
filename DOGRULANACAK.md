@@ -21,6 +21,24 @@ Biçim: `- [ ] [alan] bilgi — neden belirsiz — nasıl doğrulanır`. Doğrul
 - [ ] [nostaljik tramvay] Müze – Kaleiçi hattının güncel güzergâhı ve işleyişi (mekan metinlerinde "güncel hatları kontrol edin" denildi)
 - [ ] [Havalimanı] AYT'nin şehir merkezine ~10–15 km mesafesi yaklaşık; ayrıntılı ulaşım Faz 3'te yazılacak
 
+## Faz 2 mekanları (2026-12 yazımı)
+- [ ] [koordinatlar] Faz 2'deki tüm yeni mekanların koordinatı `coords_approx: true` (±1 km olabilir; uygulamada "haritadaki konum yaklaşıktır" uyarısı var)
+- [ ] [Kurşunlu Şelalesi] Koordinat bilinmiyor → `coords: null` (haritada işaretlenmedi); giriş ücreti, saatler
+- [ ] [Tünektepe Teleferik] Alt istasyon koordinatı bilinmiyor → `coords: null`; bilet fiyatı, çalışma saatleri, rüzgâr/hava kapanmaları, erişilebilirlik
+- [ ] [Aşağı Düden] Park/tekne ücreti, parkın tam konumu
+- [ ] [Manavgat Şelalesi] Mesafe (~70 km), ücret, toplu taşıma bağlantısı
+- [ ] [Side] Mesafe (~65 km), antik alan/müze biletleri ve saatleri, otobüs/minibüs güzergâhı
+- [ ] [Termessos] Mesafe (~30 km), giriş ücreti (milli park + ören yeri), saatler
+- [ ] [Phaselis] Mesafe (~55 km), giriş ücreti, saatler, ulaşım
+- [ ] [Olimpos/Yanartaş] Mesafe (~80 km), Olimpos ve Yanartaş giriş ücretleri/saatleri, ulaşım
+- [ ] [Myra/Demre] Mesafe (~140 km), antik alan ve Aziz Nikolaos Kilisesi biletleri/saatleri
+- [ ] [Kekova] Tekne turu fiyatları, Demre–Üçağız minibüs hattı, mesafe (~20 km Demre'den)
+- [ ] [Köprülü Kanyon] Mesafe (~90 km), milli park ücreti, rafting sezonu, ulaşım
+- [ ] [Lara] Halk plajı bölümleri ve ücretleri, otobüs hattı
+- [ ] [Kemer] Mesafe (~40 km), Tahtalı teleferiği fiyat/saat, minibüs sıklığı
+- [ ] [Kaş] Mesafe (~165 km), müze/tekne/dalış ücretleri
+- [ ] [Kaputaş] Merdiven/otopark/şezlong ücretleri, yol kenarında minibüs duruşu uygulaması
+
 ## Pratik bilgi
 - [ ] [musluk suyu] "Şişe/filtre su önerilir" ifadesi genel tavsiyedir; resmî kaynakla doğrulanmalı
 - [ ] [vize/giriş] Kurallar uyruğa göre değişir; resmî e-vize sitesine yönlendirme linki eklenecek

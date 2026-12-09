@@ -5,7 +5,7 @@ import path from 'node:path';
 
 const LANGS = ['en', 'de', 'ru', 'tr'];
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const CATEGORIES = ['history', 'nature', 'beach', 'museum', 'neighborhood'];
+const CATEGORIES = ['history', 'nature', 'beach', 'museum', 'neighborhood', 'town', 'activity'];
 const FEES = ['free', 'paid', 'varies'];
 const ROUTE_KINDS = ['walk', 'ancient'];
 const PHRASE_GROUPS = ['basics', 'food', 'getting_around', 'emergency'];
@@ -45,14 +45,18 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
       const w0 = `${dir}/places/${p.id}`;
       if (!/^[a-z0-9-]+$/.test(p.id)) err(`${w0}: id must be kebab-case`);
       if (!CATEGORIES.includes(p.category)) err(`${w0}: bad category "${p.category}"`);
-      if (!Array.isArray(p.coords) || p.coords.length !== 2 || p.coords.some((n0) => typeof n0 !== 'number')) err(`${w0}: coords must be [lat,lng]`);
-      else if (p.coords[0] < s || p.coords[0] > n || p.coords[1] < w || p.coords[1] > e) err(`${w0}: coords outside city bounds`);
+      if (p.coords !== null) {
+        if (!Array.isArray(p.coords) || p.coords.length !== 2 || p.coords.some((n0) => typeof n0 !== 'number')) err(`${w0}: coords must be [lat,lng] or null (unknown)`);
+        else if (p.coords[0] < s || p.coords[0] > n || p.coords[1] < w || p.coords[1] > e) err(`${w0}: coords outside city bounds`);
+      }
+      if (typeof p.coords_approx !== 'boolean') err(`${w0}: coords_approx must be boolean`);
       if (!Array.isArray(p.duration) || p.duration.length !== 2 || p.duration[0] > p.duration[1] || p.duration[0] <= 0) err(`${w0}: duration must be [minHours,maxHours]`);
       for (const f of ['name', 'summary', 'best_time', 'getting_there', 'accessibility']) loc(`${w0}.${f}`, p[f]);
       if (!p.entry || !FEES.includes(p.entry.fee)) err(`${w0}: entry.fee must be one of ${FEES}`);
       else {
         loc(`${w0}.entry.note`, p.entry.note);
         if (typeof p.entry.verified !== 'boolean') err(`${w0}: entry.verified must be boolean`);
+        if (!/^\d{4}-\d{2}$/.test(p.entry.written || '')) err(`${w0}: entry.written must be YYYY-MM (when the note was written)`);
         if (p.entry.verified && !/^\d{4}-\d{2}-\d{2}$/.test(p.entry.verified_on || '')) err(`${w0}: verified entry needs verified_on (YYYY-MM-DD)`);
         if ('price_try' in p.entry && p.entry.verified !== true) err(`${w0}: price_try may only be set when verified`);
       }

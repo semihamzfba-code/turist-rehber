@@ -73,5 +73,9 @@
   "notfound.body": "Diese Seite existiert nicht.",
   "a11y.skip": "Zum Inhalt springen",
   "a11y.main_nav": "Hauptnavigation",
-  "a11y.updated": "Inhaltssprache geändert"
+  "a11y.updated": "Inhaltssprache geändert",
+  "category.town": "Orte & Küste",
+  "category.activity": "Aktivitäten",
+  "common.coords_approx": "Die Position auf der Karte ist ungefähr",
+  "common.written": "Stand der Angaben: {date}"
 }

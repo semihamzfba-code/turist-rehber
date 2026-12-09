@@ -73,5 +73,9 @@
   "notfound.body": "Bu sayfa mevcut değil.",
   "a11y.skip": "İçeriğe geç",
   "a11y.main_nav": "Ana gezinme",
-  "a11y.updated": "İçerik dili değiştirildi"
+  "a11y.updated": "İçerik dili değiştirildi",
+  "category.town": "Kasabalar ve kıyı",
+  "category.activity": "Aktiviteler",
+  "common.coords_approx": "Haritadaki konum yaklaşıktır",
+  "common.written": "Bilgi tarihi: {date}"
 }

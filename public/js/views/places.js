@@ -1,7 +1,7 @@
 import { esc, loc, formatDuration, osmLink } from '../util.js';
 import { defaultCity, loadCityFile } from '../data.js';
 
-const CATS = ['history', 'nature', 'beach', 'museum', 'neighborhood'];
+const CATS = ['history', 'nature', 'beach', 'museum', 'neighborhood', 'town', 'activity'];
 
 export async function render(el, route, ctx) {
   const city = await defaultCity();
@@ -45,12 +45,12 @@ function detail(el, places, id, { lang, t }) {
       <dt>${esc(t('common.duration'))}</dt><dd>${esc(formatDuration(p.duration, t('common.hours_short'), lang))}</dd>
       <dt>${esc(t('common.best_time'))}</dt><dd>${esc(loc(p.best_time, lang))}</dd>
       <dt>${esc(t('common.getting_there'))} ${approx}</dt><dd>${esc(loc(p.getting_there, lang))}</dd>
-      <dt>${esc(t('common.entry'))} ${approx}</dt><dd>${esc(loc(p.entry.note, lang))}</dd>
+      <dt>${esc(t('common.entry'))} ${approx}</dt><dd>${esc(loc(p.entry.note, lang))}<br><small class="foot">${esc(t('common.written', { date: p.entry.written }))}</small></dd>
       <dt>${esc(t('common.accessibility'))} ${approx}</dt><dd>${esc(loc(p.accessibility, lang))}</dd>
     </dl>
-    <p class="note">${esc(t('common.approx'))}</p>
-    <div class="actions">
+    <p class="note">${esc(t('common.approx'))}${p.coords && p.coords_approx ? ' ' + esc(t('common.coords_approx')) + '.' : ''}</p>
+    ${p.coords ? `<div class="actions">
       <a class="btn" href="#/map?place=${esc(p.id)}">${esc(t('common.show_on_map'))}</a>
       <a class="btn secondary" href="${osmLink(p.coords)}" target="_blank" rel="noopener">${esc(t('common.open_osm'))}</a>
-    </div>`;
+    </div>` : ''}`;
 }

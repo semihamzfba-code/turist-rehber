@@ -38,14 +38,15 @@ export async function render(el, route, { lang, t, stale }) {
       maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
     }).addTo(map);
     const markers = new Map();
-    for (const p of places) {
+    const mapped = places.filter((p) => p.coords);
+    for (const p of mapped) {
       const m = L.marker(p.coords, { title: loc(p.name, lang), alt: loc(p.name, lang) }).addTo(map);
       m.bindPopup(`<a href="#/place/${esc(p.id)}"><strong>${esc(loc(p.name, lang))}</strong></a>`);
       markers.set(p.id, m);
     }
-    const pts = places.map((p) => p.coords);
+    const pts = mapped.map((p) => p.coords);
     if (focusId && markers.has(focusId)) {
-      const f = places.find((p) => p.id === focusId);
+      const f = mapped.find((p) => p.id === focusId);
       map.setView(f.coords, 15, { animate: false });
       markers.get(focusId).openPopup();
     } else map.fitBounds(pts, { padding: [24, 24], animate: false });
