@@ -198,13 +198,21 @@
       "en": "Paragliding, boats and gorge",
       "de": "Gleitschirm, Boote und Schlucht",
       "ru": "Параплан, лодки и ущелье",
-      "tr": "Yamaç paraşütü, tekneler ve kanyon"
+      "tr": "Yamaç paraşütü, tekneler ve kanyon",
+      "pl": "Paralotniarstwo, łodzie i wąwóz",
+      "uk": "Парапланеризм, катери й ущелина",
+      "ar": "التحليق المظلي والقوارب والوادي",
+      "nl": "Paragliden, boten en kloof"
     },
     "body": {
       "en": "Use licensed operators for paragliding and boat trips and ask about insurance. In Saklıkent the water is cold and the stones are slippery; never enter after rain. In summer drink plenty of water and avoid long hikes in midday heat.",
       "de": "Nutzen Sie für Gleitschirmfliegen und Bootsausflüge lizenzierte Anbieter und fragen Sie nach der Versicherung. In Saklıkent ist das Wasser kalt und die Steine sind rutschig; nach Regen nie betreten. Im Sommer viel Wasser trinken und lange Wanderungen in der Mittagshitze meiden.",
       "ru": "Для парапланеризма и морских прогулок выбирайте лицензированных операторов и спрашивайте о страховке. В Саклыкенте вода холодная, а камни скользкие; не заходите после дождя. Летом пейте много воды и избегайте долгих прогулок в полуденную жару.",
-      "tr": "Yamaç paraşütü ve tekne gezileri için lisanslı işletmeciler seçin, sigortayı sorun. Saklıkent'te su soğuk, taşlar kaygandır; yağıştan sonra girmeyin. Yazın bol su için, öğle sıcağında uzun yürüyüşlerden kaçının."
+      "tr": "Yamaç paraşütü ve tekne gezileri için lisanslı işletmeciler seçin, sigortayı sorun. Saklıkent'te su soğuk, taşlar kaygandır; yağıştan sonra girmeyin. Yazın bol su için, öğle sıcağında uzun yürüyüşlerden kaçının.",
+      "pl": "Korzystaj z licencjonowanych operatorów paralotniarstwa i rejsów łodzią i pytaj o ubezpieczenie. W Saklıkent woda jest zimna, a kamienie śliskie; nigdy nie wchodź po deszczu. Latem pij dużo wody i unikaj długich wędrówek w południowym upale.",
+      "uk": "Користуйтеся ліцензованими операторами парапланеризму й прогулянок катерами та питайте про страхування. У Саклікенті вода холодна, а камені слизькі; ніколи не заходьте після дощу. Улітку пийте багато води й уникайте довгих походів у полуденну спеку.",
+      "ar": "استعن بمشغلين مرخّصين للتحليق المظلي ورحلات القوارب واسأل عن التأمين. في ساكليكنت الماء بارد والحجارة زلقة؛ لا تدخل بعد المطر أبدا. اشرب ماء كثيرا صيفا وتجنب المشي الطويل في حر الظهيرة.",
+      "nl": "Gebruik erkende aanbieders voor paragliden en boottochten en vraag naar verzekering. In Saklıkent is het water koud en zijn de stenen glad; ga nooit naar binnen na regen. Drink 's zomers veel water en vermijd lange wandelingen in de middaghitte."
     },
     "verify": false
   }

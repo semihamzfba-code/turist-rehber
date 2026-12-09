@@ -16,19 +16,31 @@
       "en": "Fethiye and Ölüdeniz in One Day",
       "de": "Fethiye und Ölüdeniz an einem Tag",
       "ru": "Фетхие и Олюдениз за один день",
-      "tr": "Bir Günde Fethiye ve Ölüdeniz"
+      "tr": "Bir Günde Fethiye ve Ölüdeniz",
+      "pl": "Fethiye i Ölüdeniz w jeden dzień",
+      "uk": "Фетхіє та Ölüdeniz за один день",
+      "ar": "فتحية وأولودينيز في يوم واحد",
+      "nl": "Fethiye en Ölüdeniz in één dag"
     },
     "summary": {
       "en": "A coastal day: the harbour and the rock tombs in the morning, the ghost village of Kayaköy, then the lagoon and beach at Ölüdeniz for the afternoon.",
       "de": "Ein Küstentag: Hafen und Felsgräber am Vormittag, das Geisterdorf Kayaköy, dann Lagune und Strand von Ölüdeniz am Nachmittag.",
       "ru": "Береговой день: гавань и скальные гробницы утром, деревня-призрак Каякёй, затем лагуна и пляж Олюдениза во второй половине дня.",
-      "tr": "Kıyıda bir gün: sabah liman ve kaya mezarları, Kayaköy hayalet köyü, öğleden sonra Ölüdeniz'de lagün ve plaj."
+      "tr": "Kıyıda bir gün: sabah liman ve kaya mezarları, Kayaköy hayalet köyü, öğleden sonra Ölüdeniz'de lagün ve plaj.",
+      "pl": "Dzień na wybrzeżu: port i grobowce skalne rano, wioska widmo Kayaköy, potem laguna i plaża w Ölüdeniz po południu.",
+      "uk": "День на узбережжі: гавань і скельні гробниці зранку, село-привид Кайякьой, потім лагуна й пляж Ölüdeniz пополудні.",
+      "ar": "يوم ساحلي: الميناء والمقابر الصخرية صباحا، وقرية الأشباح كايا كوي، ثم البحيرة وشاطئ أولودينيز بعد الظهر.",
+      "nl": "Een kustdag: 's ochtends de haven en de rotsgraven, het spookdorp Kayaköy, en 's middags de lagune en het strand bij Ölüdeniz."
     },
     "tips": {
       "en": "Dolmuş services run often in summer and rarely in winter; ask for the last return time.",
       "de": "Dolmuş-Verbindungen fahren im Sommer oft, im Winter selten; erkundigen Sie sich nach der letzten Rückfahrt.",
       "ru": "Долмуши летом ходят часто, зимой редко; уточните время последнего обратного рейса.",
-      "tr": "Dolmuşlar yazın sık, kışın seyrek çalışır; son dönüş saatini sorun."
+      "tr": "Dolmuşlar yazın sık, kışın seyrek çalışır; son dönüş saatini sorun.",
+      "pl": "Dolmuşe kursują często latem i rzadko zimą; zapytaj o godzinę ostatniego powrotu.",
+      "uk": "Дольмуші ходять часто влітку й рідко взимку; запитайте про час останнього рейсу назад.",
+      "ar": "تسير الدولموش كثيرا في الصيف وقليلا في الشتاء؛ اسأل عن وقت آخر رحلة عودة.",
+      "nl": "Dolmuşes rijden 's zomers vaak en 's winters zelden; vraag naar de laatste terugrit."
     },
     "stops": [
       {
@@ -37,7 +49,11 @@
           "en": "Start with the harbour and a Turkish breakfast.",
           "de": "Mit dem Hafen und einem türkischen Frühstück beginnen.",
           "ru": "Начните с гавани и турецкого завтрака.",
-          "tr": "Limanda ve Türk kahvaltısıyla başlayın."
+          "tr": "Limanda ve Türk kahvaltısıyla başlayın.",
+          "pl": "Zacznij od portu i tureckiego śniadania.",
+          "uk": "Почніть із гавані та турецького сніданку.",
+          "ar": "ابدأ بالميناء وفطور تركي.",
+          "nl": "Begin met de haven en een Turks ontbijt."
         }
       },
       {
@@ -46,7 +62,11 @@
           "en": "Climb to the rock tombs while it is cool.",
           "de": "Zu den Felsgräbern aufsteigen, solange es kühl ist.",
           "ru": "Поднимитесь к скальным гробницам, пока прохладно.",
-          "tr": "Serinken kaya mezarlarına çıkın."
+          "tr": "Serinken kaya mezarlarına çıkın.",
+          "pl": "Wejdź do grobowców skalnych, póki jest chłodno.",
+          "uk": "Піднімайтеся до скельних гробниць, поки прохолодно.",
+          "ar": "اصعد إلى المقابر الصخرية والجو ما يزال باردا.",
+          "nl": "Klim naar de rotsgraven zolang het koel is."
         }
       },
       {
@@ -55,7 +75,11 @@
           "en": "Walk through the abandoned village.",
           "de": "Durch das verlassene Dorf gehen.",
           "ru": "Пройдитесь по заброшенной деревне.",
-          "tr": "Terk edilmiş köyde yürüyün."
+          "tr": "Terk edilmiş köyde yürüyün.",
+          "pl": "Przejdź przez opuszczoną wioskę.",
+          "uk": "Пройдіться покинутим селом.",
+          "ar": "امشِ عبر القرية المهجورة.",
+          "nl": "Loop door het verlaten dorp."
         }
       },
       {
@@ -64,7 +88,11 @@
           "en": "Swim and watch the paragliders land.",
           "de": "Baden und den landenden Gleitschirmen zusehen.",
           "ru": "Искупайтесь и посмотрите на приземление парапланов.",
-          "tr": "Yüzün ve inen yamaç paraşütlerini izleyin."
+          "tr": "Yüzün ve inen yamaç paraşütlerini izleyin.",
+          "pl": "Kąpiel i obserwowanie lądujących paralotniarzy.",
+          "uk": "Купання й спостереження за посадкою парапланеристів.",
+          "ar": "السباحة ومشاهدة هبوط المظليين.",
+          "nl": "Zwem en kijk naar de landende paragliders."
         }
       }
     ]
@@ -86,19 +114,31 @@
       "en": "Fethiye in Three Days",
       "de": "Fethiye in drei Tagen",
       "ru": "Фетхие за три дня",
-      "tr": "Üç Günde Fethiye"
+      "tr": "Üç Günde Fethiye",
+      "pl": "Fethiye w trzy dni",
+      "uk": "Фетхіє за три дні",
+      "ar": "فتحية في ثلاثة أيام",
+      "nl": "Fethiye in drie dagen"
     },
     "summary": {
       "en": "Town and history on day one, a boat day on day two and the gorge and ancient Tlos on day three.",
       "de": "Stadt und Geschichte an Tag eins, ein Bootstag an Tag zwei und Schlucht und das antike Tlos an Tag drei.",
       "ru": "Город и история в первый день, морская прогулка во второй и ущелье с древним Тлосом в третий.",
-      "tr": "Birinci gün kent ve tarih, ikinci gün tekne günü, üçüncü gün kanyon ve antik Tlos."
+      "tr": "Birinci gün kent ve tarih, ikinci gün tekne günü, üçüncü gün kanyon ve antik Tlos.",
+      "pl": "Miasto i historia pierwszego dnia, dzień na łodzi drugiego, wąwóz i starożytne Tlos trzeciego.",
+      "uk": "Місто й історія першого дня, день на катері другого, ущелина та стародавній Тлос третього.",
+      "ar": "البلدة والتاريخ في اليوم الأول ويوم على القارب في الثاني والوادي وتلوس القديمة في الثالث.",
+      "nl": "Stad en geschiedenis op dag één, een bootdag op dag twee en de kloof en het oude Tlos op dag drie."
     },
     "tips": {
       "en": "Book boat and paragliding with licensed operators; keep a spare day for bad weather.",
       "de": "Boot und Gleitschirm bei lizenzierten Anbietern buchen; einen Reservetag für schlechtes Wetter einplanen.",
       "ru": "Бронируйте лодку и параплан у лицензированных операторов; оставьте запасной день на плохую погоду.",
-      "tr": "Tekne ve yamaç paraşütünü lisanslı işletmecilerden ayırtın; kötü hava için yedek bir gün bırakın."
+      "tr": "Tekne ve yamaç paraşütünü lisanslı işletmecilerden ayırtın; kötü hava için yedek bir gün bırakın.",
+      "pl": "Rezerwuj łodzie i paralotniarstwo u licencjonowanych operatorów; zostaw zapasowy dzień na złą pogodę.",
+      "uk": "Бронюйте катери та парапланеризм у ліцензованих операторів; залиште запасний день на випадок поганої погоди.",
+      "ar": "احجز القوارب والتحليق المظلي عند مشغلين مرخّصين؛ واحتفظ بيوم احتياطي للطقس السيئ.",
+      "nl": "Boek boten en paragliden bij erkende aanbieders; houd een reservedag vrij voor slecht weer."
     },
     "stops": [
       {
@@ -107,7 +147,11 @@
           "en": "Harbour, market and fish for lunch.",
           "de": "Hafen, Markt und Fisch zum Mittagessen.",
           "ru": "Гавань, рынок и рыба на обед.",
-          "tr": "Liman, pazar ve öğle yemeğinde balık."
+          "tr": "Liman, pazar ve öğle yemeğinde balık.",
+          "pl": "Port, targ i ryba na obiad.",
+          "uk": "Гавань, ринок і риба на обід.",
+          "ar": "الميناء والسوق وسمك للغداء.",
+          "nl": "Haven, markt en vis voor de lunch."
         },
         "day": 1
       },
@@ -117,7 +161,11 @@
           "en": "Rock tombs above the town.",
           "de": "Felsgräber über der Stadt.",
           "ru": "Скальные гробницы над городом.",
-          "tr": "Kentin üzerindeki kaya mezarları."
+          "tr": "Kentin üzerindeki kaya mezarları.",
+          "pl": "Grobowce skalne nad miastem.",
+          "uk": "Скельні гробниці над містом.",
+          "ar": "المقابر الصخرية فوق البلدة.",
+          "nl": "Rotsgraven boven de stad."
         },
         "day": 1
       },
@@ -127,7 +175,11 @@
           "en": "Late afternoon in the ghost village.",
           "de": "Später Nachmittag im Geisterdorf.",
           "ru": "Вторая половина дня в деревне-призраке.",
-          "tr": "Öğleden sonra geç hayalet köyde."
+          "tr": "Öğleden sonra geç hayalet köyde.",
+          "pl": "Późne popołudnie w wiosce widmo.",
+          "uk": "Пізній день у селі-привиді.",
+          "ar": "أواخر العصر في قرية الأشباح.",
+          "nl": "Late middag in het spookdorp."
         },
         "day": 1
       },
@@ -137,7 +189,11 @@
           "en": "A day at sea with swimming stops.",
           "de": "Ein Tag auf See mit Badestopps.",
           "ru": "День в море с остановками для купания.",
-          "tr": "Yüzme molalı bir gün denizde."
+          "tr": "Yüzme molalı bir gün denizde.",
+          "pl": "Dzień na morzu z postojami na kąpiel.",
+          "uk": "День на морі із зупинками для купання.",
+          "ar": "يوم في البحر مع محطات للسباحة.",
+          "nl": "Een dag op zee met zwemstops."
         },
         "day": 2
       },
@@ -147,7 +203,11 @@
           "en": "Lagoon and beach time.",
           "de": "Lagune und Strandzeit.",
           "ru": "Лагуна и пляжное время.",
-          "tr": "Lagün ve plaj keyfi."
+          "tr": "Lagün ve plaj keyfi.",
+          "pl": "Czas na lagunie i plaży.",
+          "uk": "Час на лагуні й пляжі.",
+          "ar": "وقت على البحيرة والشاطئ.",
+          "nl": "Tijd bij de lagune en het strand."
         },
         "day": 3
       },
@@ -157,7 +217,11 @@
           "en": "A boat trip to the valley, if you like.",
           "de": "Eine Bootsfahrt ins Tal, wenn Sie möchten.",
           "ru": "Поездка на лодке в долину, если хотите.",
-          "tr": "İsterseniz vadiye tekne gezisi."
+          "tr": "İsterseniz vadiye tekne gezisi.",
+          "pl": "Rejs do doliny, jeśli masz ochotę.",
+          "uk": "Прогулянка катером до долини, якщо бажаєте.",
+          "ar": "رحلة قارب إلى الوادي إن أحببت.",
+          "nl": "Een boottocht naar de vallei, als je dat leuk vindt."
         },
         "day": 3
       }
@@ -180,19 +244,31 @@
       "en": "Gorge and Lycian Ruins",
       "de": "Schlucht und lykische Ruinen",
       "ru": "Ущелье и ликийские руины",
-      "tr": "Kanyon ve Likya Kalıntıları"
+      "tr": "Kanyon ve Likya Kalıntıları",
+      "pl": "Wąwóz i ruiny licyjskie",
+      "uk": "Ущелина та лікійські руїни",
+      "ar": "الوادي والآثار الليكية",
+      "nl": "Kloof en Lycische ruïnes"
     },
     "summary": {
       "en": "A day inland: the ancient Lycian city of Tlos in the morning, then Saklıkent Gorge and a trout lunch by the river.",
       "de": "Ein Tag im Landesinneren: die antike lykische Stadt Tlos am Vormittag, dann die Saklıkent-Schlucht und ein Forellenessen am Fluss.",
       "ru": "День вглубь суши: древний ликийский город Тлос утром, затем ущелье Саклыкент и обед с форелью у реки.",
-      "tr": "İç bölgede bir gün: sabah antik Likya kenti Tlos, sonra Saklıkent Kanyonu ve nehir kıyısında alabalık öğle yemeği."
+      "tr": "İç bölgede bir gün: sabah antik Likya kenti Tlos, sonra Saklıkent Kanyonu ve nehir kıyısında alabalık öğle yemeği.",
+      "pl": "Dzień w głębi lądu: starożytne miasto licyjskie Tlos rano, potem wąwóz Saklıkent i obiad z pstrąga nad rzeką.",
+      "uk": "День углиб країни: стародавнє лікійське місто Тлос зранку, потім ущелина Саклікент і обід із форелі біля річки.",
+      "ar": "يوم في الداخل: مدينة تلوس الليكية القديمة صباحا ثم وادي ساكليكنت وغداء سمك سلمون مرقط بجانب النهر.",
+      "nl": "Een dag in het binnenland: 's ochtends de oude Lycische stad Tlos, daarna de Saklıkent-kloof en een forellunch aan de rivier."
     },
     "tips": {
       "en": "Bring water shoes, a towel and a change of clothes. Do not enter the gorge after heavy rain.",
       "de": "Wasserschuhe, Handtuch und Wechselkleidung mitbringen. Die Schlucht nach starkem Regen nicht betreten.",
       "ru": "Возьмите обувь для воды, полотенце и сменную одежду. Не заходите в ущелье после сильного дождя.",
-      "tr": "Su ayakkabısı, havlu ve yedek kıyafet alın. Şiddetli yağıştan sonra kanyona girmeyin."
+      "tr": "Su ayakkabısı, havlu ve yedek kıyafet alın. Şiddetli yağıştan sonra kanyona girmeyin.",
+      "pl": "Zabierz buty do wody, ręcznik i ubrania na zmianę. Nie wchodź do wąwozu po ulewnym deszczu.",
+      "uk": "Візьміть взуття для води, рушник і змінний одяг. Не заходьте в ущелину після сильного дощу.",
+      "ar": "أحضر أحذية ماء ومنشفة وملابس بديلة. لا تدخل الوادي بعد المطر الغزير.",
+      "nl": "Neem waterschoenen, een handdoek en droge kleren mee. Ga de kloof niet in na zware regen."
     },
     "stops": [
       {
@@ -201,7 +277,11 @@
           "en": "Start early at the ruins.",
           "de": "Früh bei den Ruinen beginnen.",
           "ru": "Начните рано у руин.",
-          "tr": "Kalıntılarda erken başlayın."
+          "tr": "Kalıntılarda erken başlayın.",
+          "pl": "Zacznij wcześnie przy ruinach.",
+          "uk": "Почніть рано біля руїн.",
+          "ar": "ابدأ مبكرا عند الآثار.",
+          "nl": "Begin vroeg bij de ruïnes."
         }
       },
       {
@@ -210,7 +290,11 @@
           "en": "Walk the gorge in the heat of the day.",
           "de": "Die Schlucht in der Tageshitze durchwandern.",
           "ru": "Пройдите ущелье в жаркое время дня.",
-          "tr": "Günün sıcağında kanyonu yürüyün."
+          "tr": "Günün sıcağında kanyonu yürüyün.",
+          "pl": "Przejdź wąwóz w upale dnia.",
+          "uk": "Пройдіть ущелиною в спеку дня.",
+          "ar": "امشِ في الوادي في حر النهار.",
+          "nl": "Loop de kloof in de hitte van de dag."
         }
       }
     ]

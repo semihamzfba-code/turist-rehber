@@ -206,13 +206,21 @@
       "en": "Where things are",
       "de": "Wo was liegt",
       "ru": "Что где находится",
-      "tr": "Neler nerede"
+      "tr": "Neler nerede",
+      "pl": "Gdzie co jest",
+      "uk": "Що де розташоване",
+      "ar": "أين تقع الأماكن",
+      "nl": "Waar alles ligt"
     },
     "body": {
       "en": "Fethiye is the main town and transport hub. Ölüdeniz and Kayaköy lie south along the coast, Çalış beach is just north of the harbour, and Saklıkent and Tlos are inland, around 40–50 km away. Dolmuş minibuses connect most of them, with more services in summer.",
       "de": "Fethiye ist die Hauptstadt und der Verkehrsknotenpunkt. Ölüdeniz und Kayaköy liegen südlich an der Küste, der Strand von Çalış nördlich des Hafens, Saklıkent und Tlos im Landesinneren in rund 40–50 km Entfernung. Dolmuş-Minibusse verbinden die meisten Ziele, im Sommer mit mehr Verbindungen.",
       "ru": "Фетхие – главный город и транспортный узел. Олюдениз и Каякёй лежат к югу вдоль побережья, пляж Чалыш чуть севернее гавани, а Саклыкент и Тлос – вглубь суши, примерно в 40–50 км. Большинство направлений обслуживают долмуши, летом их больше.",
-      "tr": "Fethiye ana kent ve ulaşım merkezidir. Ölüdeniz ve Kayaköy sahil boyunca güneyde, Çalış plajı limanın hemen kuzeyinde, Saklıkent ve Tlos iç kesimde yaklaşık 40–50 km uzaktadır. Dolmuşlar çoğunu birbirine bağlar; yazın sefer sayısı artar."
+      "tr": "Fethiye ana kent ve ulaşım merkezidir. Ölüdeniz ve Kayaköy sahil boyunca güneyde, Çalış plajı limanın hemen kuzeyinde, Saklıkent ve Tlos iç kesimde yaklaşık 40–50 km uzaktadır. Dolmuşlar çoğunu birbirine bağlar; yazın sefer sayısı artar.",
+      "pl": "Fethiye to główne miasto i węzeł transportowy. Ölüdeniz i Kayaköy leżą na południe wzdłuż wybrzeża, plaża Çalış tuż na północ od portu, a Saklıkent i Tlos w głębi lądu, około 40–50 km stąd. Minibusy dolmuş łączą większość z nich, a latem jest więcej kursów.",
+      "uk": "Фетхіє — головне місто й транспортний вузол. Ölüdeniz і Кайякьой лежать на південь узбережжям, пляж Чаліш — одразу на північ від гавані, а Саклікент і Тлос — углиб країни, приблизно за 40–50 км. Маршрутки-дольмуші сполучають більшість із них, а влітку рейсів більше.",
+      "ar": "فتحية هي البلدة الرئيسية ومركز المواصلات. تقع أولودينيز وكايا كوي جنوبا على الساحل، وشاطئ تشاليش شمال الميناء مباشرة، وساكليكنت وتلوس في الداخل على بعد نحو 40–50 كم. تربط ميني باصات الدولموش معظمها وتزداد الرحلات صيفا.",
+      "nl": "Fethiye is de hoofdstad en het vervoersknooppunt. Ölüdeniz en Kayaköy liggen zuidelijk langs de kust, het strand van Çalış ligt net ten noorden van de haven, en Saklıkent en Tlos liggen in het binnenland op zo'n 40–50 km. Dolmuş-minibussen verbinden de meeste, met meer diensten in de zomer."
     },
     "verify": true
   }
