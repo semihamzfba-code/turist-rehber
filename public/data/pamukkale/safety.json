@@ -150,13 +150,21 @@
       "en": "Slippery surfaces and heat",
       "de": "Rutschige Flächen und Hitze",
       "ru": "Скользкие поверхности и жара",
-      "tr": "Kaygan yüzeyler ve sıcak"
+      "tr": "Kaygan yüzeyler ve sıcak",
+      "pl": "Śliskie powierzchnie i upał",
+      "uk": "Слизькі поверхні та спека",
+      "ar": "الأسطح الزلقة والحر",
+      "nl": "Gladde oppervlakken en hitte"
     },
     "body": {
       "en": "The wet terraces and marble are very slippery; walk slowly and hold on to rails where available. In summer the white surface reflects heat and glare, so carry water and sunglasses. Warm mineral water is not suitable for everyone – ask a doctor if you are unsure.",
       "de": "Die nassen Terrassen und der Marmor sind sehr rutschig; gehen Sie langsam und halten Sie sich, wo vorhanden, an Geländern fest. Im Sommer reflektiert die weiße Fläche Hitze und Blendung; nehmen Sie Wasser und Sonnenbrille mit. Warmes Mineralwasser ist nicht für jeden geeignet – fragen Sie im Zweifel einen Arzt.",
       "ru": "Мокрые террасы и мрамор очень скользкие; идите медленно и держитесь за перила, где они есть. Летом белая поверхность отражает жар и слепит, поэтому берите воду и солнцезащитные очки. Тёплая минеральная вода подходит не всем – при сомнениях спросите врача.",
-      "tr": "Islak teraslar ve mermer çok kaygandır; yavaş yürüyün, korkuluk varsa tutunun. Yazın beyaz yüzey sıcağı ve parlamayı yansıtır; su ve güneş gözlüğü alın. Ilık mineral su herkes için uygun değildir; emin değilseniz doktora danışın."
+      "tr": "Islak teraslar ve mermer çok kaygandır; yavaş yürüyün, korkuluk varsa tutunun. Yazın beyaz yüzey sıcağı ve parlamayı yansıtır; su ve güneş gözlüğü alın. Ilık mineral su herkes için uygun değildir; emin değilseniz doktora danışın.",
+      "pl": "Mokre tarasy i marmur są bardzo śliskie; idź powoli i trzymaj się poręczy tam, gdzie są. Latem biała powierzchnia odbija żar i oślepia, więc noś wodę i okulary przeciwsłoneczne. Ciepła woda mineralna nie jest dla każdego – w razie wątpliwości zapytaj lekarza.",
+      "uk": "Мокрі тераси та мармур дуже слизькі; ходіть повільно й тримайтеся за поручні, де вони є. Влітку біла поверхня відбиває жар і сліпить, тож носіть воду та сонцезахисні окуляри. Тепла мінеральна вода підходить не всім – якщо сумніваєтеся, запитайте лікаря.",
+      "ar": "المدرجات المبلولة والرخام زلقان جداً؛ امشِ ببطء وأمسك الدرابزين حيث وُجد. في الصيف يعكس السطح الأبيض الحرارة والوهج فاحمل ماءً ونظارات شمسية. الماء المعدني الدافئ لا يناسب الجميع – اسأل طبيباً إن كنت غير متأكد.",
+      "nl": "De natte terrassen en het marmer zijn erg glad; loop langzaam en houd je vast aan leuningen waar die zijn. In de zomer weerkaatst het witte oppervlak hitte en schittering, dus neem water en een zonnebril mee. Warm mineraalwater is niet voor iedereen geschikt – vraag een arts als je twijfelt."
     },
     "verify": false
   }

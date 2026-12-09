@@ -174,13 +174,21 @@
       "en": "Respect the terraces",
       "de": "Respekt vor den Terrassen",
       "ru": "Берегите террасы",
-      "tr": "Teraslara saygı"
+      "tr": "Teraslara saygı",
+      "pl": "Szanuj tarasy",
+      "uk": "Поважайте тераси",
+      "ar": "احترم المدرجات",
+      "nl": "Respecteer de terrassen"
     },
     "body": {
       "en": "The travertines are fragile. Walk only on the permitted routes, barefoot where required, and do not break pieces or leave rubbish. Respect the ancient graves of the necropolis and do not climb on the tombs.",
       "de": "Die Sinterterrassen sind empfindlich. Gehen Sie nur auf den erlaubten Wegen, wo verlangt barfuß, brechen Sie keine Stücke ab und lassen Sie keinen Müll zurück. Respektieren Sie die antiken Gräber der Nekropole und klettern Sie nicht auf die Gräber.",
       "ru": "Травертины хрупкие. Ходите только по разрешённым маршрутам, где требуется – босиком, не отламывайте кусочки и не оставляйте мусор. Уважайте древние могилы некрополя и не лазьте по гробницам.",
-      "tr": "Travertenler hassastır. Yalnızca izin verilen yollarda, gereken yerlerde çıplak ayakla yürüyün; parça koparmayın, çöp bırakmayın. Nekropolün antik mezarlarına saygı gösterin, mezarlara tırmanmayın."
+      "tr": "Travertenler hassastır. Yalnızca izin verilen yollarda, gereken yerlerde çıplak ayakla yürüyün; parça koparmayın, çöp bırakmayın. Nekropolün antik mezarlarına saygı gösterin, mezarlara tırmanmayın.",
+      "pl": "Trawertyny są kruche. Chodź tylko dozwolonymi trasami, boso tam, gdzie to wymagane, nie odłamuj kawałków i nie zostawiaj śmieci. Szanuj starożytne groby nekropolii i nie wspinaj się na nagrobki.",
+      "uk": "Травертини крихкі. Ходіть лише дозволеними маршрутами, босоніж там, де це потрібно, не відламуйте шматків і не лишайте сміття. Поважайте стародавні могили некрополя та не залазьте на гробниці.",
+      "ar": "الترافرتين هشّ. امشِ فقط على المسارات المسموحة وحافياً حيث يلزم، ولا تكسر قطعاً ولا تترك نفايات. احترم القبور القديمة في المقبرة ولا تتسلق الأضرحة.",
+      "nl": "Het travertijn is kwetsbaar. Loop alleen op de toegestane routes, waar vereist op blote voeten, breek geen stukken af en laat geen afval achter. Respecteer de oude graven van de necropolis en klim niet op de tombes."
     },
     "verify": false
   }

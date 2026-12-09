@@ -16,19 +16,31 @@
       "en": "Pamukkale in One Day",
       "de": "Pamukkale an einem Tag",
       "ru": "Памуккале за один день",
-      "tr": "Bir Günde Pamukkale"
+      "tr": "Bir Günde Pamukkale",
+      "pl": "Pamukkale w jeden dzień",
+      "uk": "Памуккале за один день",
+      "ar": "باموكالي في يوم واحد",
+      "nl": "Pamukkale in één dag"
     },
     "summary": {
       "en": "Enter from the south gate, walk through Hierapolis and the theatre in the morning, swim at the antique pool, then walk down the terraces barefoot in the late afternoon.",
       "de": "Betreten Sie die Anlage vom Südtor, gehen Sie am Vormittag durch Hierapolis und das Theater, schwimmen Sie im antiken Pool und gehen Sie am späten Nachmittag barfuß die Terrassen hinab.",
       "ru": "Войдите с южных ворот, утром пройдитесь по Иераполису и театру, искупайтесь в античном бассейне и ближе к вечеру спуститесь по террасам босиком.",
-      "tr": "Güney kapıdan girin, sabah Hierapolis ve tiyatroyu gezin, antik havuzda yüzün, öğleden sonra geç terasları çıplak ayakla inin."
+      "tr": "Güney kapıdan girin, sabah Hierapolis ve tiyatroyu gezin, antik havuzda yüzün, öğleden sonra geç terasları çıplak ayakla inin.",
+      "pl": "Wejdź południową bramą, rano przejdź przez Hierapolis i teatr, popływaj w antycznym basenie, a późnym popołudniem zejdź boso po tarasach.",
+      "uk": "Увійдіть південною брамою, вранці пройдіть Єраполіс і театр, поплавайте в античному басейні, а пізно по обіді зійдіть терасами босоніж.",
+      "ar": "ادخل من البوابة الجنوبية، وامشِ صباحاً في هيرابوليس والمسرح، واسبح في المسبح الأثري، ثم انزل المدرجات حافياً في العصر المتأخر.",
+      "nl": "Ga binnen via de zuidpoort, loop 's ochtends door Hierapolis en langs het theater, zwem in het antieke zwembad en loop laat in de middag op blote voeten de terrassen af."
     },
     "tips": {
       "en": "Bring swimwear, a towel, a hat and water; there is little shade. Wear shoes you can carry for the terraces.",
       "de": "Badebekleidung, Handtuch, Hut und Wasser mitbringen; es gibt wenig Schatten. Tragen Sie Schuhe, die Sie auf den Terrassen tragen können.",
       "ru": "Возьмите купальник, полотенце, шляпу и воду; тени мало. Для террас нужна обувь, которую удобно нести в руках.",
-      "tr": "Mayo, havlu, şapka ve su getirin; gölge azdır. Teraslar için elinizde taşıyabileceğiniz ayakkabılar giyin."
+      "tr": "Mayo, havlu, şapka ve su getirin; gölge azdır. Teraslar için elinizde taşıyabileceğiniz ayakkabılar giyin.",
+      "pl": "Zabierz strój kąpielowy, ręcznik, kapelusz i wodę; cienia jest mało. Na tarasy załóż buty, które można nieść w ręku.",
+      "uk": "Візьміть купальник, рушник, капелюх і воду; тіні мало. Для терас одягніть взуття, яке можна нести в руках.",
+      "ar": "أحضر ملابس سباحة ومنشفة وقبعة وماء؛ الظل قليل. البس حذاءً يمكن حمله في اليد عند المدرجات.",
+      "nl": "Neem zwemkleding, een handdoek, een hoed en water mee; er is weinig schaduw. Draag schoenen die je kunt meenemen voor de terrassen."
     },
     "stops": [
       {
@@ -37,7 +49,11 @@
           "en": "Start at the south gate, before the heat.",
           "de": "Am Südtor beginnen, vor der Hitze.",
           "ru": "Начните у южных ворот до жары.",
-          "tr": "Sıcaktan önce güney kapıdan başlayın."
+          "tr": "Sıcaktan önce güney kapıdan başlayın.",
+          "pl": "Zacznij od południowej bramy, przed upałem.",
+          "uk": "Почніть із південної брами, до спеки.",
+          "ar": "ابدأ من البوابة الجنوبية قبل الحر.",
+          "nl": "Begin bij de zuidpoort, voor de hitte."
         }
       },
       {
@@ -46,7 +62,11 @@
           "en": "A warm swim among columns.",
           "de": "Ein warmes Bad zwischen Säulen.",
           "ru": "Тёплое купание среди колонн.",
-          "tr": "Sütunlar arasında ılık bir yüzüş."
+          "tr": "Sütunlar arasında ılık bir yüzüş.",
+          "pl": "Ciepła kąpiel wśród kolumn.",
+          "uk": "Тепле купання серед колон.",
+          "ar": "سباحة دافئة بين الأعمدة.",
+          "nl": "Een warme zwempartij tussen de zuilen."
         }
       },
       {
@@ -55,7 +75,11 @@
           "en": "Walk the terraces down barefoot at sunset light.",
           "de": "Barfuß im Abendlicht die Terrassen hinabgehen.",
           "ru": "Спуститесь по террасам босиком в закатном свете.",
-          "tr": "Gün batımı ışığında terasları çıplak ayakla inin."
+          "tr": "Gün batımı ışığında terasları çıplak ayakla inin.",
+          "pl": "Zejdź boso po tarasach w świetle zachodu.",
+          "uk": "Зійдіть терасами босоніж у світлі заходу сонця.",
+          "ar": "انزل المدرجات حافياً في ضوء الغروب.",
+          "nl": "Loop de terrassen op blote voeten af in het licht van de ondergaande zon."
         }
       }
     ]
@@ -77,19 +101,31 @@
       "en": "Pamukkale and Laodikeia",
       "de": "Pamukkale und Laodikeia",
       "ru": "Памуккале и Лаодикея",
-      "tr": "Pamukkale ve Laodikeia"
+      "tr": "Pamukkale ve Laodikeia",
+      "pl": "Pamukkale i Laodycea",
+      "uk": "Памуккале та Лаодікея",
+      "ar": "باموكالي ولاودكية",
+      "nl": "Pamukkale en Laodicea"
     },
     "summary": {
       "en": "Day one for the terraces and Hierapolis; day two for Laodikeia and a soak at the Karahayıt springs.",
       "de": "Tag eins für die Terrassen und Hierapolis; Tag zwei für Laodikeia und ein Bad in den Quellen von Karahayıt.",
       "ru": "Первый день – террасы и Иераполис; второй – Лаодикея и купание в источниках Карахайыт.",
-      "tr": "Birinci gün teraslar ve Hierapolis; ikinci gün Laodikeia ve Karahayıt kaynaklarında bir kaplıca keyfi."
+      "tr": "Birinci gün teraslar ve Hierapolis; ikinci gün Laodikeia ve Karahayıt kaynaklarında bir kaplıca keyfi.",
+      "pl": "Pierwszy dzień na tarasy i Hierapolis; drugi na Laodyceę i kąpiel w źródłach Karahayıt.",
+      "uk": "Перший день – тераси та Єраполіс; другий – Лаодікея та купання в джерелах Карахаїт.",
+      "ar": "اليوم الأول للمدرجات وهيرابوليس؛ اليوم الثاني للاودكية والاستحمام في ينابيع كراهايت.",
+      "nl": "Dag één voor de terrassen en Hierapolis; dag twee voor Laodicea en een bad in de bronnen van Karahayıt."
     },
     "tips": {
       "en": "Overnight in the village to see the terraces in morning and evening light.",
       "de": "Übernachten Sie im Dorf, um die Terrassen im Morgen- und Abendlicht zu sehen.",
       "ru": "Переночуйте в деревне, чтобы увидеть террасы утром и вечером.",
-      "tr": "Terasları sabah ve akşam ışığında görmek için köyde konaklayın."
+      "tr": "Terasları sabah ve akşam ışığında görmek için köyde konaklayın.",
+      "pl": "Nocleg we wsi pozwala zobaczyć tarasy w porannym i wieczornym świetle.",
+      "uk": "Ночівля в селі дає змогу побачити тераси в ранковому та вечірньому світлі.",
+      "ar": "المبيت في القرية يتيح رؤية المدرجات في ضوء الصباح والمساء.",
+      "nl": "Overnachten in het dorp laat je de terrassen in ochtend- en avondlicht zien."
     },
     "stops": [
       {
@@ -98,7 +134,11 @@
           "en": "Terraces and the evening light.",
           "de": "Terrassen und das Abendlicht.",
           "ru": "Террасы и вечерний свет.",
-          "tr": "Teraslar ve akşam ışığı."
+          "tr": "Teraslar ve akşam ışığı.",
+          "pl": "Tarasy i wieczorne światło.",
+          "uk": "Тераси й вечірнє світло.",
+          "ar": "المدرجات وضوء المساء.",
+          "nl": "Terrassen en het avondlicht."
         },
         "day": 1
       },
@@ -108,7 +148,11 @@
           "en": "The ancient city and necropolis.",
           "de": "Die antike Stadt und die Nekropole.",
           "ru": "Древний город и некрополь.",
-          "tr": "Antik kent ve nekropol."
+          "tr": "Antik kent ve nekropol.",
+          "pl": "Starożytne miasto i nekropolia.",
+          "uk": "Стародавнє місто та некрополь.",
+          "ar": "المدينة القديمة والمقبرة.",
+          "nl": "De oude stad en de necropolis."
         },
         "day": 1
       },
@@ -118,7 +162,11 @@
           "en": "Dinner and a quiet evening.",
           "de": "Abendessen und ein ruhiger Abend.",
           "ru": "Ужин и тихий вечер.",
-          "tr": "Akşam yemeği ve sakin bir akşam."
+          "tr": "Akşam yemeği ve sakin bir akşam.",
+          "pl": "Kolacja i spokojny wieczór.",
+          "uk": "Вечеря та спокійний вечір.",
+          "ar": "العشاء وأمسية هادئة.",
+          "nl": "Diner en een rustige avond."
         },
         "day": 1
       },
@@ -128,7 +176,11 @@
           "en": "A calmer second ancient city.",
           "de": "Eine ruhigere zweite antike Stadt.",
           "ru": "Второй, более спокойный древний город.",
-          "tr": "Daha sakin ikinci bir antik kent."
+          "tr": "Daha sakin ikinci bir antik kent.",
+          "pl": "Spokojniejsze drugie starożytne miasto.",
+          "uk": "Спокійніше друге стародавнє місто.",
+          "ar": "مدينة قديمة ثانية أهدأ.",
+          "nl": "Een rustigere tweede oude stad."
         },
         "day": 2
       },
@@ -138,7 +190,11 @@
           "en": "Soak in the springs.",
           "de": "Ein Bad in den Quellen.",
           "ru": "Купание в источниках.",
-          "tr": "Kaynaklarda kaplıca keyfi."
+          "tr": "Kaynaklarda kaplıca keyfi.",
+          "pl": "Kąpiel w źródłach.",
+          "uk": "Купання в джерелах.",
+          "ar": "استحمام في الينابيع.",
+          "nl": "Een bad in de bronnen."
         },
         "day": 2
       }
@@ -151,25 +207,41 @@
       "en": "Half a day",
       "de": "Halber Tag",
       "ru": "Полдня",
-      "tr": "Yarım gün"
+      "tr": "Yarım gün",
+      "pl": "Pół dnia",
+      "uk": "Пів дня",
+      "ar": "نصف يوم",
+      "nl": "Een halve dag"
     },
     "title": {
       "en": "Terraces in a Few Hours",
       "de": "Terrassen in wenigen Stunden",
       "ru": "Террасы за несколько часов",
-      "tr": "Birkaç Saatte Teraslar"
+      "tr": "Birkaç Saatte Teraslar",
+      "pl": "Tarasy w kilka godzin",
+      "uk": "Тераси за кілька годин",
+      "ar": "المدرجات في ساعات قليلة",
+      "nl": "Terrassen in een paar uur"
     },
     "summary": {
       "en": "A short visit for those on a tight schedule: the terraces and the first part of Hierapolis only.",
       "de": "Ein kurzer Besuch für alle mit knappem Zeitplan: nur die Terrassen und der erste Teil von Hierapolis.",
       "ru": "Короткий визит для тех, у кого мало времени: только террасы и первая часть Иераполиса.",
-      "tr": "Zamanı kısıtlı olanlar için kısa ziyaret: yalnızca teraslar ve Hierapolis'in ilk bölümü."
+      "tr": "Zamanı kısıtlı olanlar için kısa ziyaret: yalnızca teraslar ve Hierapolis'in ilk bölümü.",
+      "pl": "Krótka wizyta dla tych, którzy mają mało czasu: tylko tarasy i początek Hierapolis.",
+      "uk": "Короткий візит для тих, хто обмежений у часі: лише тераси та перша частина Єраполіса.",
+      "ar": "زيارة قصيرة لمن وقته ضيق: المدرجات والجزء الأول من هيرابوليس فقط.",
+      "nl": "Een kort bezoek voor wie weinig tijd heeft: alleen de terrassen en het eerste deel van Hierapolis."
     },
     "tips": {
       "en": "Go early to beat tour buses; the surface is very bright, so bring sunglasses.",
       "de": "Gehen Sie früh, um den Reisebussen zuvorzukommen; die Fläche ist sehr hell, nehmen Sie eine Sonnenbrille mit.",
       "ru": "Идите рано, чтобы опередить туристические автобусы; поверхность очень яркая, возьмите солнцезащитные очки.",
-      "tr": "Tur otobüslerinden önce erken gidin; yüzey çok parlaktır, güneş gözlüğü alın."
+      "tr": "Tur otobüslerinden önce erken gidin; yüzey çok parlaktır, güneş gözlüğü alın.",
+      "pl": "Przyjdź wcześnie, by wyprzedzić autokary wycieczkowe; powierzchnia mocno razi, więc zabierz okulary przeciwsłoneczne.",
+      "uk": "Приходьте рано, щоб випередити туристичні автобуси; поверхня дуже сліпить, тож візьміть сонцезахисні окуляри.",
+      "ar": "احضر مبكراً لتسبق الحافلات السياحية؛ السطح شديد السطوع فأحضر نظارات شمسية.",
+      "nl": "Ga vroeg om de touringcars voor te zijn; het oppervlak is erg fel, dus neem een zonnebril mee."
     },
     "stops": [
       {
@@ -178,7 +250,11 @@
           "en": "Walk up through the terraces.",
           "de": "Durch die Terrassen hinaufgehen.",
           "ru": "Поднимитесь по террасам.",
-          "tr": "Terasların arasından çıkın."
+          "tr": "Terasların arasından çıkın.",
+          "pl": "Wejdź pieszo przez tarasy.",
+          "uk": "Підніміться пішки терасами.",
+          "ar": "اصعد مشياً عبر المدرجات.",
+          "nl": "Loop omhoog via de terrassen."
         }
       },
       {
@@ -187,7 +263,11 @@
           "en": "The theatre and the main street.",
           "de": "Das Theater und die Hauptstraße.",
           "ru": "Театр и главная улица.",
-          "tr": "Tiyatro ve ana cadde."
+          "tr": "Tiyatro ve ana cadde.",
+          "pl": "Teatr i główna ulica.",
+          "uk": "Театр і головна вулиця.",
+          "ar": "المسرح والشارع الرئيسي.",
+          "nl": "Het theater en de hoofdstraat."
         }
       }
     ]
