@@ -628,5 +628,124 @@
   "license": "CC BY-SA 4.0",
   "author": "Helen Owl",
   "title": "File:Şirince, visible city.jpg"
+ },
+ "places/izmir-kordon": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/norway-mountains-houses-port-city-4252178/",
+  "license": "Pixabay Content License",
+  "author": "Randgruppe",
+  "title": "4252178"
+ },
+ "places/izmir-agora": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Izmir_Agora.JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "",
+  "title": "File:Izmir Agora.JPG"
+ },
+ "places/cesme": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Unnamed_Road,_35930_Ala%C3%A7at%C4%B1-%C3%87e%C5%9Fme-%C4%B0zmir,_Turkey_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "author": "Bir_Ege_Hikayesi ©",
+  "title": "File:Unnamed Road, 35930 Alaçatı-Çeşme-İzmir, Turkey - panoramio.jpg"
+ },
+ "food/boyoz": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Boyoz_in_Ankara.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "E4024",
+  "title": "File:Boyoz in Ankara.jpg"
+ },
+ "food/lokma": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:%C4%B0zmir_lokmas%C4%B1.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "The original uploader was Atacameño at Turkish Wikipedia.",
+  "title": "File:İzmir lokması.jpg"
+ },
+ "food/kumru": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Radika_yeme%C4%9Fi.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "E4024",
+  "title": "File:Radika yemeği.jpg"
+ },
+ "food/aegean-herbs": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/canape-salmon-appetizer-crackers-2802/",
+  "license": "Pixabay Content License",
+  "author": "PublicDomainPictures",
+  "title": "2802"
+ },
+ "cities/pamukkale": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Pamukkale.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "CherryX",
+  "title": "File:Pamukkale.jpg"
+ },
+ "places/travertines": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Pamukkale_01.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Bernard Gagnon",
+  "title": "File:Pamukkale 01.jpg"
+ },
+ "places/hierapolis": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Necropolis_of_Hierapolis_03.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Bernard Gagnon",
+  "title": "File:Necropolis of Hierapolis 03.jpg"
+ },
+ "places/cleopatra-pool": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Cleopatra_Antique_pool_(15688240214).jpg",
+  "license": "CC BY 2.0",
+  "author": "shankar s. from Dubai, united arab emirates",
+  "title": "File:Cleopatra Antique pool (15688240214).jpg"
+ },
+ "places/laodikeia": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Laodicea_Ancient_City_2026,_137.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Biologg",
+  "title": "File:Laodicea Ancient City 2026, 137.jpg"
+ },
+ "places/karahayit": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:The_%27red_water%27_pool_(16310837435).jpg",
+  "license": "CC BY 2.0",
+  "author": "shankar s. from Dubai, united arab emirates",
+  "title": "File:The 'red water' pool (16310837435).jpg"
+ },
+ "places/pamukkale-village": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Pamukkale_deposits.jpg",
+  "license": "CC BY 4.0",
+  "author": "Bilovitskiy",
+  "title": "File:Pamukkale deposits.jpg"
+ },
+ "places/denizli": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Pamukkale_002.JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "Ad Meskens/Eva Meskens",
+  "title": "File:Pamukkale 002.JPG"
+ },
+ "food/denizli-kebab": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/calcium-pools-terraces-14979/",
+  "license": "Pixabay Content License",
+  "author": "LoggaWiggler",
+  "title": "14979"
+ },
+ "food/tirit": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Konya_Tiridi.jpg",
+  "license": "CC BY 4.0",
+  "author": "Zafer",
+  "title": "File:Konya Tiridi.jpg"
  }
 }
