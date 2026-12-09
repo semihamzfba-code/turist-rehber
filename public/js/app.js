@@ -13,6 +13,8 @@ const views = {
   now: () => import('./views/now.js'),
   hotel: () => import('./views/hotel.js'),
   menu: () => import('./views/menu.js'),
+  events: () => import('./views/events.js'),
+  event: () => import('./views/events.js'),
   places: () => import('./views/places.js'),
   place: () => import('./views/places.js'),
   map: () => import('./views/map.js'),
@@ -45,7 +47,7 @@ const views = {
   terms: () => import('./views/legal.js'),
   contact: () => import('./views/contact.js'),
 };
-const tabOf = { restaurants: 'restaurants', tours: 'tours', biz: 'restaurants', account: 'more', admin: 'more', home: 'home', now: 'home', hotel: 'more', menu: 'more', places: 'places', place: 'places', map: 'map', routes: 'more', route: 'more',
+const tabOf = { restaurants: 'restaurants', tours: 'tours', biz: 'restaurants', account: 'more', admin: 'more', home: 'home', now: 'home', hotel: 'more', menu: 'more', events: 'more', event: 'more', places: 'places', place: 'places', map: 'map', routes: 'more', route: 'more',
   more: 'more', practical: 'more', phrases: 'more', food: 'more', season: 'more', culture: 'more', safety: 'more',
   currency: 'more', taxi: 'more', tips: 'more', emergency: 'more', transport: 'more',
   search: 'home', mine: 'more', nearby: 'places', settings: 'more',

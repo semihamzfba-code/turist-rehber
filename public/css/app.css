@@ -260,3 +260,5 @@ details.acc summary .ic{margin-right:6px;color:var(--primary)}
 #hotel-fab[hidden]{display:none}#hotel-fab .ic{width:22px;height:22px}
 .hmap{height:300px;border-radius:12px;border:1px solid var(--border);margin:8px 0}
 .stack{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.check{display:flex;align-items:center;gap:8px;margin:8px 0;min-height:44px}.check input{width:22px;height:22px}
+.pcard .ph-fallback{width:96px;min-height:96px}

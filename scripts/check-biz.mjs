@@ -31,6 +31,13 @@ async function page(ctx, { supa }) {
       { yer_id: 'perge', adet: 7, genel: 3.9, manzara: 4.0, deger: 3.2, temizlik: 3.9, ulasim: 3.0, sakin: 4.5 },
       { yer_id: 'aspendos', adet: 2, genel: null, manzara: null, deger: null, temizlik: null, ulasim: null, sakin: null }]) });
     if (u.includes('/rest/v1/puanlar')) return r.request().method() === 'POST' ? r.fulfill({ status: 201, body: '' }) : r.fulfill({ status: 200, contentType: 'application/json', body: '[]' });
+    if (u.includes('/rest/v1/etkinlikler')) { const d = new Date(); const iso = (x) => `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, '0')}-${String(x.getDate()).padStart(2, '0')}`;
+      const day = (n) => { const x = new Date(); x.setDate(x.getDate() + n); return iso(x); };
+      return r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify([
+        { id: 'e1', ad: 'Test Konseri', sehir: 'antalya', mekan: 'Test Sahne', lat: 36.9, lng: 30.7, baslangic: iso(d), bitis: iso(d), saat: '21:00', kategori: 'konser', aciklama: { tr: 'Açıklama', en: 'English text' }, aktif: true, ornek: true, resmi_link: 'https://example.com/e1' },
+        { id: 'e2', ad: 'Test Pazarı', sehir: 'antalya', mekan: null, baslangic: day(3), bitis: day(3), saat: null, kategori: 'pazar', aciklama: {}, aktif: true, ornek: false },
+        { id: 'e3', ad: 'Uzak Festival', sehir: 'antalya', baslangic: day(400), bitis: day(401), kategori: 'festival', aciklama: {}, aktif: true },
+        { id: 'e4', ad: 'İstanbul Sergisi', sehir: 'istanbul', baslangic: iso(d), bitis: iso(d), kategori: 'sergi', aciklama: {}, aktif: true }]) }); }
     if (u.includes('/rest/v1/tiklamalar')) return r.fulfill({ status: 201, body: '' });
     return r.fulfill({ status: 404, contentType: 'application/json', body: '{}' });
   });
@@ -65,6 +72,15 @@ const ctx = await browser.newContext({ viewport: { width: 360, height: 740 }, lo
   await p.goto(base + '#/places'); await p.waitForSelector('[data-sort="sakin"]');
   await p.click('[data-sort="sakin"]'); await p.waitForTimeout(200);
   ok(await p.locator('.plist .pcard').count() === 1 && /perge/.test(await p.locator('.plist .pcard').first().getAttribute('href')), 'places: calmest filter lists only places with >=5 ratings for it');
+  await p.goto(base + '#/events'); await p.waitForSelector('.pcard');
+  ok(await p.locator('.plist .pcard').count() === 2, 'events: this week shows 2 Antalya events (not far-future, not other city): ' + await p.locator('.plist .pcard').count());
+  await p.click('[data-tab="today"]'); ok(await p.locator('.plist .pcard').count() === 1, 'events: today tab');
+  await p.click('[data-tab="week"]'); await p.click('[data-cat="pazar"]'); ok(await p.locator('.plist .pcard').count() === 1, 'events: category filter');
+  await p.click('[data-cat=""]'); await p.check('#ev-all'); ok(await p.locator('.plist .pcard').count() === 3, 'events: all cities');
+  await p.goto(base + '#/event/e1'); await p.waitForSelector('#ev-ics');
+  { const [dl] = await Promise.all([p.waitForEvent('download'), p.click('#ev-ics')]); const txt = require('fs').readFileSync(await dl.path(), 'utf8');
+    ok(/BEGIN:VEVENT/.test(txt) && /SUMMARY:Test Konseri/.test(txt) && /DTSTART:\d{8}T210000/.test(txt), 'events: ics content'); }
+  ok(await p.locator('.badge.warn').count() >= 1, 'events: sample badge');
   await p.goto(base + '#/tours'); await p.waitForSelector('.pcard.biz');
   await p.goto(base + '#/admin'); await p.waitForSelector('h1');
   ok(/giriş yapın/i.test(await p.textContent('main')), 'admin: gate when signed out');
@@ -92,7 +108,7 @@ const ctx = await browser.newContext({ viewport: { width: 360, height: 740 }, lo
   await c2.addInitScript(() => localStorage.setItem('sb.session.v1', JSON.stringify({ access_token: 'x.y.z', refresh_token: 'r', expires_at: 4102444800, user: { id: 'u1', email: 'biri@example.com' } })));
   const p = await c2.newPage(); const reqs = [];
   await p.route('**/*.supabase.co/**', (r) => { const u = r.request().url(); reqs.push(u); if (u.includes('/rpc/ben_admin')) return r.fulfill({ status: 200, contentType: 'application/json', body: 'false' }); return r.fulfill({ status: 200, contentType: 'application/json', body: '[]' }); });
-  for (const h of ['admin', 'admin/stats', 'admin/reviews', 'admin/edit/new']) { await p.goto(base + '#/' + h); await p.waitForTimeout(600); const txt = await p.locator('main').innerText(); ok(/yönetici listesinde değil/.test(txt), `non-admin ${h}: should see the denied message`); ok(!/\+ Yeni ekle|İstatistik|Kaydet/.test(txt), `non-admin ${h}: admin UI leaked`); }
+  for (const h of ['admin', 'admin/stats', 'admin/reviews', 'admin/edit/new', 'admin/events', 'admin/event/new']) { await p.goto(base + '#/' + h); await p.waitForTimeout(600); const txt = await p.locator('main').innerText(); ok(/yönetici listesinde değil/.test(txt), `non-admin ${h}: should see the denied message`); ok(!/\+ Yeni ekle|İstatistik|Kaydet/.test(txt), `non-admin ${h}: admin UI leaked`); }
   ok(!reqs.some((u) => /istatistik|genel_ozet|admin_puanlar|adminler|uye_indirimleri\?select=id,kod/.test(u)), 'non-admin: admin data was requested');
   await c2.close();
 }
@@ -118,6 +134,29 @@ const ctx = await browser.newContext({ viewport: { width: 360, height: 740 }, lo
   const w = await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth); ok(w <= 0, 'rate form: horizontal overflow ' + w);
   ok(bad.length === 0, 'rate form errors: ' + bad.join('|'));
   await c3.close();
+}
+{
+  // admin: event list + add form posts the right body
+  const c4 = await browser.newContext({ viewport: { width: 360, height: 740 }, locale: 'tr' });
+  await c4.addInitScript(() => localStorage.setItem('sb.session.v1', JSON.stringify({ access_token: 'x.y.z', refresh_token: 'r', expires_at: 4102444800, user: { id: 'a1', email: 'admin@example.com' } })));
+  const p = await c4.newPage(); let posted = null; const bad = [];
+  p.on('pageerror', (e) => bad.push(e.message));
+  await p.route('**/*.supabase.co/**', (r) => { const u = r.request().url(); const m = r.request().method();
+    if (u.includes('/rpc/ben_admin')) return r.fulfill({ status: 200, contentType: 'application/json', body: 'true' });
+    if (u.includes('/rest/v1/etkinlikler') && m === 'POST') { posted = r.request().postDataJSON(); return r.fulfill({ status: 201, body: '' }); }
+    if (u.includes('/rest/v1/etkinlikler')) return r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify([{ id: 'x1', ad: 'Örnek konser', sehir: 'antalya', baslangic: '2099-07-01', bitis: '2099-07-01', kategori: 'konser', aktif: false, ornek: true }]) });
+    return r.fulfill({ status: 200, contentType: 'application/json', body: '[]' }); });
+  await p.goto(base + '#/admin/events'); await p.waitForSelector('.adm');
+  ok(/ÖRNEK/.test(await p.locator('.adm').innerText()), 'admin events: sample marked');
+  await p.goto(base + '#/admin/event/new'); await p.waitForSelector('#ef');
+  await p.click('#ef button[type=submit]'); ok(/gerekli/.test(await p.textContent('#e-msg')), 'admin events: name required');
+  await p.fill('#e-ad', 'Deneme Festivali'); await p.fill('#e-bas', '2027-05-01'); await p.fill('#e-res', 'http://x.com'); await p.click('#ef button[type=submit]');
+  ok(/https/.test(await p.textContent('#e-msg')), 'admin events: https link required');
+  await p.fill('#e-res', 'https://example.com/f'); await p.selectOption('#e-kat', 'festival'); await p.click('details summary'); await p.fill('#e-d-en', 'Hello'); await p.fill('#e-d-ar', 'مرحبا'); await p.click('#ef button[type=submit]'); await p.waitForTimeout(400);
+  ok(posted && posted.ad === 'Deneme Festivali' && posted.bitis === '2027-05-01' && posted.kategori === 'festival' && posted.aciklama.en === 'Hello' && posted.aciklama.ar === 'مرحبا' && posted.resmi_link === 'https://example.com/f' && posted.aktif === true, 'admin events: payload ' + JSON.stringify(posted));
+  const w = await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth); ok(w <= 0, 'admin events: overflow ' + w);
+  ok(bad.length === 0, 'admin events errors ' + bad.join('|'));
+  await c4.close();
 }
 await browser.close(); server.close();
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }

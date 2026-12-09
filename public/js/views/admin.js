@@ -24,10 +24,12 @@ export async function render(el, route, ctx) {
   if (sub === 'edit') return edit(el, id, ctx);
   if (sub === 'stats') return stats(el, ctx);
   if (sub === 'reviews') return reviews(el, ctx);
+  if (sub === 'events') return (await import('./admin-events.js')).list(el, ctx, nav('events'));
+  if (sub === 'event') return (await import('./admin-events.js')).edit(el, id, ctx, nav('events'));
   return list(el, ctx);
 }
 
-const nav = (active) => `<div class="chips admin-nav"><a class="chip" href="#/admin" aria-pressed="${active === 'list'}">İşletmeler</a><a class="chip" href="#/admin/stats" aria-pressed="${active === 'stats'}">İstatistik</a><a class="chip" href="#/admin/reviews" aria-pressed="${active === 'reviews'}">Puanlar</a><a class="chip" href="#/admin/edit/new">+ Yeni ekle</a></div>`;
+const nav = (active) => `<div class="chips admin-nav"><a class="chip" href="#/admin" aria-pressed="${active === 'list'}">İşletmeler</a><a class="chip" href="#/admin/stats" aria-pressed="${active === 'stats'}">İstatistik</a><a class="chip" href="#/admin/reviews" aria-pressed="${active === 'reviews'}">Puanlar</a><a class="chip" href="#/admin/events" aria-pressed="${active === 'events'}">Etkinlikler</a><a class="chip" href="#/admin/edit/new">+ Yeni ekle</a></div>`;
 
 async function list(el, { stale }) {
   const [rows, cities] = await Promise.all([rest('isletmeler?select=*&order=tur.asc,sehir.asc,sira.asc,ad.asc'), loadCities()]);
@@ -225,7 +227,7 @@ async function stats(el, { stale }) {
 }
 
 /** Resize to at most 1280 px and encode as WebP in the browser (phones send 5–10 MB originals). */
-async function toWebp(file, max = 1280, q = 0.78) {
+export async function toWebp(file, max = 1280, q = 0.78) {
   try {
     const bmp = await createImageBitmap(file);
     const s = Math.min(1, max / Math.max(bmp.width, bmp.height));
