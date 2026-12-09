@@ -1,0 +1,25 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches-ignore: [main]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
+      - name: Install Playwright (not a project dependency; used only for browser tests)
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: 360px layout test (built site)
+        run: node scripts/check-mobile.mjs dist
+      - name: Offline test
+        run: node scripts/check-offline.mjs

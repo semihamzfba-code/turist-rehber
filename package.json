@@ -1,0 +1,20 @@
+{
+  "name": "turist-rehber",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Four-language (EN/DE/RU/TR) offline-capable tourist guide PWA for Antalya.",
+  "scripts": {
+    "check:i18n": "node scripts/check-i18n.mjs",
+    "check:data": "node scripts/check-data.mjs",
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs public",
+    "serve:dist": "node scripts/serve.mjs dist",
+    "test:unit": "node --test \"tests/*.test.mjs\"",
+    "test:mobile": "node scripts/check-mobile.mjs",
+    "test": "npm run check:i18n && npm run check:data && npm run test:unit"
+  },
+  "devDependencies": {
+    "leaflet": "1.9.4"
+  }
+}

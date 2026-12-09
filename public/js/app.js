@@ -1,0 +1,65 @@
+import { initLang, setLang, getLang, applyStatic, t } from './i18n.js';
+import { startRouter } from './router.js';
+import { esc } from './util.js';
+
+const views = {
+  home: () => import('./views/home.js'),
+  places: () => import('./views/places.js'),
+  place: () => import('./views/places.js'),
+  map: () => import('./views/map.js'),
+  routes: () => import('./views/routes.js'),
+  route: () => import('./views/routes.js'),
+  more: () => import('./views/more.js'),
+  practical: () => import('./views/practical.js'),
+  phrases: () => import('./views/phrases.js'),
+  food: () => import('./views/food.js'),
+};
+const tabOf = { home: 'home', places: 'places', place: 'places', map: 'map', routes: 'routes', route: 'routes',
+  more: 'more', practical: 'more', phrases: 'more', food: 'more' };
+
+const main = document.getElementById('main');
+let current = { name: 'home', params: [] };
+let cleanup = null;
+let renderToken = 0;
+
+async function render(route, { focus = true } = {}) {
+  current = route;
+  const token = ++renderToken;
+  if (cleanup) { try { cleanup(); } catch { /* ignore */ } cleanup = null; }
+  document.querySelectorAll('#tabbar a').forEach((a) => {
+    if (a.dataset.tab === tabOf[route.name]) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+  });
+  const loader = views[route.name];
+  try {
+    if (!loader) throw Object.assign(new Error('not found'), { notFound: true });
+    const mod = await loader();
+    if (token !== renderToken) return;
+    main.innerHTML = '';
+    const result = await mod.render(main, route, { lang: getLang(), t, stale: () => token !== renderToken });
+    if (token !== renderToken) { if (typeof result === 'function') result(); return; }
+    cleanup = typeof result === 'function' ? result : null;
+  } catch (err) {
+    if (token !== renderToken) return;
+    if (err.notFound) main.innerHTML = `<h1>${esc(t('notfound.title'))}</h1><p>${esc(t('notfound.body'))}</p><a class="btn" href="#/">${esc(t('nav.home'))}</a>`;
+    else { console.error(err); main.innerHTML = `<p class="note" role="alert">${esc(t('common.error'))}</p>`; }
+  }
+  if (focus) { window.scrollTo(0, 0); main.focus({ preventScroll: true }); }
+}
+
+async function boot() {
+  await initLang();
+  applyStatic();
+  const sel = document.getElementById('lang-select');
+  sel.value = getLang();
+  sel.addEventListener('change', async () => {
+    await setLang(sel.value);
+    applyStatic();
+    document.getElementById('announcer').textContent = t('a11y.updated');
+    render(current, { focus: false });
+  });
+  startRouter((r) => render(r));
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    navigator.serviceWorker.register('sw.js').catch(() => { /* offline support is optional */ });
+  }
+}
+boot();

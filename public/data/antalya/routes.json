@@ -1,0 +1,48 @@
+[
+  {
+    "id": "old-town-walk",
+    "kind": "walk",
+    "duration_label": { "en": "Half day", "de": "Halber Tag", "ru": "Полдня", "tr": "Yarım gün" },
+    "title": { "en": "Old Town Walk", "de": "Altstadt-Spaziergang", "ru": "Прогулка по Старому городу", "tr": "Eski Şehir Yürüyüşü" },
+    "summary": {
+      "en": "An easy, mostly flat-to-gentle walk through Kaleiçi from the main gate to the cliff-top viewpoint. Go in the morning or toward evening.",
+      "de": "Ein einfacher, überwiegend flacher bis sanft ansteigender Spaziergang durch Kaleiçi vom Haupttor bis zum Aussichtspunkt an der Klippe. Am besten morgens oder gegen Abend.",
+      "ru": "Лёгкая прогулка по Калеичи, в основном по ровной или слегка наклонной местности: от главных ворот до смотровой площадки на скале. Лучше утром или ближе к вечеру.",
+      "tr": "Ana kapıdan falez üstündeki manzara noktasına kadar Kaleiçi'nde, çoğunlukla düz ya da hafif eğimli, kolay bir yürüyüş. Sabah veya akşama doğru gidin."
+    },
+    "stops": [
+      { "place": "hadrian-gate", "note": { "en": "Start at the three-arched gate and step through into the old town.", "de": "Beginnen Sie am dreibogigen Tor und gehen Sie in die Altstadt hinein.", "ru": "Начните у ворот с тремя арками и войдите в старый город.", "tr": "Üç kemerli kapıdan başlayın ve eski şehre girin." } },
+      { "place": "yivli-minare", "note": { "en": "Follow the lanes to the fluted minaret; stop for tea nearby.", "de": "Folgen Sie den Gassen zum gerillten Minarett; machen Sie in der Nähe eine Teepause.", "ru": "По улочкам дойдите до рифлёного минарета; рядом можно выпить чаю.", "tr": "Sokaklardan yivli minareye ilerleyin; yakınlarda çay molası verin." } },
+      { "place": "kaleici", "note": { "en": "Wander toward the old harbour; there is no fixed path – let the lanes lead you.", "de": "Schlendern Sie Richtung Alter Hafen; es gibt keinen festen Weg – lassen Sie sich von den Gassen leiten.", "ru": "Идите к старой гавани; чёткого маршрута нет – доверьтесь улочкам.", "tr": "Eski limana doğru dolaşın; sabit bir yol yok, sokaklar sizi yönlendirsin." } },
+      { "place": "hidirlik-tower", "note": { "en": "Finish at the cliff-edge tower for sea views, ideally close to sunset.", "de": "Enden Sie am Turm am Klippenrand mit Meerblick, am besten kurz vor Sonnenuntergang.", "ru": "Закончите у башни на краю скалы с видом на море, лучше ближе к закату.", "tr": "Falez kenarındaki kulede deniz manzarasıyla bitirin; ideal olarak gün batımına yakın." } }
+    ],
+    "tips": {
+      "en": "Wear shoes with grip: the stone lanes are polished and slippery. Carry water in summer.",
+      "de": "Tragen Sie Schuhe mit Profil: Die Steingassen sind blank poliert und rutschig. Im Sommer Wasser mitnehmen.",
+      "ru": "Обувь с протектором: каменные улочки отполированы и скользкие. Летом берите воду.",
+      "tr": "Tabanı tutuşlu ayakkabı giyin: taş sokaklar cilalanmış ve kaygandır. Yazın su taşıyın."
+    }
+  },
+  {
+    "id": "ancient-cities-day",
+    "kind": "ancient",
+    "duration_label": { "en": "Full day", "de": "Ganzer Tag", "ru": "Целый день", "tr": "Tam gün" },
+    "title": { "en": "Perge and Aspendos in One Day", "de": "Perge und Aspendos an einem Tag", "ru": "Перге и Аспендос за один день", "tr": "Bir Günde Perge ve Aspendos" },
+    "summary": {
+      "en": "Two of the best-known ancient sites near Antalya on one trip. Easiest by tour, taxi or rental car. Start early; both sites are exposed to the sun.",
+      "de": "Zwei der bekanntesten antiken Stätten bei Antalya an einem Ausflug. Am einfachsten per Tour, Taxi oder Mietwagen. Früh starten; beide Stätten liegen in der Sonne.",
+      "ru": "Две самые известные античные достопримечательности близ Антальи за одну поездку. Проще всего – экскурсия, такси или аренда машины. Начинайте рано: оба места открыты солнцу.",
+      "tr": "Antalya yakınındaki en bilinen iki antik alan tek gezide. En kolayı tur, taksi veya kiralık araçtır. Erken başlayın; iki alan da güneşe açıktır."
+    },
+    "stops": [
+      { "place": "perge", "note": { "en": "Start here in the morning. Allow time for the colonnaded street and the stadium.", "de": "Beginnen Sie hier am Vormittag. Planen Sie Zeit für die Säulenstraße und das Stadion ein.", "ru": "Начните здесь с утра. Оставьте время на колоннаду и стадион.", "tr": "Sabah burada başlayın. Sütunlu cadde ve stadyum için zaman ayırın." } },
+      { "place": "aspendos", "note": { "en": "Continue east for the theatre in the afternoon; the stage is a good place to test the acoustics.", "de": "Fahren Sie am Nachmittag weiter nach Osten zum Theater; auf der Bühne lässt sich die Akustik gut testen.", "ru": "Во второй половине дня поезжайте на восток к театру; на сцене можно проверить акустику.", "tr": "Öğleden sonra doğuya, tiyatroya devam edin; sahnede akustiği denemek güzeldir." } }
+    ],
+    "tips": {
+      "en": "Bring water, hat and sun protection. Check opening hours and ticket prices in advance, and agree on a taxi price before you set off.",
+      "de": "Wasser, Hut und Sonnenschutz mitnehmen. Öffnungszeiten und Eintrittspreise vorher prüfen und den Taxipreis vor der Abfahrt vereinbaren.",
+      "ru": "Возьмите воду, головной убор и солнцезащитный крем. Заранее уточните часы работы и цены на билеты, а цену такси согласуйте до выезда.",
+      "tr": "Su, şapka ve güneş koruyucu alın. Çalışma saatlerini ve bilet fiyatlarını önceden kontrol edin; yola çıkmadan önce taksi ücretini konuşun."
+    }
+  }
+]

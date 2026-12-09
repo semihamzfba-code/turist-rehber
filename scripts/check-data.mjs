@@ -1,0 +1,108 @@
+// Validates city data files: required fields, complete EN/DE/RU/TR text, valid references.
+import { readFileSync, existsSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+
+const LANGS = ['en', 'de', 'ru', 'tr'];
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const CATEGORIES = ['history', 'nature', 'beach', 'museum', 'neighborhood'];
+const FEES = ['free', 'paid', 'varies'];
+const ROUTE_KINDS = ['walk', 'ancient'];
+const PHRASE_GROUPS = ['basics', 'food', 'getting_around', 'emergency'];
+const ALLERGENS = ['sesame', 'nuts', 'gluten', 'dairy', 'egg', 'fish'];
+
+export function checkData(dataDir = path.join(root, 'public/data')) {
+  const errors = [];
+  const err = (m) => errors.push(m);
+  const read = (rel) => JSON.parse(readFileSync(path.join(dataDir, rel), 'utf8'));
+
+  const loc = (where, obj, langs = LANGS) => {
+    if (!obj || typeof obj !== 'object') return err(`${where}: missing localized text`);
+    for (const l of langs) if (typeof obj[l] !== 'string' || !obj[l].trim()) err(`${where}: missing "${l}" text`);
+    for (const k of Object.keys(obj)) if (!langs.includes(k)) err(`${where}: unexpected language "${k}"`);
+  };
+  const unique = (where, ids) => {
+    const seen = new Set();
+    for (const id of ids) { if (seen.has(id)) err(`${where}: duplicate id "${id}"`); seen.add(id); }
+  };
+
+  const cities = read('cities.json');
+  if (!cities.cities.some((c) => c.id === cities.default)) err('cities.json: default city not in list');
+  unique('cities.json', cities.cities.map((c) => c.id));
+
+  for (const city of cities.cities) {
+    const dir = city.id;
+    loc(`${dir}: city name`, city.name);
+    const [[s, w], [n, e]] = city.bounds;
+    for (const f of ['places', 'routes', 'food', 'phrases', 'practical']) {
+      if (!existsSync(path.join(dataDir, dir, `${f}.json`))) err(`${dir}/${f}.json missing`);
+    }
+    if (errors.length) continue;
+
+    const places = read(`${dir}/places.json`);
+    unique(`${dir}/places`, places.map((p) => p.id));
+    for (const p of places) {
+      const w0 = `${dir}/places/${p.id}`;
+      if (!/^[a-z0-9-]+$/.test(p.id)) err(`${w0}: id must be kebab-case`);
+      if (!CATEGORIES.includes(p.category)) err(`${w0}: bad category "${p.category}"`);
+      if (!Array.isArray(p.coords) || p.coords.length !== 2 || p.coords.some((n0) => typeof n0 !== 'number')) err(`${w0}: coords must be [lat,lng]`);
+      else if (p.coords[0] < s || p.coords[0] > n || p.coords[1] < w || p.coords[1] > e) err(`${w0}: coords outside city bounds`);
+      if (!Array.isArray(p.duration) || p.duration.length !== 2 || p.duration[0] > p.duration[1] || p.duration[0] <= 0) err(`${w0}: duration must be [minHours,maxHours]`);
+      for (const f of ['name', 'summary', 'best_time', 'getting_there', 'accessibility']) loc(`${w0}.${f}`, p[f]);
+      if (!p.entry || !FEES.includes(p.entry.fee)) err(`${w0}: entry.fee must be one of ${FEES}`);
+      else {
+        loc(`${w0}.entry.note`, p.entry.note);
+        if (typeof p.entry.verified !== 'boolean') err(`${w0}: entry.verified must be boolean`);
+        if (p.entry.verified && !/^\d{4}-\d{2}-\d{2}$/.test(p.entry.verified_on || '')) err(`${w0}: verified entry needs verified_on (YYYY-MM-DD)`);
+        if ('price_try' in p.entry && p.entry.verified !== true) err(`${w0}: price_try may only be set when verified`);
+      }
+    }
+    const placeIds = new Set(places.map((p) => p.id));
+
+    const routes = read(`${dir}/routes.json`);
+    unique(`${dir}/routes`, routes.map((r) => r.id));
+    for (const r of routes) {
+      const w0 = `${dir}/routes/${r.id}`;
+      if (!ROUTE_KINDS.includes(r.kind)) err(`${w0}: bad kind`);
+      for (const f of ['title', 'summary', 'duration_label', 'tips']) loc(`${w0}.${f}`, r[f]);
+      if (!Array.isArray(r.stops) || !r.stops.length) err(`${w0}: needs stops`);
+      for (const [i, st] of (r.stops || []).entries()) {
+        if (!placeIds.has(st.place)) err(`${w0}: stop ${i + 1} references unknown place "${st.place}"`);
+        loc(`${w0}.stops[${i}].note`, st.note);
+      }
+    }
+
+    const food = read(`${dir}/food.json`);
+    unique(`${dir}/food`, food.map((f) => f.id));
+    for (const f of food) {
+      const w0 = `${dir}/food/${f.id}`;
+      loc(`${w0}.name`, f.name); loc(`${w0}.description`, f.description);
+      if (typeof f.vegetarian !== 'boolean' || typeof f.local !== 'boolean') err(`${w0}: vegetarian/local must be boolean`);
+      for (const a of f.allergens || []) if (!ALLERGENS.includes(a)) err(`${w0}: unknown allergen "${a}"`);
+    }
+
+    const phrases = read(`${dir}/phrases.json`);
+    unique(`${dir}/phrases`, phrases.map((p) => p.id));
+    for (const p of phrases) {
+      const w0 = `${dir}/phrases/${p.id}`;
+      if (!PHRASE_GROUPS.includes(p.group)) err(`${w0}: bad group`);
+      if (!p.tr || !p.tr.trim()) err(`${w0}: missing Turkish phrase`);
+      loc(`${w0}.pron`, p.pron, ['en', 'de', 'ru']);
+      loc(`${w0}.meaning`, p.meaning, ['en', 'de', 'ru']);
+    }
+
+    const practical = read(`${dir}/practical.json`);
+    unique(`${dir}/practical`, practical.map((c) => c.id));
+    for (const c of practical) {
+      loc(`${dir}/practical/${c.id}.title`, c.title); loc(`${dir}/practical/${c.id}.body`, c.body);
+      if (typeof c.verify !== 'boolean') err(`${dir}/practical/${c.id}: verify must be boolean`);
+    }
+  }
+  return errors;
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const errors = checkData();
+  if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
+  console.log('data OK');
+}

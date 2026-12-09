@@ -1,0 +1,56 @@
+import { esc, loc, formatDuration, osmLink } from '../util.js';
+import { defaultCity, loadCityFile } from '../data.js';
+
+const CATS = ['history', 'nature', 'beach', 'museum', 'neighborhood'];
+
+export async function render(el, route, ctx) {
+  const city = await defaultCity();
+  const places = await loadCityFile(city, 'places');
+  if (ctx.stale()) return;
+  if (route.name === 'place') return detail(el, places, route.params[0], ctx);
+  return list(el, places, ctx);
+}
+
+function list(el, places, { lang, t }) {
+  let cat = 'all';
+  const draw = () => {
+    const shown = places.filter((p) => cat === 'all' || p.category === cat);
+    el.innerHTML = `
+      <h1>${esc(t('places.title'))}</h1>
+      <div class="chips" role="group" aria-label="${esc(t('common.categories'))}">
+        ${['all', ...CATS].map((c) => `<button type="button" class="chip" data-cat="${c}" aria-pressed="${c === cat}">${esc(c === 'all' ? t('common.all') : t('category.' + c))}</button>`).join('')}
+      </div>
+      <div>${shown.map((p) => `
+        <a class="card" href="#/place/${esc(p.id)}">
+          <span class="badge">${esc(t('category.' + p.category))}</span>
+          <span class="badge ${p.entry.fee === 'free' ? '' : 'warn'}">${esc(t('fee.' + p.entry.fee))}</span>
+          <h3>${esc(loc(p.name, lang))}</h3>
+          <p>${esc(loc(p.summary, lang).split('. ')[0])}.</p>
+        </a>`).join('')}</div>`;
+    el.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => { cat = b.dataset.cat; draw(); el.querySelector(`.chip[data-cat="${cat}"]`).focus(); }));
+  };
+  draw();
+}
+
+function detail(el, places, id, { lang, t }) {
+  const p = places.find((x) => x.id === id);
+  if (!p) throw Object.assign(new Error('place not found'), { notFound: true });
+  const approx = p.entry.verified ? '' : `<span class="badge warn">${esc(t('common.verify'))}</span>`;
+  el.innerHTML = `
+    <a class="back" href="#/places">← ${esc(t('places.title'))}</a>
+    <h1>${esc(loc(p.name, lang))}</h1>
+    <p><span class="badge">${esc(t('category.' + p.category))}</span><span class="badge ${p.entry.fee === 'free' ? '' : 'warn'}">${esc(t('fee.' + p.entry.fee))}</span></p>
+    <p>${esc(loc(p.summary, lang))}</p>
+    <dl class="facts">
+      <dt>${esc(t('common.duration'))}</dt><dd>${esc(formatDuration(p.duration, t('common.hours_short'), lang))}</dd>
+      <dt>${esc(t('common.best_time'))}</dt><dd>${esc(loc(p.best_time, lang))}</dd>
+      <dt>${esc(t('common.getting_there'))} ${approx}</dt><dd>${esc(loc(p.getting_there, lang))}</dd>
+      <dt>${esc(t('common.entry'))} ${approx}</dt><dd>${esc(loc(p.entry.note, lang))}</dd>
+      <dt>${esc(t('common.accessibility'))} ${approx}</dt><dd>${esc(loc(p.accessibility, lang))}</dd>
+    </dl>
+    <p class="note">${esc(t('common.approx'))}</p>
+    <div class="actions">
+      <a class="btn" href="#/map?place=${esc(p.id)}">${esc(t('common.show_on_map'))}</a>
+      <a class="btn secondary" href="${osmLink(p.coords)}" target="_blank" rel="noopener">${esc(t('common.open_osm'))}</a>
+    </div>`;
+}

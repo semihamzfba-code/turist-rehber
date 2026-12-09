@@ -1,0 +1,347 @@
+[
+  {
+    "id": "p01",
+    "group": "basics",
+    "tr": "Merhaba",
+    "pron": {
+      "en": "mehr-hah-BAH",
+      "de": "mer-ha-BA",
+      "ru": "мер-ха-БА"
+    },
+    "meaning": {
+      "en": "Hello",
+      "de": "Hallo",
+      "ru": "Здравствуйте"
+    }
+  },
+  {
+    "id": "p02",
+    "group": "basics",
+    "tr": "Günaydın",
+    "pron": {
+      "en": "gew-nye-DUHN",
+      "de": "gü-nai-DIN",
+      "ru": "гюн-ай-ДЫН"
+    },
+    "meaning": {
+      "en": "Good morning",
+      "de": "Guten Morgen",
+      "ru": "Доброе утро"
+    }
+  },
+  {
+    "id": "p03",
+    "group": "basics",
+    "tr": "İyi akşamlar",
+    "pron": {
+      "en": "ee-YEE ahk-shahm-LAHR",
+      "de": "i-ji ak-scham-LAR",
+      "ru": "и-ЙИ акшам-ЛАР"
+    },
+    "meaning": {
+      "en": "Good evening",
+      "de": "Guten Abend",
+      "ru": "Добрый вечер"
+    }
+  },
+  {
+    "id": "p04",
+    "group": "basics",
+    "tr": "Teşekkür ederim",
+    "pron": {
+      "en": "teh-sheh-KEWR eh-deh-REEM",
+      "de": "te-sche-KÜR e-de-RIM",
+      "ru": "тешеккЮр эдерИм"
+    },
+    "meaning": {
+      "en": "Thank you",
+      "de": "Danke",
+      "ru": "Спасибо"
+    }
+  },
+  {
+    "id": "p05",
+    "group": "basics",
+    "tr": "Lütfen",
+    "pron": {
+      "en": "LEWT-fen",
+      "de": "LÜT-fen",
+      "ru": "ЛЮТ-фен"
+    },
+    "meaning": {
+      "en": "Please",
+      "de": "Bitte",
+      "ru": "Пожалуйста"
+    }
+  },
+  {
+    "id": "p06",
+    "group": "basics",
+    "tr": "Evet / Hayır",
+    "pron": {
+      "en": "eh-VET / HAH-yuhr",
+      "de": "e-WET / HA-jır",
+      "ru": "эвЕт / ХА-йыр"
+    },
+    "meaning": {
+      "en": "Yes / No",
+      "de": "Ja / Nein",
+      "ru": "Да / Нет"
+    }
+  },
+  {
+    "id": "p07",
+    "group": "basics",
+    "tr": "Affedersiniz",
+    "pron": {
+      "en": "ahf-feh-DEHR-see-neez",
+      "de": "af-fe-DER-si-niz",
+      "ru": "аффедЕрсиниз"
+    },
+    "meaning": {
+      "en": "Excuse me / Sorry",
+      "de": "Entschuldigung",
+      "ru": "Извините"
+    }
+  },
+  {
+    "id": "p08",
+    "group": "basics",
+    "tr": "Anlamıyorum",
+    "pron": {
+      "en": "AHN-lah-muh-yoh-room",
+      "de": "an-LA-mı-jo-rum",
+      "ru": "анлАмыйорум"
+    },
+    "meaning": {
+      "en": "I don't understand",
+      "de": "Ich verstehe nicht",
+      "ru": "Я не понимаю"
+    }
+  },
+  {
+    "id": "p09",
+    "group": "basics",
+    "tr": "İngilizce biliyor musunuz?",
+    "pron": {
+      "en": "een-gee-LEEZ-jeh bee-lee-YOR moo-soo-NOOZ",
+      "de": "in-gi-LIS-dsche bi-li-JOR mu-su-NUS",
+      "ru": "ингилИзджэ билийОр мусунУз"
+    },
+    "meaning": {
+      "en": "Do you speak English?",
+      "de": "Sprechen Sie Englisch?",
+      "ru": "Вы говорите по-английски?"
+    }
+  },
+  {
+    "id": "p10",
+    "group": "basics",
+    "tr": "Güle güle",
+    "pron": {
+      "en": "gew-LEH gew-LEH",
+      "de": "gü-LE gü-LE",
+      "ru": "гюлЕ гюлЕ"
+    },
+    "meaning": {
+      "en": "Goodbye",
+      "de": "Auf Wiedersehen",
+      "ru": "До свидания"
+    }
+  },
+  {
+    "id": "p11",
+    "group": "food",
+    "tr": "Menü var mı?",
+    "pron": {
+      "en": "meh-NEW vahr muh",
+      "de": "me-NÜ war mı",
+      "ru": "менЮ вар мы"
+    },
+    "meaning": {
+      "en": "Do you have a menu?",
+      "de": "Haben Sie eine Speisekarte?",
+      "ru": "У вас есть меню?"
+    }
+  },
+  {
+    "id": "p12",
+    "group": "food",
+    "tr": "Bu ne kadar?",
+    "pron": {
+      "en": "boo neh kah-DAHR",
+      "de": "bu ne ka-DAR",
+      "ru": "бу нэ кадАр"
+    },
+    "meaning": {
+      "en": "How much is this?",
+      "de": "Wie viel kostet das?",
+      "ru": "Сколько это стоит?"
+    }
+  },
+  {
+    "id": "p13",
+    "group": "food",
+    "tr": "Su, lütfen",
+    "pron": {
+      "en": "soo LEWT-fen",
+      "de": "su LÜT-fen",
+      "ru": "су, ЛЮТ-фен"
+    },
+    "meaning": {
+      "en": "Water, please",
+      "de": "Wasser, bitte",
+      "ru": "Воду, пожалуйста"
+    }
+  },
+  {
+    "id": "p14",
+    "group": "food",
+    "tr": "Hesap, lütfen",
+    "pron": {
+      "en": "heh-SAHP LEWT-fen",
+      "de": "he-SAP LÜT-fen",
+      "ru": "хесАп, ЛЮТ-фен"
+    },
+    "meaning": {
+      "en": "The bill, please",
+      "de": "Die Rechnung, bitte",
+      "ru": "Счёт, пожалуйста"
+    }
+  },
+  {
+    "id": "p15",
+    "group": "food",
+    "tr": "Vejetaryen yemeği var mı?",
+    "pron": {
+      "en": "veh-zheh-tahr-YEHN yeh-meh-EE vahr muh",
+      "de": "we-sche-tar-JEN je-me-I war mı",
+      "ru": "вежетарьЕн емеЫ вар мы"
+    },
+    "meaning": {
+      "en": "Do you have vegetarian dishes?",
+      "de": "Haben Sie vegetarische Gerichte?",
+      "ru": "Есть ли вегетарианские блюда?"
+    }
+  },
+  {
+    "id": "p16",
+    "group": "food",
+    "tr": "Fıstık alerjim var",
+    "pron": {
+      "en": "fuhs-TUHK ah-lehr-ZHEEM vahr",
+      "de": "fıs-TIK a-ler-SCHIM war",
+      "ru": "фыстЫк алержИм вар"
+    },
+    "meaning": {
+      "en": "I am allergic to peanuts",
+      "de": "Ich bin allergisch gegen Erdnüsse",
+      "ru": "У меня аллергия на арахис"
+    }
+  },
+  {
+    "id": "p17",
+    "group": "getting_around",
+    "tr": "Havalimanına gitmek istiyorum",
+    "pron": {
+      "en": "hah-vah-lee-mah-nuh-NAH geet-MEK ees-tee-yoh-ROOM",
+      "de": "ha-wa-li-ma-nı-NA git-MEK is-ti-jo-RUM",
+      "ru": "хавалиманЫна гитмЭк истийорУм"
+    },
+    "meaning": {
+      "en": "I want to go to the airport",
+      "de": "Ich möchte zum Flughafen",
+      "ru": "Я хочу поехать в аэропорт"
+    }
+  },
+  {
+    "id": "p18",
+    "group": "getting_around",
+    "tr": "Taksimetreyi açın, lütfen",
+    "pron": {
+      "en": "tahk-see-MET-reh-yee ah-CHUHN LEWT-fen",
+      "de": "tak-si-MET-re-ji a-TSCHIN LÜT-fen",
+      "ru": "таксимЕтрейи ачЫн, ЛЮТ-фен"
+    },
+    "meaning": {
+      "en": "Please turn on the meter",
+      "de": "Bitte schalten Sie das Taxameter ein",
+      "ru": "Включите, пожалуйста, счётчик"
+    }
+  },
+  {
+    "id": "p19",
+    "group": "getting_around",
+    "tr": "Burada durabilir misiniz?",
+    "pron": {
+      "en": "boo-rah-DAH doo-rah-bee-LEER mee-see-NEEZ",
+      "de": "bu-ra-DA du-ra-bi-LIR mi-si-NIS",
+      "ru": "бурадА дурабилИр мисинИз"
+    },
+    "meaning": {
+      "en": "Can you stop here?",
+      "de": "Können Sie hier anhalten?",
+      "ru": "Вы можете остановиться здесь?"
+    }
+  },
+  {
+    "id": "p20",
+    "group": "getting_around",
+    "tr": "Tuvalet nerede?",
+    "pron": {
+      "en": "too-vah-LET neh-reh-DEH",
+      "de": "tu-wa-LET ne-re-DE",
+      "ru": "тувалЕт нерЕде"
+    },
+    "meaning": {
+      "en": "Where is the toilet?",
+      "de": "Wo ist die Toilette?",
+      "ru": "Где туалет?"
+    }
+  },
+  {
+    "id": "p21",
+    "group": "emergency",
+    "tr": "Yardım edin!",
+    "pron": {
+      "en": "yahr-DUHM eh-DEEN",
+      "de": "jar-DIM e-DIN",
+      "ru": "ярдЫм эдИн"
+    },
+    "meaning": {
+      "en": "Help!",
+      "de": "Hilfe!",
+      "ru": "Помогите!"
+    }
+  },
+  {
+    "id": "p22",
+    "group": "emergency",
+    "tr": "Doktora ihtiyacım var",
+    "pron": {
+      "en": "dohk-toh-RAH eeh-tee-yah-JUHM vahr",
+      "de": "dok-to-RA ih-ti-ja-DSCHIM war",
+      "ru": "докторА ихтияджЫм вар"
+    },
+    "meaning": {
+      "en": "I need a doctor",
+      "de": "Ich brauche einen Arzt",
+      "ru": "Мне нужен врач"
+    }
+  },
+  {
+    "id": "p23",
+    "group": "emergency",
+    "tr": "Ambulans çağırın",
+    "pron": {
+      "en": "ahm-boo-LAHNS chah-uh-RUHN",
+      "de": "am-bu-LANS tscha-ı-RIN",
+      "ru": "амбулАнс чаарЫн"
+    },
+    "meaning": {
+      "en": "Call an ambulance",
+      "de": "Rufen Sie einen Krankenwagen",
+      "ru": "Вызовите скорую помощь"
+    }
+  }
+]

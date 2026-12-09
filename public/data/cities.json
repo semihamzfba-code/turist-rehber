@@ -1,0 +1,12 @@
+{
+  "default": "antalya",
+  "cities": [
+    {
+      "id": "antalya",
+      "name": { "en": "Antalya", "de": "Antalya", "ru": "Анталья", "tr": "Antalya" },
+      "center": [36.8841, 30.7056],
+      "zoom": 10,
+      "bounds": [[36.0, 29.5], [37.4, 32.0]]
+    }
+  ]
+}

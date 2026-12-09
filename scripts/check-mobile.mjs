@@ -1,0 +1,80 @@
+// Smoke + layout test at 360px: every screen in every language must render without console errors,
+// without horizontal overflow, and without text smaller than 12px. Usage: node scripts/check-mobile.mjs [dir]
+// Set SHOTS=<dir> to also save screenshots.
+import { createRequire } from 'node:module';
+import path from 'node:path';
+import { serve } from './serve.mjs';
+
+const require = createRequire(import.meta.url);
+const { chromium } = require('playwright');
+const dir = process.argv[2] || 'public';
+const shots = process.env.SHOTS;
+const LANGS = ['en', 'de', 'ru', 'tr'];
+const ROUTES = ['', 'places', 'place/kaleici', 'place/aspendos', 'map', 'map?place=perge', 'routes', 'route/old-town-walk', 'route/ancient-cities-day', 'more', 'practical', 'phrases', 'food', 'nope'];
+const MIN_FONT = 12;
+
+const server = await serve(dir, 0);
+const base = `http://localhost:${server.address().port}/`;
+const browser = await chromium.launch();
+const problems = [];
+let checked = 0;
+
+for (const lang of LANGS) {
+  const ctx = await browser.newContext({ viewport: { width: 360, height: 740 }, deviceScaleFactor: 2, locale: lang, serviceWorkers: 'block' });
+  await ctx.addInitScript((l) => { try { localStorage.setItem('lang', l); } catch {} }, lang);
+  // Map tiles come from the internet; keep the test hermetic.
+  await ctx.route(/tile\.openstreetmap\.org/, (r) => r.abort());
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(String(e)));
+  page.on('console', (m) => { if (m.type() === 'error' && !/tile\.openstreetmap|ERR_FAILED/.test(m.text())) errors.push(m.text()); });
+  for (const r of ROUTES) {
+    const where = `${lang} #/${r}`;
+    errors.length = 0;
+    await page.goto(`${base}#/${r}`);
+    await page.waitForSelector('main h1', { timeout: 5000 }).catch(() => problems.push(`${where}: no h1 rendered`));
+    await page.waitForTimeout(150);
+    const res = await page.evaluate((minFont) => {
+      const de = document.documentElement;
+      const small = [];
+      const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      for (let n; (n = walker.nextNode());) {
+        if (!n.textContent.trim()) continue;
+        const el = n.parentElement;
+        if (el.closest('.leaflet-container, .sr, script, style')) continue;
+        const cs = getComputedStyle(el);
+        if (cs.visibility === 'hidden' || cs.display === 'none') continue;
+        const fs = parseFloat(cs.fontSize);
+        if (fs < minFont) small.push(`${el.tagName.toLowerCase()}(${fs}px): ${n.textContent.trim().slice(0, 30)}`);
+      }
+      const wide = [...document.querySelectorAll('main *, header *, nav *')].filter((e) => {
+        if (e.closest('.leaflet-container')) return false;
+        const b = e.getBoundingClientRect();
+        return b.width > 0 && (b.right > innerWidth + 1 || b.left < -1);
+      }).slice(0, 3).map((e) => e.tagName.toLowerCase() + '.' + e.className);
+      return { overflow: de.scrollWidth - de.clientWidth, small, wide, h1: document.querySelector('main h1')?.textContent };
+    }, MIN_FONT);
+    if (r !== 'nope' && !res.h1) problems.push(`${where}: missing h1`);
+    if (res.overflow > 0) problems.push(`${where}: horizontal overflow ${res.overflow}px`);
+    if (res.wide.length) problems.push(`${where}: elements outside viewport: ${res.wide.join(', ')}`);
+    if (res.small.length) problems.push(`${where}: text under ${MIN_FONT}px: ${res.small.slice(0, 3).join(' | ')}`);
+    for (const e of errors) problems.push(`${where}: console error: ${e}`);
+    if (shots) await page.screenshot({ path: path.join(shots, `${lang}-${r.replace(/[/?=]/g, '_') || 'home'}.png`) });
+    checked++;
+  }
+  // Phrase overlay opens and closes
+  await page.goto(`${base}#/phrases`);
+  await page.waitForSelector('.phrase button');
+  await page.click('.phrase button');
+  if (!(await page.$('.overlay'))) problems.push(`${lang}: phrase overlay did not open`);
+  await page.keyboard.press('Escape');
+  if (await page.$('.overlay')) problems.push(`${lang}: phrase overlay did not close`);
+  // Leaflet map got markers
+  await page.goto(`${base}#/map`);
+  await page.waitForSelector('.leaflet-marker-icon', { timeout: 5000 }).catch(() => problems.push(`${lang}: map markers missing`));
+  await ctx.close();
+}
+await browser.close();
+server.close();
+if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
+console.log(`mobile OK (${checked} screens at 360px)`);
