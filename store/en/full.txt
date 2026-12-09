@@ -19,4 +19,4 @@ HONEST BY DESIGN
 We do not invent ratings, reviews, phone numbers or prices. Where we are not sure about an entry fee, opening time or route, the app says "check locally" and links to the official source. Sponsored placements, if any, are always labelled "Sponsored".
 
 PRIVACY
-No account, no ads tracking, no analytics. Your favourites and route stay on your device. Location is optional and never leaves your phone. Map data © OpenStreetMap contributors, basemap by Protomaps.
+No account needed to use the guide, no ad tracking. Signing in by e-mail is optional (to sync favourites, rate places and use member offers); you can delete your account in the app at any time. Without signing in, favourites and route stay on your device. Location is optional and never leaves your phone. Map data © OpenStreetMap contributors, basemap by Protomaps.

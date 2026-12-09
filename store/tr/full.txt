@@ -19,4 +19,4 @@ DÜRÜST TASARIM
 Puan, yorum, telefon numarası veya fiyat uydurmayız. Giriş ücreti, çalışma saati veya güzergâh konusunda emin olmadığımız yerde uygulama "yerinde kontrol edin" der ve resmî kaynağa bağlantı verir. Sponsorlu yerleşimler varsa her zaman "Sponsorlu" etiketiyle gösterilir.
 
 GİZLİLİK
-Hesap yok, reklam takibi yok, analiz yok. Favorileriniz ve rotanız cihazınızda kalır. Konum isteğe bağlıdır ve telefonunuzdan asla çıkmaz. Harita verisi © OpenStreetMap katkıda bulunanlar, altlık harita Protomaps.
+Rehberi kullanmak için hesap gerekmez, reklam takibi yoktur. E-posta ile giriş isteğe bağlıdır (favori senkronu, yer değerlendirme, üye fırsatları); hesabınızı uygulamadan istediğiniz zaman silebilirsiniz. Giriş yapmazsanız favorileriniz ve rotanız cihazınızda kalır. Konum isteğe bağlıdır ve telefonunuzdan asla çıkmaz. Harita verisi © OpenStreetMap katkıda bulunanlar, altlık harita Protomaps.
