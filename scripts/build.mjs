@@ -1,0 +1,37 @@
+// Copies public/ to dist/ and stamps the service worker with a content hash and precache list.
+import { cpSync, rmSync, readFileSync, writeFileSync, readdirSync, statSync, mkdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const src = path.join(root, 'public');
+const out = path.join(root, 'dist');
+
+function walk(dir, base = dir) {
+  return readdirSync(dir).flatMap((n) => {
+    const p = path.join(dir, n);
+    return statSync(p).isDirectory() ? walk(p, base) : [path.relative(base, p).split(path.sep).join('/')];
+  });
+}
+
+export function build() {
+  rmSync(out, { recursive: true, force: true });
+  mkdirSync(out, { recursive: true });
+  cpSync(src, out, { recursive: true });
+  const files = walk(out).filter((f) => f !== 'sw.js').sort();
+  const hash = createHash('sha256');
+  for (const f of files) { hash.update(f); hash.update(readFileSync(path.join(out, f))); }
+  const version = hash.digest('hex').slice(0, 12);
+  const assets = ['./', ...files];
+  const swPath = path.join(out, 'sw.js');
+  const sw = readFileSync(swPath, 'utf8').replace('__VERSION__', version).replace('__ASSETS__', JSON.stringify(assets));
+  writeFileSync(swPath, sw);
+  writeFileSync(path.join(out, '.nojekyll'), '');
+  return { version, count: assets.length };
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const { version, count } = build();
+  console.log(`built dist/ (${count} precached files, version ${version})`);
+}
