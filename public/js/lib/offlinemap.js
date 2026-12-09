@@ -6,6 +6,9 @@ export const CACHE_NAME = 'offline-map-v1';
 
 const hasCaches = () => typeof caches !== 'undefined';
 
+/** True inside the Capacitor (Android/iOS) shell, where the map file is bundled with the app. */
+export const isNative = () => typeof window !== 'undefined' && !!window.Capacitor?.isNativePlatform?.();
+
 export async function isDownloaded() {
   if (!hasCaches()) return false;
   try { return !!(await (await caches.open(CACHE_NAME)).match(MAP_URL)); } catch { return false; }
@@ -52,6 +55,12 @@ export class BufferSource {
 
 /** Returns a PMTiles object if the offline copy exists, otherwise null. */
 export async function offlineArchive(PMTiles) {
+  if (isNative()) {
+    // The app package already contains the map; read it fully once (no HTTP range support is assumed in the app shell).
+    const res = await fetch(MAP_URL);
+    if (!res.ok) throw new Error(`bundled map: ${res.status}`);
+    return new PMTiles(new BufferSource(await res.arrayBuffer()));
+  }
   if (!(await isDownloaded())) return null;
   const hit = await (await caches.open(CACHE_NAME)).match(MAP_URL);
   return new PMTiles(new BufferSource(await hit.arrayBuffer()));
