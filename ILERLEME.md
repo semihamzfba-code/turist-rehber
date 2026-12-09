@@ -1,9 +1,9 @@
 # İLERLEME
 
 - **Tarih:** 2026-12-09
-- **Son biten madde:** Faz 2 – 24 mekanın tamamı (15 yeni; açıklama, süre, en iyi saat, ulaşım, giriş notu, erişilebilirlik)
+- **Son biten madde:** Faz 2 – rotalar (1/3/5 gün, aile, bütçe, antik kentler, doğa; gün gruplu gösterim)
 - **Şu an yapılan:** Faz 2 – Antalya içeriğini derinleştir
-- **Sıradaki adım:** Faz 2 rotalar (1/3/5 gün, aile, bütçe, antik kentler, doğa)
+- **Sıradaki adım:** Faz 2 mevsim rehberi (ay ay hava, deniz, kalabalık, giyim)
 - **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (canlı, HTTP 200 doğrulandı)
 
 ## Faz 1 özeti

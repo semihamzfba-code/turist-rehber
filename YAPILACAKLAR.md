@@ -18,7 +18,7 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 
 ## FAZ 2 – Antalya içeriğini derinleştir
 - [x] Yerler: Kaleiçi, Hadrian Kapısı, Yivli Minare, Hıdırlık Kulesi, Antalya Müzesi, Düden ve Kurşunlu şelaleleri, Manavgat Şelalesi, Perge, Aspendos, Side, Termessos, Phaselis, Olimpos, Myra (Demre), Kekova, Köprülü Kanyon, Tünektepe teleferik, Konyaaltı ve Lara plajları, Kemer, Kaş, Kaputaş — her birinde açıklama, ne kadar sürer, en iyi saat, ulaşım, giriş bilgisi (yaklaşık, tarihli), erişilebilirlik notu
-- [ ] Rotalar: 1 gün, 3 gün, 5 gün; çocuklu aile, bütçe, antik kentler, doğa rotası
+- [x] Rotalar: 1 gün, 3 gün, 5 gün; çocuklu aile, bütçe, antik kentler, doğa rotası
 - [ ] Mevsim rehberi: ay ay hava, deniz sıcaklığı, kalabalık, ne giyilir
 - [ ] Kültür ve görgü: cami ziyareti kuralları, kıyafet, Ramazan dönemi, selamlaşma
 - [ ] Güvenlik: güneş ve sıcak çarpması, plaj bayrakları, sık görülen turist tuzakları ve dolandırıcılıklar

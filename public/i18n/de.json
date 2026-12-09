@@ -77,5 +77,10 @@
   "category.town": "Orte & Küste",
   "category.activity": "Aktivitäten",
   "common.coords_approx": "Die Position auf der Karte ist ungefähr",
-  "common.written": "Stand der Angaben: {date}"
+  "common.written": "Stand der Angaben: {date}",
+  "routes.day": "Tag {n}",
+  "routes.kind.itinerary": "Reiseplan",
+  "routes.kind.family": "Familie",
+  "routes.kind.budget": "Günstig",
+  "routes.kind.nature": "Natur"
 }

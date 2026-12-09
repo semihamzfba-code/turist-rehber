@@ -77,5 +77,10 @@
   "category.town": "Kasabalar ve kıyı",
   "category.activity": "Aktiviteler",
   "common.coords_approx": "Haritadaki konum yaklaşıktır",
-  "common.written": "Bilgi tarihi: {date}"
+  "common.written": "Bilgi tarihi: {date}",
+  "routes.day": "{n}. gün",
+  "routes.kind.itinerary": "Program",
+  "routes.kind.family": "Aile",
+  "routes.kind.budget": "Bütçe",
+  "routes.kind.nature": "Doğa"
 }

@@ -77,5 +77,10 @@
   "category.town": "Towns & coast",
   "category.activity": "Activities",
   "common.coords_approx": "Location on the map is approximate",
-  "common.written": "Info written: {date}"
+  "common.written": "Info written: {date}",
+  "routes.day": "Day {n}",
+  "routes.kind.itinerary": "Itinerary",
+  "routes.kind.family": "Family",
+  "routes.kind.budget": "Budget",
+  "routes.kind.nature": "Nature"
 }

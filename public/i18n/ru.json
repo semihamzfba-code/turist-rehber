@@ -77,5 +77,10 @@
   "category.town": "Города и побережье",
   "category.activity": "Активности",
   "common.coords_approx": "Положение на карте приблизительное",
-  "common.written": "Сведения записаны: {date}"
+  "common.written": "Сведения записаны: {date}",
+  "routes.day": "День {n}",
+  "routes.kind.itinerary": "Программа",
+  "routes.kind.family": "Семья",
+  "routes.kind.budget": "Бюджет",
+  "routes.kind.nature": "Природа"
 }

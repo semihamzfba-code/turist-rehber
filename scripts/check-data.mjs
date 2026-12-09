@@ -7,7 +7,7 @@ const LANGS = ['en', 'de', 'ru', 'tr'];
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CATEGORIES = ['history', 'nature', 'beach', 'museum', 'neighborhood', 'town', 'activity'];
 const FEES = ['free', 'paid', 'varies'];
-const ROUTE_KINDS = ['walk', 'ancient'];
+const ROUTE_KINDS = ['walk', 'ancient', 'itinerary', 'family', 'budget', 'nature'];
 const PHRASE_GROUPS = ['basics', 'food', 'getting_around', 'emergency'];
 const ALLERGENS = ['sesame', 'nuts', 'gluten', 'dairy', 'egg', 'fish'];
 
@@ -73,6 +73,8 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
       for (const [i, st] of (r.stops || []).entries()) {
         if (!placeIds.has(st.place)) err(`${w0}: stop ${i + 1} references unknown place "${st.place}"`);
         loc(`${w0}.stops[${i}].note`, st.note);
+        if ('day' in st && !(Number.isInteger(st.day) && st.day >= 1)) err(`${w0}: stop ${i + 1} has invalid day`);
+        if (i > 0 && (st.day ?? 1) < (r.stops[i - 1].day ?? 1)) err(`${w0}: stop ${i + 1} day goes backwards`);
       }
     }
 
