@@ -88,7 +88,7 @@ Her madde 360px genişlikte ve 4 dilde kontrol edilir.
 - [x] 4. Ana sayfa alt yazıları ("Yerler – 24 yıl", "Harita – Harita"): anlamlı alt yazılar; tüm alt yazılar 4 dilde kontrol edilsin
 - [x] 5. Uygulama adı "Türkiye Cep Rehberi", tek bir config dosyasından değişebilsin: başlık, manifest, ikon, sekme başlığı, mağaza metinleri
 - [x] 6. Sayfa geçişinde beyaz ekran yerine iskelet (skeleton) yükleme
-- [ ] 7. Döviz çevirici: sonuç giriş alanının üstünde ve büyük; yazarken anında hesap; klavye açıkken görünür; hızlı tutar butonları 10, 50, 100, 500
+- [x] 7. Döviz çevirici: sonuç giriş alanının üstünde ve büyük; yazarken anında hesap; klavye açıkken görünür; hızlı tutar butonları 10, 50, 100, 500
 
 ### Tasarım
 - [ ] 8. Fotoğraflar (yer, şehir, yemek, rota): Pixabay API (`PIXABAY_API_KEY` ortam değişkeni) veya Wikimedia Commons serbest lisanslı; depoya indir, WebP'ye çevir, küçült; kaynaklar `KAYNAKLAR.md`'de; Google fotoğrafı yok
@@ -104,4 +104,31 @@ Her madde 360px genişlikte ve 4 dilde kontrol edilir.
   - [ ] 14d. Paylaşılabilir rota bağlantısı
 - [ ] 15. Tutarlı tasarım: tek renk paleti, tek yazı tipi ailesi, kartlarda aynı köşe yuvarlaklığı ve gölge, emoji yerine tek ikon seti (Lucide)
 - [ ] Mağaza metinleri (kısa/uzun/anahtar kelime, 4 dil) ve ekran görüntüleri: yeni ad, çok şehirli kapsam ve yeni özelliklere göre yeniden (madde 5'in devamı; özellikler bitince)
+- [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
+
+## FAZ 11 – Üyelik, yönetim paneli, önerilen restoranlar ve turlar
+Supabase adresi ve herkese açık (publishable) anahtar tek config dosyasında; gizli (secret/service_role) anahtar hiçbir yerde yok. Hiçbir işletme verisi uydurulmaz: içerik yalnızca yönetim panelinden girilir.
+
+### Veritabanı
+- [ ] 1. `supabase/kurulum.sql`: tablolar (isletmeler, profiller, favoriler, uye_indirimleri, tiklamalar, adminler), RLS kuralları, depolama kovası; tekrar çalıştırılabilir
+- [ ] 2. README'ye telefondan adım adım kurulum (SQL Editor) ve ilk admin e-postasını ekleme
+
+### Önerilen restoranlar ve turlar
+- [ ] 3. Config dosyası + Supabase istemcisi (kütüphane yok, REST/Auth uç noktaları), çökmeyen çevrimdışı davranış ve son kaydedilen hal
+- [ ] 4. "Restoranlar" ve "Turlar" ana bölümleri: alt menüde, ana sayfada, liste ve detay, "Anlaşmalı işletme" etiketi, puan/yorum yok
+- [ ] 5. Butonlar: WhatsApp ile rezervasyon (tarih, saat, kişi, isim formu; TR mesaj + turist dili), Ara, Yol tarifi, Bilgi al
+- [ ] 6. Tıklama sayacı (anonim): görüntülenme, WhatsApp, arama, yol tarifi
+
+### Üyelik
+- [ ] 7. E-posta (sihirli link) ve Google ile giriş; üyesiz tam kullanım; Google ayar adımları README'de; kayıtta açık onay kutusu
+- [ ] 8. Profil (ad, ülke, dil), favoriler ve rotaların cihazlar arası eşitlenmesi, hesabı ve verileri silme
+- [ ] 9. Üyelere özel indirim: QR/kısa kod, kullanım sayacı
+- [ ] 10. Gizlilik politikası ve şartlar üyelik/veri işleme bilgisiyle güncellensin (4 dil)
+
+### Yönetim paneli (/admin)
+- [ ] 11. Yalnızca `adminler` tablosundaki e-postalar; telefona uygun tek sütun, büyük butonlar
+- [ ] 12. İşletme listesi: ara, filtrele (restoran/tur, şehir, aktif); tek dokunuşla aktif/pasif ve öne çıkar
+- [ ] 13. Ekle/düzenle formu: tüm alanlar, telefondan fotoğraf yükleme (küçült + WebP), haritadan konum seçme, önizleme
+- [ ] 14. İstatistik: son 30 gün görüntülenme/WhatsApp/arama/yol tarifi, aylık rapor özeti (kopyalanabilir), üye sayısı ve indirim kodu kullanımı
+- [ ] 15. Testler (360px, 4 dil), `DOGRULANACAK.md` ve "BENDEN BEKLENEN" (SQL çalıştırma, admin e-postası)
 - [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki

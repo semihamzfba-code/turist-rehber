@@ -1,7 +1,7 @@
 # İLERLEME
 
 - **Tarih:** 2026-12-09
-- **Son biten madde:** Faz 10 – 6: sayfa geçişlerinde iskelet (skeleton) yükleme, testle doğrulandı
+- **Son biten madde:** Faz 10 – 7: döviz çevirici – büyük sonuç kutusu girişin üstünde, anında hesap, ekranda yapışkan (klavye açıkken görünür), hızlı tutar 10/50/100/500
 - **Şu an yapılan:** Faz 10 (düzeltme ve tasarım) maddeleri sırayla
 - **Sıradaki adım:** Faz 10'daki ilk işaretlenmemiş madde (YAPILACAKLAR.md)
 - **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (canlı; son birleşen: Faz 9, PR #9)

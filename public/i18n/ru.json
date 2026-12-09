@@ -266,5 +266,8 @@
   "home.destination": "Направление",
   "home.sub.map": "Все места на одной карте – Анталья и без интернета",
   "home.sub.routes": "Готовые маршруты и планы на день",
-  "home.sub.map_plain": "Все места на одной карте"
+  "home.sub.map_plain": "Все места на одной карте",
+  "currency.quick": "Быстрые суммы",
+  "currency.rate": "1 {from} = {rate} {to}",
+  "currency.result": "Результат"
 }

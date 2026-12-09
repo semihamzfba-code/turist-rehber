@@ -102,14 +102,20 @@ for (const lang of LANGS) {
   await page.fill('#cur-amount', '10');
   await page.selectOption('#cur-from', 'EUR');
   await page.selectOption('#cur-to', 'TRY');
-  await page.waitForFunction(() => /1[\s.,\u00a0\u202f]*00/.test(document.querySelector('#cur-result')?.textContent ?? ''), null, { timeout: 15000 })
-    .catch(() => problems.push(`${lang}: currency result not shown (${'#cur-result'})`));
+  await page.waitForFunction(() => /1[\s.,\u00a0\u202f]*00/.test(document.querySelector('#cur-big')?.textContent ?? ''), null, { timeout: 15000 })
+    .catch(() => problems.push(`${lang}: currency result not shown`));
+  // quick amounts calculate at once; the result sits above the input and stays in view when the page scrolls
+  await page.click('[data-q="50"]');
+  if (!/5[\s.,\u00a0\u202f]*00/.test(await page.textContent('#cur-big'))) problems.push(`${lang}: quick amount 50 not converted: ${await page.textContent('#cur-big')}`);
+  const geo = await page.evaluate(() => { window.scrollBy(0, 400); const c = document.getElementById('cur-card').getBoundingClientRect(); return { top: c.top, above: c.bottom <= document.getElementById('cur-amount').getBoundingClientRect().top || window.scrollY > 0, bigPx: parseFloat(getComputedStyle(document.getElementById('cur-big')).fontSize) }; });
+  if (geo.top < 0 || geo.top > 120) problems.push(`${lang}: currency result not kept in view while scrolling (top ${geo.top})`);
+  if (geo.bigPx < 30) problems.push(`${lang}: currency result too small (${geo.bigPx}px)`);
   rateMode = 'fail';
   await page.goto(`${base}#/emergency`);
   await page.goto(`${base}#/currency`);
   await page.waitForFunction(() => document.querySelector('#cur-status')?.textContent.length > 0 && document.querySelector('#cur-refresh')?.disabled === false, null, { timeout: 15000 })
     .catch(() => problems.push(`${lang}: currency offline state not reached`));
-  if (!(await page.textContent('#cur-result')).trim()) problems.push(`${lang}: no saved-rate conversion while offline`);
+  if (!((await page.textContent('#cur-big')).trim() !== '–')) problems.push(`${lang}: no saved-rate conversion while offline`);
   // Tip calculator
   await page.goto(`${base}#/tips`);
   await page.fill('#tip-bill', '200');

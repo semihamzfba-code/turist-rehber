@@ -266,5 +266,8 @@
   "home.destination": "Reiseziel",
   "home.sub.map": "Alle Orte auf einer Karte – Antalya auch offline",
   "home.sub.routes": "Fertige Tagespläne und Routen",
-  "home.sub.map_plain": "Alle Orte auf einer Karte"
+  "home.sub.map_plain": "Alle Orte auf einer Karte",
+  "currency.quick": "Schnellbeträge",
+  "currency.rate": "1 {from} = {rate} {to}",
+  "currency.result": "Ergebnis"
 }

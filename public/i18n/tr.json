@@ -266,5 +266,8 @@
   "home.destination": "Gidilecek yer",
   "home.sub.map": "Tüm yerler tek haritada – Antalya internetsiz de çalışır",
   "home.sub.routes": "Hazır günlük planlar ve rotalar",
-  "home.sub.map_plain": "Tüm yerler tek haritada"
+  "home.sub.map_plain": "Tüm yerler tek haritada",
+  "currency.quick": "Hızlı tutarlar",
+  "currency.rate": "1 {from} = {rate} {to}",
+  "currency.result": "Sonuç"
 }
