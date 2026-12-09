@@ -25,11 +25,17 @@ const views = {
   culture: () => import('./views/cards.js'),
   safety: () => import('./views/cards.js'),
   settings: () => import('./views/settings.js'),
+  'add-business': () => import('./views/business.js'),
+  premium: () => import('./views/premium.js'),
+  privacy: () => import('./views/legal.js'),
+  terms: () => import('./views/legal.js'),
+  contact: () => import('./views/contact.js'),
 };
 const tabOf = { home: 'home', places: 'places', place: 'places', map: 'map', routes: 'routes', route: 'routes',
   more: 'more', practical: 'more', phrases: 'more', food: 'more', season: 'more', culture: 'more', safety: 'more',
   currency: 'more', tips: 'more', emergency: 'more', transport: 'more',
-  search: 'home', mine: 'more', nearby: 'places', settings: 'more' };
+  search: 'home', mine: 'more', nearby: 'places', settings: 'more',
+  'add-business': 'more', premium: 'more', privacy: 'more', terms: 'more', contact: 'more' };
 
 const main = document.getElementById('main');
 let current = { name: 'home', params: [] };

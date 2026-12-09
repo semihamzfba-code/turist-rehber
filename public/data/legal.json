@@ -1,0 +1,236 @@
+{
+  "updated": "2026-12-09",
+  "privacy": {
+    "sections": [
+      {
+        "id": "who",
+        "title": {
+          "en": "Who we are",
+          "de": "Wer wir sind",
+          "ru": "Кто мы",
+          "tr": "Biz kimiz"
+        },
+        "body": {
+          "en": "This guide is a free information app. The person responsible for it (data controller) is {controller}. Contact: {email}. The app has no user accounts.",
+          "de": "Dieser Reiseführer ist eine kostenlose Informations-App. Verantwortlich (Verantwortlicher im Sinne der DSGVO) ist {controller}. Kontakt: {email}. Die App hat keine Benutzerkonten.",
+          "ru": "Этот путеводитель — бесплатное информационное приложение. Ответственное лицо (оператор данных): {controller}. Контакт: {email}. В приложении нет учётных записей.",
+          "tr": "Bu rehber ücretsiz bir bilgi uygulamasıdır. Sorumlu kişi (veri sorumlusu): {controller}. İletişim: {email}. Uygulamada kullanıcı hesabı yoktur."
+        }
+      },
+      {
+        "id": "device",
+        "title": {
+          "en": "What stays on your device",
+          "de": "Was auf Ihrem Gerät bleibt",
+          "ru": "Что остаётся на вашем устройстве",
+          "tr": "Cihazınızda kalanlar"
+        },
+        "body": {
+          "en": "Your language, favourites, \"My route\", display settings (theme, text size), the last exchange rates and – if you choose to save it – the offline map are stored only in your browser (local storage and cache storage). They are never sent to us. We do not use cookies. Clearing the site data in your browser removes all of it.",
+          "de": "Ihre Sprache, Favoriten, „Meine Route“, Darstellungseinstellungen (Design, Schriftgröße), die zuletzt geladenen Wechselkurse und – falls Sie ihn speichern – die Offline-Karte liegen nur in Ihrem Browser (Local Storage und Cache Storage). Sie werden nie an uns gesendet. Wir verwenden keine Cookies. Wenn Sie die Websitedaten im Browser löschen, ist alles entfernt.",
+          "ru": "Язык, избранное, «Мой маршрут», настройки оформления (тема, размер текста), последние курсы валют и — если вы решите сохранить — офлайн-карта хранятся только в вашем браузере (local storage и cache storage). Нам они не передаются. Мы не используем файлы cookie. Очистка данных сайта в браузере удаляет всё это.",
+          "tr": "Dil seçiminiz, favoriler, \"Benim rotam\", görünüm ayarları (tema, yazı boyutu), son döviz kurları ve – kaydetmeyi seçerseniz – çevrimdışı harita yalnızca tarayıcınızda (local storage ve cache storage) saklanır. Bize hiçbir zaman gönderilmez. Çerez kullanmıyoruz. Tarayıcıdaki site verilerini silmek hepsini kaldırır."
+        }
+      },
+      {
+        "id": "none",
+        "title": {
+          "en": "What we do not collect",
+          "de": "Was wir nicht erheben",
+          "ru": "Что мы не собираем",
+          "tr": "Toplamadıklarımız"
+        },
+        "body": {
+          "en": "No accounts, no analytics or visit counters, no advertising identifiers, no tracking cookies. If you allow location access, your position is used only inside your device to sort nearby places; it is not sent to us or to anyone else. \"Nearby\" also works without location access by picking a starting place.",
+          "de": "Keine Konten, keine Analyse- oder Besucherzähler, keine Werbe-IDs, keine Tracking-Cookies. Wenn Sie den Standortzugriff erlauben, wird Ihre Position nur auf Ihrem Gerät verwendet, um Orte in der Nähe zu sortieren; sie wird weder an uns noch an Dritte gesendet. „In der Nähe“ funktioniert auch ohne Standortzugriff, indem Sie einen Startort wählen.",
+          "ru": "Никаких учётных записей, аналитики и счётчиков посещений, рекламных идентификаторов и cookie для слежки. Если вы разрешите доступ к геопозиции, она используется только внутри устройства для сортировки ближайших мест и не передаётся ни нам, ни третьим лицам. Раздел «Рядом» работает и без доступа к геопозиции — достаточно выбрать начальную точку.",
+          "tr": "Hesap, analiz veya ziyaret sayacı, reklam kimliği ve izleme çerezi yok. Konum iznini verirseniz konumunuz yalnızca cihazınızda, yakındaki yerleri sıralamak için kullanılır; bize veya başkasına gönderilmez. \"Yakınımdakiler\" konum izni olmadan da bir başlangıç yeri seçerek çalışır."
+        }
+      },
+      {
+        "id": "third",
+        "title": {
+          "en": "Services your device contacts",
+          "de": "Dienste, die Ihr Gerät kontaktiert",
+          "ru": "Сервисы, к которым обращается ваше устройство",
+          "tr": "Cihazınızın bağlandığı hizmetler"
+        },
+        "body": {
+          "en": "Hosting: the app is served by GitHub Pages (GitHub, Inc.), which sees your IP address and request data in its server logs. Exchange rates: when you use the currency converter, your device asks open.er-api.com for rates, so that service sees your IP address. Map: the map is normally served from this app's own hosting; only if it cannot load, the standard OpenStreetMap tile server (tile.openstreetmap.org) is used and sees your IP address. Links you open (official websites, OpenStreetMap, WhatsApp) are governed by their own privacy policies.",
+          "de": "Hosting: Die App wird über GitHub Pages (GitHub, Inc.) ausgeliefert; GitHub sieht Ihre IP-Adresse und Anfragedaten in den Server-Logs. Wechselkurse: Beim Währungsrechner fragt Ihr Gerät open.er-api.com nach Kursen; dieser Dienst sieht Ihre IP-Adresse. Karte: Die Karte kommt normalerweise vom eigenen Hosting dieser App; nur wenn sie nicht geladen werden kann, wird der Standard-Kartenserver von OpenStreetMap (tile.openstreetmap.org) genutzt, der Ihre IP-Adresse sieht. Für Links, die Sie öffnen (offizielle Websites, OpenStreetMap, WhatsApp), gelten deren eigene Datenschutzerklärungen.",
+          "ru": "Хостинг: приложение раздаётся через GitHub Pages (GitHub, Inc.); в серверных журналах GitHub видны ваш IP-адрес и данные запроса. Курсы валют: при использовании конвертера устройство запрашивает курсы у open.er-api.com, поэтому этот сервис видит ваш IP-адрес. Карта: обычно карта отдаётся с хостинга самого приложения; только если она не загрузилась, используется стандартный сервер тайлов OpenStreetMap (tile.openstreetmap.org), который видит ваш IP-адрес. На ссылки, которые вы открываете (официальные сайты, OpenStreetMap, WhatsApp), распространяются их собственные политики конфиденциальности.",
+          "tr": "Barındırma: Uygulama GitHub Pages (GitHub, Inc.) üzerinden sunulur; GitHub sunucu kayıtlarında IP adresinizi ve istek verilerinizi görür. Döviz kurları: Döviz çeviriciyi kullandığınızda cihazınız kurlar için open.er-api.com'a bağlanır; bu hizmet IP adresinizi görür. Harita: Harita normalde bu uygulamanın kendi barındırmasından gelir; yalnızca yüklenemezse standart OpenStreetMap karo sunucusu (tile.openstreetmap.org) kullanılır ve IP adresinizi görür. Açtığınız bağlantılar (resmî siteler, OpenStreetMap, WhatsApp) kendi gizlilik politikalarına tabidir."
+        }
+      },
+      {
+        "id": "form",
+        "title": {
+          "en": "\"Add your business\" form",
+          "de": "Formular „Betrieb eintragen“",
+          "ru": "Форма «Добавьте своё заведение»",
+          "tr": "\"İşletmenizi ekleyin\" formu"
+        },
+        "body": {
+          "en": "What you type in the form is only used on your device to prepare a message. Nothing is sent until you tap the WhatsApp button yourself. If you send it, the site owner receives your message and your WhatsApp number (and WhatsApp/Meta process it under their own terms). We use it only to answer your request and delete it when it is no longer needed. Please do not include sensitive personal data.",
+          "de": "Was Sie im Formular eingeben, wird nur auf Ihrem Gerät genutzt, um eine Nachricht vorzubereiten. Es wird nichts gesendet, bis Sie selbst die WhatsApp-Schaltfläche antippen. Wenn Sie senden, erhält der Betreiber der Seite Ihre Nachricht und Ihre WhatsApp-Nummer (WhatsApp/Meta verarbeiten sie nach eigenen Bedingungen). Wir nutzen die Angaben nur zur Beantwortung Ihrer Anfrage und löschen sie, wenn sie nicht mehr gebraucht werden. Bitte geben Sie keine sensiblen personenbezogenen Daten an.",
+          "ru": "Введённое в форму используется только на вашем устройстве для подготовки сообщения. Ничего не отправляется, пока вы сами не нажмёте кнопку WhatsApp. Если вы отправите сообщение, владелец сайта получит его и ваш номер WhatsApp (WhatsApp/Meta обрабатывают данные по своим условиям). Мы используем данные только для ответа на ваш запрос и удаляем их, когда они больше не нужны. Не указывайте, пожалуйста, чувствительные персональные данные.",
+          "tr": "Forma yazdıklarınız yalnızca cihazınızda mesaj hazırlamak için kullanılır. WhatsApp düğmesine kendiniz dokunmadıkça hiçbir şey gönderilmez. Gönderirseniz site sahibi mesajınızı ve WhatsApp numaranızı alır (WhatsApp/Meta kendi koşullarına göre işler). Bilgileri yalnızca talebinizi yanıtlamak için kullanır, artık gerekmediğinde sileriz. Lütfen özel nitelikli kişisel veri yazmayın."
+        }
+      },
+      {
+        "id": "basis",
+        "title": {
+          "en": "Legal basis and retention",
+          "de": "Rechtsgrundlage und Speicherdauer",
+          "ru": "Правовое основание и сроки хранения",
+          "tr": "Hukuki dayanak ve saklama"
+        },
+        "body": {
+          "en": "The app itself does not process personal data about you beyond what your device keeps locally. If you contact us (WhatsApp, e-mail), we process your message to reply to you (GDPR Art. 6(1)(b) and (f); Turkish KVKK Art. 5/2). We keep it only as long as needed for that purpose, then delete it. We do not sell data and do not use it for advertising.",
+          "de": "Die App selbst verarbeitet über das, was Ihr Gerät lokal speichert, hinaus keine personenbezogenen Daten von Ihnen. Wenn Sie uns kontaktieren (WhatsApp, E-Mail), verarbeiten wir Ihre Nachricht, um Ihnen zu antworten (Art. 6 Abs. 1 lit. b und f DSGVO; Art. 5/2 türkisches KVKK). Wir speichern sie nur so lange, wie es dafür nötig ist, und löschen sie dann. Wir verkaufen keine Daten und nutzen sie nicht für Werbung.",
+          "ru": "Само приложение не обрабатывает ваши персональные данные сверх того, что хранит ваше устройство локально. Если вы свяжетесь с нами (WhatsApp, e-mail), мы обрабатываем сообщение, чтобы ответить вам (ст. 6(1)(b) и (f) GDPR; ст. 5/2 турецкого закона KVKK). Мы храним его только столько, сколько нужно для этой цели, затем удаляем. Мы не продаём данные и не используем их для рекламы.",
+          "tr": "Uygulamanın kendisi, cihazınızın yerel olarak sakladıkları dışında sizinle ilgili kişisel veri işlemez. Bizimle iletişime geçerseniz (WhatsApp, e-posta) mesajınızı size yanıt vermek için işleriz (GDPR m. 6/1-b ve f; KVKK m. 5/2). Yalnızca bu amaç için gerektiği kadar saklar, sonra sileriz. Veri satmayız ve reklam için kullanmayız."
+        }
+      },
+      {
+        "id": "rights",
+        "title": {
+          "en": "Your rights",
+          "de": "Ihre Rechte",
+          "ru": "Ваши права",
+          "tr": "Haklarınız"
+        },
+        "body": {
+          "en": "Under the GDPR (Art. 15–21) and the Turkish KVKK (Art. 11) you can ask whether we hold data about you, request a copy, correction or deletion, restrict or object to processing, and withdraw consent. Write to {email}. You may also complain to your local data protection authority or to the Turkish Personal Data Protection Authority (KVKK Kurulu, kvkk.gov.tr).",
+          "de": "Nach der DSGVO (Art. 15–21) und dem türkischen KVKK (Art. 11) können Sie Auskunft darüber verlangen, ob wir Daten über Sie haben, eine Kopie, Berichtigung oder Löschung fordern, die Verarbeitung einschränken oder ihr widersprechen und Einwilligungen widerrufen. Schreiben Sie an {email}. Sie können sich auch bei Ihrer Datenschutzaufsichtsbehörde oder bei der türkischen Datenschutzbehörde (KVKK Kurulu, kvkk.gov.tr) beschweren.",
+          "ru": "Согласно GDPR (ст. 15–21) и турецкому закону KVKK (ст. 11) вы можете узнать, храним ли мы данные о вас, запросить копию, исправление или удаление, ограничить обработку или возразить против неё, а также отозвать согласие. Пишите на {email}. Вы также вправе обратиться в орган по защите данных своей страны или в турецкий орган по защите персональных данных (KVKK Kurulu, kvkk.gov.tr).",
+          "tr": "GDPR (m. 15–21) ve KVKK (m. 11) uyarınca hakkınızda veri tutup tutmadığımızı öğrenme, kopya, düzeltme veya silme isteme, işlemeyi sınırlama veya buna itiraz etme ve rızayı geri alma haklarına sahipsiniz. {email} adresine yazabilirsiniz. Ayrıca bulunduğunuz ülkenin veri koruma otoritesine veya Kişisel Verileri Koruma Kurumu'na (KVKK Kurulu, kvkk.gov.tr) şikâyette bulunabilirsiniz."
+        }
+      },
+      {
+        "id": "children",
+        "title": {
+          "en": "Children and changes",
+          "de": "Kinder und Änderungen",
+          "ru": "Дети и изменения",
+          "tr": "Çocuklar ve değişiklikler"
+        },
+        "body": {
+          "en": "The app is not aimed at children and we do not knowingly collect data from them. If this policy changes, the date at the top of this page changes with it.",
+          "de": "Die App richtet sich nicht an Kinder, und wir erheben wissentlich keine Daten von ihnen. Wenn sich diese Erklärung ändert, ändert sich das Datum oben auf dieser Seite.",
+          "ru": "Приложение не предназначено для детей, и мы сознательно не собираем их данные. Если эта политика изменится, изменится и дата в начале страницы.",
+          "tr": "Uygulama çocuklara yönelik değildir ve bilerek çocuklardan veri toplamayız. Bu politika değişirse sayfanın başındaki tarih de değişir."
+        }
+      }
+    ]
+  },
+  "terms": {
+    "sections": [
+      {
+        "id": "purpose",
+        "title": {
+          "en": "What this app is",
+          "de": "Was diese App ist",
+          "ru": "Что это за приложение",
+          "tr": "Bu uygulama nedir"
+        },
+        "body": {
+          "en": "The guide gives general information for visitors to Antalya. It is not professional, legal, medical or travel advice. Opening hours, prices, entry fees, routes and timetables change; where we are not sure we say so (\"check locally\"). Please confirm important details with the venue or the official source.",
+          "de": "Der Reiseführer gibt allgemeine Informationen für Besucher von Antalya. Er ersetzt keine fachliche, rechtliche, medizinische oder reiserechtliche Beratung. Öffnungszeiten, Preise, Eintritte, Routen und Fahrpläne ändern sich; wo wir unsicher sind, sagen wir es („vor Ort prüfen“). Bitte bestätigen Sie wichtige Angaben beim Anbieter oder bei der offiziellen Stelle.",
+          "ru": "Путеводитель даёт общую информацию для гостей Антальи. Это не профессиональная, юридическая, медицинская или туристическая консультация. Часы работы, цены, стоимость входа, маршруты и расписания меняются; где мы не уверены, мы так и пишем («уточните на месте»). Важные детали подтверждайте у заведения или в официальном источнике.",
+          "tr": "Rehber, Antalya'yı ziyaret edenlere genel bilgi verir. Mesleki, hukuki, tıbbi veya seyahat danışmanlığı değildir. Çalışma saatleri, fiyatlar, giriş ücretleri, güzergâhlar ve tarifeler değişir; emin olmadığımız yerde bunu belirtiriz (\"yerinde kontrol edin\"). Önemli ayrıntıları mekândan veya resmî kaynaktan doğrulayın."
+        }
+      },
+      {
+        "id": "safety",
+        "title": {
+          "en": "Safety and emergencies",
+          "de": "Sicherheit und Notfälle",
+          "ru": "Безопасность и экстренные случаи",
+          "tr": "Güvenlik ve acil durumlar"
+        },
+        "body": {
+          "en": "The app is not an emergency service. In an emergency call 112 (Turkey's emergency number). Outdoor activities, sea and mountain conditions and traffic carry real risk; use your own judgement and follow local warnings.",
+          "de": "Die App ist kein Notdienst. Im Notfall wählen Sie 112 (Notrufnummer der Türkei). Aktivitäten im Freien, See- und Bergverhältnisse und der Verkehr bergen echte Risiken; handeln Sie nach eigenem Urteil und beachten Sie örtliche Warnungen.",
+          "ru": "Приложение не является экстренной службой. В экстренной ситуации звоните 112 (единый номер экстренных служб Турции). Активности на природе, состояние моря и гор, а также дорожное движение связаны с реальным риском; полагайтесь на собственное суждение и следуйте местным предупреждениям.",
+          "tr": "Uygulama bir acil durum hizmeti değildir. Acil durumda 112'yi arayın (Türkiye acil çağrı numarası). Açık hava etkinlikleri, deniz ve dağ koşulları ile trafik gerçek risk taşır; kendi muhakemenize güvenin ve yerel uyarılara uyun."
+        }
+      },
+      {
+        "id": "third",
+        "title": {
+          "en": "Third-party content and maps",
+          "de": "Inhalte Dritter und Karten",
+          "ru": "Сторонний контент и карты",
+          "tr": "Üçüncü taraf içerik ve haritalar"
+        },
+        "body": {
+          "en": "Map data © OpenStreetMap contributors (ODbL); basemap by Protomaps. Libraries (Leaflet, PMTiles, protomaps-leaflet) are used under their BSD licences. Links lead to websites we do not control; we are not responsible for their content. Exchange rates come from a third-party service and are indicative only, not an offer to trade.",
+          "de": "Kartendaten © OpenStreetMap-Mitwirkende (ODbL); Basiskarte von Protomaps. Bibliotheken (Leaflet, PMTiles, protomaps-leaflet) werden unter ihren BSD-Lizenzen genutzt. Links führen zu Websites, die wir nicht kontrollieren; für deren Inhalte sind wir nicht verantwortlich. Wechselkurse stammen von einem Drittdienst und sind nur Richtwerte, kein Handelsangebot.",
+          "ru": "Данные карты © участники OpenStreetMap (ODbL); основа карты — Protomaps. Библиотеки (Leaflet, PMTiles, protomaps-leaflet) используются на условиях лицензий BSD. Ссылки ведут на сайты, которые мы не контролируем, и мы не отвечаем за их содержание. Курсы валют предоставляет сторонний сервис; они ориентировочные и не являются предложением сделки.",
+          "tr": "Harita verisi © OpenStreetMap katkıda bulunanlar (ODbL); altlık harita Protomaps. Kütüphaneler (Leaflet, PMTiles, protomaps-leaflet) BSD lisansları altında kullanılır. Bağlantılar kontrolümüzde olmayan sitelere gider; içeriklerinden sorumlu değiliz. Döviz kurları üçüncü taraf bir hizmetten gelir, yalnızca gösterge niteliğindedir; işlem teklifi değildir."
+        }
+      },
+      {
+        "id": "sponsored",
+        "title": {
+          "en": "Sponsored content and partner links",
+          "de": "Gesponserte Inhalte und Partnerlinks",
+          "ru": "Спонсорский контент и партнёрские ссылки",
+          "tr": "Sponsorlu içerik ve ortaklık bağlantıları"
+        },
+        "body": {
+          "en": "Paid placements are always labelled \"Sponsored\" and shown only until their end date. Partner links are marked and may earn us a commission at no extra cost to you. Payments never change safety information or our description of a place.",
+          "de": "Bezahlte Platzierungen sind immer als „Gesponsert“ gekennzeichnet und werden nur bis zu ihrem Enddatum angezeigt. Partnerlinks sind markiert und können uns ohne Mehrkosten für Sie eine Provision einbringen. Zahlungen ändern nie Sicherheitshinweise oder unsere Beschreibung eines Ortes.",
+          "ru": "Платные размещения всегда помечены «Спонсор» и показываются только до даты окончания. Партнёрские ссылки помечены и могут приносить нам комиссию без дополнительных затрат для вас. Оплата никогда не меняет информацию о безопасности и наше описание места.",
+          "tr": "Ücretli yerleşimler her zaman \"Sponsorlu\" olarak işaretlenir ve yalnızca bitiş tarihine kadar gösterilir. Ortaklık bağlantıları işaretlidir ve size ek maliyet olmadan bize komisyon kazandırabilir. Ödemeler güvenlik bilgisini veya bir yer hakkındaki anlatımımızı asla değiştirmez."
+        }
+      },
+      {
+        "id": "ip",
+        "title": {
+          "en": "Our content",
+          "de": "Unsere Inhalte",
+          "ru": "Наш контент",
+          "tr": "İçeriğimiz"
+        },
+        "body": {
+          "en": "The texts and design of this guide belong to {controller}. You may use the app for personal travel. Please do not copy or republish the texts in bulk without permission. Third-party components stay under their own licences.",
+          "de": "Die Texte und das Design dieses Reiseführers gehören {controller}. Sie dürfen die App für private Reisen nutzen. Bitte kopieren oder veröffentlichen Sie die Texte nicht massenhaft ohne Erlaubnis. Komponenten Dritter bleiben unter ihren eigenen Lizenzen.",
+          "ru": "Тексты и дизайн этого путеводителя принадлежат {controller}. Вы можете пользоваться приложением для личных поездок. Пожалуйста, не копируйте и не публикуйте тексты массово без разрешения. Сторонние компоненты остаются под своими лицензиями.",
+          "tr": "Bu rehberin metinleri ve tasarımı {controller} kişisine aittir. Uygulamayı kişisel seyahatleriniz için kullanabilirsiniz. Lütfen metinleri izinsiz toplu olarak kopyalamayın veya yeniden yayımlamayın. Üçüncü taraf bileşenler kendi lisansları altındadır."
+        }
+      },
+      {
+        "id": "liability",
+        "title": {
+          "en": "Availability and liability",
+          "de": "Verfügbarkeit und Haftung",
+          "ru": "Доступность и ответственность",
+          "tr": "Erişilebilirlik ve sorumluluk"
+        },
+        "body": {
+          "en": "The app is provided free and \"as is\"; it may change or stop at any time. To the extent the law allows, we are not liable for losses caused by relying on it. Nothing here limits liability that cannot be limited by law or your mandatory consumer rights.",
+          "de": "Die App wird kostenlos und „wie besehen“ bereitgestellt; sie kann sich jederzeit ändern oder eingestellt werden. Soweit gesetzlich zulässig, haften wir nicht für Schäden, die durch das Vertrauen auf die App entstehen. Nichts hier beschränkt eine Haftung, die gesetzlich nicht beschränkt werden kann, oder Ihre zwingenden Verbraucherrechte.",
+          "ru": "Приложение предоставляется бесплатно и «как есть»; оно может измениться или быть закрыто в любой момент. В пределах, допускаемых законом, мы не отвечаем за убытки, вызванные доверием к приложению. Ничто здесь не ограничивает ответственность, которую закон не позволяет ограничить, и ваши обязательные права потребителя.",
+          "tr": "Uygulama ücretsiz ve \"olduğu gibi\" sunulur; her an değişebilir veya durdurulabilir. Yasaların izin verdiği ölçüde, uygulamaya güvenmekten doğan zararlardan sorumlu değiliz. Burada yazanlar, yasayla sınırlandırılamayan sorumluluğu veya zorunlu tüketici haklarınızı sınırlamaz."
+        }
+      },
+      {
+        "id": "law",
+        "title": {
+          "en": "Governing law",
+          "de": "Anwendbares Recht",
+          "ru": "Применимое право",
+          "tr": "Uygulanacak hukum"
+        },
+        "body": {
+          "en": "These terms are governed by the laws of the Republic of Türkiye. Mandatory consumer protection rules of the country where you live remain unaffected. Questions about these terms: {email}.",
+          "de": "Diese Bedingungen unterliegen dem Recht der Republik Türkei. Zwingende Verbraucherschutzvorschriften Ihres Wohnsitzlandes bleiben unberührt. Fragen zu diesen Bedingungen: {email}.",
+          "ru": "Эти условия регулируются законодательством Турецкой Республики. Обязательные нормы защиты прав потребителей страны вашего проживания остаются в силе. Вопросы об этих условиях: {email}.",
+          "tr": "Bu şartlara Türkiye Cumhuriyeti hukuku uygulanır. Yaşadığınız ülkenin emredici tüketici koruma kuralları saklıdır. Bu şartlarla ilgili sorular: {email}."
+        }
+      }
+    ]
+  }
+}

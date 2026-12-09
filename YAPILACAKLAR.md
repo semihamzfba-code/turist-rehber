@@ -41,12 +41,12 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] Faz sonu: build + test, PR #4, main'e birleştirme, yayın linki
 
 ## FAZ 5 – Ticari altyapı
-- [ ] Sponsorlu mekan sistemi: `one_cikan` alanı, "Sponsorlu" etiketi, listede üstte gösterim, bitiş tarihi alanı
-- [ ] "İşletmenizi ekleyin" sayfası: bilgileri WhatsApp'a hazır mesaj olarak gönderen form (numara: YER_TUTUCU)
-- [ ] Tur ve aktivite önerilerinde ortaklık linki alanı (şimdilik boş, yapı hazır)
-- [ ] Premium yer tutucusu: reklamsız ve çevrimdışı harita (ödeme sonra)
-- [ ] Gizlilik politikası ve kullanım şartları (KVKK + GDPR, 4 dil), iletişim sayfası
-- [ ] Çerezsiz, kişisel veri toplamayan basit ziyaret sayacı; yoksa hiç ekleme
+- [x] Sponsorlu mekan sistemi: `one_cikan` alanı, "Sponsorlu" etiketi, listede üstte gösterim, bitiş tarihi alanı
+- [x] "İşletmenizi ekleyin" sayfası: bilgileri WhatsApp'a hazır mesaj olarak gönderen form (numara: YER_TUTUCU)
+- [x] Tur ve aktivite önerilerinde ortaklık linki alanı (şimdilik boş, yapı hazır)
+- [x] Premium yer tutucusu: reklamsız ve çevrimdışı harita (ödeme sonra)
+- [x] Gizlilik politikası ve kullanım şartları (KVKK + GDPR, 4 dil), iletişim sayfası
+- [x] Çerezsiz, kişisel veri toplamayan basit ziyaret sayacı; yoksa hiç ekleme (karar: HİÇ EKLENMEDİ; gizlilik politikası "analiz yok" diyor, bkz. docs/SPONSOR_VE_ORTAKLIK.md)
 - [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
 
 ## FAZ 6 – Android (Google Play)

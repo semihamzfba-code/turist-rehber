@@ -10,7 +10,7 @@ const { chromium } = require('playwright');
 const dir = process.argv[2] || 'public';
 const shots = process.env.SHOTS;
 const LANGS = ['en', 'de', 'ru', 'tr'];
-const ROUTES = ['', 'places', 'place/kaleici', 'place/aspendos', 'map', 'map?place=perge', 'routes', 'route/old-town-walk', 'route/ancient-cities-day', 'route/three-days', 'route/five-days', 'route/family', 'route/budget', 'route/nature', 'place/kas', 'place/tunektepe', 'more', 'practical', 'phrases', 'food', 'season', 'culture', 'safety', 'currency', 'tips', 'emergency', 'transport', 'search', 'mine', 'nearby', 'settings', 'map?mine=1', 'nope'];
+const ROUTES = ['', 'places', 'place/kaleici', 'place/aspendos', 'map', 'map?place=perge', 'routes', 'route/old-town-walk', 'route/ancient-cities-day', 'route/three-days', 'route/five-days', 'route/family', 'route/budget', 'route/nature', 'place/kas', 'place/tunektepe', 'more', 'practical', 'phrases', 'food', 'season', 'culture', 'safety', 'currency', 'tips', 'emergency', 'transport', 'search', 'mine', 'nearby', 'settings', 'add-business', 'premium', 'privacy', 'terms', 'contact', 'map?mine=1', 'nope'];
 const MIN_FONT = 12;
 
 const server = await serve(dir, 0);
@@ -132,6 +132,40 @@ for (const lang of LANGS) {
   await page.click('#loc-btn');
   await page.waitForFunction(() => (document.querySelector('#loc-status')?.textContent.length ?? 0) > 0, null, { timeout: 15000 })
     .catch(() => problems.push(`${lang}: no message after location request`));
+  // Business form: preview updates, name is required, copy works; send link hidden while the number is a placeholder
+  await page.goto(`${base}#/add-business`);
+  await page.fill('#biz-name', 'Test Cafe');
+  await page.selectOption('#biz-type', 'hotel');
+  if (!/Business name: Test Cafe/.test(await page.inputValue('#biz-preview')) || !/hotel/.test(await page.inputValue('#biz-preview'))) problems.push(`${lang}: business preview not updated`);
+  if (await page.$('#biz-send')) problems.push(`${lang}: WhatsApp send link shown although the number is a placeholder`);
+  await page.fill('#biz-name', '');
+  await page.click('#biz-copy');
+  if (await page.locator('#biz-err').isHidden()) problems.push(`${lang}: empty business name was not rejected`);
+  // Sponsored placement (test-only fake flag on a copy of the data): label shown, listed first; affiliate link only when https
+  await page.route(/data\/antalya\/places\.json/, async (route) => {
+    const res = await route.fetch();
+    const list = await res.json();
+    const k = list.find((x) => x.id === 'perge');
+    k.one_cikan = true; k.one_cikan_bitis = '2999-12-31'; k.ortaklik_linki = 'https://partner.example/book';
+    await route.fulfill({ response: res, json: list });
+  });
+  await page.goto(`${base}#/places`);
+  await page.reload(); // data files are cached per page load
+  await page.waitForSelector('.badge.sponsor');
+  if ((await page.locator('a.card').first().getAttribute('href')) !== '#/place/perge') problems.push(`${lang}: sponsored place not listed first`);
+  await page.goto(`${base}#/place/perge`);
+  await page.waitForSelector('.badge.sponsor');
+  if (!(await page.$('a[rel~="sponsored"][href="https://partner.example/book"]'))) problems.push(`${lang}: partner link missing`);
+  await page.unroute(/data\/antalya\/places\.json/);
+  await page.reload();
+  // Legal pages are complete in every language and have no unresolved placeholders
+  for (const doc of ['privacy', 'terms']) {
+    await page.goto(`${base}#/${doc}`);
+    await page.waitForSelector('main section h2');
+    const txt = await page.textContent('main');
+    if (/\{(controller|email)\}/.test(txt)) problems.push(`${lang}: ${doc} shows raw placeholder`);
+    if ((await page.locator('main section').count()) < 6) problems.push(`${lang}: ${doc} has too few sections`);
+  }
   // Leaflet map got markers and the self-hosted vector basemap (canvas tiles, no raster fallback note)
   await page.goto(`${base}#/map`);
   await page.waitForSelector('.leaflet-marker-icon', { timeout: 5000 }).catch(() => problems.push(`${lang}: map markers missing`));

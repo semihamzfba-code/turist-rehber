@@ -83,3 +83,58 @@ test('bundled map is a PMTiles v3 archive within the size budget', () => {
   assert.equal(head[7], 3);
   assert.ok(readFileSync(f).length < 60 * 1024 * 1024);
 });
+
+import { isSponsored, sortSponsored, partnerUrl } from '../public/js/lib/sponsor.js';
+import { buildMessage, whatsappUrl } from '../public/js/views/business.js';
+import { CONFIG, isSet, whatsappOk, emailOk } from '../public/js/config.js';
+import { fill } from '../public/js/views/legal.js';
+
+test('sponsored places show first until their end date, then drop back', () => {
+  const day = new Date(2027, 0, 10); // 2027-01-10
+  const places = [
+    { id: 'a', one_cikan: false, one_cikan_bitis: null },
+    { id: 'b', one_cikan: true, one_cikan_bitis: '2027-01-10' },
+    { id: 'c', one_cikan: true, one_cikan_bitis: '2027-01-09' },
+    { id: 'd', one_cikan: true, one_cikan_bitis: '2027-06-30' },
+  ];
+  assert.deepEqual(places.map((p) => isSponsored(p, day)), [false, true, false, true]);
+  assert.deepEqual(sortSponsored(places, day).map((p) => p.id), ['b', 'd', 'a', 'c']);
+  assert.equal(isSponsored({ one_cikan: true, one_cikan_bitis: 'garbage' }, day), false);
+});
+
+test('shipped data has no sponsored places or partner links yet (nothing invented)', () => {
+  for (const p of data('places')) {
+    assert.equal(p.one_cikan, false, p.id);
+    assert.equal(p.ortaklik_linki, '', p.id);
+  }
+});
+
+test('partner links must be https', () => {
+  assert.equal(partnerUrl({ ortaklik_linki: '' }), null);
+  assert.equal(partnerUrl({ ortaklik_linki: 'http://x.example/a' }), null);
+  assert.equal(partnerUrl({ ortaklik_linki: 'javascript:alert(1)' }), null);
+  assert.equal(partnerUrl({ ortaklik_linki: 'https://x.example/a?b=1' }), 'https://x.example/a?b=1');
+});
+
+test('business message and WhatsApp link are built on the device and encoded', () => {
+  const msg = buildMessage({ name: 'Café Ay', type: 'restaurant / café', area: '', contact: '+90 000', website: '', about: 'Line1\nLine2 & more', sponsored: true }, 'tr');
+  assert.match(msg, /Business name: Café Ay/);
+  assert.doesNotMatch(msg, /Area/);
+  assert.match(msg, /sponsored placement/);
+  const url = whatsappUrl('905000000000', msg);
+  assert.ok(url.startsWith('https://wa.me/905000000000?text='));
+  assert.ok(!url.slice(30).includes(' ') && !url.includes('\n'));
+});
+
+test('contact placeholders are recognised as unset, so no broken links are shown', () => {
+  assert.equal(isSet(CONFIG.whatsapp), false);
+  assert.equal(isSet(CONFIG.email), false);
+  assert.equal(isSet('905321112233'), true);
+  assert.equal(whatsappOk('905321112233'), true);
+  assert.equal(whatsappOk('YER_TUTUCU'), false);
+  assert.equal(emailOk('a@b.co'), true);
+  assert.equal(emailOk('YER_TUTUCU'), false);
+  assert.equal(fill('Mail {email} / {controller}', (k) => (k === 'legal.unset' ? '[x]' : k)), 'Mail [x] / [x]');
+});
+
+test('premium stays a placeholder', () => assert.equal(CONFIG.premiumEnabled, false));

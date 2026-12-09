@@ -30,6 +30,20 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
   if (!cities.cities.some((c) => c.id === cities.default)) err('cities.json: default city not in list');
   unique('cities.json', cities.cities.map((c) => c.id));
 
+  if (existsSync(path.join(dataDir, 'legal.json'))) {
+    const legal = read('legal.json');
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(legal.updated || '')) err('legal.json: updated must be YYYY-MM-DD');
+    for (const doc of ['privacy', 'terms']) {
+      const secs = legal[doc]?.sections;
+      if (!Array.isArray(secs) || !secs.length) { err(`legal.json: ${doc} needs sections`); continue; }
+      unique(`legal/${doc}`, secs.map((x) => x.id));
+      for (const sec of secs) {
+        loc(`legal/${doc}/${sec.id}.title`, sec.title); loc(`legal/${doc}/${sec.id}.body`, sec.body);
+        for (const l of LANGS) for (const m of (sec.body?.[l] || '').matchAll(/\{(\w+)\}/g)) if (!['controller', 'email'].includes(m[1])) err(`legal/${doc}/${sec.id}: unknown placeholder {${m[1]}} in ${l}`);
+      }
+    }
+  } else err('legal.json: missing');
+
   for (const city of cities.cities) {
     const dir = city.id;
     loc(`${dir}: city name`, city.name);
@@ -49,6 +63,10 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
         if (!Array.isArray(p.coords) || p.coords.length !== 2 || p.coords.some((n0) => typeof n0 !== 'number')) err(`${w0}: coords must be [lat,lng] or null (unknown)`);
         else if (p.coords[0] < s || p.coords[0] > n || p.coords[1] < w || p.coords[1] > e) err(`${w0}: coords outside city bounds`);
       }
+      if (typeof p.one_cikan !== 'boolean') err(`${w0}: one_cikan must be boolean (false when not sponsored)`);
+      else if (p.one_cikan && !/^\d{4}-\d{2}-\d{2}$/.test(p.one_cikan_bitis || '')) err(`${w0}: sponsored place needs one_cikan_bitis (YYYY-MM-DD)`);
+      else if (!p.one_cikan && p.one_cikan_bitis !== null) err(`${w0}: one_cikan_bitis must be null when not sponsored`);
+      if (typeof p.ortaklik_linki !== 'string' || (p.ortaklik_linki && !/^https:\/\//.test(p.ortaklik_linki))) err(`${w0}: ortaklik_linki must be "" or an https URL`);
       if (typeof p.coords_approx !== 'boolean') err(`${w0}: coords_approx must be boolean`);
       if (!Array.isArray(p.duration) || p.duration.length !== 2 || p.duration[0] > p.duration[1] || p.duration[0] <= 0) err(`${w0}: duration must be [minHours,maxHours]`);
       for (const f of ['name', 'summary', 'best_time', 'getting_there', 'accessibility']) loc(`${w0}.${f}`, p[f]);

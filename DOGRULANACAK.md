@@ -85,3 +85,11 @@ Biçim: `- [ ] [alan] bilgi — neden belirsiz — nasıl doğrulanır`. Doğrul
 - [ ] [Range desteği] Harita dosyası HTTP Range istekleriyle okunuyor; GitHub Pages bunu destekliyor (canlıda 206 yanıtı teyit edildi 2026-12-09). Desteklenmeyen bir barındırıcıda "Haritayı çevrimdışı kaydet" ile bütün dosya indirilir
 - [ ] [harita etiketleri] Etiketler tarayıcı yazı tipiyle çizilir (internetten yazı tipi indirilmez); Kiril/Latin dışı etiketlerin düşük sistem yazı tiplerinde görünümü gerçek cihazda denenmeli
 - [ ] [ekran okuyucu] Otomatik denetim (isim/etiket/h1/dil) geçiyor; TalkBack/VoiceOver ile gerçek cihaz denemesi yapılmadı
+
+## Faz 5 – ticari altyapı ve hukuk
+- [ ] [gizlilik politikası / şartlar] KVKK + GDPR metinleri genel şablon bilgisiyle yazıldı; bir avukat tarafından gözden geçirilmeli (özellikle veri sorumlusu bilgisi, VERBİS yükümlülüğü olup olmadığı, yetkili mahkeme)
+- [ ] [veri sorumlusu ve e-posta] `public/js/config.js` içinde `YER_TUTUCU`; gerçek ad ve e-posta yazılmalı
+- [ ] [GitHub Pages günlükleri] Barındırıcının (GitHub) IP adresini günlüğe yazdığı metinde belirtildi; GitHub'ın güncel şartlarıyla uyumu kontrol edilmeli
+- [ ] [open.er-api.com] Kullanıcının IP adresini gördüğü politikada yazıyor (Faz 3 maddesiyle bağlantılı)
+- [ ] [sponsorlu etiket] Reklam/sponsor işaretleme gereklilikleri (Türkiye Reklam Kurulu, AB tüketici kuralları) ilk gerçek sponsordan önce kontrol edilmeli
+- [ ] [affiliate] Ortaklık programlarının şartları (etiketleme, komisyon beyanı) program seçilince kontrol edilmeli
