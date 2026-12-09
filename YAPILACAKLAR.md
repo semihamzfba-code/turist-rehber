@@ -114,8 +114,8 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] Faz sonu: build + test, PR #11 (Faz 10+11 birlikte), main'e birleştirme
 
 ## FAZ 12 – Son kontrol ve rapor
-- [ ] 1. Tüm ekranlar 4 dil, 360px: kırık link/görsel/çeviri/taşma
-- [ ] 2. Lighthouse 90+
-- [ ] 3. DOGRULANACAK.md güncelle
-- [ ] 4. ILERLEME.md en üstüne SABAH RAPORU
-- [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın kontrolü
+- [x] 1. Tüm ekranlar 4 dil, 360px: kırık link/görsel/çeviri/taşma
+- [x] 2. Lighthouse 90+
+- [x] 3. DOGRULANACAK.md güncelle
+- [x] 4. ILERLEME.md en üstüne SABAH RAPORU
+- [x] Faz sonu: build + test, PR, main'e birleştirme
