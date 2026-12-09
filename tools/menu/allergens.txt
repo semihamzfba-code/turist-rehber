@@ -1,0 +1,11 @@
+# id|en|de|ru|tr|pl|uk|ar|nl
+gluten|gluten (wheat)|Gluten (Weizen)|глютен (пшеница)|gluten (buğday)|gluten (pszenica)|глютен (пшениця)|غلوتين (قمح)|gluten (tarwe)
+dairy|milk / dairy|Milch / Milchprodukte|молоко / молочные продукты|süt / süt ürünleri|mleko / nabiał|молоко / молочні продукти|حليب / ألبان|melk / zuivel
+egg|egg|Ei|яйцо|yumurta|jajko|яйце|بيض|ei
+nuts|tree nuts|Schalenfrüchte|орехи|kuruyemiş|orzechy|горіхи|مكسرات|noten
+sesame|sesame|Sesam|кунжут|susam|sezam|кунжут|سمسم|sesam
+fish|fish|Fisch|рыба|balık|ryby|риба|سمك|vis
+shellfish|shellfish (shrimp)|Krebstiere (Garnelen)|ракообразные (креветки)|kabuklu deniz ürünleri|skorupiaki|ракоподібні|قشريات|schaaldieren
+mollusc|molluscs (mussels, squid)|Weichtiere (Muscheln, Tintenfisch)|моллюски (мидии, кальмар)|yumuşakçalar|mięczaki|молюски|رخويات|weekdieren
+celery|celery|Sellerie|сельдерей|kereviz|seler|селера|كرفس|selderij
+mustard|mustard|Senf|горчица|hardal|gorczyca|гірчиця|خردل|mosterd

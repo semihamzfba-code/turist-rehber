@@ -5,9 +5,16 @@ import * as prefs from './lib/prefs.js';
 import { onCityChange } from './data.js';
 import { skeleton, watchImages, loadImageManifest } from './lib/ui.js';
 import { consumeAuthHash } from './lib/supa.js';
+import { icon } from './lib/icons.js';
+import { getHotel } from './lib/hotel.js';
 
 const views = {
   home: () => import('./views/home.js'),
+  now: () => import('./views/now.js'),
+  hotel: () => import('./views/hotel.js'),
+  menu: () => import('./views/menu.js'),
+  events: () => import('./views/events.js'),
+  event: () => import('./views/events.js'),
   places: () => import('./views/places.js'),
   place: () => import('./views/places.js'),
   map: () => import('./views/map.js'),
@@ -40,7 +47,7 @@ const views = {
   terms: () => import('./views/legal.js'),
   contact: () => import('./views/contact.js'),
 };
-const tabOf = { restaurants: 'restaurants', tours: 'tours', biz: 'restaurants', account: 'more', admin: 'more', home: 'home', places: 'places', place: 'places', map: 'map', routes: 'more', route: 'more',
+const tabOf = { restaurants: 'restaurants', tours: 'tours', biz: 'restaurants', account: 'more', admin: 'more', home: 'home', now: 'home', hotel: 'more', menu: 'more', events: 'more', event: 'more', places: 'places', place: 'places', map: 'map', routes: 'more', route: 'more',
   more: 'more', practical: 'more', phrases: 'more', food: 'more', season: 'more', culture: 'more', safety: 'more',
   currency: 'more', taxi: 'more', tips: 'more', emergency: 'more', transport: 'more',
   search: 'home', mine: 'more', nearby: 'places', settings: 'more',
@@ -77,6 +84,14 @@ async function render(route, { focus = true } = {}) {
   if (focus) { window.scrollTo(0, 0); main.focus({ preventScroll: true }); }
 }
 
+function hotelFab() {
+  let a = document.getElementById('hotel-fab');
+  if (!a) { a = document.createElement('a'); a.id = 'hotel-fab'; a.href = '#/hotel'; document.body.appendChild(a); }
+  const has = !!getHotel();
+  a.hidden = !has;
+  a.innerHTML = `${icon('building-2')}<span>${esc(t('hotel.back'))}</span>`;
+}
+
 async function boot() {
   watchImages();
   await loadImageManifest();
@@ -88,11 +103,12 @@ async function boot() {
   sel.value = getLang();
   sel.addEventListener('change', async () => {
     await setLang(sel.value);
-    applyStatic();
+    applyStatic(); hotelFab();
     document.getElementById('announcer').textContent = t('a11y.updated');
     render(current, { focus: false });
   });
   onCityChange(() => render(current, { focus: false }));
+  hotelFab(); window.addEventListener('hotelchange', hotelFab);
   consumeAuthHash();
   startRouter((r) => render(r));
   if ('serviceWorker' in navigator && location.protocol !== 'file:' && !window.Capacitor?.isNativePlatform?.()) {

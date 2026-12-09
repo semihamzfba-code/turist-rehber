@@ -63,6 +63,21 @@
         }
       },
       {
+        "id": "features",
+        "title": {
+          "en": "Hotel, menu photos, events",
+          "de": "Hotel, Menüfotos, Veranstaltungen",
+          "ru": "Отель, фото меню, события",
+          "tr": "Otel, menü fotoğrafı, etkinlikler"
+        },
+        "body": {
+          "en": "My hotel: the location you save is kept on your device and, only if you are signed in, in your member profile so it follows you to other devices. If you search for an address, only the text you type is sent to the free OpenStreetMap search service (Nominatim); your location and map taps are not. Menu translation: the photo is read on your phone by an on-device text reader and is never uploaded or sent to any server; the reader files are downloaded once from this app's own hosting. Events: the list is loaded from our database (Supabase), which sees your IP address in its logs; no personal data is sent.",
+          "de": "Mein Hotel: Der gespeicherte Standort bleibt auf Ihrem Gerät und – nur wenn Sie angemeldet sind – in Ihrem Mitgliedsprofil, damit er auf andere Geräte folgt. Bei einer Adresssuche wird nur der eingegebene Text an den kostenlosen OpenStreetMap-Suchdienst (Nominatim) gesendet; Ihr Standort und Kartentipps nicht. Menüübersetzung: Das Foto wird auf Ihrem Telefon von einer Texterkennung auf dem Gerät gelesen und niemals hochgeladen oder an einen Server gesendet; die Dateien der Texterkennung werden einmalig vom eigenen Hosting dieser App geladen. Veranstaltungen: Die Liste kommt aus unserer Datenbank (Supabase), die Ihre IP-Adresse in ihren Logs sieht; es werden keine personenbezogenen Daten gesendet.",
+          "ru": "Мой отель: сохранённое местоположение хранится на вашем устройстве и, только если вы вошли в аккаунт, в профиле участника, чтобы оно было и на других устройствах. При поиске адреса бесплатному сервису поиска OpenStreetMap (Nominatim) отправляется только введённый вами текст; ваше местоположение и касания карты не отправляются. Перевод меню: фото читается на вашем телефоне встроенным средством распознавания текста и никогда не загружается и не отправляется на сервер; файлы распознавания один раз загружаются с собственного хостинга приложения. События: список загружается из нашей базы данных (Supabase), которая видит ваш IP-адрес в журналах; персональные данные не отправляются.",
+          "tr": "Otelim: kaydettiğiniz konum cihazınızda, yalnızca giriş yaptıysanız ayrıca üyelik profilinizde saklanır (diğer cihazlarınıza gelsin diye). Adres aratırsanız yalnızca yazdığınız metin ücretsiz OpenStreetMap arama hizmetine (Nominatim) gönderilir; konumunuz ve harita dokunuşlarınız gönderilmez. Menü çevirisi: fotoğraf telefonunuzda, cihaz üzerindeki metin okuyucuyla okunur; hiçbir sunucuya yüklenmez veya gönderilmez; okuyucu dosyaları bu uygulamanın kendi barındırmasından bir kez indirilir. Etkinlikler: liste veritabanımızdan (Supabase) yüklenir, o IP adresinizi günlüklerinde görür; kişisel veri gönderilmez."
+        }
+      },
+      {
         "id": "member",
         "title": {
           "en": "Membership (optional)",

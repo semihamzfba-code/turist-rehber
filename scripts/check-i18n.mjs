@@ -4,7 +4,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
-export const LANGS = ['en', 'de', 'ru', 'tr'];
+export const LANGS = ['en', 'de', 'ru', 'tr', 'pl', 'uk', 'ar', 'nl'];
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 export function checkI18n(dir = path.join(root, 'public/i18n')) {

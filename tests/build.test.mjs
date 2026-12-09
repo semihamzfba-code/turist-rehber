@@ -20,3 +20,11 @@ test('index.html references only existing local files', () => {
     assert.ok(existsSync(new URL(`../public/${ref}`, import.meta.url)), `missing ${ref}`);
   }
 });
+
+test('new-language files are not precached (loaded when selected)', () => {
+  const sw = readFileSync(new URL('../dist/sw.js', import.meta.url), 'utf8');
+  for (const l of ['pl', 'uk', 'ar', 'nl']) {
+    assert.ok(!sw.includes(`"i18n/${l}.json"`) && !sw.includes(`"data/menu/${l}.json"`), `${l} files should not be precached`);
+  }
+  assert.ok(sw.includes('"i18n/en.json"'));
+});

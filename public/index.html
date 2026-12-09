@@ -28,6 +28,7 @@
         var th = ['light', 'dark'].indexOf(p.theme) >= 0 ? p.theme : 'auto';
         d.dataset.theme = th;
         d.dataset.themeResolved = th === 'auto' ? (dark ? 'dark' : 'light') : th;
+        try { var lg = localStorage.getItem('lang'); if (lg) { d.lang = lg; d.dir = lg === 'ar' ? 'rtl' : 'ltr'; } } catch (e2) {}
         d.dataset.text = ['large', 'xlarge'].indexOf(p.size) >= 0 ? p.size : 'normal';
       } catch (e) {}
     })();
@@ -46,6 +47,10 @@
         <option value="de">🇩🇪 Deutsch</option>
         <option value="ru">🇷🇺 Русский</option>
         <option value="tr">🇹🇷 Türkçe</option>
+        <option value="pl">🇵🇱 Polski</option>
+        <option value="uk">🇺🇦 Українська</option>
+        <option value="ar">🇸🇦 العربية</option>
+        <option value="nl">🇳🇱 Nederlands</option>
       </select>
     </label>
   </header>

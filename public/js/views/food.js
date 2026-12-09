@@ -2,9 +2,9 @@ import { photo, foodThumb } from '../lib/ui.js';
 import { esc, loc } from '../util.js';
 import { defaultCity, loadCityFile } from '../data.js';
 
-const ALLERGEN_KEYS = { sesame: { en: 'sesame', de: 'Sesam', ru: 'кунжут', tr: 'susam' }, nuts: { en: 'nuts', de: 'Nüsse', ru: 'орехи', tr: 'kuruyemiş' },
-  gluten: { en: 'gluten', de: 'Gluten', ru: 'глютен', tr: 'gluten' }, dairy: { en: 'dairy', de: 'Milchprodukte', ru: 'молочные продукты', tr: 'süt ürünleri' },
-  egg: { en: 'egg', de: 'Ei', ru: 'яйцо', tr: 'yumurta' }, fish: { en: 'fish', de: 'Fisch', ru: 'рыба', tr: 'balık' } };
+const ALLERGEN_KEYS = { sesame: { en: 'sesame', de: 'Sesam', ru: 'кунжут', tr: 'susam', pl: 'sezam', uk: 'кунжут', ar: 'السمسم', nl: 'sesam' }, nuts: { en: 'nuts', de: 'Nüsse', ru: 'орехи', tr: 'kuruyemiş', pl: 'orzechy', uk: 'горіхи', ar: 'المكسرات', nl: 'noten' },
+  gluten: { en: 'gluten', de: 'Gluten', ru: 'глютен', tr: 'gluten', pl: 'gluten', uk: 'глютен', ar: 'الغلوتين', nl: 'gluten' }, dairy: { en: 'dairy', de: 'Milchprodukte', ru: 'молочные продукты', tr: 'süt ürünleri', pl: 'nabiał', uk: 'молочні продукти', ar: 'منتجات الألبان', nl: 'zuivel' },
+  egg: { en: 'egg', de: 'Ei', ru: 'яйцо', tr: 'yumurta', pl: 'jajko', uk: 'яйце', ar: 'البيض', nl: 'ei' }, fish: { en: 'fish', de: 'Fisch', ru: 'рыба', tr: 'balık', pl: 'ryby', uk: 'риба', ar: 'السمك', nl: 'vis' } };
 
 export async function render(el, _route, { lang, t, stale }) {
   const city = await defaultCity();

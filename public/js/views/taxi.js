@@ -16,7 +16,7 @@ export async function render(el, _route, { lang, t, stale }) {
     <div class="curresult" aria-live="polite"><p class="result big"><span class="rin">${esc(t('taxi.estimate'))}</span><span class="rout" id="tx-out">–</span></p></div>
     ${tar.open == null || tar.per_km == null ? `<p class="note">${esc(t('taxi.no_tariff'))}</p>` : ''}
     <div class="form">
-      <label for="tx-km">${esc(t('taxi.distance'))}</label><input id="tx-km" type="text" inputmode="decimal" autocomplete="off" value="10">
+      <label for="tx-km">${esc(t('taxi.distance'))}</label><input id="tx-km" type="text" inputmode="decimal" autocomplete="off" value="${esc(new URLSearchParams((location.hash.split('?')[1]) || '').get('km') || '10')}">
       <label for="tx-open">${esc(t('taxi.open'))}</label><input id="tx-open" type="text" inputmode="decimal" autocomplete="off" value="${esc(val(tar.open))}">
       <label for="tx-pk">${esc(t('taxi.per_km'))}</label><input id="tx-pk" type="text" inputmode="decimal" autocomplete="off" value="${esc(val(tar.per_km))}">
       <label for="tx-min">${esc(t('taxi.min'))}</label><input id="tx-min" type="text" inputmode="decimal" autocomplete="off" value="${esc(val(tar.min))}">

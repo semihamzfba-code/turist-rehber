@@ -11,7 +11,11 @@
     "meaning": {
       "en": "Hello",
       "de": "Hallo",
-      "ru": "Здравствуйте"
+      "ru": "Здравствуйте",
+      "pl": "Dzień dobry / Cześć",
+      "uk": "Добрий день / Привіт",
+      "ar": "مرحبا",
+      "nl": "Hallo"
     }
   },
   {
@@ -26,7 +30,11 @@
     "meaning": {
       "en": "Good morning",
       "de": "Guten Morgen",
-      "ru": "Доброе утро"
+      "ru": "Доброе утро",
+      "pl": "Dzień dobry (rano)",
+      "uk": "Доброго ранку",
+      "ar": "صباح الخير",
+      "nl": "Goedemorgen"
     }
   },
   {
@@ -41,7 +49,11 @@
     "meaning": {
       "en": "Good evening",
       "de": "Guten Abend",
-      "ru": "Добрый вечер"
+      "ru": "Добрый вечер",
+      "pl": "Dobry wieczór",
+      "uk": "Добрий вечір",
+      "ar": "مساء الخير",
+      "nl": "Goedenavond"
     }
   },
   {
@@ -56,7 +68,11 @@
     "meaning": {
       "en": "Thank you",
       "de": "Danke",
-      "ru": "Спасибо"
+      "ru": "Спасибо",
+      "pl": "Dziękuję",
+      "uk": "Дякую",
+      "ar": "شكرا لك",
+      "nl": "Dank u wel"
     }
   },
   {
@@ -71,7 +87,11 @@
     "meaning": {
       "en": "Please",
       "de": "Bitte",
-      "ru": "Пожалуйста"
+      "ru": "Пожалуйста",
+      "pl": "Proszę",
+      "uk": "Будь ласка",
+      "ar": "من فضلك",
+      "nl": "Alstublieft"
     }
   },
   {
@@ -86,7 +106,11 @@
     "meaning": {
       "en": "Yes / No",
       "de": "Ja / Nein",
-      "ru": "Да / Нет"
+      "ru": "Да / Нет",
+      "pl": "Tak / Nie",
+      "uk": "Так / Ні",
+      "ar": "نعم / لا",
+      "nl": "Ja / Nee"
     }
   },
   {
@@ -101,7 +125,11 @@
     "meaning": {
       "en": "Excuse me / Sorry",
       "de": "Entschuldigung",
-      "ru": "Извините"
+      "ru": "Извините",
+      "pl": "Przepraszam",
+      "uk": "Вибачте",
+      "ar": "عفوا / آسف",
+      "nl": "Pardon / Sorry"
     }
   },
   {
@@ -116,7 +144,11 @@
     "meaning": {
       "en": "I don't understand",
       "de": "Ich verstehe nicht",
-      "ru": "Я не понимаю"
+      "ru": "Я не понимаю",
+      "pl": "Nie rozumiem",
+      "uk": "Я не розумію",
+      "ar": "لا أفهم",
+      "nl": "Ik begrijp het niet"
     }
   },
   {
@@ -131,7 +163,11 @@
     "meaning": {
       "en": "Do you speak English?",
       "de": "Sprechen Sie Englisch?",
-      "ru": "Вы говорите по-английски?"
+      "ru": "Вы говорите по-английски?",
+      "pl": "Czy mówi Pan/Pani po angielsku?",
+      "uk": "Ви говорите англійською?",
+      "ar": "هل تتحدث الإنجليزية؟",
+      "nl": "Spreekt u Engels?"
     }
   },
   {
@@ -146,7 +182,11 @@
     "meaning": {
       "en": "Goodbye",
       "de": "Auf Wiedersehen",
-      "ru": "До свидания"
+      "ru": "До свидания",
+      "pl": "Do widzenia",
+      "uk": "До побачення",
+      "ar": "مع السلامة",
+      "nl": "Tot ziens"
     }
   },
   {
@@ -161,7 +201,11 @@
     "meaning": {
       "en": "Do you have a menu?",
       "de": "Haben Sie eine Speisekarte?",
-      "ru": "У вас есть меню?"
+      "ru": "У вас есть меню?",
+      "pl": "Czy jest menu?",
+      "uk": "Чи є меню?",
+      "ar": "هل لديكم قائمة طعام؟",
+      "nl": "Heeft u een menu?"
     }
   },
   {
@@ -176,7 +220,11 @@
     "meaning": {
       "en": "How much is this?",
       "de": "Wie viel kostet das?",
-      "ru": "Сколько это стоит?"
+      "ru": "Сколько это стоит?",
+      "pl": "Ile to kosztuje?",
+      "uk": "Скільки це коштує?",
+      "ar": "كم سعر هذا؟",
+      "nl": "Hoeveel kost dit?"
     }
   },
   {
@@ -191,7 +239,11 @@
     "meaning": {
       "en": "Water, please",
       "de": "Wasser, bitte",
-      "ru": "Воду, пожалуйста"
+      "ru": "Воду, пожалуйста",
+      "pl": "Wodę, poproszę",
+      "uk": "Воду, будь ласка",
+      "ar": "ماء من فضلك",
+      "nl": "Water, alstublieft"
     }
   },
   {
@@ -206,7 +258,11 @@
     "meaning": {
       "en": "The bill, please",
       "de": "Die Rechnung, bitte",
-      "ru": "Счёт, пожалуйста"
+      "ru": "Счёт, пожалуйста",
+      "pl": "Rachunek, poproszę",
+      "uk": "Рахунок, будь ласка",
+      "ar": "الحساب من فضلك",
+      "nl": "De rekening, alstublieft"
     }
   },
   {
@@ -221,7 +277,11 @@
     "meaning": {
       "en": "Do you have vegetarian dishes?",
       "de": "Haben Sie vegetarische Gerichte?",
-      "ru": "Есть ли вегетарианские блюда?"
+      "ru": "Есть ли вегетарианские блюда?",
+      "pl": "Czy macie dania wegetariańskie?",
+      "uk": "Чи є у вас вегетаріанські страви?",
+      "ar": "هل لديكم أطباق نباتية؟",
+      "nl": "Heeft u vegetarische gerechten?"
     }
   },
   {
@@ -236,7 +296,11 @@
     "meaning": {
       "en": "I am allergic to peanuts",
       "de": "Ich bin allergisch gegen Erdnüsse",
-      "ru": "У меня аллергия на арахис"
+      "ru": "У меня аллергия на арахис",
+      "pl": "Mam alergię na orzeszki ziemne",
+      "uk": "У мене алергія на арахіс",
+      "ar": "لدي حساسية من الفول السوداني",
+      "nl": "Ik ben allergisch voor pinda's"
     }
   },
   {
@@ -251,7 +315,11 @@
     "meaning": {
       "en": "I want to go to the airport",
       "de": "Ich möchte zum Flughafen",
-      "ru": "Я хочу поехать в аэропорт"
+      "ru": "Я хочу поехать в аэропорт",
+      "pl": "Chcę jechać na lotnisko",
+      "uk": "Я хочу поїхати до аеропорту",
+      "ar": "أريد الذهاب إلى المطار",
+      "nl": "Ik wil naar het vliegveld"
     }
   },
   {
@@ -266,7 +334,11 @@
     "meaning": {
       "en": "Please turn on the meter",
       "de": "Bitte schalten Sie das Taxameter ein",
-      "ru": "Включите, пожалуйста, счётчик"
+      "ru": "Включите, пожалуйста, счётчик",
+      "pl": "Proszę włączyć taksometr",
+      "uk": "Увімкніть, будь ласка, лічильник",
+      "ar": "شغّل العداد من فضلك",
+      "nl": "Zet de taximeter aan, alstublieft"
     }
   },
   {
@@ -281,7 +353,11 @@
     "meaning": {
       "en": "Can you stop here?",
       "de": "Können Sie hier anhalten?",
-      "ru": "Вы можете остановиться здесь?"
+      "ru": "Вы можете остановиться здесь?",
+      "pl": "Czy może się Pan/Pani tu zatrzymać?",
+      "uk": "Чи можете ви зупинитися тут?",
+      "ar": "هل يمكنك التوقف هنا؟",
+      "nl": "Kunt u hier stoppen?"
     }
   },
   {
@@ -296,7 +372,11 @@
     "meaning": {
       "en": "Where is the toilet?",
       "de": "Wo ist die Toilette?",
-      "ru": "Где туалет?"
+      "ru": "Где туалет?",
+      "pl": "Gdzie jest toaleta?",
+      "uk": "Де туалет?",
+      "ar": "أين المرحاض؟",
+      "nl": "Waar is het toilet?"
     }
   },
   {
@@ -311,7 +391,11 @@
     "meaning": {
       "en": "Help!",
       "de": "Hilfe!",
-      "ru": "Помогите!"
+      "ru": "Помогите!",
+      "pl": "Pomocy!",
+      "uk": "Допоможіть!",
+      "ar": "النجدة!",
+      "nl": "Help!"
     }
   },
   {
@@ -326,7 +410,11 @@
     "meaning": {
       "en": "I need a doctor",
       "de": "Ich brauche einen Arzt",
-      "ru": "Мне нужен врач"
+      "ru": "Мне нужен врач",
+      "pl": "Potrzebuję lekarza",
+      "uk": "Мені потрібен лікар",
+      "ar": "أحتاج إلى طبيب",
+      "nl": "Ik heb een dokter nodig"
     }
   },
   {
@@ -341,7 +429,11 @@
     "meaning": {
       "en": "Call an ambulance",
       "de": "Rufen Sie einen Krankenwagen",
-      "ru": "Вызовите скорую помощь"
+      "ru": "Вызовите скорую помощь",
+      "pl": "Proszę wezwać karetkę",
+      "uk": "Викличте швидку допомогу",
+      "ar": "اتصلوا بالإسعاف",
+      "nl": "Bel een ambulance"
     }
   }
 ]

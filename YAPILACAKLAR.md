@@ -145,3 +145,11 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] Admin → Puanlar (ortalama, sayı, onaylı sıfırlama)
 - [x] 4 dil, 360px, testler (`test:biz`), gizlilik metni, README
 - [x] Faz sonu: PR, main'e birleştirme
+
+## FAZ 13b – Turiste kolaylık özellikleri (kullanıcı komutu 2026-12-09)
+- [x] 1. "Şu an ne yapsam?" akıllı öneri (kural tabanlı; saat + hava + mevsim + konum + puan)
+- [x] 2. Otel konumu (haritadan/konumdan/adres; "Otelime dön"; taksi kartı; listelerde otele uzaklık; üyeyse profile)
+- [x] 3. Menü çevirisi (Tesseract.js cihazda, sözlük ≥150 yemek + ≥150 menü kelimesi, elle arama)
+- [x] 4. Etkinlik takvimi (Supabase + admin formu, .ics, 2 "örnek" kayıt, guncelleme-003.sql)
+- [x] 5. Yeni diller pl, uk, ar (RTL), nl (menü, sözlük, garsona göster, lazy yükleme)
+- [x] Faz sonu: build + test, Lighthouse, PR, main'e birleştirme

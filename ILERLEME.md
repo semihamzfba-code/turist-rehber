@@ -1,5 +1,32 @@
 # İLERLEME
 
+## FAZ 13b – TURİSTE KOLAYLIK (2026-12-09)
+**BENDEN BEKLENEN – Supabase SQL'leri, SIRAYLA** (SQL Editor → New query → içeriği yapıştır → Run; hepsi tekrar çalıştırılabilir, veri silmez; adımlar `supabase/README.md`):
+1. `supabase/kurulum.sql` – ilk kurulum (**zaten çalıştırdın**).
+2. `supabase/geri_bildirim.sql` – eski değerlendirme tablosunu kurar (3. dosya buna dayanır).
+3. `supabase/guncelleme-001.sql` – güvenlik sıkılaştırması (yetkisiz fonksiyon erişimi, doğrulanmış admin, sınırlar).
+4. `supabase/guncelleme-002.sql` – çok başlıklı puan sistemi (`puanlar`, ortalama fonksiyonları, hız sınırı).
+5. `supabase/guncelleme-003.sql` – **yeni**: `etkinlikler` tablosu + `profiller.otel` sütunu; herkes yalnızca aktif etkinlikleri okur, yalnızca admin yazar; 2 pasif "örnek" kayıt.
+(Sıfırdan kurulumda `kurulum.sql` hepsini içerir.) SQL çalışmadan etkinlik listesi boş görünür, otel yalnızca cihazda saklanır; uygulama hata vermez.
+Diğer: Arapça/Lehçe/Ukraynaca/Felemenkçe metinleri için anadili konuşan gözden geçirmesi (`DOGRULANACAK.md`); Antalya düzenli etkinliklerinin tarihleri `DOGRULANACAK.md`'de.
+
+**Yapılanlar**
+1. "Şu an ne yapsam?" (`#/now`): saat + Open-Meteo hava + mevsim + konum (izin verilirse, yoksa otel/şehir merkezi) kurallarıyla 3 öneri; her birinde tek cümle gerekçe, mesafe, yol tarifi; ≥5 puanlı yerlere bonus; ücretli API yok.
+2. Otelim (`#/hotel`): haritaya dokun / mevcut konum / adres yaz; cihazda + üyeyse profilde; her ekranda "Otelime dön" düğmesi → Google Haritalar yol tarifi, tam ekran büyük Türkçe taksi adres kartı, yaklaşık taksi ücreti (tarife girilmediyse **ücret uydurulmaz**, yalnızca km); yer listelerinde "otelden X km".
+3. Menü çevirisi (`#/menu`): kamera/galeri → cihazda Tesseract.js (Türkçe dil paketi yalnızca bu ekran açılınca indirilir) → kendi sözlüğümüzde eşleştirme (yemek, ne olduğu, içindekiler, alerjen, vejetaryen/helal etiketi) + kelime kelime sözlük; fotoğraf sunucuya gitmez (ekranda yazıyor); olmazsa elle yemek adı yazma. Sözlük: 150+ yemek, 150+ menü kelimesi, 8 dilde.
+4. Etkinlik takvimi (`#/events`): Supabase'ten; Bugün/Bu hafta/Bu ay, kategori süzgeci, .ics ile takvime ekle, paylaş, geçmişler otomatik gizli; admin → Etkinlikler formu (telefona uygun, fotoğraf yükleme); uydurma etkinlik yok.
+5. Yeni diller: Polski, Українська, العربية (RTL), Nederlands; arayüz 528 metin, sözlük, "garsona göster", yemek listesi, menü sözlüğü; dil dosyaları yalnızca seçilince yüklenir ve önbelleğe alınmaz (uygulama boyutu büyümedi); Arapçada mantıksal CSS özellikleri, ok simgeleri ters, harita/telefon/Türkçe metin soldan sağa.
+Gizlilik metni (4 dil) otel, menü fotoğrafı (cihazda okunur) ve etkinlikler için güncellendi.
+
+**Aldığım kararlar**
+- Yeni dillerde uzun şehir içeriği (yer/rota/kültür/güvenlik/yasal) İngilizce görünür; arayüz, sözlük, yemek ve menü sözlüğü tam çevrilidir.
+- "Pazartesi kapalı" kuralı uygulanmadı: doğrulanmış açık/kapalı gün verisi yok (uydurma yok).
+- Örnek etkinlikler pasif (`aktif=false`, `ornek=true`, 2099) eklendi, istersen admin panelinden etkinleştirirsin.
+- Otel adres araması yalnızca ücretsiz Nominatim; taksi tarifesi boş, ücret girilmeden tahmin gösterilmez.
+- Okunuş (telaffuz) yeni dillerde yok; İngilizce okunuş gösterilir.
+
+**Test:** `npm test` 48 geçti, `check:i18n` (8 dil), `check:data`, `check:translations`, `check-biz`, `check-flows`, `check-mobile` (1176 ekran, 8 dil, 360px), `check-rtl` temiz. Lighthouse (mobil, yerel): ana sayfa 96/100/96/100, Şu an 99 (CLS 0,18 → 0,05 düzeltildi), Menü 99/100/100/100, Etkinlikler 99/100/96/100.
+
 ## ÇOK BAŞLIKLI PUAN SİSTEMİ (2026-12-09) – ÇALIŞTIRMAN GEREKEN SQL'LER, SIRAYLA
 Supabase → SQL Editor → New query → dosyanın içeriğini yapıştır → Run. Hepsi tekrar çalıştırılabilir ve veri silmez.
 1. `supabase/kurulum.sql` – ilk kurulum: tablolar, güvenlik kuralları, fotoğraf kovası (**zaten çalıştırdın, tekrar gerekmez**).

@@ -1,5 +1,6 @@
 // Small helpers shared by all views.
-export const LANGS = ['en', 'de', 'ru', 'tr'];
+export const LANGS = ['en', 'de', 'ru', 'tr', 'pl', 'uk', 'ar', 'nl'];
+export const RTL_LANGS = ['ar'];
 export const DEFAULT_LANG = 'en';
 
 export function esc(s) {

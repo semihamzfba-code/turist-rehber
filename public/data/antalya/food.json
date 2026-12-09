@@ -1,112 +1,285 @@
 [
   {
     "id": "piyaz",
-    "local": true, "vegetarian": true, "allergens": ["sesame"],
-    "name": { "en": "Piyaz", "de": "Piyaz", "ru": "Пияз", "tr": "Piyaz" },
+    "local": true,
+    "vegetarian": true,
+    "allergens": [
+      "sesame"
+    ],
+    "name": {
+      "en": "Piyaz",
+      "de": "Piyaz",
+      "ru": "Пияз",
+      "tr": "Piyaz",
+      "pl": "Piyaz",
+      "uk": "П'яз",
+      "ar": "بياز",
+      "nl": "Piyaz"
+    },
     "description": {
       "en": "A white-bean salad with onion and parsley. The Antalya style is dressed with a thick tahini sauce, and it is often served alongside grilled meatballs.",
       "de": "Ein Salat aus weißen Bohnen mit Zwiebeln und Petersilie. Die Antalya-Variante wird mit einer dicken Tahin-Sauce angemacht und oft zu gegrillten Hackbällchen serviert.",
       "ru": "Салат из белой фасоли с луком и петрушкой. Анталийский вариант заправляют густым соусом из тахини; часто подаётся к жареным котлетам.",
-      "tr": "Soğan ve maydanozlu kuru fasulye salatası. Antalya usulünde yoğun tahin sosla servis edilir ve genellikle ızgara köfteyle yenir."
+      "tr": "Soğan ve maydanozlu kuru fasulye salatası. Antalya usulünde yoğun tahin sosla servis edilir ve genellikle ızgara köfteyle yenir.",
+      "pl": "Sałatka z białej fasoli z cebulą i pietruszką. Wersja z Antalyi jest polana gęstym sosem tahini i często podawana do grillowanych klopsików.",
+      "uk": "Салат із білої квасолі з цибулею та петрушкою. Анталійський варіант заправляють густим соусом тахіні; часто подається до смажених котлет.",
+      "ar": "سلطة فاصولياء بيضاء مع البصل والبقدونس. تُتبَّل في أنطاليا بصلصة الطحينة الكثيفة وتُقدَّم غالبا مع الكفتة المشوية.",
+      "nl": "Een salade van witte bonen met ui en peterselie. De Antalya-variant wordt aangemaakt met een dikke tahinisaus en vaak bij gegrilde gehaktballetjes geserveerd."
     }
   },
   {
     "id": "hibes",
-    "local": true, "vegetarian": true, "allergens": ["sesame"],
-    "name": { "en": "Hibeş", "de": "Hibeş", "ru": "Хибеш", "tr": "Hibeş" },
+    "local": true,
+    "vegetarian": true,
+    "allergens": [
+      "sesame"
+    ],
+    "name": {
+      "en": "Hibeş",
+      "de": "Hibeş",
+      "ru": "Хибеш",
+      "tr": "Hibeş",
+      "pl": "Hibeş",
+      "uk": "Хібеш",
+      "ar": "هيبيش",
+      "nl": "Hibeş"
+    },
     "description": {
       "en": "A spread or dip based on tahini, often eaten with bread as a starter. Ask how it is made if you avoid sesame.",
       "de": "Ein Aufstrich oder Dip auf Tahin-Basis, oft mit Brot als Vorspeise. Fragen Sie nach der Zubereitung, wenn Sie Sesam meiden.",
       "ru": "Паста или дип на основе тахини, часто подаётся с хлебом как закуска. Если избегаете кунжут, спросите о составе.",
-      "tr": "Tahin bazlı bir ezme; genellikle ekmekle meze olarak yenir. Susamdan kaçınıyorsanız nasıl yapıldığını sorun."
+      "tr": "Tahin bazlı bir ezme; genellikle ekmekle meze olarak yenir. Susamdan kaçınıyorsanız nasıl yapıldığını sorun.",
+      "pl": "Pasta lub dip na bazie tahini, często jedzony z chlebem jako przystawka. Jeśli unikasz sezamu, zapytaj, jak jest zrobiony.",
+      "uk": "Паста або дип на основі тахіні, часто подається з хлібом як закуска. Якщо уникаєте кунжуту, запитайте, з чого він зроблений.",
+      "ar": "معجون أو غموس أساسه الطحينة، يؤكل غالبا مع الخبز كمقبلات. اسأل عن طريقة تحضيره إذا كنت تتجنب السمسم.",
+      "nl": "Een spread of dip op basis van tahini, vaak met brood als voorgerecht gegeten. Vraag hoe hij is gemaakt als je sesam vermijdt."
     }
   },
   {
     "id": "sis-kofte",
-    "local": false, "vegetarian": false, "allergens": ["gluten"],
-    "name": { "en": "Şiş köfte", "de": "Şiş köfte", "ru": "Шиш кёфте", "tr": "Şiş köfte" },
+    "local": false,
+    "vegetarian": false,
+    "allergens": [
+      "gluten"
+    ],
+    "name": {
+      "en": "Şiş köfte",
+      "de": "Şiş köfte",
+      "ru": "Шиш кёфте",
+      "tr": "Şiş köfte",
+      "pl": "Şiş köfte",
+      "uk": "Шиш кьофте",
+      "ar": "شيش كفتة",
+      "nl": "Şiş köfte"
+    },
     "description": {
       "en": "Seasoned minced meat shaped around a skewer and grilled. Usually served with salad, rice or bread. Some versions contain breadcrumbs.",
       "de": "Gewürztes Hackfleisch, um einen Spieß geformt und gegrillt. Meist mit Salat, Reis oder Brot. Manche Varianten enthalten Paniermehl.",
       "ru": "Приправленный фарш, насаженный на шампур и обжаренный на гриле. Обычно подаётся с салатом, рисом или хлебом. В некоторых рецептах есть панировочные сухари.",
-      "tr": "Baharatlı kıyma, şişe sarılıp ızgarada pişirilir. Genelde salata, pilav veya ekmekle servis edilir. Bazı tariflerde galeta unu bulunur."
+      "tr": "Baharatlı kıyma, şişe sarılıp ızgarada pişirilir. Genelde salata, pilav veya ekmekle servis edilir. Bazı tariflerde galeta unu bulunur.",
+      "pl": "Przyprawione mięso mielone uformowane na szpadzie i grillowane. Zwykle podawane z sałatką, ryżem lub chlebem. Niektóre wersje zawierają bułkę tartą.",
+      "uk": "Приправлений фарш, сформований навколо шампура й засмажений на грилі. Зазвичай подається із салатом, рисом або хлібом. У деяких варіантах є панірувальні сухарі.",
+      "ar": "لحم مفروم متبَّل يُشكَّل حول سيخ ويُشوى. يُقدَّم عادة مع السلطة أو الأرز أو الخبز. بعض الأنواع تحتوي على فتات الخبز.",
+      "nl": "Gekruid gehakt dat rond een spies wordt gevormd en gegrild. Meestal geserveerd met salade, rijst of brood. Sommige versies bevatten paneermeel."
     }
   },
   {
     "id": "meze",
-    "local": false, "vegetarian": true, "allergens": ["sesame", "nuts", "gluten"],
-    "name": { "en": "Meze", "de": "Meze", "ru": "Мезе", "tr": "Meze" },
+    "local": false,
+    "vegetarian": true,
+    "allergens": [
+      "sesame",
+      "nuts",
+      "gluten"
+    ],
+    "name": {
+      "en": "Meze",
+      "de": "Meze",
+      "ru": "Мезе",
+      "tr": "Meze",
+      "pl": "Meze",
+      "uk": "Мезе",
+      "ar": "مزة",
+      "nl": "Meze"
+    },
     "description": {
       "en": "A selection of small cold dishes such as stuffed vine leaves, aubergine, yoghurt dips and salads. Many are vegetarian, but check each one.",
       "de": "Eine Auswahl kleiner kalter Gerichte wie gefüllte Weinblätter, Auberginen, Joghurt-Dips und Salate. Viele sind vegetarisch, aber fragen Sie bei jedem nach.",
       "ru": "Набор маленьких холодных блюд: фаршированные виноградные листья, баклажаны, йогуртовые соусы, салаты. Многие вегетарианские, но уточняйте по каждому.",
-      "tr": "Yaprak sarma, patlıcan, yoğurtlu ezmeler ve salatalar gibi küçük soğuk yemeklerden oluşan seçki. Çoğu vejetaryendir, ama her birini sorun."
+      "tr": "Yaprak sarma, patlıcan, yoğurtlu ezmeler ve salatalar gibi küçük soğuk yemeklerden oluşan seçki. Çoğu vejetaryendir, ama her birini sorun.",
+      "pl": "Zestaw małych zimnych dań, takich jak faszerowane liście winogron, bakłażan, dipy jogurtowe i sałatki. Wiele jest wegetariańskich, ale sprawdź każde z osobna.",
+      "uk": "Добірка невеликих холодних страв: фаршировані виноградні листки, баклажани, йогуртові дипи та салати. Багато з них вегетаріанські, але перевіряйте кожну окремо.",
+      "ar": "تشكيلة من الأطباق الباردة الصغيرة مثل ورق العنب المحشي والباذنجان وغموس اللبن والسلطات. كثير منها نباتي لكن تحقق من كل طبق.",
+      "nl": "Een selectie kleine koude gerechtjes zoals gevulde wijnbladeren, aubergine, yoghurtdips en salades. Veel zijn vegetarisch, maar controleer elk gerecht."
     }
   },
   {
     "id": "grilled-fish",
-    "local": false, "vegetarian": false, "allergens": ["fish"],
-    "name": { "en": "Grilled sea bream or sea bass", "de": "Gegrillte Dorade oder Wolfsbarsch", "ru": "Дорада или сибас на гриле", "tr": "Izgara çipura veya levrek" },
+    "local": false,
+    "vegetarian": false,
+    "allergens": [
+      "fish"
+    ],
+    "name": {
+      "en": "Grilled sea bream or sea bass",
+      "de": "Gegrillte Dorade oder Wolfsbarsch",
+      "ru": "Дорада или сибас на гриле",
+      "tr": "Izgara çipura veya levrek",
+      "pl": "Grillowana dorada lub labraks",
+      "uk": "Смажена дорада або сібас",
+      "ar": "سمك الدنيس أو القاروص المشوي",
+      "nl": "Gegrilde zeebrasem of zeebaars"
+    },
     "description": {
       "en": "Common on the coast. Fish is often priced by weight – ask the price per kilo and have the fish weighed before it is cooked.",
       "de": "An der Küste verbreitet. Fisch wird oft nach Gewicht berechnet – fragen Sie nach dem Kilopreis und lassen Sie den Fisch vor dem Garen wiegen.",
       "ru": "Распространено на побережье. Рыбу часто продают на вес – узнайте цену за килограмм и попросите взвесить рыбу до приготовления.",
-      "tr": "Kıyıda yaygındır. Balık çoğunlukla kiloyla fiyatlandırılır; kilo fiyatını sorun ve pişirmeden önce tartılmasını isteyin."
+      "tr": "Kıyıda yaygındır. Balık çoğunlukla kiloyla fiyatlandırılır; kilo fiyatını sorun ve pişirmeden önce tartılmasını isteyin.",
+      "pl": "Częste na wybrzeżu. Ryby wycenia się zwykle na wagę – zapytaj o cenę za kilogram i poproś o zważenie ryby przed przyrządzeniem.",
+      "uk": "Поширена страва на узбережжі. Рибу часто продають на вагу — запитайте ціну за кілограм і попросіть зважити рибу до приготування.",
+      "ar": "شائع على الساحل. يُسعَّر السمك غالبا بالوزن – اسأل عن سعر الكيلو واطلب وزن السمكة قبل الطهي.",
+      "nl": "Gebruikelijk aan de kust. Vis wordt vaak op gewicht geprijsd – vraag naar de prijs per kilo en laat de vis wegen voordat hij wordt bereid."
     }
   },
   {
     "id": "gozleme",
-    "local": false, "vegetarian": true, "allergens": ["gluten", "dairy"],
-    "name": { "en": "Gözleme", "de": "Gözleme", "ru": "Гёзлеме", "tr": "Gözleme" },
+    "local": false,
+    "vegetarian": true,
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "name": {
+      "en": "Gözleme",
+      "de": "Gözleme",
+      "ru": "Гёзлеме",
+      "tr": "Gözleme",
+      "pl": "Gözleme",
+      "uk": "Гьозлеме",
+      "ar": "غوزليمه",
+      "nl": "Gözleme"
+    },
     "description": {
       "en": "Thin hand-rolled flatbread filled with cheese, spinach or potato and cooked on a griddle. A cheap, filling snack, often vegetarian.",
       "de": "Dünnes, handgerolltes Fladenbrot mit Käse, Spinat oder Kartoffeln, auf der Platte gebacken. Günstiger, sättigender Snack, oft vegetarisch.",
       "ru": "Тонкая раскатанная вручную лепёшка с сыром, шпинатом или картофелем, испечённая на плите. Недорогая сытная закуска, часто вегетарианская.",
-      "tr": "Peynir, ıspanak veya patatesle doldurulup saçta pişirilen, elde açılmış ince hamur. Ucuz ve doyurucu, çoğunlukla vejetaryen bir atıştırmalık."
+      "tr": "Peynir, ıspanak veya patatesle doldurulup saçta pişirilen, elde açılmış ince hamur. Ucuz ve doyurucu, çoğunlukla vejetaryen bir atıştırmalık.",
+      "pl": "Cienki, ręcznie rozwałkowany placek nadziewany serem, szpinakiem lub ziemniakami i smażony na blasze. Tania, sycąca przekąska, często wegetariańska.",
+      "uk": "Тонкий розкатаний вручну корж із начинкою із сиру, шпинату або картоплі, спечений на пательні. Дешева ситна закуска, часто вегетаріанська.",
+      "ar": "خبز رقيق مفرود يدويا محشو بالجبن أو السبانخ أو البطاطا ويُطهى على صاج. وجبة خفيفة رخيصة ومشبعة، وغالبا نباتية.",
+      "nl": "Dun met de hand uitgerold platbrood gevuld met kaas, spinazie of aardappel en gebakken op een plaat. Een goedkope, vullende snack, vaak vegetarisch."
     }
   },
   {
     "id": "menemen",
-    "local": false, "vegetarian": true, "allergens": ["egg"],
-    "name": { "en": "Menemen", "de": "Menemen", "ru": "Менемен", "tr": "Menemen" },
+    "local": false,
+    "vegetarian": true,
+    "allergens": [
+      "egg"
+    ],
+    "name": {
+      "en": "Menemen",
+      "de": "Menemen",
+      "ru": "Менемен",
+      "tr": "Menemen",
+      "pl": "Menemen",
+      "uk": "Менемен",
+      "ar": "منمن",
+      "nl": "Menemen"
+    },
     "description": {
       "en": "Scrambled eggs cooked with tomato and peppers, usually eaten for breakfast straight from the pan with bread.",
       "de": "Rührei mit Tomaten und Paprika, meist zum Frühstück direkt aus der Pfanne mit Brot gegessen.",
       "ru": "Яичница-болтунья с помидорами и перцем, обычно на завтрак, прямо со сковороды, с хлебом.",
-      "tr": "Domates ve biberle pişirilen çırpılmış yumurta; genellikle kahvaltıda tavadan ekmekle yenir."
+      "tr": "Domates ve biberle pişirilen çırpılmış yumurta; genellikle kahvaltıda tavadan ekmekle yenir.",
+      "pl": "Jajecznica z pomidorami i papryką, zwykle jedzona na śniadanie prosto z patelni z chlebem.",
+      "uk": "Яєчня-болтанка з помідорами та перцем, зазвичай на сніданок, прямо з пательні з хлібом.",
+      "ar": "بيض مخفوق مطبوخ مع الطماطم والفلفل، يؤكل عادة في الفطور مباشرة من المقلاة مع الخبز.",
+      "nl": "Roerei gebakken met tomaat en paprika, meestal als ontbijt rechtstreeks uit de pan met brood gegeten."
     }
   },
   {
     "id": "baklava",
-    "local": false, "vegetarian": true, "allergens": ["nuts", "gluten", "dairy"],
-    "name": { "en": "Baklava", "de": "Baklava", "ru": "Пахлава", "tr": "Baklava" },
+    "local": false,
+    "vegetarian": true,
+    "allergens": [
+      "nuts",
+      "gluten",
+      "dairy"
+    ],
+    "name": {
+      "en": "Baklava",
+      "de": "Baklava",
+      "ru": "Пахлава",
+      "tr": "Baklava",
+      "pl": "Baklava",
+      "uk": "Пахлава",
+      "ar": "بقلاوة",
+      "nl": "Baklava"
+    },
     "description": {
       "en": "Layered thin pastry with nuts and syrup. Contains nuts and gluten, and usually butter.",
       "de": "Geschichtetes dünnes Gebäck mit Nüssen und Sirup. Enthält Nüsse und Gluten, meist auch Butter.",
       "ru": "Слоёная тонкая выпечка с орехами и сиропом. Содержит орехи и глютен, обычно и масло.",
-      "tr": "Fındık veya fıstıkla, şerbetle hazırlanan katmanlı ince hamur tatlısı. Kuruyemiş ve gluten, genellikle tereyağı içerir."
+      "tr": "Fındık veya fıstıkla, şerbetle hazırlanan katmanlı ince hamur tatlısı. Kuruyemiş ve gluten, genellikle tereyağı içerir.",
+      "pl": "Warstwowe cienkie ciasto z orzechami i syropem. Zawiera orzechy i gluten, zwykle także masło.",
+      "uk": "Шарувате тонке тісто з горіхами та сиропом. Містить горіхи та глютен, зазвичай і вершкове масло.",
+      "ar": "عجين رقيق مطبَّق مع المكسرات والقطر. يحتوي على مكسرات وغلوتين وعادة زبدة.",
+      "nl": "Gelaagd dun deeg met noten en siroop. Bevat noten en gluten, en meestal boter."
     }
   },
   {
     "id": "orange-juice",
-    "local": true, "vegetarian": true, "allergens": [],
-    "name": { "en": "Fresh orange juice", "de": "Frisch gepresster Orangensaft", "ru": "Свежевыжатый апельсиновый сок", "tr": "Taze portakal suyu" },
+    "local": true,
+    "vegetarian": true,
+    "allergens": [],
+    "name": {
+      "en": "Fresh orange juice",
+      "de": "Frisch gepresster Orangensaft",
+      "ru": "Свежевыжатый апельсиновый сок",
+      "tr": "Taze portakal suyu",
+      "pl": "Świeży sok pomarańczowy",
+      "uk": "Свіжовичавлений апельсиновий сік",
+      "ar": "عصير برتقال طازج",
+      "nl": "Vers sinaasappelsap"
+    },
     "description": {
       "en": "Antalya is a citrus-growing region and stands selling freshly squeezed juice are common. Ask for no added sugar.",
       "de": "Antalya ist ein Zitrusanbaugebiet; Stände mit frisch gepresstem Saft sind verbreitet. Bitten Sie um Saft ohne Zuckerzusatz.",
       "ru": "Анталья – регион выращивания цитрусовых, ларьки со свежевыжатым соком встречаются повсюду. Просите без добавления сахара.",
-      "tr": "Antalya bir narenciye bölgesidir ve taze sıkılmış meyve suyu satan tezgâhlar yaygındır. Şeker eklenmemesini isteyin."
+      "tr": "Antalya bir narenciye bölgesidir ve taze sıkılmış meyve suyu satan tezgâhlar yaygındır. Şeker eklenmemesini isteyin.",
+      "pl": "Antalya to region upraw cytrusów, a stragany ze świeżo wyciskanym sokiem są powszechne. Poproś o sok bez dodatku cukru.",
+      "uk": "Анталія — регіон вирощування цитрусових, тож кіоски зі свіжовичавленим соком трапляються скрізь. Просіть сік без додавання цукру.",
+      "ar": "أنطاليا منطقة لزراعة الحمضيات، والأكشاك التي تبيع العصير الطازج شائعة. اطلب بدون سكر مضاف.",
+      "nl": "Antalya is een citrusstreek en kraampjes met vers geperst sap zijn er overal. Vraag om geen toegevoegde suiker."
     }
   },
   {
     "id": "ayran-tea",
-    "local": false, "vegetarian": true, "allergens": ["dairy"],
-    "name": { "en": "Ayran and Turkish tea (çay)", "de": "Ayran und türkischer Tee (Çay)", "ru": "Айран и турецкий чай (чай)", "tr": "Ayran ve çay" },
+    "local": false,
+    "vegetarian": true,
+    "allergens": [
+      "dairy"
+    ],
+    "name": {
+      "en": "Ayran and Turkish tea (çay)",
+      "de": "Ayran und türkischer Tee (Çay)",
+      "ru": "Айран и турецкий чай (чай)",
+      "tr": "Ayran ve çay",
+      "pl": "Ayran i turecka herbata (çay)",
+      "uk": "Айран і турецький чай (чай)",
+      "ar": "عيران والشاي التركي (çay)",
+      "nl": "Ayran en Turkse thee (çay)"
+    },
     "description": {
       "en": "Ayran is a salty yoghurt drink that goes well with grilled food. Tea is served in small tulip glasses all day; a refill is usual.",
       "de": "Ayran ist ein salziges Joghurtgetränk, das gut zu Gegrilltem passt. Tee wird den ganzen Tag in kleinen Tulpengläsern serviert; Nachschenken ist üblich.",
       "ru": "Айран – солёный йогуртовый напиток, хорошо сочетается с жареной едой. Чай подают весь день в маленьких стаканчиках-тюльпанах; обычно предлагают добавку.",
-      "tr": "Ayran, ızgara yemeklerle iyi giden tuzlu bir yoğurt içeceğidir. Çay gün boyu küçük ince belli bardaklarda servis edilir; ikinci bardak yaygındır."
+      "tr": "Ayran, ızgara yemeklerle iyi giden tuzlu bir yoğurt içeceğidir. Çay gün boyu küçük ince belli bardaklarda servis edilir; ikinci bardak yaygındır.",
+      "pl": "Ayran to słony napój jogurtowy pasujący do potraw z grilla. Herbatę podaje się w małych szklaneczkach tulipanach przez cały dzień; dolewka jest zwyczajem.",
+      "uk": "Айран — солоний йогуртовий напій, що добре пасує до страв на грилі. Чай подають у маленьких склянках-тюльпанах цілий день; доливання — звичайна річ.",
+      "ar": "العيران مشروب لبن مالح يناسب المشويات. يُقدَّم الشاي في أكواب صغيرة على شكل التوليب طوال اليوم، وإعادة التعبئة أمر معتاد.",
+      "nl": "Ayran is een zoute yoghurtdrank die goed past bij gegrild eten. Thee wordt de hele dag in kleine tulpglaasjes geserveerd; bijschenken is gebruikelijk."
     }
   }
 ]

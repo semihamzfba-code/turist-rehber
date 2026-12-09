@@ -1,0 +1,21 @@
+# id|en|de|ru|tr|pl|uk|ar|nl
+soup|Soup|Suppe|Суп|Çorba|Zupa|Суп|شوربة|Soep
+grill|Grilled meat|Gegrilltes Fleisch|Мясо на гриле|Izgara et|Mięso z grilla|М'ясо на грилі|لحم مشوي|Gegrild vlees
+kebab|Kebab (grilled or roasted meat)|Kebab (gegrilltes oder gebratenes Fleisch)|Кебаб (мясо на гриле или огне)|Kebap|Kebab (mięso z grilla)|Кебаб (м'ясо на грилі)|كباب|Kebab (gegrild vlees)
+meatball|Meatballs or minced-meat patties|Frikadellen oder Hackfleischlaibchen|Котлеты или тефтели|Köfte|Kotlety mielone lub klopsiki|Котлети або тефтелі|كفتة|Gehaktballen of gehaktschijven
+stew|Stew or cooked dish|Eintopf oder Schmorgericht|Рагу или тушёное блюдо|Yemek / güveç|Gulasz lub danie duszone|Рагу або тушкована страва|يخنة أو طبق مطهو|Stoofgerecht
+meze|Cold starter or small dish|Kalte Vorspeise oder kleine Speise|Холодная закуска|Meze|Zimna przystawka|Холодна закуска|مقبلات باردة|Koud voorgerecht
+salad|Salad|Salat|Салат|Salata|Sałatka|Салат|سلطة|Salade
+pastry|Savoury pastry|Herzhaftes Gebäck|Солёная выпечка|Börek / hamur işi|Pieczywo wytrawne|Солона випічка|معجنات مالحة|Hartig gebak
+pide|Flatbread with toppings|Fladenbrot mit Belag|Лепёшка с начинкой|Pide / lahmacun|Placek z nadzieniem|Лепешка з начинкою|فطيرة بالحشو|Platbrood met topping
+rice|Rice dish|Reisgericht|Блюдо из риса|Pilav|Danie z ryżu|Страва з рису|طبق أرز|Rijstgerecht
+egg|Egg dish|Eierspeise|Блюдо из яиц|Yumurtalı yemek|Danie z jajek|Страва з яєць|طبق بيض|Eiergerecht
+seafood|Fish or seafood dish|Fisch- oder Meeresfrüchtegericht|Рыба или морепродукты|Balık / deniz ürünü|Danie z ryby lub owoców morza|Риба або морепродукти|طبق سمك أو مأكولات بحرية|Vis- of zeevruchtengerecht
+dessert|Dessert|Nachtisch|Десерт|Tatlı|Deser|Десерт|حلوى|Nagerecht
+drink|Non-alcoholic drink|Alkoholfreies Getränk|Безалкогольный напиток|İçecek|Napój bezalkoholowy|Безалкогольний напій|مشروب غير كحولي|Alcoholvrije drank
+alcohol|Alcoholic drink|Alkoholisches Getränk|Алкогольный напиток|Alkollü içki|Napój alkoholowy|Алкогольний напій|مشروب كحولي|Alcoholische drank
+bread|Bread|Brot|Хлеб|Ekmek|Chleb|Хліб|خبز|Brood
+wrap|Sandwich or wrap|Sandwich oder Wrap|Сэндвич или wrap|Dürüm / sandviç|Kanapka lub wrap|Сендвіч або wrap|ساندويتش أو لفة|Broodje of wrap
+veg|Vegetable dish|Gemüsegericht|Овощное блюдо|Sebze yemeği|Danie warzywne|Овочева страва|طبق خضار|Groentegerecht
+dumpling|Dumplings or pasta|Teigtaschen oder Nudelgericht|Пельмени или паста|Mantı / makarna|Pierogi lub makaron|Вареники або паста|عجائن محشوة أو معكرونة|Deegwaren of dumplings
+side|Side dish or sauce|Beilage oder Sauce|Гарнир или соус|Garnitür / sos|Dodatek lub sos|Гарнір або соус|طبق جانبي أو صلصة|Bijgerecht of saus

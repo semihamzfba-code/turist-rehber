@@ -38,6 +38,7 @@ export async function render(el, _route, { lang, t, stale }) {
     </section>
     ${list.length > 1 ? `<div class="form city-pick"><label for="city-select">${esc(t('home.destination'))}</label>
       <select id="city-select">${list.map((c) => `<option value="${esc(c.id)}"${c.id === city ? ' selected' : ''}>${esc(loc(c.name, lang))}</option>`).join('')}</select></div>` : ''}
+    <a class="nowbtn" href="#/now">${icon('sparkles')}<span><b>${esc(t('home.now'))}</b><small>${esc(t('home.now.sub'))}</small></span>${icon('chevron-right')}</a>
     <h2 class="first">${esc(t('home.quick'))}</h2>
     <div class="quick">${QUICK.map(([h, ic, title, sub, k]) => `<a class="qtile${k ? ' ' + k : ''}" href="#/${h}">${icon(ic)}<span class="qt">${esc(t(title))}</span><span class="qs">${esc(t(sub))}</span></a>`).join('')}</div>
     ${section(t('home.featured'), featured.map((p) => placeCard(p, lang, t)).join(''), '#/places', t)}
