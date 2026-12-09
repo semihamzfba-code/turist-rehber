@@ -29,6 +29,7 @@
 - İstenirse "bu fiyat makul mü" için sayısal TRY aralıkları: güncel ve doğrulanmış veriyle siz verirseniz `fairprice.json`'a eklerim.
 
 ## Bilinen sorunlar
+- (Çözüldü 2026-12-09) Yerler listesi ve anasayfa kartlarında özetin ilk cümlesi "6. yüzyıl" gibi sıra sayılarında kesiliyordu (kartta yalnızca "6" görünüyordu); `firstSentence` yardımcısı + birim testi + mobil testte kart metni denetimi eklendi.
 - Mekan fotoğrafı yok (telifsiz/kendi görsellerimiz olmadığı için); kendi/lisanslı fotoğraf sağlanırsa eklenir.
 - Harita ekranı Lighthouse performansı 87–91 (vektör harita motoru); Eski Şehir'de üst üste binen işaretçiler erişilebilirlikte 96'ya düşürüyor.
 - iOS simülatör derlemesi hiç doğrulanmadı (BENDEN BEKLENEN'e bakın).

@@ -1,4 +1,4 @@
-import { esc, loc, formatDuration, osmLink } from '../util.js';
+import { esc, loc, formatDuration, osmLink, firstSentence } from '../util.js';
 import { defaultCity, loadCityFile, loadAllPlaces, setCity } from '../data.js';
 import { isFav, inRoute, toggleFav, toggleRoute } from '../lib/store.js';
 import { isSponsored, sortSponsored, partnerUrl } from '../lib/sponsor.js';
@@ -39,7 +39,7 @@ function list(el, places, { lang, t }) {
           ${isSponsored(p) ? `<span class="badge sponsor">${esc(t('sponsor.label'))}</span>` : ''}<span class="badge">${esc(t('category.' + p.category))}</span>
           <span class="badge ${p.entry.fee === 'free' ? '' : 'warn'}">${esc(t('fee.' + p.entry.fee))}</span>
           <h2 class="ct">${esc(loc(p.name, lang))}</h2>
-          <p>${esc(loc(p.summary, lang).split('. ')[0])}.</p>
+          <p>${esc(firstSentence(loc(p.summary, lang)))}.</p>
         </a>`).join('')}</div>`;
     el.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => { cat = b.dataset.cat; draw(); el.querySelector(`.chip[data-cat="${cat}"]`).focus(); }));
   };
