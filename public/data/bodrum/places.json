@@ -15,31 +15,51 @@
       "en": "Bodrum Castle (St Peter's Castle)",
       "de": "Burg von Bodrum (Sankt-Peter-Burg)",
       "ru": "Крепость Бодрум (замок Св. Петра)",
-      "tr": "Bodrum Kalesi (St. Peter Kalesi)"
+      "tr": "Bodrum Kalesi (St. Peter Kalesi)",
+      "pl": "Zamek Bodrum (Zamek św. Piotra)",
+      "uk": "Замок Бодрум (замок святого Петра)",
+      "ar": "قلعة بودروم (قلعة القديس بطرس)",
+      "nl": "Kasteel van Bodrum (Sint-Pieterskasteel)"
     },
     "summary": {
       "en": "A fifteenth-century castle of the Knights of St John on a headland between two bays. It houses the Museum of Underwater Archaeology, with shipwreck finds and amphorae, and its towers give views over the harbour and marina.",
       "de": "Eine Burg der Johanniter aus dem 15. Jahrhundert auf einer Landzunge zwischen zwei Buchten. Sie beherbergt das Museum für Unterwasserarchäologie mit Schiffswrackfunden und Amphoren; von den Türmen blickt man über Hafen und Marina.",
       "ru": "Крепость иоаннитов XV века на мысе между двумя бухтами. В ней размещён Музей подводной археологии с находками с затонувших кораблей и амфорами; с башен открывается вид на гавань и марину.",
-      "tr": "Johannitler Şövalyeleri'nin 15. yüzyılda iki koyun arasındaki burunda yaptığı kale. İçinde batık buluntuları ve amforaların sergilendiği Sualtı Arkeoloji Müzesi bulunur; kulelerinden liman ve marina manzarası görülür."
+      "tr": "Johannitler Şövalyeleri'nin 15. yüzyılda iki koyun arasındaki burunda yaptığı kale. İçinde batık buluntuları ve amforaların sergilendiği Sualtı Arkeoloji Müzesi bulunur; kulelerinden liman ve marina manzarası görülür.",
+      "pl": "Piętnastowieczny zamek joannitów na przylądku między dwiema zatokami. Mieści Muzeum Archeologii Podwodnej ze znaleziskami z wraków i amforami, a z jego wież rozciąga się widok na port i marinę.",
+      "uk": "Замок лицарів-іоаннітів XV століття на мисі між двома затоками. У ньому розміщено Музей підводної археології з артефактами з уламків кораблів і амфорами, а з веж відкриваються краєвиди на гавань і марину.",
+      "ar": "قلعة من القرن الخامس عشر بناها فرسان القديس يوحنا على رأس بين خليجين. تضم متحف الآثار تحت الماء بمقتنيات من حطام السفن وجرار الأمفورا، وتطل أبراجها على الميناء والمرسى.",
+      "nl": "Een kasteel uit de vijftiende eeuw van de Johannieters op een landtong tussen twee baaien. Het herbergt het Museum voor Onderwaterarcheologie met scheepswrakvondsten en amforen, en vanaf de torens kijk je uit over de haven en jachthaven."
     },
     "ozet": {
       "en": "Fifteenth-century Knights' castle housing the Museum of Underwater Archaeology.",
       "de": "Burg der Johanniter aus dem 15. Jh. mit Museum für Unterwasserarchäologie.",
       "ru": "Замок рыцарей XV века с Музеем подводной археологии.",
-      "tr": "15. yüzyıldan Şövalyeler kalesi; içinde Sualtı Arkeoloji Müzesi."
+      "tr": "15. yüzyıldan Şövalyeler kalesi; içinde Sualtı Arkeoloji Müzesi.",
+      "pl": "Piętnastowieczny zamek rycerski mieszczący Muzeum Archeologii Podwodnej.",
+      "uk": "Лицарський замок XV століття з Музеєм підводної археології.",
+      "ar": "قلعة فرسان من القرن الخامس عشر تضم متحف الآثار تحت الماء.",
+      "nl": "Ridderkasteel uit de vijftiende eeuw met het Museum voor Onderwaterarcheologie."
     },
     "best_time": {
       "en": "Morning, before the midday heat; allow time for the museum sections.",
       "de": "Vormittags vor der Mittagshitze; Zeit für die Museumsbereiche einplanen.",
       "ru": "Утром, до полуденной жары; оставьте время на разделы музея.",
-      "tr": "Öğle sıcağından önce sabah; müze bölümleri için zaman ayırın."
+      "tr": "Öğle sıcağından önce sabah; müze bölümleri için zaman ayırın.",
+      "pl": "Rano, przed południowym upałem; zaplanuj czas na sekcje muzeum.",
+      "uk": "Зранку, до полуденної спеки; залиште час на розділи музею.",
+      "ar": "في الصباح قبل حر الظهيرة؛ خصص وقتا لأقسام المتحف.",
+      "nl": "'s Ochtends, vóór de middaghitte; reken tijd voor de museumonderdelen."
     },
     "getting_there": {
       "en": "In the centre of Bodrum between the two harbours; walk from the main promenade.",
       "de": "Im Zentrum von Bodrum zwischen den beiden Häfen; zu Fuß von der Hauptpromenade.",
       "ru": "В центре Бодрума между двумя гаванями; пешком от главной набережной.",
-      "tr": "Bodrum merkezinde iki limanın arasında; ana sahil yolundan yürüyerek."
+      "tr": "Bodrum merkezinde iki limanın arasında; ana sahil yolundan yürüyerek.",
+      "pl": "W centrum Bodrum między dwoma portami; dojście pieszo od głównej promenady.",
+      "uk": "У центрі Бодрума між двома гаванями; пішки від головної набережної.",
+      "ar": "في وسط بودروم بين الميناءين؛ يمكن الوصول سيرا من الكورنيش الرئيسي.",
+      "nl": "In het centrum van Bodrum tussen de twee havens; loop vanaf de hoofdpromenade."
     },
     "entry": {
       "fee": "paid",
@@ -49,14 +69,22 @@
         "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
         "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
         "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
-        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin.",
+        "pl": "Wymagany jest bilet. Cena i godziny otwarcia nie są tu potwierdzone – sprawdź oficjalne źródło przed wyjazdem.",
+        "uk": "Потрібен квиток. Ціна й години роботи тут не підтверджені — перевірте офіційне джерело перед поїздкою.",
+        "ar": "التذكرة مطلوبة. السعر وساعات العمل غير مؤكدين هنا – تحقق من المصدر الرسمي قبل الذهاب.",
+        "nl": "Een ticket is vereist. Prijs en openingstijden zijn hier niet bevestigd – controleer de officiële bron voordat je gaat."
       }
     },
     "accessibility": {
       "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
       "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
       "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
-      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin.",
+      "pl": "Nierówny kamienny bruk, pochyłości i schody są powszechne; załóż solidne buty. Dostęp bez schodów jest ograniczony – sprawdź na miejscu.",
+      "uk": "Нерівна кам'яна бруківка, схили й сходи трапляються часто; взуйте міцне взуття. Безбар'єрний доступ обмежений — уточніть на місці.",
+      "ar": "الرصف الحجري غير المستوي والمنحدرات والدرجات شائعة؛ ارتدِ حذاء متينا. الوصول بلا درج محدود – تحقق محليا.",
+      "nl": "Ongelijke stenen bestrating, hellingen en trappen komen veel voor; draag stevige schoenen. Trapvrije toegang is beperkt – vraag het ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -78,31 +106,51 @@
       "en": "Ancient Theatre of Halicarnassus",
       "de": "Antikes Theater von Halikarnassos",
       "ru": "Античный театр Галикарнаса",
-      "tr": "Halikarnas Antik Tiyatrosu"
+      "tr": "Halikarnas Antik Tiyatrosu",
+      "pl": "Starożytny teatr w Halikarnasie",
+      "uk": "Античний театр Галікарнаса",
+      "ar": "مسرح هاليكارناسوس القديم",
+      "nl": "Antiek theater van Halicarnassus"
     },
     "summary": {
       "en": "The restored ancient theatre set into the hillside above the town, with a clear view across the bay. It is a quiet viewpoint and is sometimes used for events in summer.",
       "de": "Das restaurierte antike Theater am Hang über der Stadt mit freiem Blick über die Bucht. Ein ruhiger Aussichtspunkt, der im Sommer manchmal für Veranstaltungen genutzt wird.",
       "ru": "Восстановленный античный театр на склоне над городом с открытым видом на бухту. Тихая смотровая площадка, летом иногда проводятся мероприятия.",
-      "tr": "Kasabanın üzerinde yamaca oturan, koyun geniş manzarasına bakan restore edilmiş antik tiyatro. Sakin bir manzara noktasıdır; yazın bazen etkinliklere ev sahipliği yapar."
+      "tr": "Kasabanın üzerinde yamaca oturan, koyun geniş manzarasına bakan restore edilmiş antik tiyatro. Sakin bir manzara noktasıdır; yazın bazen etkinliklere ev sahipliği yapar.",
+      "pl": "Odrestaurowany starożytny teatr wtopiony w zbocze wzgórza nad miastem, z wyraźnym widokiem na zatokę. To cichy punkt widokowy, czasem używany latem na wydarzenia.",
+      "uk": "Відреставрований античний театр, вбудований у схил пагорба над містом, із чудовим краєвидом на затоку. Це тихий оглядовий майданчик, який влітку іноді використовують для заходів.",
+      "ar": "مسرح قديم مرمَّم محفور في سفح التل فوق البلدة، تُرى منه الخليج بوضوح. هو نقطة مشاهدة هادئة تُستخدم أحيانا للفعاليات في الصيف.",
+      "nl": "Een gerestaureerd antiek theater in de heuvelhelling boven de stad, met een helder uitzicht over de baai. Het is een rustig uitzichtpunt dat 's zomers soms voor evenementen wordt gebruikt."
     },
     "ozet": {
       "en": "Restored ancient theatre above the town with a clear view across the bay.",
       "de": "Restauriertes antikes Theater über der Stadt mit Blick über die Bucht.",
       "ru": "Восстановленный античный театр над городом с видом на бухту.",
-      "tr": "Kasabanın üstünde restore edilmiş antik tiyatro; körfeze açık manzara."
+      "tr": "Kasabanın üstünde restore edilmiş antik tiyatro; körfeze açık manzara.",
+      "pl": "Odrestaurowany starożytny teatr nad miastem z wyraźnym widokiem na zatokę.",
+      "uk": "Відреставрований античний театр над містом із чудовим краєвидом на затоку.",
+      "ar": "مسرح قديم مرمَّم فوق البلدة مع إطلالة واضحة على الخليج.",
+      "nl": "Gerestaureerd antiek theater boven de stad met helder uitzicht over de baai."
     },
     "best_time": {
       "en": "Late afternoon for the light over the bay.",
       "de": "Später Nachmittag für das Licht über der Bucht.",
       "ru": "Ближе к вечеру ради света над бухтой.",
-      "tr": "Koy üzerindeki ışık için öğleden sonra geç."
+      "tr": "Koy üzerindeki ışık için öğleden sonra geç.",
+      "pl": "Późne popołudnie dla światła nad zatoką.",
+      "uk": "Пізній день заради світла над затокою.",
+      "ar": "أواخر العصر لضوء الخليج.",
+      "nl": "Late middag voor het licht boven de baai."
     },
     "getting_there": {
       "en": "A short uphill walk or a taxi from the centre. Opening and entry rules are not confirmed – check locally.",
       "de": "Ein kurzer Fußweg bergauf oder Taxi ab dem Zentrum. Öffnungs- und Eintrittsregeln sind nicht bestätigt – vor Ort prüfen.",
       "ru": "Недолгий подъём пешком или такси из центра. Часы работы и условия входа не подтверждены – уточните на месте.",
-      "tr": "Merkezden yokuş yukarı kısa yürüyüş veya taksi. Çalışma ve giriş kuralları doğrulanmadı; yerinde kontrol edin."
+      "tr": "Merkezden yokuş yukarı kısa yürüyüş veya taksi. Çalışma ve giriş kuralları doğrulanmadı; yerinde kontrol edin.",
+      "pl": "Krótki spacer pod górę lub taksówka z centrum. Zasady otwarcia i wstępu nie są potwierdzone – sprawdź na miejscu.",
+      "uk": "Невелика прогулянка вгору або таксі з центру. Правила роботи та входу не підтверджені — уточніть на місці.",
+      "ar": "مشي قصير صعودا أو تاكسي من الوسط. قواعد الافتتاح والدخول غير مؤكدة – تحقق محليا.",
+      "nl": "Een korte wandeling bergop of een taxi vanuit het centrum. Openings- en toegangsregels zijn niet bevestigd – vraag het ter plaatse."
     },
     "entry": {
       "fee": "varies",
@@ -112,14 +160,22 @@
         "en": "Access and costs depend on what you choose (entry, tours, activities). Nothing is confirmed here – check locally and compare offers.",
         "de": "Zugang und Kosten hängen davon ab, was Sie wählen (Eintritt, Touren, Aktivitäten). Nichts ist hier bestätigt – vor Ort prüfen und Angebote vergleichen.",
         "ru": "Доступ и расходы зависят от выбора (вход, экскурсии, активности). Здесь ничего не подтверждено – уточните на месте и сравните предложения.",
-        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın."
+        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın.",
+        "pl": "Dostęp i koszty zależą od tego, co wybierzesz (wstęp, wycieczki, atrakcje). Nic nie jest tu potwierdzone – sprawdź na miejscu i porównaj oferty.",
+        "uk": "Доступ і вартість залежать від вашого вибору (вхід, екскурсії, активності). Тут нічого не підтверджено — уточніть на місці й порівняйте пропозиції.",
+        "ar": "يعتمد الوصول والتكلفة على ما تختاره (الدخول والجولات والأنشطة). لا شيء مؤكد هنا – تحقق محليا وقارن العروض.",
+        "nl": "Toegang en kosten hangen af van je keuze (entree, excursies, activiteiten). Niets is hier bevestigd – vraag het ter plaatse en vergelijk aanbiedingen."
       }
     },
     "accessibility": {
       "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
       "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
       "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
-      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin.",
+      "pl": "Nierówny kamienny bruk, pochyłości i schody są powszechne; załóż solidne buty. Dostęp bez schodów jest ograniczony – sprawdź na miejscu.",
+      "uk": "Нерівна кам'яна бруківка, схили й сходи трапляються часто; взуйте міцне взуття. Безбар'єрний доступ обмежений — уточніть на місці.",
+      "ar": "الرصف الحجري غير المستوي والمنحدرات والدرجات شائعة؛ ارتدِ حذاء متينا. الوصول بلا درج محدود – تحقق محليا.",
+      "nl": "Ongelijke stenen bestrating, hellingen en trappen komen veel voor; draag stevige schoenen. Trapvrije toegang is beperkt – vraag het ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -141,31 +197,51 @@
       "en": "Mausoleum of Halicarnassus (site)",
       "de": "Mausoleum von Halikarnassos (Stätte)",
       "ru": "Мавзолей в Галикарнасе (место)",
-      "tr": "Halikarnas Mausoleumu (alan)"
+      "tr": "Halikarnas Mausoleumu (alan)",
+      "pl": "Mauzoleum w Halikarnasie (stanowisko)",
+      "uk": "Мавзолей у Галікарнасі (місце)",
+      "ar": "ضريح هاليكارناسوس (الموقع)",
+      "nl": "Mausoleum van Halicarnassus (site)"
     },
     "summary": {
       "en": "The site of the tomb of the Carian ruler Mausolos, one of the Seven Wonders of the Ancient World. Little remains on the ground: a foundation, a small museum and an exhibition – go for the history, not for spectacle.",
       "de": "Die Stätte des Grabmals des karischen Herrschers Mausolos, eines der Sieben Weltwunder der Antike. Am Boden ist wenig erhalten: ein Fundament, ein kleines Museum und eine Ausstellung – man kommt wegen der Geschichte, nicht wegen des Spektakels.",
       "ru": "Место гробницы карийского правителя Мавсола, одного из семи чудес античного мира. На земле сохранилось немного: фундамент, небольшой музей и выставка – приезжайте ради истории, а не зрелища.",
-      "tr": "Karya hükümdarı Mausolos'un mezarının, Antik Dünya'nın Yedi Harikası'ndan birinin bulunduğu yer. Yerde az şey kalmıştır: bir temel, küçük bir müze ve bir sergi; gösteri için değil, tarih için gidin."
+      "tr": "Karya hükümdarı Mausolos'un mezarının, Antik Dünya'nın Yedi Harikası'ndan birinin bulunduğu yer. Yerde az şey kalmıştır: bir temel, küçük bir müze ve bir sergi; gösteri için değil, tarih için gidin.",
+      "pl": "Miejsce grobowca karyjskiego władcy Mauzolosa, jednego z siedmiu cudów świata starożytnego. Na ziemi zostało niewiele: fundament, małe muzeum i wystawa – jedź dla historii, nie dla widowiska.",
+      "uk": "Місце гробниці карійського правителя Мавсола, одного з семи чудес світу. На землі залишилося мало: фундамент, невеликий музей і виставка — їдьте заради історії, а не видовища.",
+      "ar": "موقع قبر الحاكم الكاري موسولوس، إحدى عجائب الدنيا السبع في العالم القديم. لم يبق على الأرض سوى القليل: أساس ومتحف صغير ومعرض – اذهب من أجل التاريخ لا من أجل المنظر.",
+      "nl": "De plek van het graf van de Karische heerser Mausolos, een van de Zeven Wereldwonderen van de oudheid. Er is weinig over op de grond: een fundering, een klein museum en een tentoonstelling – ga voor de geschiedenis, niet voor het spektakel."
     },
     "ozet": {
       "en": "Site of the tomb of Mausolos, one of the Seven Wonders; little remains.",
       "de": "Ort des Grabmals des Mausolos, eines der Sieben Weltwunder; wenig erhalten.",
       "ru": "Место гробницы Мавзола, одного из семи чудес света; сохранилось мало.",
-      "tr": "Yedi Harika'dan Mausolos Anıt Mezarı'nın yeri; geriye az şey kalmış."
+      "tr": "Yedi Harika'dan Mausolos Anıt Mezarı'nın yeri; geriye az şey kalmış.",
+      "pl": "Miejsce grobowca Mauzolosa, jednego z siedmiu cudów świata; zostało niewiele.",
+      "uk": "Місце гробниці Мавсола, одного з семи чудес світу; залишилося мало.",
+      "ar": "موقع قبر موسولوس إحدى العجائب السبع؛ لم يبق منه إلا القليل.",
+      "nl": "Plek van het graf van Mausolos, een van de Zeven Wereldwonderen; er is weinig over."
     },
     "best_time": {
       "en": "Any time of the day; short visit.",
       "de": "Zu jeder Tageszeit; kurzer Besuch.",
       "ru": "В любое время дня; визит недолгий.",
-      "tr": "Günün her saati; kısa bir ziyaret."
+      "tr": "Günün her saati; kısa bir ziyaret.",
+      "pl": "O każdej porze dnia; krótka wizyta.",
+      "uk": "У будь-яку пору дня; коротке відвідування.",
+      "ar": "في أي وقت من النهار؛ زيارة قصيرة.",
+      "nl": "Op elk moment van de dag; een kort bezoek."
     },
     "getting_there": {
       "en": "About 1 km from the centre; walk or short taxi.",
       "de": "Etwa 1 km vom Zentrum; zu Fuß oder kurze Taxifahrt.",
       "ru": "Около 1 км от центра; пешком или короткая поездка на такси.",
-      "tr": "Merkezden yaklaşık 1 km; yürüyerek veya kısa taksi."
+      "tr": "Merkezden yaklaşık 1 km; yürüyerek veya kısa taksi.",
+      "pl": "Około 1 km od centrum; pieszo lub krótko taksówką.",
+      "uk": "Близько 1 км від центру; пішки або коротко таксі.",
+      "ar": "نحو 1 كم من الوسط؛ سيرا أو بتاكسي قصير.",
+      "nl": "Ongeveer 1 km van het centrum; te voet of met een korte taxirit."
     },
     "entry": {
       "fee": "paid",
@@ -175,14 +251,22 @@
         "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
         "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
         "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
-        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin.",
+        "pl": "Wymagany jest bilet. Cena i godziny otwarcia nie są tu potwierdzone – sprawdź oficjalne źródło przed wyjazdem.",
+        "uk": "Потрібен квиток. Ціна й години роботи тут не підтверджені — перевірте офіційне джерело перед поїздкою.",
+        "ar": "التذكرة مطلوبة. السعر وساعات العمل غير مؤكدين هنا – تحقق من المصدر الرسمي قبل الذهاب.",
+        "nl": "Een ticket is vereist. Prijs en openingstijden zijn hier niet bevestigd – controleer de officiële bron voordat je gaat."
       }
     },
     "accessibility": {
       "en": "Mixed surfaces with some steps and slopes. Accessibility varies – check locally before you go.",
       "de": "Gemischte Untergründe mit einigen Stufen und Steigungen. Die Barrierefreiheit ist unterschiedlich – vorher vor Ort prüfen.",
       "ru": "Покрытие разное, есть ступени и подъёмы. Доступность различается – уточните на месте перед поездкой.",
-      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin."
+      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin.",
+      "pl": "Zróżnicowane nawierzchnie z kilkoma schodami i pochyłościami. Dostępność jest różna – sprawdź na miejscu przed wizytą.",
+      "uk": "Змішані покриття з кількома сходами та схилами. Доступність різна — уточніть на місці перед відвідуванням.",
+      "ar": "أسطح متفاوتة فيها بعض الدرجات والمنحدرات. تختلف إمكانية الوصول – تحقق محليا قبل الذهاب.",
+      "nl": "Wisselende ondergronden met enkele trappen en hellingen. Toegankelijkheid verschilt – vraag het ter plaatse voordat je gaat."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -204,31 +288,51 @@
       "en": "Bodrum town, old quarter and marina",
       "de": "Stadt Bodrum, Altstadt und Marina",
       "ru": "Город Бодрум, старый квартал и марина",
-      "tr": "Bodrum merkezi, eski çarşı ve marina"
+      "tr": "Bodrum merkezi, eski çarşı ve marina",
+      "pl": "Miasto Bodrum, stara dzielnica i marina",
+      "uk": "Місто Бодрум, старий квартал і марина",
+      "ar": "بلدة بودروم والحي القديم والمرسى",
+      "nl": "Bodrum-stad, oude wijk en jachthaven"
     },
     "summary": {
       "en": "A whitewashed harbour town with a pedestrian bazaar, boutiques, restaurants and a yacht marina. Bougainvillea-covered lanes lead up from the harbour; the nightlife area is lively in summer.",
       "de": "Eine weiß getünchte Hafenstadt mit Fußgängerbasar, Boutiquen, Restaurants und einer Yachtmarina. Von Bougainvillea überwachsene Gassen führen vom Hafen hinauf; das Nachtleben ist im Sommer lebhaft.",
       "ru": "Белоснежный портовый город с пешеходным базаром, бутиками, ресторанами и яхтенной маринoй. От гавани вверх ведут улочки, увитые бугенвиллеей; ночная жизнь летом оживлённая.",
-      "tr": "Yaya çarşısı, butikleri, restoranları ve yat limanıyla beyaz badanalı bir liman kasabası. Limandan begonvillerle kaplı sokaklar yukarı çıkar; gece hayatı yazın hareketlidir."
+      "tr": "Yaya çarşısı, butikleri, restoranları ve yat limanıyla beyaz badanalı bir liman kasabası. Limandan begonvillerle kaplı sokaklar yukarı çıkar; gece hayatı yazın hareketlidir.",
+      "pl": "Pobielone miasto portowe z deptakowym bazarem, butikami, restauracjami i przystanią jachtową. Uliczki porośnięte bugenwillą prowadzą w górę od portu; okolica z życiem nocnym jest latem tętniąca.",
+      "uk": "Побілене портове місто з пішохідним базаром, бутиками, ресторанами та яхтовою пристанню. Вулички, обвиті бугенвілеєю, ведуть угору від гавані; район нічного життя влітку жвавий.",
+      "ar": "بلدة ميناء بيضاء فيها سوق للمشاة وبوتيكات ومطاعم ومرسى لليخوت. تصعد من الميناء أزقة تكسوها الجهنمية، وتنبض منطقة الحياة الليلية بالحيوية صيفا.",
+      "nl": "Een witgekalkte havenstad met een voetgangersbazaar, boetieks, restaurants en een jachthaven. Met bougainvillea begroeide steegjes lopen op vanaf de haven; het uitgaansgebied is 's zomers levendig."
     },
     "ozet": {
       "en": "Whitewashed harbour town with a bazaar, restaurants and a yacht marina.",
       "de": "Weiß getünchte Hafenstadt mit Basar, Restaurants und Yachthafen.",
       "ru": "Белый портовый город с базаром, ресторанами и яхтенной мариной.",
-      "tr": "Çarşısı, restoranları ve yat limanıyla beyaz badanalı liman kasabası."
+      "tr": "Çarşısı, restoranları ve yat limanıyla beyaz badanalı liman kasabası.",
+      "pl": "Pobielone miasto portowe z bazarem, restauracjami i przystanią jachtową.",
+      "uk": "Побілене портове місто з базаром, ресторанами та яхтовою пристанню.",
+      "ar": "بلدة ميناء بيضاء فيها سوق ومطاعم ومرسى لليخوت.",
+      "nl": "Witgekalkte havenstad met een bazaar, restaurants en een jachthaven."
     },
     "best_time": {
       "en": "Morning and evening; the town is hot and crowded at midday in summer.",
       "de": "Morgens und abends; im Sommer ist die Stadt mittags heiß und voll.",
       "ru": "Утром и вечером; летом в полдень в городе жарко и многолюдно.",
-      "tr": "Sabah ve akşam; yazın öğle saatlerinde kasaba sıcak ve kalabalıktır."
+      "tr": "Sabah ve akşam; yazın öğle saatlerinde kasaba sıcak ve kalabalıktır.",
+      "pl": "Rano i wieczorem; w południe latem w mieście jest gorąco i tłoczno.",
+      "uk": "Зранку та ввечері; опівдні влітку в місті спекотно й людно.",
+      "ar": "في الصباح والمساء؛ تكون البلدة حارة ومزدحمة وقت الظهيرة صيفا.",
+      "nl": "'s Ochtends en 's avonds; 's zomers is de stad om het middaguur heet en druk."
     },
     "getting_there": {
       "en": "Bodrum is the hub of the peninsula; minibuses (dolmuş) start from the local bus station.",
       "de": "Bodrum ist das Zentrum der Halbinsel; Minibusse (Dolmuş) fahren vom lokalen Busbahnhof ab.",
       "ru": "Бодрум – центр полуострова; маршрутки (долмуш) отправляются от местной автостанции.",
-      "tr": "Bodrum yarımadanın merkezidir; dolmuşlar yerel otogardan kalkar."
+      "tr": "Bodrum yarımadanın merkezidir; dolmuşlar yerel otogardan kalkar.",
+      "pl": "Bodrum jest węzłem półwyspu; minibusy (dolmuş) odjeżdżają z lokalnego dworca autobusowego.",
+      "uk": "Бодрум — вузол півострова; маршрутки (дольмуші) відправляються з місцевого автовокзалу.",
+      "ar": "بودروم هي مركز شبه الجزيرة؛ تنطلق الميني باصات (الدولموش) من محطة الحافلات المحلية.",
+      "nl": "Bodrum is het knooppunt van het schiereiland; minibussen (dolmuş) vertrekken vanaf het lokale busstation."
     },
     "entry": {
       "fee": "free",
@@ -238,14 +342,22 @@
         "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
         "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
         "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
-        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin.",
+        "pl": "Wstęp bezpłatny. Godziny otwarcia i ewentualne dodatkowe opłaty nie są tu potwierdzone – sprawdź na miejscu.",
+        "uk": "Вхід безкоштовний. Години роботи й можливі додаткові збори тут не підтверджені — уточніть на місці.",
+        "ar": "الدخول مجاني. ساعات العمل وأي رسوم إضافية غير مؤكدة هنا – تحقق محليا.",
+        "nl": "Gratis toegang. Openingstijden en eventuele extra kosten zijn hier niet bevestigd – vraag het ter plaatse."
       }
     },
     "accessibility": {
       "en": "Mostly flat, paved and easy to walk. Check locally for step-free routes and facilities.",
       "de": "Überwiegend flach, befestigt und leicht begehbar. Stufenlose Wege und Einrichtungen vor Ort prüfen.",
       "ru": "В основном ровная, мощёная и удобная для прогулок местность. Пути без ступеней и удобства уточните на месте.",
-      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin."
+      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin.",
+      "pl": "W większości płasko, utwardzone i łatwe do przejścia. Trasy bez schodów i udogodnienia sprawdź na miejscu.",
+      "uk": "Здебільшого рівно, з твердим покриттям, легко ходити. Безбар'єрні маршрути й зручності уточнюйте на місці.",
+      "ar": "مستوٍ في معظمه ومرصوف وسهل المشي. تحقق محليا من المسارات والمرافق بلا درج.",
+      "nl": "Grotendeels vlak, verhard en gemakkelijk te belopen. Vraag ter plaatse naar trapvrije routes en voorzieningen."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -273,25 +385,41 @@
       "en": "A small, calm fishing village on a bay with seafront fish restaurants and a causeway to a rocky islet. Remains of the ancient city of Myndos lie partly under the water. Famous for sunsets.",
       "de": "Ein kleines, ruhiges Fischerdorf an einer Bucht mit Fischrestaurants am Wasser und einem Damm zu einer Felseninsel. Reste der antiken Stadt Myndos liegen teilweise unter Wasser. Berühmt für Sonnenuntergänge.",
       "ru": "Небольшая тихая рыбацкая деревня в бухте с рыбными ресторанами у воды и косой к скалистому островку. Остатки древнего города Миндос частично под водой. Знаменита закатами.",
-      "tr": "Bir koyda sakin küçük bir balıkçı köyü; kıyıda balık restoranları ve kayalık bir adacığa giden bir yol var. Antik Myndos kentinin kalıntıları kısmen suyun altındadır. Gün batımlarıyla ünlüdür."
+      "tr": "Bir koyda sakin küçük bir balıkçı köyü; kıyıda balık restoranları ve kayalık bir adacığa giden bir yol var. Antik Myndos kentinin kalıntıları kısmen suyun altındadır. Gün batımlarıyla ünlüdür.",
+      "pl": "Mała, spokojna wioska rybacka w zatoce z restauracjami rybnymi nad samym morzem i groblą do skalistej wysepki. Pozostałości starożytnego miasta Myndos leżą częściowo pod wodą. Słynie z zachodów słońca.",
+      "uk": "Невелике спокійне рибальське село в бухті з рибними ресторанами на набережній і дамбою до скелястого острівця. Рештки стародавнього міста Мінд частково лежать під водою. Славиться заходами сонця.",
+      "ar": "قرية صيد صغيرة هادئة على خليج فيها مطاعم أسماك على الواجهة البحرية وجسر ردم إلى جزيرة صخرية صغيرة. تقع بقايا مدينة ميندوس القديمة جزئيا تحت الماء. اشتهرت بغروب الشمس.",
+      "nl": "Een klein, rustig vissersdorp aan een baai met visrestaurants aan de kust en een dam naar een rotsachtig eilandje. Resten van de oude stad Myndos liggen deels onder water. Beroemd om de zonsondergangen."
     },
     "ozet": {
       "en": "Calm fishing village with seafront fish restaurants and a causeway to an islet.",
       "de": "Ruhiges Fischerdorf mit Fischlokalen am Wasser und Damm zu einer Felseninsel.",
       "ru": "Тихая рыбацкая деревня с рыбными ресторанами у воды и дамбой к островку.",
-      "tr": "Sahilde balık lokantaları ve adacığa uzanan yolla sakin balıkçı köyü."
+      "tr": "Sahilde balık lokantaları ve adacığa uzanan yolla sakin balıkçı köyü.",
+      "pl": "Spokojna wioska rybacka z restauracjami rybnymi nad morzem i groblą do wysepki.",
+      "uk": "Спокійне рибальське село з рибними ресторанами на набережній і дамбою до острівця.",
+      "ar": "قرية صيد هادئة فيها مطاعم أسماك على البحر وجسر ردم إلى جزيرة صغيرة.",
+      "nl": "Rustig vissersdorp met visrestaurants aan zee en een dam naar een eilandje."
     },
     "best_time": {
       "en": "Late afternoon to sunset; reserve a seaside table for popular evenings.",
       "de": "Später Nachmittag bis Sonnenuntergang; für beliebte Abende einen Tisch am Wasser reservieren.",
       "ru": "С позднего дня до заката; в популярные вечера бронируйте столик у воды.",
-      "tr": "Öğleden sonra geç saatlerden gün batımına kadar; kalabalık akşamlar için kıyıdaki masayı önceden ayırtın."
+      "tr": "Öğleden sonra geç saatlerden gün batımına kadar; kalabalık akşamlar için kıyıdaki masayı önceden ayırtın.",
+      "pl": "Późne popołudnie do zachodu słońca; w popularne wieczory zarezerwuj stolik nad morzem.",
+      "uk": "Пізній день до заходу сонця; на популярні вечори бронюйте столик біля моря.",
+      "ar": "من أواخر العصر حتى الغروب؛ احجز طاولة على البحر في الأمسيات المزدحمة.",
+      "nl": "Late middag tot zonsondergang; reserveer een tafel aan zee voor drukke avonden."
     },
     "getting_there": {
       "en": "About 18 km west of Bodrum by dolmuş or taxi.",
       "de": "Etwa 18 km westlich von Bodrum per Dolmuş oder Taxi.",
       "ru": "Около 18 км к западу от Бодрума на долмуше или такси.",
-      "tr": "Bodrum'un yaklaşık 18 km batısında; dolmuş veya taksiyle."
+      "tr": "Bodrum'un yaklaşık 18 km batısında; dolmuş veya taksiyle.",
+      "pl": "Około 18 km na zachód od Bodrum dolmuşem lub taksówką.",
+      "uk": "Близько 18 км на захід від Бодрума дольмушем чи таксі.",
+      "ar": "نحو 18 كم غرب بودروم بالدولموش أو التاكسي.",
+      "nl": "Ongeveer 18 km ten westen van Bodrum met dolmuş of taxi."
     },
     "entry": {
       "fee": "free",
@@ -301,14 +429,22 @@
         "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
         "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
         "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
-        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin.",
+        "pl": "Wstęp bezpłatny. Godziny otwarcia i ewentualne dodatkowe opłaty nie są tu potwierdzone – sprawdź na miejscu.",
+        "uk": "Вхід безкоштовний. Години роботи й можливі додаткові збори тут не підтверджені — уточніть на місці.",
+        "ar": "الدخول مجاني. ساعات العمل وأي رسوم إضافية غير مؤكدة هنا – تحقق محليا.",
+        "nl": "Gratis toegang. Openingstijden en eventuele extra kosten zijn hier niet bevestigd – vraag het ter plaatse."
       }
     },
     "accessibility": {
       "en": "Mostly flat, paved and easy to walk. Check locally for step-free routes and facilities.",
       "de": "Überwiegend flach, befestigt und leicht begehbar. Stufenlose Wege und Einrichtungen vor Ort prüfen.",
       "ru": "В основном ровная, мощёная и удобная для прогулок местность. Пути без ступеней и удобства уточните на месте.",
-      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin."
+      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin.",
+      "pl": "W większości płasko, utwardzone i łatwe do przejścia. Trasy bez schodów i udogodnienia sprawdź na miejscu.",
+      "uk": "Здебільшого рівно, з твердим покриттям, легко ходити. Безбар'єрні маршрути й зручності уточнюйте на місці.",
+      "ar": "مستوٍ في معظمه ومرصوف وسهل المشي. تحقق محليا من المسارات والمرافق بلا درج.",
+      "nl": "Grotendeels vlak, verhard en gemakkelijk te belopen. Vraag ter plaatse naar trapvrije routes en voorzieningen."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -336,25 +472,41 @@
       "en": "A harbour village on the north-west of the peninsula with a large marina, restaurants and a Saturday market. A more upmarket, quieter alternative to central Bodrum.",
       "de": "Ein Hafendorf im Nordwesten der Halbinsel mit großer Marina, Restaurants und einem Samstagsmarkt. Eine gehobenere, ruhigere Alternative zum Zentrum von Bodrum.",
       "ru": "Портовая деревня на северо-западе полуострова с большой маринoй, ресторанами и субботним рынком. Более респектабельная и тихая альтернатива центру Бодрума.",
-      "tr": "Yarımadanın kuzeybatısında büyük bir marinası, restoranları ve cumartesi pazarı olan limanlı bir köy. Bodrum merkezine göre daha lüks ve sakin bir seçenek."
+      "tr": "Yarımadanın kuzeybatısında büyük bir marinası, restoranları ve cumartesi pazarı olan limanlı bir köy. Bodrum merkezine göre daha lüks ve sakin bir seçenek.",
+      "pl": "Wioska portowa na północnym zachodzie półwyspu z dużą mariną, restauracjami i sobotnim targiem. Bardziej ekskluzywna i spokojniejsza alternatywa dla centrum Bodrum.",
+      "uk": "Портове село на північному заході півострова з великою мариною, ресторанами та суботнім ринком. Більш елітна й тиха альтернатива центру Бодрума.",
+      "ar": "قرية ميناء في شمال غرب شبه الجزيرة فيها مرسى كبير ومطاعم وسوق يوم السبت. بديل أكثر فخامة وهدوءا عن وسط بودروم.",
+      "nl": "Een havendorp in het noordwesten van het schiereiland met een grote jachthaven, restaurants en een zaterdagmarkt. Een chiquer, rustiger alternatief voor het centrum van Bodrum."
     },
     "ozet": {
       "en": "Quieter, upmarket harbour village with a large marina and a Saturday market.",
       "de": "Ruhigeres, gehobenes Hafendorf mit großer Marina und Samstagsmarkt.",
       "ru": "Тихая респектабельная гавань с большой мариной и субботним рынком.",
-      "tr": "Büyük marinalı, cumartesi pazarlı sakin ve şık liman köyü."
+      "tr": "Büyük marinalı, cumartesi pazarlı sakin ve şık liman köyü.",
+      "pl": "Spokojniejsza, ekskluzywna wioska portowa z dużą mariną i sobotnim targiem.",
+      "uk": "Тихіше, елітне портове село з великою мариною та суботнім ринком.",
+      "ar": "قرية ميناء أهدأ وأكثر فخامة فيها مرسى كبير وسوق السبت.",
+      "nl": "Rustiger, chic havendorp met een grote jachthaven en een zaterdagmarkt."
     },
     "best_time": {
       "en": "Morning for the market; evening for dinner by the water.",
       "de": "Vormittags für den Markt; abends zum Essen am Wasser.",
       "ru": "Утром – рынок; вечером – ужин у воды.",
-      "tr": "Pazar için sabah; suyun kenarında akşam yemeği."
+      "tr": "Pazar için sabah; suyun kenarında akşam yemeği.",
+      "pl": "Rano na targ; wieczorem na kolację nad wodą.",
+      "uk": "Зранку — на ринок; ввечері — на вечерю біля води.",
+      "ar": "في الصباح للسوق؛ وفي المساء لعشاء على الماء.",
+      "nl": "'s Ochtends voor de markt; 's avonds voor het diner aan het water."
     },
     "getting_there": {
       "en": "About 20 km from Bodrum by dolmuş or taxi. Market days can change – check locally.",
       "de": "Etwa 20 km von Bodrum per Dolmuş oder Taxi. Markttage können sich ändern – vor Ort prüfen.",
       "ru": "Около 20 км от Бодрума на долмуше или такси. Дни рынка могут меняться – уточните на месте.",
-      "tr": "Bodrum'dan yaklaşık 20 km; dolmuş veya taksi. Pazar günleri değişebilir; yerinde kontrol edin."
+      "tr": "Bodrum'dan yaklaşık 20 km; dolmuş veya taksi. Pazar günleri değişebilir; yerinde kontrol edin.",
+      "pl": "Około 20 km od Bodrum dolmuşem lub taksówką. Dni targowe mogą się zmieniać – sprawdź na miejscu.",
+      "uk": "Близько 20 км від Бодрума дольмушем чи таксі. Дні ринку можуть змінюватися — уточніть на місці.",
+      "ar": "نحو 20 كم من بودروم بالدولموش أو التاكسي. قد تتغير أيام السوق – تحقق محليا.",
+      "nl": "Ongeveer 20 km van Bodrum met dolmuş of taxi. Marktdagen kunnen veranderen – vraag het ter plaatse."
     },
     "entry": {
       "fee": "free",
@@ -364,14 +516,22 @@
         "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
         "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
         "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
-        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin.",
+        "pl": "Wstęp bezpłatny. Godziny otwarcia i ewentualne dodatkowe opłaty nie są tu potwierdzone – sprawdź na miejscu.",
+        "uk": "Вхід безкоштовний. Години роботи й можливі додаткові збори тут не підтверджені — уточніть на місці.",
+        "ar": "الدخول مجاني. ساعات العمل وأي رسوم إضافية غير مؤكدة هنا – تحقق محليا.",
+        "nl": "Gratis toegang. Openingstijden en eventuele extra kosten zijn hier niet bevestigd – vraag het ter plaatse."
       }
     },
     "accessibility": {
       "en": "Mostly flat, paved and easy to walk. Check locally for step-free routes and facilities.",
       "de": "Überwiegend flach, befestigt und leicht begehbar. Stufenlose Wege und Einrichtungen vor Ort prüfen.",
       "ru": "В основном ровная, мощёная и удобная для прогулок местность. Пути без ступеней и удобства уточните на месте.",
-      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin."
+      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin.",
+      "pl": "W większości płasko, utwardzone i łatwe do przejścia. Trasy bez schodów i udogodnienia sprawdź na miejscu.",
+      "uk": "Здебільшого рівно, з твердим покриттям, легко ходити. Безбар'єрні маршрути й зручності уточнюйте на місці.",
+      "ar": "مستوٍ في معظمه ومرصوف وسهل المشي. تحقق محليا من المسارات والمرافق بلا درج.",
+      "nl": "Grotendeels vlak, verhard en gemakkelijk te belopen. Vraag ter plaatse naar trapvrije routes en voorzieningen."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -393,31 +553,51 @@
       "en": "Bitez and Gümbet beaches",
       "de": "Strände Bitez und Gümbet",
       "ru": "Пляжи Битез и Гюмбет",
-      "tr": "Bitez ve Gümbet plajları"
+      "tr": "Bitez ve Gümbet plajları",
+      "pl": "Plaże Bitez i Gümbet",
+      "uk": "Пляжі Бітез і Гюмбет",
+      "ar": "شاطئا بيتيز وغومبت",
+      "nl": "Stranden Bitez en Gümbet"
     },
     "summary": {
       "en": "Two sandy bays west of Bodrum. Gümbet is busier with bars and water sports, while Bitez is calmer and popular with windsurfers and families. Sea conditions vary by day.",
       "de": "Zwei Sandbuchten westlich von Bodrum. Gümbet ist mit Bars und Wassersport belebter, Bitez ruhiger und bei Windsurfern und Familien beliebt. Die Seebedingungen wechseln von Tag zu Tag.",
       "ru": "Две песчаные бухты к западу от Бодрума. В Гюмбете оживлённее: бары и водные виды спорта; Битез спокойнее и популярен у виндсёрфингистов и семей. Состояние моря меняется изо дня в день.",
-      "tr": "Bodrum'un batısında iki kumlu koy. Gümbet barları ve su sporlarıyla daha hareketlidir; Bitez daha sakindir, rüzgâr sörfçüleri ve ailelerce sevilir. Deniz koşulları günden güne değişir."
+      "tr": "Bodrum'un batısında iki kumlu koy. Gümbet barları ve su sporlarıyla daha hareketlidir; Bitez daha sakindir, rüzgâr sörfçüleri ve ailelerce sevilir. Deniz koşulları günden güne değişir.",
+      "pl": "Dwie piaszczyste zatoki na zachód od Bodrum. Gümbet jest tłoczniejszy, z barami i sportami wodnymi, a Bitez spokojniejszy i popularny wśród windsurferów i rodzin. Warunki na morzu zmieniają się z dnia na dzień.",
+      "uk": "Дві піщані бухти на захід від Бодрума. Гюмбет жвавіший, із барами та водними видами спорту, а Бітез спокійніший і популярний серед віндсерферів і сімей. Умови на морі змінюються щодня.",
+      "ar": "خليجان رمليان غرب بودروم. غومبت أكثر ازدحاما فيه حانات ورياضات مائية، بينما بيتيز أهدأ ويحبه راكبو الأمواج بالشراع والعائلات. تتغير ظروف البحر من يوم لآخر.",
+      "nl": "Twee zandbaaien ten westen van Bodrum. Gümbet is drukker met bars en watersport, terwijl Bitez rustiger is en populair bij windsurfers en gezinnen. De zeecondities verschillen per dag."
     },
     "ozet": {
       "en": "Two sandy bays west of Bodrum: lively Gümbet and calmer Bitez.",
       "de": "Zwei Sandbuchten westlich von Bodrum: lebhaftes Gümbet, ruhigeres Bitez.",
       "ru": "Две песчаные бухты к западу от Бодрума: шумный Гюмбет и тихий Битез.",
-      "tr": "Bodrum'un batısında iki kumlu koy: hareketli Gümbet, sakin Bitez."
+      "tr": "Bodrum'un batısında iki kumlu koy: hareketli Gümbet, sakin Bitez.",
+      "pl": "Dwie piaszczyste zatoki na zachód od Bodrum: tętniący życiem Gümbet i spokojniejszy Bitez.",
+      "uk": "Дві піщані бухти на захід від Бодрума: жвавий Гюмбет і спокійніший Бітез.",
+      "ar": "خليجان رمليان غرب بودروم: غومبت النابض بالحياة وبيتيز الأهدأ.",
+      "nl": "Twee zandbaaien ten westen van Bodrum: levendig Gümbet en rustiger Bitez."
     },
     "best_time": {
       "en": "Morning for calm water; afternoon winds can pick up.",
       "de": "Vormittags ruhiges Wasser; nachmittags kann der Wind auffrischen.",
       "ru": "Утром вода спокойнее; днём ветер может усилиться.",
-      "tr": "Sabahları su sakindir; öğleden sonra rüzgâr artabilir."
+      "tr": "Sabahları su sakindir; öğleden sonra rüzgâr artabilir.",
+      "pl": "Rano dla spokojnej wody; po południu wiatr może się nasilać.",
+      "uk": "Зранку — спокійна вода; пополудні вітер може посилитися.",
+      "ar": "في الصباح لماء هادئ؛ وقد تشتد الرياح بعد الظهر.",
+      "nl": "'s Ochtends voor kalm water; in de middag kan de wind aantrekken."
     },
     "getting_there": {
       "en": "Dolmuş from Bodrum bus station, a short ride. Check beach flags before swimming.",
       "de": "Dolmuş vom Busbahnhof Bodrum, kurze Fahrt. Vor dem Baden die Strandflaggen beachten.",
       "ru": "Долмуш от автостанции Бодрума, поездка недолгая. Перед купанием проверьте пляжные флаги.",
-      "tr": "Bodrum otogarından kısa dolmuş yolculuğu. Yüzmeden önce plaj bayraklarına bakın."
+      "tr": "Bodrum otogarından kısa dolmuş yolculuğu. Yüzmeden önce plaj bayraklarına bakın.",
+      "pl": "Dolmuş z dworca autobusowego w Bodrum, krótka jazda. Przed kąpielą sprawdź flagi na plaży.",
+      "uk": "Дольмуш від автовокзалу Бодрума, коротка поїздка. Перед купанням перевірте прапори на пляжі.",
+      "ar": "دولموش من محطة حافلات بودروم، رحلة قصيرة. تحقق من أعلام الشاطئ قبل السباحة.",
+      "nl": "Dolmuş vanaf het busstation van Bodrum, een korte rit. Controleer de strandvlaggen voordat je gaat zwemmen."
     },
     "entry": {
       "fee": "free",
@@ -427,14 +607,22 @@
         "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
         "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
         "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
-        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin.",
+        "pl": "Wstęp bezpłatny. Godziny otwarcia i ewentualne dodatkowe opłaty nie są tu potwierdzone – sprawdź na miejscu.",
+        "uk": "Вхід безкоштовний. Години роботи й можливі додаткові збори тут не підтверджені — уточніть на місці.",
+        "ar": "الدخول مجاني. ساعات العمل وأي رسوم إضافية غير مؤكدة هنا – تحقق محليا.",
+        "nl": "Gratis toegang. Openingstijden en eventuele extra kosten zijn hier niet bevestigd – vraag het ter plaatse."
       }
     },
     "accessibility": {
       "en": "Mostly flat, paved and easy to walk. Check locally for step-free routes and facilities.",
       "de": "Überwiegend flach, befestigt und leicht begehbar. Stufenlose Wege und Einrichtungen vor Ort prüfen.",
       "ru": "В основном ровная, мощёная и удобная для прогулок местность. Пути без ступеней и удобства уточните на месте.",
-      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin."
+      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin.",
+      "pl": "W większości płasko, utwardzone i łatwe do przejścia. Trasy bez schodów i udogodnienia sprawdź na miejscu.",
+      "uk": "Здебільшого рівно, з твердим покриттям, легко ходити. Безбар'єрні маршрути й зручності уточнюйте на місці.",
+      "ar": "مستوٍ في معظمه ومرصوف وسهل المشي. تحقق محليا من المسارات والمرافق بلا درج.",
+      "nl": "Grotendeels vlak, verhard en gemakkelijk te belopen. Vraag ter plaatse naar trapvrije routes en voorzieningen."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -456,31 +644,51 @@
       "en": "Boat trip and blue cruise",
       "de": "Bootsausflug und Blaue Reise",
       "ru": "Морская прогулка и «голубое плавание»",
-      "tr": "Tekne turu ve mavi yolculuk"
+      "tr": "Tekne turu ve mavi yolculuk",
+      "pl": "Rejs łodzią i niebieski rejs",
+      "uk": "Прогулянка на катері та блакитний круїз",
+      "ar": "رحلة قارب والرحلة الزرقاء",
+      "nl": "Boottocht en blauwe cruise"
     },
     "summary": {
       "en": "Day boats and gulet cruises visit bays and islands along the coast, with swimming stops and lunch on board. Compare itineraries, group size, what is included, and check that the boat has lifejackets and a licence.",
       "de": "Tagesboote und Gulet-Kreuzfahrten steuern Buchten und Inseln an der Küste an, mit Badestopps und Mittagessen an Bord. Vergleichen Sie Routen, Gruppengröße und Leistungen und prüfen Sie, ob das Boot Schwimmwesten und eine Lizenz hat.",
       "ru": "Дневные катера и гулеты заходят в бухты и на острова вдоль побережья, с остановками для купания и обедом на борту. Сравнивайте маршруты, размер группы и что входит в цену, а также проверяйте, есть ли на борту спасательные жилеты и лицензия.",
-      "tr": "Günübirlik tekneler ve gulet gezileri kıyıdaki koylara ve adalara uğrar; yüzme molaları ve teknede öğle yemeği vardır. Güzergâhları, grup büyüklüğünü ve nelerin dahil olduğunu karşılaştırın; teknede can yeleği ve ruhsat olup olmadığına bakın."
+      "tr": "Günübirlik tekneler ve gulet gezileri kıyıdaki koylara ve adalara uğrar; yüzme molaları ve teknede öğle yemeği vardır. Güzergâhları, grup büyüklüğünü ve nelerin dahil olduğunu karşılaştırın; teknede can yeleği ve ruhsat olup olmadığına bakın.",
+      "pl": "Łodzie dzienne i rejsy gulet odwiedzają zatoki i wyspy wzdłuż wybrzeża, z postojami na kąpiel i obiadem na pokładzie. Porównaj trasy, wielkość grupy, co jest w cenie, i sprawdź, czy łódź ma kamizelki ratunkowe i licencję.",
+      "uk": "Денні катери й круїзи на гулетах відвідують бухти та острови вздовж узбережжя з зупинками для купання й обідом на борту. Порівняйте маршрути, розмір групи, що входить у вартість, і перевірте, чи є на судні рятувальні жилети та ліцензія.",
+      "ar": "تزور القوارب النهارية ورحلات الغوليت الخلجان والجزر على طول الساحل مع محطات للسباحة وغداء على متن القارب. قارن بين البرامج وحجم المجموعة وما يشمله السعر وتحقق من وجود سترات نجاة وترخيص على القارب.",
+      "nl": "Dagboten en gulet-cruises bezoeken baaien en eilanden langs de kust, met zwemstops en lunch aan boord. Vergelijk routes, groepsgrootte en wat inbegrepen is, en controleer of de boot zwemvesten en een vergunning heeft."
     },
     "ozet": {
       "en": "Day boats and gulet cruises with swimming stops and lunch on board.",
       "de": "Tagesboote und Gulet-Fahrten mit Badestopps und Mittagessen an Bord.",
       "ru": "Дневные катера и гулеты с остановками для купания и обедом на борту.",
-      "tr": "Yüzme molaları ve yemekli günübirlik tekne ve gulet turları."
+      "tr": "Yüzme molaları ve yemekli günübirlik tekne ve gulet turları.",
+      "pl": "Łodzie dzienne i rejsy gulet z postojami na kąpiel i obiadem na pokładzie.",
+      "uk": "Денні катери й круїзи на гулетах із зупинками для купання та обідом на борту.",
+      "ar": "قوارب نهارية ورحلات غوليت مع محطات للسباحة وغداء على المتن.",
+      "nl": "Dagboten en gulet-cruises met zwemstops en lunch aan boord."
     },
     "best_time": {
       "en": "Between late spring and early autumn; calm mornings are best.",
       "de": "Zwischen Spätfrühling und Frühherbst; ruhige Vormittage sind am besten.",
       "ru": "С конца весны до начала осени; лучше спокойные утра.",
-      "tr": "Geç ilkbahardan erken sonbahara; sakin sabahlar en iyisidir."
+      "tr": "Geç ilkbahardan erken sonbahara; sakin sabahlar en iyisidir.",
+      "pl": "Od późnej wiosny do wczesnej jesieni; najlepsze są spokojne poranki.",
+      "uk": "Від пізньої весни до ранньої осені; найкращі — спокійні ранки.",
+      "ar": "بين أواخر الربيع وأوائل الخريف؛ وأفضلها الصباحات الهادئة.",
+      "nl": "Tussen late lente en vroege herfst; rustige ochtenden zijn het best."
     },
     "getting_there": {
       "en": "Boats leave from the harbour in central Bodrum and from some beach towns. Prices and rules are not confirmed here.",
       "de": "Boote legen im Hafen im Zentrum von Bodrum und in einigen Strandorten ab. Preise und Regeln sind hier nicht bestätigt.",
       "ru": "Лодки отходят из гавани в центре Бодрума и из некоторых пляжных городков. Цены и правила здесь не подтверждены.",
-      "tr": "Tekneler Bodrum merkezindeki limandan ve bazı sahil kasabalarından kalkar. Fiyat ve kurallar burada doğrulanmadı."
+      "tr": "Tekneler Bodrum merkezindeki limandan ve bazı sahil kasabalarından kalkar. Fiyat ve kurallar burada doğrulanmadı.",
+      "pl": "Łodzie odpływają z portu w centrum Bodrum i z niektórych miejscowości plażowych. Ceny i zasady nie są tu potwierdzone.",
+      "uk": "Катери відправляються з гавані в центрі Бодрума та з деяких пляжних містечок. Ціни й правила тут не підтверджені.",
+      "ar": "تنطلق القوارب من الميناء في وسط بودروم ومن بعض بلدات الشواطئ. الأسعار والقواعد غير مؤكدة هنا.",
+      "nl": "Boten vertrekken uit de haven in het centrum van Bodrum en uit sommige strandplaatsen. Prijzen en regels zijn hier niet bevestigd."
     },
     "entry": {
       "fee": "varies",
@@ -490,14 +698,22 @@
         "en": "Access and costs depend on what you choose (entry, tours, activities). Nothing is confirmed here – check locally and compare offers.",
         "de": "Zugang und Kosten hängen davon ab, was Sie wählen (Eintritt, Touren, Aktivitäten). Nichts ist hier bestätigt – vor Ort prüfen und Angebote vergleichen.",
         "ru": "Доступ и расходы зависят от выбора (вход, экскурсии, активности). Здесь ничего не подтверждено – уточните на месте и сравните предложения.",
-        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın."
+        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın.",
+        "pl": "Dostęp i koszty zależą od tego, co wybierzesz (wstęp, wycieczki, atrakcje). Nic nie jest tu potwierdzone – sprawdź na miejscu i porównaj oferty.",
+        "uk": "Доступ і вартість залежать від вашого вибору (вхід, екскурсії, активності). Тут нічого не підтверджено — уточніть на місці й порівняйте пропозиції.",
+        "ar": "يعتمد الوصول والتكلفة على ما تختاره (الدخول والجولات والأنشطة). لا شيء مؤكد هنا – تحقق محليا وقارن العروض.",
+        "nl": "Toegang en kosten hangen af van je keuze (entree, excursies, activiteiten). Niets is hier bevestigd – vraag het ter plaatse en vergelijk aanbiedingen."
       }
     },
     "accessibility": {
       "en": "Mixed surfaces with some steps and slopes. Accessibility varies – check locally before you go.",
       "de": "Gemischte Untergründe mit einigen Stufen und Steigungen. Die Barrierefreiheit ist unterschiedlich – vorher vor Ort prüfen.",
       "ru": "Покрытие разное, есть ступени и подъёмы. Доступность различается – уточните на месте перед поездкой.",
-      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin."
+      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin.",
+      "pl": "Zróżnicowane nawierzchnie z kilkoma schodami i pochyłościami. Dostępność jest różna – sprawdź na miejscu przed wizytą.",
+      "uk": "Змішані покриття з кількома сходами та схилами. Доступність різна — уточніть на місці перед відвідуванням.",
+      "ar": "أسطح متفاوتة فيها بعض الدرجات والمنحدرات. تختلف إمكانية الوصول – تحقق محليا قبل الذهاب.",
+      "nl": "Wisselende ondergronden met enkele trappen en hellingen. Toegankelijkheid verschilt – vraag het ter plaatse voordat je gaat."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,

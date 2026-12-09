@@ -57,7 +57,11 @@
       "en": "Taxis",
       "de": "Taxis",
       "ru": "Такси",
-      "tr": "Taksiler"
+      "tr": "Taksiler",
+      "pl": "Taksówki",
+      "uk": "Таксі",
+      "ar": "سيارات الأجرة",
+      "nl": "Taxi's"
     },
     "body": {
       "en": "Yellow taxis should use the meter; agree nothing else. Be wary of drivers who refuse the meter or quote a fixed price near tourist areas. Taxi apps can make fares clearer; check which apps work in your phone's store and compare with the meter. Have the destination written down.",

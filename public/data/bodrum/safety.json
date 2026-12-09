@@ -6,13 +6,21 @@
       "en": "Sun, heat and heat stroke",
       "de": "Sonne, Hitze und Hitzschlag",
       "ru": "Солнце, жара и тепловой удар",
-      "tr": "Güneş, sıcak ve sıcak çarpması"
+      "tr": "Güneş, sıcak ve sıcak çarpması",
+      "pl": "Słońce, upał i udar cieplny",
+      "uk": "Сонце, спека й тепловий удар",
+      "ar": "الشمس والحر وضربة الشمس",
+      "nl": "Zon, hitte en hitteberoerte"
     },
     "body": {
       "en": "Midday sun from June to September is intense. Drink water regularly, use high-factor sun cream and reapply after swimming, wear a hat and sunglasses, and plan outdoor visits for morning or late afternoon. Warning signs: heavy sweating, dizziness, headache, nausea, then hot dry skin and confusion. Move to shade, cool the body with water, and drink small sips. Call 112 if someone is confused, faints or stops sweating – heat stroke is an emergency. Children, older people and anyone drinking alcohol are at higher risk.",
       "de": "Die Mittagssonne von Juni bis September ist intensiv. Trinken Sie regelmäßig Wasser, verwenden Sie Sonnencreme mit hohem Lichtschutzfaktor und cremen Sie nach dem Baden nach, tragen Sie Hut und Sonnenbrille und legen Sie Besichtigungen im Freien auf Morgen oder späten Nachmittag. Warnzeichen: starkes Schwitzen, Schwindel, Kopfschmerz, Übelkeit, später heiße trockene Haut und Verwirrtheit. Gehen Sie in den Schatten, kühlen Sie den Körper mit Wasser und trinken Sie in kleinen Schlucken. Rufen Sie 112, wenn jemand verwirrt ist, ohnmächtig wird oder aufhört zu schwitzen – ein Hitzschlag ist ein Notfall. Kinder, ältere Menschen und alle, die Alkohol trinken, sind stärker gefährdet.",
       "ru": "Полуденное солнце с июня по сентябрь очень сильное. Регулярно пейте воду, пользуйтесь кремом с высоким фактором защиты и обновляйте его после купания, носите головной убор и очки, а осмотр на открытом воздухе планируйте на утро или поздний день. Признаки опасности: сильное потоотделение, головокружение, головная боль, тошнота, затем горячая сухая кожа и спутанность сознания. Уйдите в тень, охладите тело водой, пейте маленькими глотками. Звоните 112, если человек в замешательстве, теряет сознание или перестал потеть – тепловой удар требует неотложной помощи. Дети, пожилые люди и те, кто пьёт алкоголь, подвержены большему риску.",
-      "tr": "Haziran–eylül arasında öğle güneşi çok şiddetlidir. Düzenli su için, yüksek faktörlü güneş kremi kullanın ve yüzdükten sonra yenileyin, şapka ve güneş gözlüğü takın, açık hava gezilerini sabaha veya geç öğleden sonraya planlayın. Uyarı işaretleri: aşırı terleme, baş dönmesi, baş ağrısı, bulantı; ardından sıcak kuru cilt ve kafa karışıklığı. Gölgeye geçin, vücudu suyla serinletin, küçük yudumlarla su için. Biri kafası karışırsa, bayılırsa veya terlemeyi bırakırsa 112'yi arayın; sıcak çarpması acil durumdur. Çocuklar, yaşlılar ve alkol alanlar daha yüksek risk altındadır."
+      "tr": "Haziran–eylül arasında öğle güneşi çok şiddetlidir. Düzenli su için, yüksek faktörlü güneş kremi kullanın ve yüzdükten sonra yenileyin, şapka ve güneş gözlüğü takın, açık hava gezilerini sabaha veya geç öğleden sonraya planlayın. Uyarı işaretleri: aşırı terleme, baş dönmesi, baş ağrısı, bulantı; ardından sıcak kuru cilt ve kafa karışıklığı. Gölgeye geçin, vücudu suyla serinletin, küçük yudumlarla su için. Biri kafası karışırsa, bayılırsa veya terlemeyi bırakırsa 112'yi arayın; sıcak çarpması acil durumdur. Çocuklar, yaşlılar ve alkol alanlar daha yüksek risk altındadır.",
+      "pl": "Południowe słońce od czerwca do września jest intensywne. Pij regularnie wodę, używaj kremu z wysokim filtrem i nakładaj go ponownie po pływaniu, noś czapkę i okulary przeciwsłoneczne, a zwiedzanie na świeżym powietrzu planuj na rano lub późne popołudnie. Objawy ostrzegawcze: silne pocenie się, zawroty głowy, ból głowy, nudności, potem gorąca sucha skóra i dezorientacja. Przejdź w cień, ochładzaj ciało wodą i pij małymi łykami. Dzwoń pod 112, jeśli ktoś jest zdezorientowany, mdleje lub przestaje się pocić – udar cieplny to stan zagrożenia życia. Dzieci, osoby starsze i pijące alkohol są bardziej narażone.",
+      "uk": "Полуденне сонце з червня по вересень інтенсивне. Регулярно пийте воду, користуйтеся кремом із високим фактором і наносьте його знову після купання, носіть капелюх і сонцезахисні окуляри, а огляд просто неба плануйте на ранок чи пізній день. Тривожні ознаки: рясне потіння, запаморочення, головний біль, нудота, потім гаряча суха шкіра й сплутаність свідомості. Перейдіть у тінь, охолоджуйте тіло водою й пийте малими ковтками. Телефонуйте 112, якщо людина сплутана, непритомніє або перестає пітніти — тепловий удар є невідкладним станом. Діти, літні люди й ті, хто п'є алкоголь, у групі підвищеного ризику.",
+      "ar": "شمس الظهيرة من يونيو إلى سبتمبر شديدة. اشرب الماء بانتظام واستخدم كريما واقيا بعامل حماية عال وأعد وضعه بعد السباحة وارتدِ قبعة ونظارات شمسية وخطط للتجول في الهواء الطلق صباحا أو في أواخر العصر. علامات التحذير: تعرّق شديد ودوار وصداع وغثيان ثم جلد حار وجاف وتشوش. انتقل إلى الظل وبرّد الجسم بالماء واشرب رشفات صغيرة. اتصل بـ 112 إذا كان الشخص مشوشا أو أُغمي عليه أو توقف عن التعرق – ضربة الشمس حالة طارئة. الأطفال وكبار السن ومن يشربون الكحول أكثر عرضة للخطر.",
+      "nl": "De middagzon van juni tot september is fel. Drink regelmatig water, gebruik zonnecrème met een hoge factor en smeer na het zwemmen opnieuw, draag een hoed en zonnebril en plan buitenactiviteiten 's ochtends of laat in de middag. Waarschuwingssignalen: veel zweten, duizeligheid, hoofdpijn, misselijkheid, daarna een hete, droge huid en verwardheid. Ga naar de schaduw, koel het lichaam met water en drink kleine slokjes. Bel 112 als iemand verward is, flauwvalt of ophoudt met zweten – een hitteberoerte is een noodgeval. Kinderen, ouderen en mensen die alcohol drinken lopen meer risico."
     }
   },
   {
@@ -22,13 +30,21 @@
       "en": "Beach flags and swimming safety",
       "de": "Strandflaggen und Badesicherheit",
       "ru": "Пляжные флаги и безопасность на воде",
-      "tr": "Plaj bayrakları ve yüzme güvenliği"
+      "tr": "Plaj bayrakları ve yüzme güvenliği",
+      "pl": "Flagi na plaży i bezpieczeństwo w wodzie",
+      "uk": "Прапори на пляжі та безпека на воді",
+      "ar": "أعلام الشاطئ وسلامة السباحة",
+      "nl": "Strandvlaggen en zwemveiligheid"
     },
     "body": {
       "en": "Follow the flag at the beach: green means conditions are good, yellow means take care and stay close to shore, red means do not swim. If there are no flags, ask the lifeguards or look at what other swimmers are doing. Swim at beaches with lifeguards, never after drinking alcohol, and keep children within arm's reach. If caught in a current, stay calm, do not fight it, and swim sideways along the shore before heading in – wave and shout for help.",
       "de": "Achten Sie am Strand auf die Flagge: Grün bedeutet gute Bedingungen, Gelb bedeutet Vorsicht und Nähe zum Ufer, Rot bedeutet Badeverbot. Gibt es keine Flaggen, fragen Sie die Rettungsschwimmer oder beobachten Sie andere Badende. Baden Sie an Stränden mit Rettungsschwimmern, nie nach Alkoholgenuss, und halten Sie Kinder in Armweite. Gerät man in eine Strömung, bleibt man ruhig, kämpft nicht dagegen an und schwimmt seitlich am Ufer entlang, bevor man zurückschwimmt – winken und um Hilfe rufen.",
       "ru": "Ориентируйтесь на флаг на пляже: зелёный – условия хорошие, жёлтый – осторожность и держитесь ближе к берегу, красный – купаться нельзя. Если флагов нет, спросите спасателей или посмотрите, как ведут себя другие купающиеся. Купайтесь на пляжах со спасателями, никогда не после алкоголя, и держите детей на расстоянии вытянутой руки. Если вас захватило течением, сохраняйте спокойствие, не боритесь с ним и плывите вдоль берега, а затем к берегу; машите руками и зовите на помощь.",
-      "tr": "Plajda bayrağa uyun: yeşil koşulların iyi olduğunu, sarı dikkatli olup kıyıya yakın kalmayı, kırmızı yüzmenin yasak olduğunu gösterir. Bayrak yoksa cankurtaranlara sorun veya diğer yüzenlere bakın. Cankurtaranı olan plajlarda yüzün, alkol aldıktan sonra asla yüzmeyin, çocukları kol mesafesinde tutun. Akıntıya kapılırsanız sakin kalın, karşı koymayın, önce kıyıya paralel yüzüp sonra kıyıya yönelin; el sallayıp yardım isteyin."
+      "tr": "Plajda bayrağa uyun: yeşil koşulların iyi olduğunu, sarı dikkatli olup kıyıya yakın kalmayı, kırmızı yüzmenin yasak olduğunu gösterir. Bayrak yoksa cankurtaranlara sorun veya diğer yüzenlere bakın. Cankurtaranı olan plajlarda yüzün, alkol aldıktan sonra asla yüzmeyin, çocukları kol mesafesinde tutun. Akıntıya kapılırsanız sakin kalın, karşı koymayın, önce kıyıya paralel yüzüp sonra kıyıya yönelin; el sallayıp yardım isteyin.",
+      "pl": "Kieruj się flagą na plaży: zielona oznacza dobre warunki, żółta – zachowaj ostrożność i trzymaj się blisko brzegu, czerwona – nie pływaj. Gdy nie ma flag, zapytaj ratowników lub zobacz, co robią inni pływający. Pływaj na plażach z ratownikami, nigdy po alkoholu i trzymaj dzieci na wyciągnięcie ręki. Jeśli złapie Cię prąd, zachowaj spokój, nie walcz z nim i płyń bokiem wzdłuż brzegu, zanim skierujesz się do lądu – macham i wołaj o pomoc.",
+      "uk": "Орієнтуйтеся на прапор на пляжі: зелений означає хороші умови, жовтий — будьте обережні й тримайтеся ближче до берега, червоний — не купайтеся. Якщо прапорів немає, запитайте рятувальників або подивіться, що роблять інші відпочивальники. Купайтеся на пляжах із рятувальниками, ніколи після алкоголю, а дітей тримайте на відстані витягнутої руки. Якщо вас підхопила течія, зберігайте спокій, не боріться з нею й пливіть убік уздовж берега, перш ніж повертати до суходолу — махайте руками й кличте на допомогу.",
+      "ar": "اتبع العلم على الشاطئ: الأخضر يعني أن الظروف جيدة، والأصفر يعني توخَّ الحذر وابقَ قرب الشاطئ، والأحمر يعني لا تسبح. إن لم تكن هناك أعلام فاسأل المنقذين أو راقب ما يفعله السباحون الآخرون. اسبح على شواطئ فيها منقذون ولا تسبح أبدا بعد شرب الكحول وأبقِ الأطفال في متناول يدك. إذا جرفك تيار فحافظ على هدوئك ولا تقاومه واسبح بمحاذاة الشاطئ قبل أن تتجه إلى اليابسة – ولوّح واطلب النجدة.",
+      "nl": "Volg de vlag op het strand: groen betekent goede omstandigheden, geel betekent voorzichtig zijn en dicht bij de kust blijven, rood betekent niet zwemmen. Zijn er geen vlaggen, vraag het de strandwachten of kijk wat andere zwemmers doen. Zwem op stranden met strandwachten, nooit na het drinken van alcohol, en houd kinderen binnen handbereik. Word je meegesleurd door een stroming, blijf dan kalm, vecht er niet tegen en zwem zijwaarts langs de kust voordat je naar land zwemt – zwaai en roep om hulp."
     }
   },
   {
@@ -38,13 +54,21 @@
       "en": "Rocks, sea urchins and jellyfish",
       "de": "Felsen, Seeigel und Quallen",
       "ru": "Скалы, морские ежи и медузы",
-      "tr": "Kayalar, deniz kestaneleri ve denizanaları"
+      "tr": "Kayalar, deniz kestaneleri ve denizanaları",
+      "pl": "Skały, jeżowce i meduzy",
+      "uk": "Скелі, морські їжаки та медузи",
+      "ar": "الصخور وقنافذ البحر وقناديل البحر",
+      "nl": "Rotsen, zee-egels en kwallen"
     },
     "body": {
       "en": "Rocky shores can hide sea urchins and sharp stones: wear water shoes. Jellyfish appear in some seasons; if you are stung, rinse with seawater (not fresh water), remove tentacle pieces carefully, and seek medical advice if symptoms are strong. Be careful on wet rock near waterfalls and cliffs.",
       "de": "Felsige Ufer können Seeigel und scharfe Steine verbergen: Wasserschuhe tragen. Quallen treten in manchen Jahreszeiten auf; bei einem Stich mit Meerwasser (nicht Süßwasser) spülen, Tentakelreste vorsichtig entfernen und bei starken Beschwerden ärztlichen Rat suchen. Vorsicht auf nassem Fels an Wasserfällen und Klippen.",
       "ru": "На скалистых берегах могут прятаться морские ежи и острые камни: надевайте коралловые тапочки. Медузы появляются в некоторые сезоны; при ожоге промойте морской (не пресной) водой, осторожно удалите остатки щупалец и при сильных симптомах обратитесь к врачу. Будьте осторожны на мокрых скалах у водопадов и обрывов.",
-      "tr": "Kayalık kıyılar deniz kestanelerini ve keskin taşları gizleyebilir: deniz ayakkabısı giyin. Denizanaları bazı mevsimlerde görülür; çarpması halinde deniz suyuyla (tatlı suyla değil) yıkayın, dokunaç parçalarını dikkatle çıkarın, belirtiler şiddetliyse doktora başvurun. Şelalelerin ve falezlerin yanındaki ıslak kayalarda dikkatli olun."
+      "tr": "Kayalık kıyılar deniz kestanelerini ve keskin taşları gizleyebilir: deniz ayakkabısı giyin. Denizanaları bazı mevsimlerde görülür; çarpması halinde deniz suyuyla (tatlı suyla değil) yıkayın, dokunaç parçalarını dikkatle çıkarın, belirtiler şiddetliyse doktora başvurun. Şelalelerin ve falezlerin yanındaki ıslak kayalarda dikkatli olun.",
+      "pl": "Skaliste brzegi mogą kryć jeżowce i ostre kamienie: noś buty do wody. Meduzy pojawiają się w niektórych porach roku; jeśli Cię użądlą, spłucz wodą morską (nie słodką), ostrożnie usuń fragmenty czułków i zasięgnij porady lekarza, jeśli objawy są silne. Uważaj na mokrych skałach przy wodospadach i klifach.",
+      "uk": "На скелястих берегах можуть ховатися морські їжаки та гострі камені: взувайте взуття для води. Медузи з'являються в певні сезони; якщо вас ужалило, промийте морською (не прісною) водою, обережно приберіть частинки щупалець і зверніться до лікаря, якщо симптоми сильні. Будьте обережні на мокрих скелях біля водоспадів і скель.",
+      "ar": "قد تخفي الشواطئ الصخرية قنافذ البحر والحجارة الحادة: ارتدِ أحذية الماء. تظهر قناديل البحر في بعض المواسم؛ إن لسعتك فاشطف بماء البحر (لا بالماء العذب) وأزل قطع الأذرع بحذر واطلب مشورة طبية إذا كانت الأعراض قوية. احذر على الصخور المبللة قرب الشلالات والجروف.",
+      "nl": "Rotsachtige kusten kunnen zee-egels en scherpe stenen verbergen: draag waterschoenen. Kwallen verschijnen in sommige seizoenen; word je gestoken, spoel dan af met zeewater (niet met zoet water), verwijder voorzichtig stukjes tentakel en zoek medisch advies als de klachten ernstig zijn. Wees voorzichtig op natte rotsen bij watervallen en kliffen."
     }
   },
   {
@@ -54,13 +78,21 @@
       "en": "Taxis",
       "de": "Taxis",
       "ru": "Такси",
-      "tr": "Taksi"
+      "tr": "Taksi",
+      "pl": "Taksówki",
+      "uk": "Таксі",
+      "ar": "سيارات الأجرة",
+      "nl": "Taxi's"
     },
     "body": {
       "en": "Ask the driver to use the meter (“Taksimetre, lütfen”). If there is no meter, agree the full price before you get in and confirm it is in lira and per car, not per person. Look for licensed (marked) taxis, avoid drivers who approach you in arrival halls, and photograph the plate if you feel uneasy. Have small notes ready for the fare.",
       "de": "Bitten Sie den Fahrer, das Taxameter zu benutzen („Taksimetre, lütfen“). Gibt es keins, vereinbaren Sie den vollen Preis vor dem Einsteigen und bestätigen Sie, dass er in Lira und pro Fahrzeug gilt, nicht pro Person. Achten Sie auf lizenzierte (gekennzeichnete) Taxis, meiden Sie Fahrer, die Sie in der Ankunftshalle ansprechen, und fotografieren Sie das Kennzeichen, wenn Sie sich unwohl fühlen. Halten Sie Kleingeld bereit.",
       "ru": "Попросите водителя включить счётчик («Taksimetre, lütfen»). Если счётчика нет, договоритесь о полной цене до посадки и уточните, что она в лирах и за машину, а не с человека. Выбирайте лицензированные (с опознавательными знаками) такси, избегайте водителей, которые подходят к вам в зале прилёта, и сфотографируйте номер, если чувствуете неладное. Приготовьте мелкие купюры.",
-      "tr": "Şoförden taksimetreyi açmasını isteyin (“Taksimetre, lütfen”). Taksimetre yoksa binmeden önce toplam ücreti konuşun ve liradan, kişi başı değil araç başı olduğunu doğrulayın. Ruhsatlı (işaretli) taksileri tercih edin, geliş salonunda size yaklaşan şoförlerden kaçının, tedirgin olursanız plakayı fotoğraflayın. Bozuk para hazır bulundurun."
+      "tr": "Şoförden taksimetreyi açmasını isteyin (“Taksimetre, lütfen”). Taksimetre yoksa binmeden önce toplam ücreti konuşun ve liradan, kişi başı değil araç başı olduğunu doğrulayın. Ruhsatlı (işaretli) taksileri tercih edin, geliş salonunda size yaklaşan şoförlerden kaçının, tedirgin olursanız plakayı fotoğraflayın. Bozuk para hazır bulundurun.",
+      "pl": "Poproś kierowcę o włączenie taksometru („Taksimetre, lütfen”). Jeśli nie ma taksometru, uzgodnij pełną cenę przed wsiadaniem i potwierdź, że jest w lirach i za samochód, a nie za osobę. Szukaj licencjonowanych (oznakowanych) taksówek, unikaj kierowców, którzy zaczepiają w halach przylotów, i sfotografuj tablicę rejestracyjną, jeśli czujesz się nieswojo. Miej przygotowane drobne banknoty na opłatę.",
+      "uk": "Попросіть водія ввімкнути лічильник («Taksimetre, lütfen»). Якщо лічильника немає, домовтеся про повну ціну до посадки й переконайтеся, що вона в лірах і за авто, а не з людини. Обирайте ліцензовані (з маркуванням) таксі, уникайте водіїв, які підходять у залах прильоту, і сфотографуйте номер, якщо вам незатишно. Майте напоготові дрібні купюри.",
+      "ar": "اطلب من السائق تشغيل العداد («Taksimetre, lütfen»). إن لم يكن هناك عداد فاتفق على السعر الكامل قبل الركوب وتأكد أنه بالليرة وللسيارة لا للشخص. ابحث عن سيارات أجرة مرخّصة (عليها علامات)، وتجنب السائقين الذين يقتربون منك في صالات الوصول، وصوّر اللوحة إن شعرت بعدم الارتياح. جهّز أوراقا نقدية صغيرة للأجرة.",
+      "nl": "Vraag de chauffeur de taximeter aan te zetten (“Taksimetre, lütfen”). Is er geen meter, spreek dan de volledige prijs af voordat je instapt en bevestig dat het in lira is en per auto, niet per persoon. Zoek erkende (gemarkeerde) taxi's, vermijd chauffeurs die je in de aankomsthal aanspreken en fotografeer de nummerplaat als je je onprettig voelt. Houd klein geld klaar voor de rit."
     }
   },
   {
@@ -70,13 +102,21 @@
       "en": "Common tourist traps and scams",
       "de": "Häufige Touristenfallen und Betrügereien",
       "ru": "Типичные туристические ловушки и мошенничество",
-      "tr": "Sık görülen turist tuzakları ve dolandırıcılıklar"
+      "tr": "Sık görülen turist tuzakları ve dolandırıcılıklar",
+      "pl": "Typowe pułapki i oszustwa na turystach",
+      "uk": "Типові пастки та шахрайства для туристів",
+      "ar": "فخاخ ومحاولات احتيال شائعة للسياح",
+      "nl": "Veelvoorkomende toeristenvallen en oplichting"
     },
     "body": {
       "en": "• Restaurants: ask for a menu with prices before ordering, ask the price of specials, fish and drinks, and check the bill line by line. Fish is often priced per kilo – have it weighed in front of you.\n• Touts and shops: people who invite you for “free” tea, a “closed” attraction detour or a carpet, leather or jewellery shop usually earn commission. You are free to say no and walk on.\n• Tours: buy from registered agencies and compare what is included before paying; be wary of very low prices.\n• Bars: be cautious of strangers who invite you to a bar or club – huge bills have been reported in tourist cities. Never leave drinks unattended.\n• Money: use bank ATMs, count change and notes, avoid street exchange offers, and when a card terminal asks whether to pay in your home currency or in lira, choose lira.\n• Fakes: counterfeit branded goods may be confiscated when you travel home.\n• Crowds: watch for pickpockets in busy markets and on public transport.",
       "de": "• Restaurants: Verlangen Sie vor dem Bestellen eine Karte mit Preisen, fragen Sie nach dem Preis von Tagesgerichten, Fisch und Getränken und prüfen Sie die Rechnung Zeile für Zeile. Fisch wird oft pro Kilo berechnet – lassen Sie ihn vor Ihren Augen wiegen.\n• Schlepper und Geschäfte: Wer Sie zu „kostenlosem“ Tee, einem Umweg wegen einer „geschlossenen“ Sehenswürdigkeit oder in einen Teppich-, Leder- oder Schmuckladen einlädt, verdient meist Provision. Sie dürfen Nein sagen und weitergehen.\n• Touren: Buchen Sie bei registrierten Agenturen und vergleichen Sie vor der Zahlung die Leistungen; seien Sie bei sehr niedrigen Preisen misstrauisch.\n• Bars: Seien Sie vorsichtig bei Fremden, die Sie in eine Bar oder einen Club einladen – in Touristenstädten wurden riesige Rechnungen gemeldet. Lassen Sie Getränke nie unbeaufsichtigt.\n• Geld: Nutzen Sie Bankautomaten, zählen Sie Wechselgeld und Scheine, meiden Sie Wechselangebote auf der Straße, und wenn ein Kartenterminal fragt, ob in Heimatwährung oder Lira bezahlt werden soll, wählen Sie Lira.\n• Fälschungen: Gefälschte Markenwaren können bei der Heimreise beschlagnahmt werden.\n• Menschenmengen: Achten Sie auf Taschendiebe auf vollen Märkten und in öffentlichen Verkehrsmitteln.",
       "ru": "• Рестораны: перед заказом попросите меню с ценами, уточняйте цену блюд дня, рыбы и напитков и проверяйте счёт по строчкам. Рыбу часто продают на вес – попросите взвесить её при вас.\n• Зазывалы и магазины: те, кто приглашает вас на «бесплатный» чай, в обход «закрытой» достопримечательности или в магазин ковров, кожи и ювелирных изделий, обычно получают комиссию. Вы вправе отказаться и идти дальше.\n• Экскурсии: покупайте в зарегистрированных агентствах и перед оплатой сравнивайте, что входит; будьте осторожны с очень низкими ценами.\n• Бары: осторожнее с незнакомцами, которые приглашают в бар или клуб – в туристических городах сообщали об огромных счетах. Не оставляйте напитки без присмотра.\n• Деньги: пользуйтесь банкоматами банков, пересчитывайте сдачу и купюры, избегайте предложений обмена на улице, а когда терминал спрашивает, платить в валюте вашей страны или в лирах, выбирайте лиры.\n• Подделки: поддельные брендовые товары могут конфисковать при возвращении домой.\n• Толпа: остерегайтесь карманников на людных рынках и в общественном транспорте.",
-      "tr": "• Restoranlar: sipariş vermeden önce fiyatlı menü isteyin, günün yemeği, balık ve içeceklerin fiyatını sorun, hesabı satır satır kontrol edin. Balık çoğunlukla kiloyla fiyatlandırılır; gözünüzün önünde tartılmasını isteyin.\n• Çağrıcılar ve dükkânlar: sizi “bedava” çaya, “kapalı” bir yerin yerine başka bir yere veya halı, deri, mücevher dükkânına çağıranlar genellikle komisyon alır. Hayır deyip yolunuza devam edebilirsiniz.\n• Turlar: kayıtlı acentalardan alın, ödemeden önce nelerin dâhil olduğunu karşılaştırın; çok düşük fiyatlara şüpheyle yaklaşın.\n• Barlar: sizi bara veya kulübe çağıran yabancılara karşı dikkatli olun; turistik şehirlerde çok yüksek hesaplar bildirilmiştir. İçeceğinizi başıboş bırakmayın.\n• Para: banka ATM'lerini kullanın, para üstünü ve banknotları sayın, sokaktaki döviz tekliflerinden kaçının; kart cihazı ülkenizin para biriminde mi lirada mı ödemek istediğinizi sorarsa lirayı seçin.\n• Sahte ürünler: sahte markalı ürünler ülkenize dönerken el konulabilir.\n• Kalabalık: kalabalık pazarlarda ve toplu taşımada yankesicilere dikkat edin."
+      "tr": "• Restoranlar: sipariş vermeden önce fiyatlı menü isteyin, günün yemeği, balık ve içeceklerin fiyatını sorun, hesabı satır satır kontrol edin. Balık çoğunlukla kiloyla fiyatlandırılır; gözünüzün önünde tartılmasını isteyin.\n• Çağrıcılar ve dükkânlar: sizi “bedava” çaya, “kapalı” bir yerin yerine başka bir yere veya halı, deri, mücevher dükkânına çağıranlar genellikle komisyon alır. Hayır deyip yolunuza devam edebilirsiniz.\n• Turlar: kayıtlı acentalardan alın, ödemeden önce nelerin dâhil olduğunu karşılaştırın; çok düşük fiyatlara şüpheyle yaklaşın.\n• Barlar: sizi bara veya kulübe çağıran yabancılara karşı dikkatli olun; turistik şehirlerde çok yüksek hesaplar bildirilmiştir. İçeceğinizi başıboş bırakmayın.\n• Para: banka ATM'lerini kullanın, para üstünü ve banknotları sayın, sokaktaki döviz tekliflerinden kaçının; kart cihazı ülkenizin para biriminde mi lirada mı ödemek istediğinizi sorarsa lirayı seçin.\n• Sahte ürünler: sahte markalı ürünler ülkenize dönerken el konulabilir.\n• Kalabalık: kalabalık pazarlarda ve toplu taşımada yankesicilere dikkat edin.",
+      "pl": "• Restauracje: poproś o menu z cenami przed zamówieniem, zapytaj o ceny dań dnia, ryb i napojów oraz sprawdź rachunek linijka po linijce. Ryby są często wyceniane za kilogram – poproś, by zważono je przy Tobie.\n• Naganiacze i sklepy: osoby zapraszające na „darmową” herbatę, objazd „zamkniętej” atrakcji albo do sklepu z dywanami, skórą lub biżuterią zwykle zarabiają prowizję. Możesz powiedzieć „nie” i iść dalej.\n• Wycieczki: kupuj w zarejestrowanych agencjach i porównaj, co obejmuje cena, zanim zapłacisz; uważaj na bardzo niskie ceny.\n• Bary: ostrożnie z nieznajomymi zapraszającymi do baru lub klubu – w miastach turystycznych zgłaszano ogromne rachunki. Nigdy nie zostawiaj napojów bez nadzoru.\n• Pieniądze: korzystaj z bankomatów banków, licz resztę i banknoty, unikaj ofert wymiany na ulicy, a gdy terminal pyta, czy płacić w walucie ojczystej czy w lirach, wybierz liry.\n• Podróbki: podrabiane markowe towary mogą zostać skonfiskowane przy powrocie do domu.\n• Tłok: uważaj na kieszonkowców na zatłoczonych targach i w transporcie publicznym.",
+      "uk": "• Ресторани: просіть меню з цінами до замовлення, запитуйте ціни на страви дня, рибу й напої та перевіряйте рахунок рядок за рядком. Рибу часто продають на кілограм — просіть зважити її при вас.\n• Зазивали й крамниці: люди, які запрошують на «безкоштовний» чай, на об'їзд «зачиненої» пам'ятки чи до крамниці килимів, шкіри чи біжутерії, зазвичай отримують комісію. Ви маєте право відмовитися й іти далі.\n• Екскурсії: купуйте у зареєстрованих агентствах і порівнюйте, що входить у вартість, перш ніж платити; остерігайтеся дуже низьких цін.\n• Бари: будьте обережні з незнайомцями, які запрошують до бару чи клубу — у туристичних містах повідомляли про величезні рахунки. Ніколи не залишайте напої без нагляду.\n• Гроші: користуйтеся банкоматами банків, перераховуйте решту й купюри, уникайте пропозицій обміну на вулиці, а коли термінал питає, платити у вашій валюті чи в лірах, обирайте ліри.\n• Підробки: підроблені брендові товари можуть конфіскувати під час повернення додому.\n• Натовпи: остерігайтеся кишенькових злодіїв на людних ринках і в громадському транспорті.",
+      "ar": "• المطاعم: اطلب قائمة بالأسعار قبل الطلب واسأل عن أسعار أطباق اليوم والسمك والمشروبات وتحقق من الفاتورة بندا بندا. غالبا يُسعَّر السمك بالكيلو – اطلب وزنه أمامك.\n• المروّجون والمتاجر: من يدعونك إلى شاي «مجاني» أو إلى زيارة معلم «مغلق» بطريق التفافي أو إلى محل سجاد أو جلود أو مجوهرات يكسبون عادة عمولة. من حقك أن تقول لا وتتابع طريقك.\n• الجولات: اشترِ من وكالات مسجّلة وقارن ما يشمله السعر قبل الدفع؛ واحذر الأسعار المنخفضة جدا.\n• الحانات: احذر الغرباء الذين يدعونك إلى حانة أو ملهى – أُبلغ عن فواتير ضخمة في مدن سياحية. لا تترك مشروباتك دون مراقبة.\n• المال: استخدم صرافات البنوك وعدّ الباقي والأوراق النقدية وتجنب عروض الصرف في الشارع، وعندما يسألك جهاز البطاقة إن كنت تريد الدفع بعملة بلدك أو بالليرة فاختر الليرة.\n• المقلَّد: قد تُصادَر البضائع المقلدة ذات العلامات عند العودة إلى بلدك.\n• الازدحام: احذر النشالين في الأسواق المزدحمة وفي المواصلات العامة.",
+      "nl": "• Restaurants: vraag vóór het bestellen om een menu met prijzen, vraag naar de prijs van specials, vis en drankjes en controleer de rekening regel voor regel. Vis wordt vaak per kilo geprijsd – laat hem voor je neus wegen.\n• Ronselaars en winkels: mensen die je uitnodigen voor “gratis” thee, een omweg naar een “gesloten” bezienswaardigheid of een tapijt-, leer- of juwelenwinkel verdienen meestal commissie. Je mag nee zeggen en doorlopen.\n• Excursies: koop bij geregistreerde bureaus en vergelijk wat is inbegrepen voordat je betaalt; wees op je hoede voor zeer lage prijzen.\n• Bars: wees voorzichtig met vreemden die je uitnodigen voor een bar of club – in toeristensteden zijn enorme rekeningen gemeld. Laat je drankje nooit onbeheerd achter.\n• Geld: gebruik pinautomaten van banken, tel wisselgeld en biljetten na, vermijd wisselaanbiedingen op straat en kies lira wanneer een betaalterminal vraagt of je in je eigen valuta of in lira wilt betalen.\n• Namaak: nagemaakte merkartikelen kunnen bij thuiskomst in beslag worden genomen.\n• Drukte: let op zakkenrollers op drukke markten en in het openbaar vervoer."
     }
   },
   {
@@ -86,13 +126,21 @@
       "en": "Traffic and getting around",
       "de": "Verkehr und Fortbewegung",
       "ru": "Движение и передвижение",
-      "tr": "Trafik ve ulaşım"
+      "tr": "Trafik ve ulaşım",
+      "pl": "Ruch drogowy i poruszanie się",
+      "uk": "Дорожній рух і пересування",
+      "ar": "المرور والتنقل",
+      "nl": "Verkeer en je verplaatsen"
     },
     "body": {
       "en": "Drivers may not stop at pedestrian crossings – make eye contact and cross when it is clearly safe. Pavements can be uneven or blocked. If you rent a car or scooter, check the insurance and your licence requirements, wear a helmet, and drive defensively; mountain and coastal roads have sharp bends.",
       "de": "Fahrer halten an Fußgängerüberwegen eventuell nicht an – suchen Sie Blickkontakt und queren Sie nur, wenn es klar sicher ist. Gehwege können uneben oder zugestellt sein. Wenn Sie ein Auto oder einen Roller mieten, prüfen Sie Versicherung und Führerscheinanforderungen, tragen Sie einen Helm und fahren Sie defensiv; Berg- und Küstenstraßen haben scharfe Kurven.",
       "ru": "Водители могут не останавливаться на пешеходных переходах – встречайтесь взглядом и переходите, только когда это явно безопасно. Тротуары бывают неровными или занятыми. Если арендуете машину или скутер, проверьте страховку и требования к правам, надевайте шлем и ездите осторожно; горные и прибрежные дороги имеют крутые повороты.",
-      "tr": "Sürücüler yaya geçitlerinde durmayabilir; göz teması kurun ve yalnızca açıkça güvenliyken geçin. Kaldırımlar düzensiz veya kapalı olabilir. Araç ya da scooter kiralarsanız sigorta ve ehliyet gerekliliklerini kontrol edin, kask takın, savunmacı sürün; dağ ve sahil yollarında keskin virajlar vardır."
+      "tr": "Sürücüler yaya geçitlerinde durmayabilir; göz teması kurun ve yalnızca açıkça güvenliyken geçin. Kaldırımlar düzensiz veya kapalı olabilir. Araç ya da scooter kiralarsanız sigorta ve ehliyet gerekliliklerini kontrol edin, kask takın, savunmacı sürün; dağ ve sahil yollarında keskin virajlar vardır.",
+      "pl": "Kierowcy mogą nie zatrzymywać się na przejściach dla pieszych – nawiąż kontakt wzrokowy i przechodź, gdy jest wyraźnie bezpiecznie. Chodniki mogą być nierówne lub zablokowane. Jeśli wynajmujesz samochód lub skuter, sprawdź ubezpieczenie i wymagania dotyczące prawa jazdy, noś kask i jedź defensywnie; drogi górskie i nadmorskie mają ostre zakręty.",
+      "uk": "Водії можуть не зупинятися на пішохідних переходах — встановіть зоровий контакт і переходьте, коли це явно безпечно. Тротуари можуть бути нерівними чи заблокованими. Якщо орендуєте авто чи скутер, перевірте страховку та вимоги до водійських прав, одягайте шолом і їдьте обережно; гірські й прибережні дороги мають круті повороти.",
+      "ar": "قد لا يتوقف السائقون عند معابر المشاة – تواصل بصريا مع السائق واعبر حين يكون الأمر آمنا بوضوح. قد تكون الأرصفة غير مستوية أو مسدودة. إن استأجرت سيارة أو دراجة نارية صغيرة فتحقق من التأمين ومتطلبات رخصتك وارتدِ خوذة وقد بحذر؛ ففي الطرق الجبلية والساحلية منعطفات حادة.",
+      "nl": "Bestuurders stoppen mogelijk niet bij zebrapaden – maak oogcontact en steek over wanneer het duidelijk veilig is. Stoepen kunnen ongelijk of geblokkeerd zijn. Huur je een auto of scooter, controleer dan de verzekering en de rijbewijsvereisten, draag een helm en rijd defensief; berg- en kustwegen hebben scherpe bochten."
     }
   },
   {
@@ -102,13 +150,21 @@
       "en": "Forest fires",
       "de": "Waldbrände",
       "ru": "Лесные пожары",
-      "tr": "Orman yangınları"
+      "tr": "Orman yangınları",
+      "pl": "Pożary lasów",
+      "uk": "Лісові пожежі",
+      "ar": "حرائق الغابات",
+      "nl": "Bosbranden"
     },
     "body": {
       "en": "Summers are dry and forest fires can happen in the mountains and along the coast. Never light fires or barbecues in forests, do not throw cigarette ends out of windows, and follow instructions from officials if you are told to leave an area.",
       "de": "Die Sommer sind trocken und Waldbrände können in den Bergen und an der Küste auftreten. Zünden Sie in Wäldern niemals Feuer oder Grills an, werfen Sie keine Zigarettenstummel aus dem Fenster und folgen Sie den Anweisungen der Behörden, wenn Sie ein Gebiet verlassen sollen.",
       "ru": "Лето сухое, и лесные пожары возможны в горах и на побережье. Никогда не разводите огонь и не жарьте мясо в лесу, не выбрасывайте окурки из окон и выполняйте указания властей, если вас просят покинуть район.",
-      "tr": "Yazlar kuraktır ve dağlarda ve kıyıda orman yangınları çıkabilir. Ormanda asla ateş yakmayın veya mangal yapmayın, sigara izmaritini camdan atmayın; bir bölgeden ayrılmanız söylenirse yetkililerin talimatlarına uyun."
+      "tr": "Yazlar kuraktır ve dağlarda ve kıyıda orman yangınları çıkabilir. Ormanda asla ateş yakmayın veya mangal yapmayın, sigara izmaritini camdan atmayın; bir bölgeden ayrılmanız söylenirse yetkililerin talimatlarına uyun.",
+      "pl": "Lata są suche i w górach oraz na wybrzeżu mogą wybuchać pożary lasów. Nigdy nie rozpalaj ognia ani grilla w lasach, nie wyrzucaj niedopałków przez okno i stosuj się do poleceń służb, jeśli każą Ci opuścić teren.",
+      "uk": "Літо сухе, і в горах та на узбережжі можуть виникати лісові пожежі. Ніколи не розпалюйте вогонь чи мангал у лісах, не викидайте недопалки з вікон і виконуйте вказівки посадовців, якщо вам кажуть покинути територію.",
+      "ar": "الصيف جاف وقد تندلع حرائق الغابات في الجبال وعلى الساحل. لا تُشعل نارا أو شواء في الغابات أبدا ولا ترمِ أعقاب السجائر من النوافذ واتبع تعليمات المسؤولين إن طُلب منك مغادرة منطقة.",
+      "nl": "De zomers zijn droog en bosbranden kunnen voorkomen in de bergen en langs de kust. Maak nooit vuur of barbecue in bossen, gooi geen peuken uit het raam en volg de instructies van functionarissen als je wordt gevraagd een gebied te verlaten."
     }
   },
   {
@@ -118,13 +174,21 @@
       "en": "Health and insurance",
       "de": "Gesundheit und Versicherung",
       "ru": "Здоровье и страховка",
-      "tr": "Sağlık ve sigorta"
+      "tr": "Sağlık ve sigorta",
+      "pl": "Zdrowie i ubezpieczenie",
+      "uk": "Здоров'я та страхування",
+      "ar": "الصحة والتأمين",
+      "nl": "Gezondheid en verzekering"
     },
     "body": {
       "en": "Travel insurance that covers medical care is strongly recommended. For minor problems, a pharmacy (eczane) is a good first stop. Keep a photo or copy of your passport separately from the original. For emergencies call 112.",
       "de": "Eine Reiseversicherung mit Krankenschutz wird dringend empfohlen. Bei kleineren Beschwerden ist eine Apotheke (eczane) eine gute erste Anlaufstelle. Bewahren Sie ein Foto oder eine Kopie Ihres Passes getrennt vom Original auf. Im Notfall rufen Sie 112 an.",
       "ru": "Настоятельно рекомендуется туристическая страховка с медицинским покрытием. При мелких проблемах первой остановкой может стать аптека (eczane). Храните фото или копию паспорта отдельно от оригинала. В экстренных случаях звоните 112.",
-      "tr": "Tıbbi bakımı kapsayan seyahat sigortası şiddetle önerilir. Küçük sorunlarda eczane iyi bir ilk adımdır. Pasaportunuzun fotoğrafını veya kopyasını aslından ayrı tutun. Acil durumlarda 112'yi arayın."
+      "tr": "Tıbbi bakımı kapsayan seyahat sigortası şiddetle önerilir. Küçük sorunlarda eczane iyi bir ilk adımdır. Pasaportunuzun fotoğrafını veya kopyasını aslından ayrı tutun. Acil durumlarda 112'yi arayın.",
+      "pl": "Ubezpieczenie turystyczne obejmujące opiekę medyczną jest zdecydowanie zalecane. W przypadku drobnych problemów dobrym pierwszym krokiem jest apteka (eczane). Trzymaj zdjęcie lub kopię paszportu oddzielnie od oryginału. W nagłych wypadkach dzwoń pod 112.",
+      "uk": "Туристичне страхування з покриттям медичної допомоги настійно рекомендоване. Із незначними проблемами добре спершу звернутися до аптеки (eczane). Тримайте фото чи копію паспорта окремо від оригіналу. У невідкладних випадках телефонуйте 112.",
+      "ar": "يُنصح بشدة بتأمين سفر يغطي الرعاية الطبية. للمشكلات البسيطة تكون الصيدلية (eczane) محطة أولى جيدة. احتفظ بصورة أو نسخة من جواز سفرك منفصلة عن الأصل. في الطوارئ اتصل بـ 112.",
+      "nl": "Een reisverzekering die medische zorg dekt wordt sterk aanbevolen. Bij kleine problemen is een apotheek (eczane) een goede eerste stop. Bewaar een foto of kopie van je paspoort apart van het origineel. Bel in noodgevallen 112."
     }
   },
   {
@@ -134,13 +198,21 @@
       "en": "Boat trips and nightlife",
       "de": "Bootsausflüge und Nachtleben",
       "ru": "Морские прогулки и ночная жизнь",
-      "tr": "Tekne turları ve gece hayatı"
+      "tr": "Tekne turları ve gece hayatı",
+      "pl": "Rejsy łodzią i życie nocne",
+      "uk": "Прогулянки катером і нічне життя",
+      "ar": "رحلات القوارب والحياة الليلية",
+      "nl": "Boottochten en nachtleven"
     },
     "body": {
       "en": "Check that tour boats carry lifejackets and are licensed, and avoid swimming after drinking alcohol. In busy nightlife areas keep an eye on your drink, agree taxi fares first and never leave valuables on a beach towel.",
       "de": "Prüfen Sie, ob Ausflugsboote Schwimmwesten an Bord haben und lizenziert sind, und baden Sie nicht nach Alkoholkonsum. In belebten Ausgehvierteln behalten Sie Ihr Getränk im Blick, vereinbaren Sie Taxipreise vorab und lassen Sie keine Wertsachen auf dem Handtuch am Strand liegen.",
       "ru": "Проверяйте, что на прогулочных лодках есть спасательные жилеты и лицензия, и не купайтесь после алкоголя. В оживлённых районах ночной жизни следите за своим напитком, заранее договаривайтесь о цене такси и не оставляйте ценности на полотенце на пляже.",
-      "tr": "Gezi teknelerinde can yeleği ve ruhsat olup olmadığına bakın, alkol aldıktan sonra yüzmeyin. Hareketli eğlence bölgelerinde içeceğinize göz kulak olun, taksi ücretini önceden konuşun, değerli eşyaları plajda havlunun üzerinde bırakmayın."
+      "tr": "Gezi teknelerinde can yeleği ve ruhsat olup olmadığına bakın, alkol aldıktan sonra yüzmeyin. Hareketli eğlence bölgelerinde içeceğinize göz kulak olun, taksi ücretini önceden konuşun, değerli eşyaları plajda havlunun üzerinde bırakmayın.",
+      "pl": "Sprawdź, czy łodzie wycieczkowe mają kamizelki ratunkowe i licencję, i nie pływaj po alkoholu. W tłocznych strefach życia nocnego pilnuj swojego drinka, uzgadniaj ceny taksówek z góry i nigdy nie zostawiaj wartościowych rzeczy na ręczniku na plaży.",
+      "uk": "Перевірте, чи на прогулянкових катерах є рятувальні жилети та ліцензія, і не купайтеся після алкоголю. У людних районах нічного життя стежте за напоєм, домовляйтеся про ціну таксі заздалегідь і ніколи не залишайте цінних речей на рушнику на пляжі.",
+      "ar": "تحقق من أن قوارب الرحلات تحمل سترات نجاة ومرخّصة وتجنب السباحة بعد شرب الكحول. في مناطق الحياة الليلية المزدحمة راقب مشروبك واتفق على أجرة التاكسي مسبقا ولا تترك أغراضا ثمينة على منشفة الشاطئ أبدا.",
+      "nl": "Controleer of tourboten zwemvesten hebben en een vergunning, en zwem niet na het drinken van alcohol. Let in drukke uitgaansgebieden op je drankje, spreek taxiprijzen vooraf af en laat nooit waardevolle spullen op een strandhanddoek liggen."
     },
     "verify": false
   }

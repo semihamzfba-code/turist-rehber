@@ -3,7 +3,11 @@
     "en": "Typical ranges from general climate knowledge, not forecasts or official statistics. Check the forecast before you travel.",
     "de": "Typische Spannen aus allgemeinem Klimawissen, keine Vorhersage und keine amtliche Statistik. Prüfen Sie vor der Reise die Wettervorhersage.",
     "ru": "Типичные диапазоны по общим климатическим сведениям, а не прогноз и не официальная статистика. Перед поездкой посмотрите прогноз погоды.",
-    "tr": "Genel iklim bilgisine dayanan tipik aralıklardır; tahmin veya resmî istatistik değildir. Yolculuktan önce hava tahminine bakın."
+    "tr": "Genel iklim bilgisine dayanan tipik aralıklardır; tahmin veya resmî istatistik değildir. Yolculuktan önce hava tahminine bakın.",
+    "pl": "Typowe zakresy wynikają z ogólnej wiedzy o klimacie, a nie z prognoz ani oficjalnych statystyk. Przed podróżą sprawdź prognozę pogody.",
+    "uk": "Типові діапазони — із загальних знань про клімат, а не прогнози чи офіційна статистика. Перед поїздкою перевірте прогноз погоди.",
+    "ar": "النطاقات المعتادة مستمدة من معرفة عامة بالمناخ وليست توقعات أو إحصاءات رسمية. تحقق من توقعات الطقس قبل السفر.",
+    "nl": "Typische bereiken komen uit algemene klimaatkennis, niet uit voorspellingen of officiële statistieken. Controleer de weersverwachting voordat je reist."
   },
   "profiles": {
     "winter": {
@@ -11,7 +15,11 @@
         "en": "Winter",
         "de": "Winter",
         "ru": "Зима",
-        "tr": "Kış"
+        "tr": "Kış",
+        "pl": "Zima",
+        "uk": "Зима",
+        "ar": "الشتاء",
+        "nl": "Winter"
       },
       "expect": {
         "en": "Mild and rainy; Ephesus is quiet and cool, good for sightseeing. Beaches and Çeşme resorts are closed. Bring a rain jacket.",
@@ -31,7 +39,11 @@
         "en": "Spring",
         "de": "Frühling",
         "ru": "Весна",
-        "tr": "İlkbahar"
+        "tr": "İlkbahar",
+        "pl": "Wiosna",
+        "uk": "Весна",
+        "ar": "الربيع",
+        "nl": "Lente"
       },
       "expect": {
         "en": "The best time for sightseeing: mild, green and not yet crowded. The ruins can be busy at weekends. The sea is still cool.",
@@ -51,7 +63,11 @@
         "en": "Summer",
         "de": "Sommer",
         "ru": "Лето",
-        "tr": "Yaz"
+        "tr": "Yaz",
+        "pl": "Lato",
+        "uk": "Літо",
+        "ar": "الصيف",
+        "nl": "Zomer"
       },
       "expect": {
         "en": "Hot and dry; Ephesus is very exposed. Visit at opening time and keep the beach for the afternoon at Çeşme. İzmir city is hot and humid in the middle of the day.",
@@ -71,7 +87,11 @@
         "en": "Autumn",
         "de": "Herbst",
         "ru": "Осень",
-        "tr": "Sonbahar"
+        "tr": "Sonbahar",
+        "pl": "Jesień",
+        "uk": "Осінь",
+        "ar": "الخريف",
+        "nl": "Herfst"
       },
       "expect": {
         "en": "The heat eases and the sea stays warm into October. A very good time for the ruins and the coast; rain returns from November.",

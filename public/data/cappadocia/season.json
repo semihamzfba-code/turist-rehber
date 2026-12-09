@@ -3,7 +3,11 @@
     "en": "Typical ranges from general climate knowledge, not forecasts or official statistics. Check the forecast before you travel.",
     "de": "Typische Spannen aus allgemeinem Klimawissen, keine Vorhersage und keine amtliche Statistik. Prüfen Sie vor der Reise die Wettervorhersage.",
     "ru": "Типичные диапазоны по общим климатическим сведениям, а не прогноз и не официальная статистика. Перед поездкой посмотрите прогноз погоды.",
-    "tr": "Genel iklim bilgisine dayanan tipik aralıklardır; tahmin veya resmî istatistik değildir. Yolculuktan önce hava tahminine bakın."
+    "tr": "Genel iklim bilgisine dayanan tipik aralıklardır; tahmin veya resmî istatistik değildir. Yolculuktan önce hava tahminine bakın.",
+    "pl": "Typowe zakresy wynikają z ogólnej wiedzy o klimacie, a nie z prognoz ani oficjalnych statystyk. Przed podróżą sprawdź prognozę pogody.",
+    "uk": "Типові діапазони — із загальних знань про клімат, а не прогнози чи офіційна статистика. Перед поїздкою перевірте прогноз погоди.",
+    "ar": "النطاقات المعتادة مستمدة من معرفة عامة بالمناخ وليست توقعات أو إحصاءات رسمية. تحقق من توقعات الطقس قبل السفر.",
+    "nl": "Typische bereiken komen uit algemene klimaatkennis, niet uit voorspellingen of officiële statistieken. Controleer de weersverwachting voordat je reist."
   },
   "profiles": {
     "winter": {
@@ -11,7 +15,11 @@
         "en": "Winter",
         "de": "Winter",
         "ru": "Зима",
-        "tr": "Kış"
+        "tr": "Kış",
+        "pl": "Zima",
+        "uk": "Зима",
+        "ar": "الشتاء",
+        "nl": "Winter"
       },
       "expect": {
         "en": "Cold and often snowy; the fairy chimneys look beautiful under snow. Many hotels stay open and visitors are few. Roads and trails can be icy; balloon flights are often cancelled.",
@@ -31,7 +39,11 @@
         "en": "Spring",
         "de": "Frühling",
         "ru": "Весна",
-        "tr": "İlkbahar"
+        "tr": "İlkbahar",
+        "pl": "Wiosna",
+        "uk": "Весна",
+        "ar": "الربيع",
+        "nl": "Lente"
       },
       "expect": {
         "en": "Mild days, cool nights and some rain; valleys turn green and flowers bloom. Popular and increasingly busy from April.",
@@ -51,7 +63,11 @@
         "en": "Summer",
         "de": "Sommer",
         "ru": "Лето",
-        "tr": "Yaz"
+        "tr": "Yaz",
+        "pl": "Lato",
+        "uk": "Літо",
+        "ar": "الصيف",
+        "nl": "Zomer"
       },
       "expect": {
         "en": "Hot and dry by day, pleasantly cool at dawn and night. Busy season; do outdoor walking in the early morning or evening and take plenty of water.",
@@ -71,7 +87,11 @@
         "en": "Autumn",
         "de": "Herbst",
         "ru": "Осень",
-        "tr": "Sonbahar"
+        "tr": "Sonbahar",
+        "pl": "Jesień",
+        "uk": "Осінь",
+        "ar": "الخريف",
+        "nl": "Herfst"
       },
       "expect": {
         "en": "Warm, clear days and cool evenings in September and October, then colder and wetter in November. Very good light for photos and walking.",

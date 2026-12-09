@@ -23,7 +23,11 @@
       "en": "Dolmuş minibuses",
       "de": "Dolmuş-Minibusse",
       "ru": "Долмуши",
-      "tr": "Dolmuşlar"
+      "tr": "Dolmuşlar",
+      "pl": "Minibusy dolmuş",
+      "uk": "Маршрутки-дольмуші",
+      "ar": "ميني باصات الدولموش",
+      "nl": "Dolmuş-minibussen"
     },
     "body": {
       "en": "Dolmuşes run from Fethiye to Ölüdeniz, Çalış, Kayaköy, Saklıkent and other places, and are the cheapest way to get around. Frequency is high in summer and low in winter. Say where you want to get off and check the last return.",
@@ -57,7 +61,11 @@
       "en": "Taxis",
       "de": "Taxis",
       "ru": "Такси",
-      "tr": "Taksiler"
+      "tr": "Taksiler",
+      "pl": "Taksówki",
+      "uk": "Таксі",
+      "ar": "سيارات الأجرة",
+      "nl": "Taxi's"
     },
     "body": {
       "en": "Taxis use a meter in town; for longer trips such as the airport or Saklıkent a fixed price is often agreed beforehand. Ask the price first, compare with another driver if unsure and keep your hotel address written down.",

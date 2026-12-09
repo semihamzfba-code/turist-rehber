@@ -81,7 +81,11 @@
       "en": "3 days",
       "de": "3 Tage",
       "ru": "3 дня",
-      "tr": "3 gün"
+      "tr": "3 gün",
+      "pl": "3 dni",
+      "uk": "3 дні",
+      "ar": "3 أيام",
+      "nl": "3 dagen"
     },
     "title": {
       "en": "Istanbul in Three Days",
@@ -191,7 +195,11 @@
       "en": "1–2 days",
       "de": "1–2 Tage",
       "ru": "1–2 дня",
-      "tr": "1–2 gün"
+      "tr": "1–2 gün",
+      "pl": "1–2 dni",
+      "uk": "1–2 дні",
+      "ar": "يوم إلى يومين",
+      "nl": "1–2 dagen"
     },
     "title": {
       "en": "Low-Cost Istanbul",

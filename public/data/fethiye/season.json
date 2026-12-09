@@ -3,7 +3,11 @@
     "en": "Typical ranges from general climate knowledge, not forecasts or official statistics. Check the forecast before you travel.",
     "de": "Typische Spannen aus allgemeinem Klimawissen, keine Vorhersage und keine amtliche Statistik. Prüfen Sie vor der Reise die Wettervorhersage.",
     "ru": "Типичные диапазоны по общим климатическим сведениям, а не прогноз и не официальная статистика. Перед поездкой посмотрите прогноз погоды.",
-    "tr": "Genel iklim bilgisine dayanan tipik aralıklardır; tahmin veya resmî istatistik değildir. Yolculuktan önce hava tahminine bakın."
+    "tr": "Genel iklim bilgisine dayanan tipik aralıklardır; tahmin veya resmî istatistik değildir. Yolculuktan önce hava tahminine bakın.",
+    "pl": "Typowe zakresy wynikają z ogólnej wiedzy o klimacie, a nie z prognoz ani oficjalnych statystyk. Przed podróżą sprawdź prognozę pogody.",
+    "uk": "Типові діапазони — із загальних знань про клімат, а не прогнози чи офіційна статистика. Перед поїздкою перевірте прогноз погоди.",
+    "ar": "النطاقات المعتادة مستمدة من معرفة عامة بالمناخ وليست توقعات أو إحصاءات رسمية. تحقق من توقعات الطقس قبل السفر.",
+    "nl": "Typische bereiken komen uit algemene klimaatkennis, niet uit voorspellingen of officiële statistieken. Controleer de weersverwachting voordat je reist."
   },
   "profiles": {
     "winter": {
@@ -11,7 +15,11 @@
         "en": "Winter",
         "de": "Winter",
         "ru": "Зима",
-        "tr": "Kış"
+        "tr": "Kış",
+        "pl": "Zima",
+        "uk": "Зима",
+        "ar": "الشتاء",
+        "nl": "Winter"
       },
       "expect": {
         "en": "Mild but wet and windy; the resorts are quiet and many seasonal places are closed. Good for ruins and walking, not for swimming or paragliding.",
@@ -31,7 +39,11 @@
         "en": "Spring",
         "de": "Frühling",
         "ru": "Весна",
-        "tr": "İlkbahar"
+        "tr": "İlkbahar",
+        "pl": "Wiosna",
+        "uk": "Весна",
+        "ar": "الربيع",
+        "nl": "Lente"
       },
       "expect": {
         "en": "Green hills and wildflowers; the sea is still cold. Hiking, ruins and the gorge are comfortable. Places reopen through April and May.",
@@ -51,7 +63,11 @@
         "en": "Summer",
         "de": "Sommer",
         "ru": "Лето",
-        "tr": "Yaz"
+        "tr": "Yaz",
+        "pl": "Lato",
+        "uk": "Літо",
+        "ar": "الصيف",
+        "nl": "Zomer"
       },
       "expect": {
         "en": "Hot and dry; peak season for beaches, boats and paragliding. Crowded and with the highest prices. Do outdoor walking early or late and drink plenty of water.",
@@ -71,7 +87,11 @@
         "en": "Autumn",
         "de": "Herbst",
         "ru": "Осень",
-        "tr": "Sonbahar"
+        "tr": "Sonbahar",
+        "pl": "Jesień",
+        "uk": "Осінь",
+        "ar": "الخريف",
+        "nl": "Herfst"
       },
       "expect": {
         "en": "The sea is still warm in September and October and the heat eases; paragliding conditions are often good. Places close from late October.",

@@ -57,7 +57,11 @@
       "en": "Taxis",
       "de": "Taxis",
       "ru": "Такси",
-      "tr": "Taksiler"
+      "tr": "Taksiler",
+      "pl": "Taksówki",
+      "uk": "Таксі",
+      "ar": "سيارات الأجرة",
+      "nl": "Taxi's"
     },
     "body": {
       "en": "Taxis in İzmir use a meter. For long trips such as Ephesus or Çeşme, agree a price in advance. Keep your hotel address written down.",

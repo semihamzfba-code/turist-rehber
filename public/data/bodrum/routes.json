@@ -6,25 +6,41 @@
       "en": "Half day",
       "de": "Halber Tag",
       "ru": "Полдня",
-      "tr": "Yarım gün"
+      "tr": "Yarım gün",
+      "pl": "Pół dnia",
+      "uk": "Півдня",
+      "ar": "نصف يوم",
+      "nl": "Halve dag"
     },
     "title": {
       "en": "Bodrum Town Walk",
       "de": "Spaziergang durch Bodrum",
       "ru": "Прогулка по Бодруму",
-      "tr": "Bodrum Yürüyüşü"
+      "tr": "Bodrum Yürüyüşü",
+      "pl": "Spacer po mieście Bodrum",
+      "uk": "Прогулянка містом Бодрум",
+      "ar": "جولة مشي في بلدة بودروم",
+      "nl": "Wandeling door Bodrum-stad"
     },
     "summary": {
       "en": "A relaxed walk around the harbour: the castle and its underwater museum, the Mausoleum site, the theatre viewpoint and the bazaar.",
       "de": "Ein entspannter Spaziergang rund um den Hafen: Burg mit Unterwassermuseum, Mausoleum-Stätte, Theater-Aussichtspunkt und Basar.",
       "ru": "Неспешная прогулка вокруг гавани: крепость с музеем подводной археологии, место Мавзолея, смотровая у театра и базар.",
-      "tr": "Liman çevresinde rahat bir yürüyüş: kale ve sualtı müzesi, Mausoleum alanı, tiyatro manzara noktası ve çarşı."
+      "tr": "Liman çevresinde rahat bir yürüyüş: kale ve sualtı müzesi, Mausoleum alanı, tiyatro manzara noktası ve çarşı.",
+      "pl": "Spokojny spacer wokół portu: zamek z muzeum podwodnym, miejsce Mauzoleum, punkt widokowy przy teatrze i bazar.",
+      "uk": "Неспішна прогулянка навколо гавані: замок із підводним музеєм, місце Мавзолея, оглядовий майданчик біля театру й базар.",
+      "ar": "جولة مريحة حول الميناء: القلعة ومتحفها تحت الماء وموقع الضريح ونقطة المشاهدة عند المسرح والسوق.",
+      "nl": "Een ontspannen wandeling rond de haven: het kasteel met zijn onderwatermuseum, de plek van het Mausoleum, het uitkijkpunt bij het theater en de bazaar."
     },
     "tips": {
       "en": "Start early in summer. Wear shoes with grip for the castle and the hill.",
       "de": "Im Sommer früh beginnen. Für Burg und Hügel Schuhe mit Profil tragen.",
       "ru": "Летом начинайте рано. Для крепости и холма нужна обувь с протектором.",
-      "tr": "Yazın erken başlayın. Kale ve tepe için tutuşlu ayakkabı giyin."
+      "tr": "Yazın erken başlayın. Kale ve tepe için tutuşlu ayakkabı giyin.",
+      "pl": "Latem zacznij wcześnie. Załóż buty z dobrą przyczepnością na zamek i wzgórze.",
+      "uk": "Улітку починайте рано. Взуйте взуття з добрим зчепленням для замку й пагорба.",
+      "ar": "ابدأ مبكرا في الصيف. ارتدِ حذاء بقبضة جيدة للقلعة والتل.",
+      "nl": "Begin 's zomers vroeg. Draag schoenen met grip voor het kasteel en de heuvel."
     },
     "stops": [
       {
@@ -33,7 +49,11 @@
           "en": "Start at the castle and the underwater museum.",
           "de": "Mit Burg und Unterwassermuseum beginnen.",
           "ru": "Начните с крепости и музея подводной археологии.",
-          "tr": "Kale ve sualtı müzesiyle başlayın."
+          "tr": "Kale ve sualtı müzesiyle başlayın.",
+          "pl": "Zacznij od zamku i muzeum podwodnego.",
+          "uk": "Почніть із замку та підводного музею.",
+          "ar": "ابدأ بالقلعة والمتحف تحت الماء.",
+          "nl": "Begin bij het kasteel en het onderwatermuseum."
         }
       },
       {
@@ -42,7 +62,11 @@
           "en": "A short walk to the wonder's site.",
           "de": "Kurzer Weg zur Stätte des Weltwunders.",
           "ru": "Недолго пешком до места чуда света.",
-          "tr": "Dünya harikasının alanına kısa yürüyüş."
+          "tr": "Dünya harikasının alanına kısa yürüyüş.",
+          "pl": "Krótki spacer do miejsca cudu świata.",
+          "uk": "Коротка прогулянка до місця чуда світу.",
+          "ar": "مشي قصير إلى موقع العجيبة.",
+          "nl": "Een korte wandeling naar de plek van het wereldwonder."
         }
       },
       {
@@ -51,7 +75,11 @@
           "en": "Walk up for the view over the bay.",
           "de": "Hinaufgehen für den Blick über die Bucht.",
           "ru": "Поднимитесь ради вида на бухту.",
-          "tr": "Koy manzarası için yukarı yürüyün."
+          "tr": "Koy manzarası için yukarı yürüyün.",
+          "pl": "Wejdź na górę dla widoku na zatokę.",
+          "uk": "Піднімайтеся нагору заради краєвиду на затоку.",
+          "ar": "اصعد لمشاهدة الخليج.",
+          "nl": "Loop omhoog voor het uitzicht over de baai."
         }
       },
       {
@@ -60,7 +88,11 @@
           "en": "Finish in the bazaar and by the marina.",
           "de": "Im Basar und an der Marina ausklingen lassen.",
           "ru": "Завершите на базаре и у марины.",
-          "tr": "Çarşıda ve marinada bitirin."
+          "tr": "Çarşıda ve marinada bitirin.",
+          "pl": "Zakończ na bazarze i przy marinie.",
+          "uk": "Завершіть на базарі та біля марини.",
+          "ar": "اختم في السوق وعند المرسى.",
+          "nl": "Eindig in de bazaar en bij de jachthaven."
         }
       }
     ]
@@ -72,25 +104,41 @@
       "en": "3 days",
       "de": "3 Tage",
       "ru": "3 дня",
-      "tr": "3 gün"
+      "tr": "3 gün",
+      "pl": "3 dni",
+      "uk": "3 дні",
+      "ar": "3 أيام",
+      "nl": "3 dagen"
     },
     "title": {
       "en": "Bodrum in Three Days",
       "de": "Bodrum in drei Tagen",
       "ru": "Бодрум за три дня",
-      "tr": "Üç Günde Bodrum"
+      "tr": "Üç Günde Bodrum",
+      "pl": "Bodrum w trzy dni",
+      "uk": "Бодрум за три дні",
+      "ar": "بودروم في ثلاثة أيام",
+      "nl": "Bodrum in drie dagen"
     },
     "summary": {
       "en": "History and the harbour on day one, a boat day on day two, and the western villages and sunsets on day three.",
       "de": "Geschichte und Hafen an Tag eins, ein Bootstag an Tag zwei, die Dörfer im Westen und Sonnenuntergänge an Tag drei.",
       "ru": "История и гавань в первый день, морская прогулка во второй и западные деревни с закатами в третий.",
-      "tr": "Birinci gün tarih ve liman, ikinci gün tekne günü, üçüncü gün batıdaki köyler ve gün batımları."
+      "tr": "Birinci gün tarih ve liman, ikinci gün tekne günü, üçüncü gün batıdaki köyler ve gün batımları.",
+      "pl": "Historia i port pierwszego dnia, dzień na łodzi drugiego, a trzeciego zachodnie wioski i zachody słońca.",
+      "uk": "Історія й гавань першого дня, день на катері другого, а третього — західні села й заходи сонця.",
+      "ar": "التاريخ والميناء في اليوم الأول ويوم على القارب في الثاني، والقرى الغربية وغروب الشمس في الثالث.",
+      "nl": "Geschiedenis en de haven op dag één, een bootdag op dag twee, en de westelijke dorpen en zonsondergangen op dag drie."
     },
     "tips": {
       "en": "Summer sun is strong: carry water and sun protection. Dolmuş services are cheaper than taxis between towns.",
       "de": "Die Sommersonne ist stark: Wasser und Sonnenschutz mitnehmen. Dolmuş-Verbindungen sind zwischen den Orten günstiger als Taxis.",
       "ru": "Летнее солнце сильное: берите воду и защиту от солнца. Между городами долмуши дешевле такси.",
-      "tr": "Yaz güneşi güçlüdür: su ve güneş koruması alın. Kasabalar arasında dolmuş taksiden ucuzdur."
+      "tr": "Yaz güneşi güçlüdür: su ve güneş koruması alın. Kasabalar arasında dolmuş taksiden ucuzdur.",
+      "pl": "Letnie słońce jest silne: zabierz wodę i ochronę przeciwsłoneczną. Dolmuşe są tańsze niż taksówki między miejscowościami.",
+      "uk": "Літнє сонце сильне: беріть воду й сонцезахисний засіб. Дольмуші між містечками дешевші за таксі.",
+      "ar": "شمس الصيف قوية: احمل ماء وواقيا من الشمس. الدولموش أرخص من التاكسي بين البلدات.",
+      "nl": "De zomerzon is sterk: neem water en zonbescherming mee. Dolmuş is goedkoper dan een taxi tussen de plaatsen."
     },
     "stops": [
       {
@@ -99,7 +147,11 @@
           "en": "Castle and underwater museum in the morning.",
           "de": "Burg und Unterwassermuseum am Vormittag.",
           "ru": "Утром крепость и музей подводной археологии.",
-          "tr": "Sabah kale ve sualtı müzesi."
+          "tr": "Sabah kale ve sualtı müzesi.",
+          "pl": "Rano zamek i muzeum podwodne.",
+          "uk": "Зранку — замок і підводний музей.",
+          "ar": "القلعة والمتحف تحت الماء في الصباح.",
+          "nl": "'s Ochtends het kasteel en het onderwatermuseum."
         },
         "day": 1
       },
@@ -109,7 +161,11 @@
           "en": "Short visit to the wonder's site.",
           "de": "Kurzer Besuch der Weltwunder-Stätte.",
           "ru": "Недолгий визит к месту чуда света.",
-          "tr": "Dünya harikasının alanına kısa ziyaret."
+          "tr": "Dünya harikasının alanına kısa ziyaret.",
+          "pl": "Krótka wizyta w miejscu cudu świata.",
+          "uk": "Коротке відвідування місця чуда світу.",
+          "ar": "زيارة قصيرة لموقع العجيبة.",
+          "nl": "Kort bezoek aan de plek van het wereldwonder."
         },
         "day": 1
       },
@@ -119,7 +175,11 @@
           "en": "Evening in the bazaar and by the harbour.",
           "de": "Abend im Basar und am Hafen.",
           "ru": "Вечер на базаре и у гавани.",
-          "tr": "Akşam çarşıda ve limanda."
+          "tr": "Akşam çarşıda ve limanda.",
+          "pl": "Wieczór na bazarze i przy porcie.",
+          "uk": "Вечір на базарі та біля гавані.",
+          "ar": "المساء في السوق وعند الميناء.",
+          "nl": "Avond in de bazaar en bij de haven."
         },
         "day": 1
       },
@@ -129,7 +189,11 @@
           "en": "A day on the water with swim stops.",
           "de": "Ein Tag auf dem Wasser mit Badestopps.",
           "ru": "День на воде с остановками для купания.",
-          "tr": "Yüzme molalı bir gün denizde."
+          "tr": "Yüzme molalı bir gün denizde.",
+          "pl": "Dzień na wodzie z postojami na kąpiel.",
+          "uk": "День на воді із зупинками для купання.",
+          "ar": "يوم على الماء مع محطات للسباحة.",
+          "nl": "Een dag op het water met zwemstops."
         },
         "day": 2
       },
@@ -139,7 +203,11 @@
           "en": "Beach time on a quieter day.",
           "de": "Strandzeit an einem ruhigeren Tag.",
           "ru": "Пляжное время в спокойный день.",
-          "tr": "Daha sakin bir günde plaj keyfi."
+          "tr": "Daha sakin bir günde plaj keyfi.",
+          "pl": "Czas na plaży w spokojniejszy dzień.",
+          "uk": "Час на пляжі в спокійніший день.",
+          "ar": "وقت على الشاطئ في يوم أهدأ.",
+          "nl": "Strandtijd op een rustiger dag."
         },
         "day": 3
       },
@@ -149,7 +217,11 @@
           "en": "Marina and lunch.",
           "de": "Marina und Mittagessen.",
           "ru": "Марина и обед.",
-          "tr": "Marina ve öğle yemeği."
+          "tr": "Marina ve öğle yemeği.",
+          "pl": "Marina i obiad.",
+          "uk": "Марина й обід.",
+          "ar": "المرسى والغداء.",
+          "nl": "Jachthaven en lunch."
         },
         "day": 3
       },
@@ -159,7 +231,11 @@
           "en": "Sunset dinner by the bay.",
           "de": "Abendessen zum Sonnenuntergang an der Bucht.",
           "ru": "Ужин на закате у бухты.",
-          "tr": "Koyda gün batımında akşam yemeği."
+          "tr": "Koyda gün batımında akşam yemeği.",
+          "pl": "Kolacja o zachodzie słońca nad zatoką.",
+          "uk": "Вечеря на заході сонця біля затоки.",
+          "ar": "عشاء الغروب على الخليج.",
+          "nl": "Diner bij zonsondergang aan de baai."
         },
         "day": 3
       }
@@ -172,25 +248,41 @@
       "en": "1 day",
       "de": "1 Tag",
       "ru": "1 день",
-      "tr": "1 gün"
+      "tr": "1 gün",
+      "pl": "1 dzień",
+      "uk": "1 день",
+      "ar": "يوم واحد",
+      "nl": "1 dag"
     },
     "title": {
       "en": "Peninsula Villages and Sunset",
       "de": "Dörfer der Halbinsel und Sonnenuntergang",
       "ru": "Деревни полуострова и закат",
-      "tr": "Yarımada Köyleri ve Gün Batımı"
+      "tr": "Yarımada Köyleri ve Gün Batımı",
+      "pl": "Wioski półwyspu i zachód słońca",
+      "uk": "Села півострова й захід сонця",
+      "ar": "قرى شبه الجزيرة والغروب",
+      "nl": "Dorpen op het schiereiland en zonsondergang"
     },
     "summary": {
       "en": "A day by dolmuş or car through the western villages: a beach, a marina and a sunset dinner in Gümüşlük.",
       "de": "Ein Tag per Dolmuş oder Auto durch die Dörfer im Westen: ein Strand, eine Marina und ein Abendessen zum Sonnenuntergang in Gümüşlük.",
       "ru": "День на долмуше или машине по западным деревням: пляж, марина и ужин на закате в Гюмюшлюке.",
-      "tr": "Dolmuş veya araçla batıdaki köylerde bir gün: plaj, marina ve Gümüşlük'te gün batımı akşam yemeği."
+      "tr": "Dolmuş veya araçla batıdaki köylerde bir gün: plaj, marina ve Gümüşlük'te gün batımı akşam yemeği.",
+      "pl": "Dzień dolmuşem lub samochodem po zachodnich wioskach: plaża, marina i kolacja o zachodzie słońca w Gümüşlük.",
+      "uk": "День дольмушем чи авто західними селами: пляж, марина й вечеря на заході сонця в Гюмюшлюку.",
+      "ar": "يوم بالدولموش أو السيارة عبر القرى الغربية: شاطئ ومرسى وعشاء غروب في غوموشلوك.",
+      "nl": "Een dag met dolmuş of auto door de westelijke dorpen: een strand, een jachthaven en een zonsondergangsdiner in Gümüşlük."
     },
     "tips": {
       "en": "Check the last return dolmuş or book a taxi back in the evening.",
       "de": "Letzten Rückfahr-Dolmuş prüfen oder abends ein Taxi zurück buchen.",
       "ru": "Проверьте время последнего обратного долмуша или закажите такси на вечер.",
-      "tr": "Son dönüş dolmuşunu kontrol edin ya da akşam için taksi ayarlayın."
+      "tr": "Son dönüş dolmuşunu kontrol edin ya da akşam için taksi ayarlayın.",
+      "pl": "Sprawdź ostatni dolmuş powrotny lub zarezerwuj taksówkę na powrót wieczorem.",
+      "uk": "Перевірте останній дольмуш назад або замовте таксі на вечір.",
+      "ar": "تحقق من آخر دولموش للعودة أو احجز تاكسي للعودة مساء.",
+      "nl": "Controleer de laatste dolmuş terug of boek 's avonds een taxi terug."
     },
     "stops": [
       {
@@ -199,7 +291,11 @@
           "en": "Swim in the morning while it is calm.",
           "de": "Am Vormittag baden, solange es ruhig ist.",
           "ru": "Искупайтесь утром, пока спокойно.",
-          "tr": "Sakin olan sabah saatlerinde yüzün."
+          "tr": "Sakin olan sabah saatlerinde yüzün.",
+          "pl": "Kąpiel rano, gdy jest spokojnie.",
+          "uk": "Купання зранку, поки спокійно.",
+          "ar": "اسبح في الصباح حين يكون الجو هادئا.",
+          "nl": "Zwem 's ochtends als het rustig is."
         }
       },
       {
@@ -208,7 +304,11 @@
           "en": "Marina stroll and lunch.",
           "de": "Bummel an der Marina und Mittagessen.",
           "ru": "Прогулка по марине и обед.",
-          "tr": "Marinada gezinti ve öğle yemeği."
+          "tr": "Marinada gezinti ve öğle yemeği.",
+          "pl": "Spacer po marinie i obiad.",
+          "uk": "Прогулянка маріною й обід.",
+          "ar": "جولة في المرسى وغداء.",
+          "nl": "Wandeling door de jachthaven en lunch."
         }
       },
       {
@@ -217,7 +317,11 @@
           "en": "Stay for the sunset and dinner.",
           "de": "Zum Sonnenuntergang und Abendessen bleiben.",
           "ru": "Останьтесь на закат и ужин.",
-          "tr": "Gün batımı ve akşam yemeği için kalın."
+          "tr": "Gün batımı ve akşam yemeği için kalın.",
+          "pl": "Zostań na zachód słońca i kolację.",
+          "uk": "Залишайтеся на захід сонця та вечерю.",
+          "ar": "ابقَ للغروب والعشاء.",
+          "nl": "Blijf voor de zonsondergang en het diner."
         }
       }
     ]

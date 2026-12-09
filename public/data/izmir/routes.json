@@ -72,7 +72,11 @@
       "en": "1 day",
       "de": "1 Tag",
       "ru": "1 день",
-      "tr": "1 gün"
+      "tr": "1 gün",
+      "pl": "1 dzień",
+      "uk": "1 день",
+      "ar": "يوم واحد",
+      "nl": "1 dag"
     },
     "title": {
       "en": "İzmir City Day",
