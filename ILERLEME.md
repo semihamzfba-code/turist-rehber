@@ -1,6 +1,7 @@
 # İLERLEME
 
 ## FAZ 13c – PAKET ADI VE YENİ DİLLERDE İÇERİK (2026-12-09)
+- Yayın: https://semihamzfba-code.github.io/turist-rehber/ (PR #16, birleştirme ff6e469, Pages yayını başarılı)
 - Paket adı **com.semihamzfba.turistrehber** (kesin); YERTUTUCU her yerden kalktı, Android klasörü `com/semihamzfba` oldu.
 - Şehir içeriği (yerler, özetler, rotalar, pratik bilgi, kültür, güvenlik, mevsim, acil durum, ulaşım, yemek) 7 şehir için pl/uk/ar/nl'ye çevrildi. Özel adlar (en=de=tr) çevrilmedi; aynı İngilizce metinler tekrar kullanıldı (`tools/ctx.py`, `tools/ctxfill.py`). Şehir dosyaları büyüdü (tüm diller tek dosyada, önbelleğe alınıyor) – kabul edildi.
 - Sözlük okunuşları pl/uk/ar/nl için eklendi (yaklaşık yazım). `store/` metinleri (başlık, kısa, tam, anahtar kelime) 4 yeni dilde yazıldı; görseller yalnızca en/de/ru/tr'de (Play varsayılan dil görselini kullanır). `check-store` 8 dil denetler.
