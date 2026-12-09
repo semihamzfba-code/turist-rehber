@@ -1,6 +1,6 @@
 // "Add your business": builds a ready-to-send WhatsApp message on the device. Nothing is sent automatically.
 import { esc } from '../util.js';
-import { CONFIG, isSet, whatsappOk } from '../config.js';
+import { BRAND, CONFIG, isSet, whatsappOk } from '../config.js';
 
 export const TYPES = ['restaurant', 'hotel', 'tour', 'shop', 'other'];
 const TYPE_EN = { restaurant: 'restaurant / café', hotel: 'hotel / guesthouse', tour: 'tour / activity', shop: 'shop / service', other: 'other' };
@@ -9,7 +9,7 @@ const TYPE_EN = { restaurant: 'restaurant / café', hotel: 'hotel / guesthouse',
 export function buildMessage(f, lang) {
   const line = (k, v) => (v && v.trim() ? `${k}: ${v.trim()}` : null);
   return [
-    'Business listing request – Antalya Guide',
+    `Business listing request – ${BRAND.name}`,
     line('Business name', f.name),
     line('Type', f.type),
     line('Area / address', f.area),

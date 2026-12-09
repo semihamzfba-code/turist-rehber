@@ -86,7 +86,7 @@ Her madde 360px genişlikte ve 4 dilde kontrol edilir.
 - [x] 2. İlk açılışta dil telefonun diline göre seçilsin (tr/en/de/ru, yoksa en); dil menüsünde diller kendi adıyla ve bayrakla (English, Deutsch, Русский, Türkçe)
 - [x] 3. Kart özetleri noktadan kesiliyor: her yere ayrı `ozet` alanı (tek cümle, en çok 110 karakter, 4 dil, tüm şehirler); metin noktadan bölünmesin; check-data doğrulasın
 - [x] 4. Ana sayfa alt yazıları ("Yerler – 24 yıl", "Harita – Harita"): anlamlı alt yazılar; tüm alt yazılar 4 dilde kontrol edilsin
-- [ ] 5. Uygulama adı "Türkiye Cep Rehberi", tek bir config dosyasından değişebilsin: başlık, manifest, ikon, sekme başlığı, mağaza metinleri
+- [x] 5. Uygulama adı "Türkiye Cep Rehberi", tek bir config dosyasından değişebilsin: başlık, manifest, ikon, sekme başlığı, mağaza metinleri
 - [ ] 6. Sayfa geçişinde beyaz ekran yerine iskelet (skeleton) yükleme
 - [ ] 7. Döviz çevirici: sonuç giriş alanının üstünde ve büyük; yazarken anında hesap; klavye açıkken görünür; hızlı tutar butonları 10, 50, 100, 500
 
@@ -103,4 +103,5 @@ Her madde 360px genişlikte ve 4 dilde kontrol edilir.
   - [ ] 14c. Yazı büyütme ve karanlık mod ayarı "Daha fazla" içinde görünür
   - [ ] 14d. Paylaşılabilir rota bağlantısı
 - [ ] 15. Tutarlı tasarım: tek renk paleti, tek yazı tipi ailesi, kartlarda aynı köşe yuvarlaklığı ve gölge, emoji yerine tek ikon seti (Lucide)
+- [ ] Mağaza metinleri (kısa/uzun/anahtar kelime, 4 dil) ve ekran görüntüleri: yeni ad, çok şehirli kapsam ve yeni özelliklere göre yeniden (madde 5'in devamı; özellikler bitince)
 - [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki

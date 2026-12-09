@@ -4,6 +4,7 @@ import { createRequire } from 'node:module';
 import { readFileSync, mkdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { serve } from './serve.mjs';
 
 const require = createRequire(import.meta.url);
@@ -14,7 +15,8 @@ const base = `http://localhost:${server.address().port}/`;
 const browser = await chromium.launch();
 const SHOTS = [['01-home', ''], ['02-place', 'place/perge'], ['03-route', 'route/old-town-walk'], ['04-map', 'map'], ['05-phrases', 'phrases']];
 const TAG = { en: 'Offline pocket guide', de: 'Offline-Reiseführer für die Tasche', ru: 'Офлайн-путеводитель в кармане', tr: 'Cebinizde çevrimdışı rehber' };
-const TITLE = { en: 'Antalya Guide', de: 'Antalya Reiseführer', ru: 'Гид по Анталье', tr: 'Antalya Rehberi' };
+const { BRAND } = await import(pathToFileURL(path.join(root, 'public/js/config.js')).href);
+const TITLE = { en: BRAND.name, de: BRAND.name, ru: BRAND.name, tr: BRAND.name }; // one name in every language: change it in public/js/config.js
 const svg = readFileSync(path.join(root, 'public/icons/icon.svg'), 'utf8').replace('<svg ', '<svg width="100%" height="100%" ');
 
 for (const lang of ['en', 'de', 'ru', 'tr']) {

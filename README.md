@@ -1,4 +1,4 @@
-# Antalya Rehberi / Antalya Guide
+# Türkiye Cep Rehberi (Turkey Pocket Guide)
 
 Dört dilli (EN varsayılan, DE, RU, TR), internetsiz çalışabilen, hesap gerektirmeyen Antalya turist rehberi (PWA).
 A four-language (EN default, DE, RU, TR) offline-capable pocket guide to Antalya. No account, no cookies, no tracking.
