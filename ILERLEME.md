@@ -25,6 +25,7 @@
 - **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (son birleşen: Faz 9)
 
 ## Aldığım kararlar
+- **Yer değerlendirmeleri (kullanıcı isteği, 2026-12-09):** yalnızca üyeler 1–5 yıldız verir, yorum isteğe bağlı ve admin onayından sonra isimsiz görünür; ortalama ≥3 oyda gösterilir. SQL: `supabase/geri_bildirim.sql` (sizin çalıştırmanız gerekir). Anlaşmalı restoran/turlarda puan/yorum yine yok. Hiçbir puan uydurulmadı; veri yokken bölüm gizli.
 - **Ad:** "Türkiye Cep Rehberi", `public/js/config.js` → `APP_NAME`; `npm run sync:name` manifest, index.html, Capacitor, Android/iOS adı ve mağaza başlıklarını eşitler. Paket adı (`com.YERTUTUCU.turistrehber`) değişmedi.
 - **Fotoğraflar:** önce Wikimedia Commons (CC lisanslı, yazar `KAYNAKLAR.md`'de), bulunamazsa Pixabay. Otomatik seçim olduğu için yanlış eşleşme olabilir (DOGRULANACAK.md). Her görselin 800 px ve 420 px (kart) WebP sürümü var; fotoğrafı olmayan yerde yer tutucu çıkar. Fotoğraflar çevrimdışı ön yüklemeye alınmaz (yalnızca görüldükçe önbelleğe girer).
 - **Kart özetleri:** `ozet` alanı (≤110 karakter) elle yazıldı; `check:data` uzunluğu ve 4 dili doğrular.

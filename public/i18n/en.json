@@ -405,5 +405,20 @@
   "acct.privacy_link": "Privacy policy",
   "acct.admin": "Admin panel",
   "acct.synced": "Favourites and routes are synced.",
-  "more.credits": "Photo credits and licences"
+  "more.credits": "Photo credits and licences",
+  "rev.title": "Ratings & reviews",
+  "rev.none": "Not enough ratings yet.",
+  "rev.avg": "{avg} out of 5 · {n} ratings",
+  "rev.rate_this": "Rate this place",
+  "rev.your": "Your rating (you can change it)",
+  "rev.stars": "{n} of 5 stars",
+  "rev.comment_ph": "Your experience (optional, max 500 characters)",
+  "rev.submit": "Send",
+  "rev.thanks": "Thank you! Your rating is saved. A comment appears after review.",
+  "rev.login": "Sign in (free) to rate this place.",
+  "rev.moderation": "Comments are shown anonymously, after we review them.",
+  "rev.error": "Could not save now. Please try again later.",
+  "rev.pick": "Please choose a star rating first.",
+  "rev.comments": "Visitor comments",
+  "rev.visitor": "Visitor"
 }

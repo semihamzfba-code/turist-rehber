@@ -405,5 +405,20 @@
   "acct.privacy_link": "Gizlilik politikası",
   "acct.admin": "Yönetim paneli",
   "acct.synced": "Favoriler ve rotalar eşitlendi.",
-  "more.credits": "Fotoğraf kaynakları ve lisanslar"
+  "more.credits": "Fotoğraf kaynakları ve lisanslar",
+  "rev.title": "Değerlendirmeler",
+  "rev.none": "Henüz yeterli değerlendirme yok.",
+  "rev.avg": "5 üzerinden {avg} · {n} değerlendirme",
+  "rev.rate_this": "Bu yeri değerlendir",
+  "rev.your": "Değerlendirmeniz (değiştirebilirsiniz)",
+  "rev.stars": "5 yıldızdan {n}",
+  "rev.comment_ph": "Deneyiminiz (isteğe bağlı, en çok 500 karakter)",
+  "rev.submit": "Gönder",
+  "rev.thanks": "Teşekkürler! Değerlendirmeniz kaydedildi. Yorum, incelemeden sonra yayınlanır.",
+  "rev.login": "Bu yeri değerlendirmek için (ücretsiz) giriş yapın.",
+  "rev.moderation": "Yorumlar incelendikten sonra isimsiz olarak yayınlanır.",
+  "rev.error": "Şu an kaydedilemedi. Lütfen sonra tekrar deneyin.",
+  "rev.pick": "Lütfen önce yıldız seçin.",
+  "rev.comments": "Ziyaretçi yorumları",
+  "rev.visitor": "Ziyaretçi"
 }

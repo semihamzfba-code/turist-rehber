@@ -22,10 +22,11 @@ export async function render(el, route, ctx) {
   const [sub, id] = route.params;
   if (sub === 'edit') return edit(el, id, ctx);
   if (sub === 'stats') return stats(el, ctx);
+  if (sub === 'reviews') return reviews(el, ctx);
   return list(el, ctx);
 }
 
-const nav = (active) => `<div class="chips admin-nav"><a class="chip" href="#/admin" aria-pressed="${active === 'list'}">İşletmeler</a><a class="chip" href="#/admin/stats" aria-pressed="${active === 'stats'}">İstatistik</a><a class="chip" href="#/admin/edit/new">+ Yeni ekle</a></div>`;
+const nav = (active) => `<div class="chips admin-nav"><a class="chip" href="#/admin" aria-pressed="${active === 'list'}">İşletmeler</a><a class="chip" href="#/admin/stats" aria-pressed="${active === 'stats'}">İstatistik</a><a class="chip" href="#/admin/reviews" aria-pressed="${active === 'reviews'}">Yorumlar</a><a class="chip" href="#/admin/edit/new">+ Yeni ekle</a></div>`;
 
 async function list(el, { stale }) {
   const [rows, cities] = await Promise.all([rest('isletmeler?select=*&order=tur.asc,sehir.asc,sira.asc,ad.asc'), loadCities()]);
@@ -170,6 +171,22 @@ async function edit(el, id, { stale }) {
     if (r === null) { $('#msg').textContent = 'Silinemedi.'; return; }
     location.hash = '#/admin';
   });
+}
+
+async function reviews(el, { stale }) {
+  const rows = await rest('degerlendirmeler?select=id,yer_id,puan,yorum,dil,created_at&onayli=eq.false&yorum=not.is.null&order=created_at.asc');
+  if (stale()) return;
+  if (rows === null) { el.innerHTML = `<h1>Yönetim</h1>${nav('reviews')}<p class="note">Yorumlar alınamadı (supabase/geri_bildirim.sql çalıştırıldı mı?).</p>`; return; }
+  el.innerHTML = `<h1>Yönetim</h1>${nav('reviews')}<h2>Onay bekleyen yorumlar (${rows.length})</h2>
+    ${rows.length ? rows.map((r) => `<article class="card adm" data-id="${r.id}"><p><b>${'★'.repeat(r.puan)}${'☆'.repeat(5 - r.puan)}</b> · <a href="#/place/${esc(r.yer_id)}">${esc(r.yer_id)}</a> · ${esc(r.dil || '')}</p><p class="multi">${esc(r.yorum)}</p>
+      <div class="row-actions"><button type="button" class="chip" data-a="ok">Onayla (yayınla)</button><button type="button" class="chip" data-a="no">Yorumu sil (puan kalır)</button></div></article>`).join('') : '<p class="empty">Bekleyen yorum yok.</p>'}`;
+  el.querySelectorAll('[data-a]').forEach((b) => b.addEventListener('click', async () => {
+    const card = b.closest('.adm');
+    const body = b.dataset.a === 'ok' ? { onayli: true } : { yorum: null };
+    const r = await rest(`degerlendirmeler?id=eq.${card.dataset.id}`, { method: 'PATCH', body, prefer: 'return=minimal' });
+    if (r === null) { alert('Kaydedilemedi.'); return; }
+    card.remove();
+  }));
 }
 
 async function stats(el, { stale }) {

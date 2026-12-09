@@ -4,6 +4,7 @@ import { icon } from '../lib/icons.js';
 import { photo, placeCard, placeThumb, foodThumb, cityImg, section, skeleton } from '../lib/ui.js';
 import { sortSponsored } from '../lib/sponsor.js';
 import { fillDistances } from '../lib/where.js';
+import { fillRatings } from '../lib/reviews.js';
 
 const QUICK = [
   ['emergency', 'siren', 'quick.emergency', 'quick.emergency.sub', 'sos'],
@@ -55,5 +56,6 @@ export async function render(el, _route, { lang, t, stale }) {
     location.hash = `#/search${q ? '?q=' + encodeURIComponent(q) : ''}`;
   });
   fillDistances(el, lang, t);
+  fillRatings(el, lang);
   try { (await import('../lib/bizhome.js')).fill(el.querySelector('#biz-sections'), { city, lang, t, stale }); } catch { /* optional */ }
 }
