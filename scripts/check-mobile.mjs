@@ -10,7 +10,7 @@ const { chromium } = require('playwright');
 const dir = process.argv[2] || 'public';
 const shots = process.env.SHOTS;
 const LANGS = ['en', 'de', 'ru', 'tr'];
-const ROUTES = ['', 'places', 'place/kaleici', 'place/aspendos', 'map', 'map?place=perge', 'routes', 'route/old-town-walk', 'route/ancient-cities-day', 'route/three-days', 'route/five-days', 'route/family', 'route/budget', 'route/nature', 'place/kas', 'place/tunektepe', 'more', 'practical', 'phrases', 'food', 'season', 'culture', 'safety', 'nope'];
+const ROUTES = ['', 'places', 'place/kaleici', 'place/aspendos', 'map', 'map?place=perge', 'routes', 'route/old-town-walk', 'route/ancient-cities-day', 'route/three-days', 'route/five-days', 'route/family', 'route/budget', 'route/nature', 'place/kas', 'place/tunektepe', 'more', 'practical', 'phrases', 'food', 'season', 'culture', 'safety', 'currency', 'tips', 'emergency', 'transport', 'nope'];
 const MIN_FONT = 12;
 
 const server = await serve(dir, 0);
@@ -24,6 +24,11 @@ for (const lang of LANGS) {
   await ctx.addInitScript((l) => { try { localStorage.setItem('lang', l); } catch {} }, lang);
   // Map tiles come from the internet; keep the test hermetic.
   await ctx.route(/tile\.openstreetmap\.org/, (r) => r.abort());
+  // Fake rates (test-only numbers, not real) so the converter can be exercised hermetically.
+  let rateMode = 'ok';
+  await ctx.route(/open\.er-api\.com/, (r) => (rateMode === 'ok'
+    ? r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ result: 'success', base_code: 'EUR', time_last_update_unix: 1700000000, rates: { EUR: 1, TRY: 10, USD: 2, GBP: 0.5, RUB: 100 } }) })
+    : r.abort()));
   const page = await ctx.newPage();
   const errors = [];
   page.on('pageerror', (e) => errors.push(String(e)));
@@ -69,6 +74,24 @@ for (const lang of LANGS) {
   if (!(await page.$('.overlay'))) problems.push(`${lang}: phrase overlay did not open`);
   await page.keyboard.press('Escape');
   if (await page.$('.overlay')) problems.push(`${lang}: phrase overlay did not close`);
+  // Currency converter: online conversion, then offline with saved rates
+  await page.goto(`${base}#/currency`);
+  await page.fill('#cur-amount', '10');
+  await page.selectOption('#cur-from', 'EUR');
+  await page.selectOption('#cur-to', 'TRY');
+  await page.waitForFunction(() => /1[\s.,\u00a0\u202f]*00/.test(document.querySelector('#cur-result').textContent), null, { timeout: 5000 })
+    .catch(() => problems.push(`${lang}: currency result not shown (${'#cur-result'})`));
+  rateMode = 'fail';
+  await page.goto(`${base}#/emergency`);
+  await page.goto(`${base}#/currency`);
+  await page.waitForFunction(() => document.querySelector('#cur-status').textContent.length > 0 && !document.querySelector('#cur-refresh').disabled, null, { timeout: 5000 })
+    .catch(() => problems.push(`${lang}: currency offline state not reached`));
+  if (!(await page.textContent('#cur-result')).trim()) problems.push(`${lang}: no saved-rate conversion while offline`);
+  // Tip calculator
+  await page.goto(`${base}#/tips`);
+  await page.fill('#tip-bill', '200');
+  await page.fill('#tip-people', '4');
+  if (!/55/.test(await page.textContent('#tip-out'))) problems.push(`${lang}: tip calculator wrong`);
   // Leaflet map got markers
   await page.goto(`${base}#/map`);
   await page.waitForSelector('.leaflet-marker-icon', { timeout: 5000 }).catch(() => problems.push(`${lang}: map markers missing`));

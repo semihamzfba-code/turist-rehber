@@ -2,6 +2,7 @@ import { esc, loc } from '../util.js';
 import { defaultCity, loadCityFile } from '../data.js';
 
 const TILES = [
+  ['emergency', '🚨', 'section.emergency', 'section.emergency.desc'],
   ['places', '📍', 'nav.places', 'places.title'],
   ['map', '🗺️', 'nav.map', 'map.title'],
   ['routes', '🧭', 'nav.routes', 'routes.desc'],
@@ -11,6 +12,9 @@ const TILES = [
   ['season', '🌤️', 'section.season', 'section.season.desc'],
   ['culture', '🤝', 'section.culture', 'section.culture.desc'],
   ['safety', '🛟', 'section.safety', 'section.safety.desc'],
+  ['transport', '🚌', 'section.transport', 'section.transport.desc'],
+  ['currency', '💱', 'section.currency', 'section.currency.desc'],
+  ['tips', '🧾', 'section.tips', 'section.tips.desc'],
 ];
 
 export async function render(el, _route, { lang, t, stale }) {
@@ -24,7 +28,7 @@ export async function render(el, _route, { lang, t, stale }) {
     ${start.map((p) => `<a class="card" href="#/place/${esc(p.id)}"><h3>${esc(loc(p.name, lang))}</h3><p>${esc(loc(p.summary, lang).split('. ')[0])}.</p></a>`).join('')}
     <h2>${esc(t('home.explore'))}</h2>
     <div class="grid two">
-      ${TILES.map(([href, ico, title, desc]) => `<a class="card tile" href="#/${href}"><span class="ico" aria-hidden="true">${ico}</span><span><h3>${esc(t(title))}</h3><p>${esc(t(desc === 'places.title' ? 'places.count' : desc, { n: places.length }))}</p></span></a>`).join('')}
+      ${TILES.map(([href, ico, title, desc]) => `<a class="card tile${href === 'emergency' ? ' sos-tile' : ''}" href="#/${href}"><span class="ico" aria-hidden="true">${ico}</span><span><h3>${esc(t(title))}</h3><p>${esc(t(desc === 'places.title' ? 'places.count' : desc, { n: places.length }))}</p></span></a>`).join('')}
     </div>
     <p class="note">${esc(t('home.disclaimer'))}</p>`;
 }

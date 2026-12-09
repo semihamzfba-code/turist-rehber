@@ -85,3 +85,14 @@ table.season thead th{background:#e3f1f5;font-size:.8125rem}
 table.season tbody th{font-weight:600}
 table.season tr.now{background:#fff6dd;font-weight:700}
 .badge.crowd-low{background:#dff3e3;color:#17552b}.badge.crowd-medium{background:#fff1cc;color:#6a4b00}.badge.crowd-high{background:#fbdcd6;color:#7a1f10}
+
+.form{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px;margin:0 0 12px}
+.form label,.form .label{display:block;font-weight:600;margin:10px 0 4px}
+.form label:first-child{margin-top:0}
+.form input,.form select{width:100%;font:inherit;min-height:48px;padding:0 12px;border:1px solid var(--border);border-radius:10px;background:#fff;color:var(--text)}
+.form .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.form .btn{margin-top:12px}
+.result{font-size:1.375rem;font-weight:700;margin:8px 0;overflow-wrap:anywhere}
+.sos{display:flex;align-items:center;gap:16px;background:#b3261e;color:#fff;border-radius:var(--radius);padding:18px;text-decoration:none;font-weight:700;font-size:1.125rem;margin:8px 0 12px}
+.sos-num{font-size:2.5rem;line-height:1}
+.card.sos-tile{border-color:#b3261e;background:#fdecea}

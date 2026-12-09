@@ -22,14 +22,14 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] Mevsim rehberi: ay ay hava, deniz sıcaklığı, kalabalık, ne giyilir
 - [x] Kültür ve görgü: cami ziyareti kuralları, kıyafet, Ramazan dönemi, selamlaşma
 - [x] Güvenlik: güneş ve sıcak çarpması, plaj bayrakları, sık görülen turist tuzakları ve dolandırıcılıklar
-- [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
+- [x] Faz sonu: build + test, PR #2, main'e birleştirme, yayın linki
 
 ## FAZ 3 – Pratik araçlar
-- [ ] Döviz çevirici: TRY, EUR, USD, GBP, RUB; internetsizken son kaydedilen kur, kurun tarihi görünsün
-- [ ] Bahşiş hesaplayıcı ve "bu fiyat makul mü" rehberi (yaklaşık aralıklar)
-- [ ] Acil durum ekranı: 112, turizm polisi, en yakın hastaneye yol tarifi, kayıp eşya; konsolosluk bilgisi DOGRULANACAK.md'ye
-- [ ] Ulaşım: havalimanından şehre seçenekler, AntalyaKart, tramvay hatları, dolmuş kullanımı, taksi uygulamaları
-- [ ] Nöbetçi eczane: resmi kaynağa link
+- [x] Döviz çevirici: TRY, EUR, USD, GBP, RUB; internetsizken son kaydedilen kur, kurun tarihi görünsün
+- [x] Bahşiş hesaplayıcı ve "bu fiyat makul mü" rehberi (yaklaşık aralıklar)
+- [x] Acil durum ekranı: 112, turizm polisi, en yakın hastaneye yol tarifi, kayıp eşya; konsolosluk bilgisi DOGRULANACAK.md'ye
+- [x] Ulaşım: havalimanından şehre seçenekler, AntalyaKart, tramvay hatları, dolmuş kullanımı, taksi uygulamaları
+- [x] Nöbetçi eczane: resmi kaynağa link
 - [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
 
 ## FAZ 4 – Kullanıcı özellikleri
