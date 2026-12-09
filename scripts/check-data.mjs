@@ -34,7 +34,7 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
     const dir = city.id;
     loc(`${dir}: city name`, city.name);
     const [[s, w], [n, e]] = city.bounds;
-    for (const f of ['places', 'routes', 'food', 'phrases', 'practical']) {
+    for (const f of ['places', 'routes', 'food', 'phrases', 'practical', 'season', 'culture', 'safety']) {
       if (!existsSync(path.join(dataDir, dir, `${f}.json`))) err(`${dir}/${f}.json missing`);
     }
     if (errors.length) continue;
@@ -97,6 +97,21 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
       loc(`${w0}.meaning`, p.meaning, ['en', 'de', 'ru']);
     }
 
+    checkCards(dir, 'culture', read, loc, unique, err);
+    checkCards(dir, 'safety', read, loc, unique, err);
+
+    const season = read(`${dir}/season.json`);
+    loc(`${dir}/season.disclaimer`, season.disclaimer);
+    for (const [id, p] of Object.entries(season.profiles)) for (const f of ['title', 'expect', 'wear']) loc(`${dir}/season/${id}.${f}`, p[f]);
+    if (season.months.length !== 12) err(`${dir}/season: needs 12 months`);
+    for (const m of season.months) {
+      const w0 = `${dir}/season/month ${m.month}`;
+      if (!season.profiles[m.profile]) err(`${w0}: unknown profile "${m.profile}"`);
+      if (!['low', 'medium', 'high'].includes(m.crowds)) err(`${w0}: bad crowds`);
+      for (const k of ['day_c', 'sea_c']) if (!Array.isArray(m[k]) || m[k].length !== 2 || m[k][0] > m[k][1]) err(`${w0}: bad ${k}`);
+    }
+    if (new Set(season.months.map((m) => m.month)).size !== 12) err(`${dir}/season: months must be 1..12 once each`);
+
     const practical = read(`${dir}/practical.json`);
     unique(`${dir}/practical`, practical.map((c) => c.id));
     for (const c of practical) {
@@ -105,6 +120,15 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
     }
   }
   return errors;
+}
+
+function checkCards(dir, name, read, loc, unique, err) {
+  const cards = read(`${dir}/${name}.json`);
+  unique(`${dir}/${name}`, cards.map((c) => c.id));
+  for (const c of cards) {
+    loc(`${dir}/${name}/${c.id}.title`, c.title); loc(`${dir}/${name}/${c.id}.body`, c.body);
+    if (!c.icon) err(`${dir}/${name}/${c.id}: missing icon`);
+  }
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

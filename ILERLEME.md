@@ -1,9 +1,9 @@
 # İLERLEME
 
 - **Tarih:** 2026-12-09
-- **Son biten madde:** Faz 2 – rotalar (1/3/5 gün, aile, bütçe, antik kentler, doğa; gün gruplu gösterim)
+- **Son biten madde:** Faz 2 – mevsim rehberi, kültür ve görgü, güvenlik
 - **Şu an yapılan:** Faz 2 – Antalya içeriğini derinleştir
-- **Sıradaki adım:** Faz 2 mevsim rehberi (ay ay hava, deniz, kalabalık, giyim)
+- **Sıradaki adım:** Faz 2 sonu: build + test, PR, main'e birleştirme; ardından Faz 3 (döviz çevirici)
 - **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (canlı, HTTP 200 doğrulandı)
 
 ## Faz 1 özeti

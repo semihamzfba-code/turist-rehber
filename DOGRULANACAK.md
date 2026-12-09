@@ -39,6 +39,21 @@ Biçim: `- [ ] [alan] bilgi — neden belirsiz — nasıl doğrulanır`. Doğrul
 - [ ] [Kaş] Mesafe (~165 km), müze/tekne/dalış ücretleri
 - [ ] [Kaputaş] Merdiven/otopark/şezlong ücretleri, yol kenarında minibüs duruşu uygulaması
 
+## Mevsim rehberi
+- [ ] [sıcaklık ve deniz sıcaklığı] `season.json` değerleri (gündüz sıcaklığı, deniz sıcaklığı aralıkları) genel iklim bilgisinden yazıldı, resmî ölçüm değil — MGM (Meteoroloji) iklim normalleri ve deniz sıcaklığı kaynaklarıyla karşılaştırılmalı
+- [ ] [kalabalık düzeyleri] Düşük/orta/yüksek sınıflaması genel gözlem — turizm istatistikleriyle teyit edilmeli
+- [ ] [kar] "Yakın dağlara kar yağabilir" ifadesi genel — doğrulanmalı
+
+## Kültür ve güvenlik metinleri
+- [ ] [Ramazan/Bayram] Tarihler yazılmadı (her yıl ~10–11 gün öne kayar); resmî takvimden güncel yıl için eklenebilir
+- [ ] [üstsüz güneşlenme] "Genellikle kabul görmez" ifadesi — yerel düzenleme/belediye plaj kuralları teyit edilmeli
+- [ ] [Atatürk/bayrak hukuku] "Suç olabilir" ifadesi genel bilgi — hukuki kaynakla (5816 sayılı Kanun, TCK) teyit edilmeli
+- [ ] [plaj bayrakları] Yeşil/sarı/kırmızı anlamları genel uygulama; yerel cankurtaran uygulaması farklı olabilir
+- [ ] [dolandırıcılık maddeleri] Bar faturası vb. örnekler genel turist tuzağı bilgisi; resmî uyarılar (ör. turizm polisi/konsolosluk) ile doğrulanmalı
+- [ ] [TÜRSAB] Acentelerin "kayıtlı" olması önerisi; kayıt sorgulama yöntemi eklenecekse resmî kaynaktan alınmalı
+- [ ] [taksi] "Taksimetre, lütfen" kalıbı ve ücret kuralları belediye tarifesiyle teyit edilmeli
+- [ ] [orman yangını / yasaklar] Yerel orman yasakları ve uyarı kanalları resmî kaynaktan eklenebilir
+
 ## Pratik bilgi
 - [ ] [musluk suyu] "Şişe/filtre su önerilir" ifadesi genel tavsiyedir; resmî kaynakla doğrulanmalı
 - [ ] [vize/giriş] Kurallar uyruğa göre değişir; resmî e-vize sitesine yönlendirme linki eklenecek

@@ -8,6 +8,9 @@ const TILES = [
   ['practical', 'ℹ️', 'section.practical', 'section.practical.desc'],
   ['phrases', '💬', 'section.phrases', 'section.phrases.desc'],
   ['food', '🍽️', 'section.food', 'section.food.desc'],
+  ['season', '🌤️', 'section.season', 'section.season.desc'],
+  ['culture', '🤝', 'section.culture', 'section.culture.desc'],
+  ['safety', '🛟', 'section.safety', 'section.safety.desc'],
 ];
 
 export async function render(el, _route, { lang, t, stale }) {
