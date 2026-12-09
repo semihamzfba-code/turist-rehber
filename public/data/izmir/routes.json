@@ -6,25 +6,41 @@
       "en": "One day",
       "de": "Ein Tag",
       "ru": "Один день",
-      "tr": "Bir gün"
+      "tr": "Bir gün",
+      "pl": "Jeden dzień",
+      "uk": "Один день",
+      "ar": "يوم واحد",
+      "nl": "Eén dag"
     },
     "title": {
       "en": "Ephesus in One Day",
       "de": "Ephesos an einem Tag",
       "ru": "Эфес за один день",
-      "tr": "Bir Günde Efes"
+      "tr": "Bir Günde Efes",
+      "pl": "Efez w jeden dzień",
+      "uk": "Ефес за один день",
+      "ar": "أفسس في يوم واحد",
+      "nl": "Efeze in één dag"
     },
     "summary": {
       "en": "The essential day trip from İzmir or Selçuk: ancient Ephesus early, the House of the Virgin Mary, then Selçuk and the Basilica of St John.",
       "de": "Der klassische Tagesausflug ab İzmir oder Selçuk: früh das antike Ephesos, das Haus der Jungfrau Maria, dann Selçuk und die Johannesbasilika.",
       "ru": "Главная однодневная поездка из Измира или Сельчука: древний Эфес рано утром, дом Девы Марии, затем Сельчук и базилика св. Иоанна.",
-      "tr": "İzmir veya Selçuk'tan temel günübirlik gezi: sabah erken antik Efes, Meryem Ana Evi, sonra Selçuk ve St. Jean Bazilikası."
+      "tr": "İzmir veya Selçuk'tan temel günübirlik gezi: sabah erken antik Efes, Meryem Ana Evi, sonra Selçuk ve St. Jean Bazilikası.",
+      "pl": "Podstawowa wycieczka jednodniowa z İzmiru lub Selçuk: starożytny Efez wcześnie rano, Dom Marii Panny, potem Selçuk i Bazylika św. Jana.",
+      "uk": "Основна одноденна поїздка з Ізміра чи Сельчука: стародавній Ефес зранку, Дім Діви Марії, потім Сельчук і базиліка святого Івана.",
+      "ar": "الرحلة اليومية الأساسية من إزمير أو سلجوق: أفسس القديمة مبكراً، ثم بيت السيدة مريم، ثم سلجوق وكنيسة القديس يوحنا.",
+      "nl": "De essentiële dagtrip vanuit İzmir of Selçuk: vroeg het oude Efeze, het Huis van de Maagd Maria, daarna Selçuk en de Basiliek van Johannes."
     },
     "tips": {
       "en": "Wear a hat and comfortable shoes; the marble is slippery and there is little shade.",
       "de": "Hut und bequeme Schuhe tragen; der Marmor ist rutschig und es gibt wenig Schatten.",
       "ru": "Наденьте шляпу и удобную обувь; мрамор скользкий, тени мало.",
-      "tr": "Şapka ve rahat ayakkabı giyin; mermer kaygandır, gölge azdır."
+      "tr": "Şapka ve rahat ayakkabı giyin; mermer kaygandır, gölge azdır.",
+      "pl": "Weź kapelusz i wygodne buty; marmur jest śliski, a cienia mało.",
+      "uk": "Візьміть капелюх і зручне взуття; мармур слизький, а тіні мало.",
+      "ar": "خذ قبعة وحذاءً مريحاً؛ الرخام زلق والظل قليل.",
+      "nl": "Neem een hoed en comfortabele schoenen mee; het marmer is glad en er is weinig schaduw."
     },
     "stops": [
       {
@@ -33,7 +49,11 @@
           "en": "Start at opening to beat the heat and the crowds.",
           "de": "Zur Öffnung beginnen, um Hitze und Gedränge zu entgehen.",
           "ru": "Начните к открытию, чтобы избежать жары и толп.",
-          "tr": "Isı ve kalabalıktan kaçınmak için açılışta başlayın."
+          "tr": "Isı ve kalabalıktan kaçınmak için açılışta başlayın.",
+          "pl": "Zacznij o otwarciu, by uniknąć upału i tłumów.",
+          "uk": "Починайте на відкритті, щоб уникнути спеки та натовпів.",
+          "ar": "ابدأ عند الافتتاح لتتفادى الحر والزحام.",
+          "nl": "Begin bij opening om de hitte en de drukte voor te zijn."
         }
       },
       {
@@ -42,7 +62,11 @@
           "en": "A quiet pause in the hills.",
           "de": "Eine ruhige Pause in den Hügeln.",
           "ru": "Тихая остановка в холмах.",
-          "tr": "Tepelerde sakin bir mola."
+          "tr": "Tepelerde sakin bir mola.",
+          "pl": "Spokojna chwila wśród wzgórz.",
+          "uk": "Тиха пауза серед пагорбів.",
+          "ar": "استراحة هادئة بين التلال.",
+          "nl": "Een rustige pauze in de heuvels."
         }
       },
       {
@@ -51,7 +75,11 @@
           "en": "A quick look at the column.",
           "de": "Ein kurzer Blick auf die Säule.",
           "ru": "Быстрый взгляд на колонну.",
-          "tr": "Sütuna hızlı bir bakış."
+          "tr": "Sütuna hızlı bir bakış.",
+          "pl": "Szybki rzut oka na kolumnę.",
+          "uk": "Короткий погляд на колону.",
+          "ar": "نظرة سريعة على العمود.",
+          "nl": "Een snelle blik op de zuil."
         }
       },
       {
@@ -60,7 +88,11 @@
           "en": "End on the hill with a view of the plain.",
           "de": "Auf dem Hügel mit Blick auf die Ebene ausklingen lassen.",
           "ru": "Завершите на холме с видом на равнину.",
-          "tr": "Ovaya bakan tepede bitirin."
+          "tr": "Ovaya bakan tepede bitirin.",
+          "pl": "Zakończ na wzgórzu z widokiem na równinę.",
+          "uk": "Завершіть на пагорбі з видом на рівнину.",
+          "ar": "اختم على التلة مع إطلالة على السهل.",
+          "nl": "Sluit af op de heuvel met uitzicht over de vlakte."
         }
       }
     ]
@@ -72,25 +104,41 @@
       "en": "1 day",
       "de": "1 Tag",
       "ru": "1 день",
-      "tr": "1 gün"
+      "tr": "1 gün",
+      "pl": "1 dzień",
+      "uk": "1 день",
+      "ar": "يوم واحد",
+      "nl": "1 dag"
     },
     "title": {
       "en": "İzmir City Day",
       "de": "Ein Tag in İzmir",
       "ru": "Один день в Измире",
-      "tr": "İzmir'de Bir Gün"
+      "tr": "İzmir'de Bir Gün",
+      "pl": "Dzień w İzmirze",
+      "uk": "День в Ізмірі",
+      "ar": "يوم في إزمير",
+      "nl": "Een dag in İzmir"
     },
     "summary": {
       "en": "The bazaar and the Agora in the morning, the Asansör and Konak around midday, then a sunset walk on the Kordon.",
       "de": "Basar und Agora am Vormittag, Asansör und Konak um die Mittagszeit, dann ein Sonnenuntergangsspaziergang am Kordon.",
       "ru": "Базар и агора утром, Асансёр и Конак около полудня, затем закатная прогулка по Кордону.",
-      "tr": "Sabah çarşı ve Agora, öğle civarı Asansör ve Konak, sonra Kordon'da gün batımı yürüyüşü."
+      "tr": "Sabah çarşı ve Agora, öğle civarı Asansör ve Konak, sonra Kordon'da gün batımı yürüyüşü.",
+      "pl": "Rano bazar i Agora, koło południa Asansör i Konak, potem spacer o zachodzie słońca po Kordonie.",
+      "uk": "Вранці базар та Агора, близько полудня Асансьор і Конак, потім прогулянка Кордоном на заході сонця.",
+      "ar": "في الصباح السوق والأغورا، وقرابة الظهر أسانسور وكوناك، ثم نزهة عند الغروب على الكوردون.",
+      "nl": "'s Ochtends de bazaar en de Agora, rond het middaguur de Asansör en Konak, daarna een wandeling bij zonsondergang over de Kordon."
     },
     "tips": {
       "en": "The city is hilly and hot in summer; use the metro, tram and ferries.",
       "de": "Die Stadt ist hügelig und im Sommer heiß; nutzen Sie Metro, Straßenbahn und Fähren.",
       "ru": "Город холмистый и летом жаркий; пользуйтесь метро, трамваем и паромами.",
-      "tr": "Şehir engebelidir ve yazın sıcaktır; metro, tramvay ve vapurları kullanın."
+      "tr": "Şehir engebelidir ve yazın sıcaktır; metro, tramvay ve vapurları kullanın.",
+      "pl": "Miasto jest pagórkowate, a latem gorące; korzystaj z metra, tramwaju i promów.",
+      "uk": "Місто горбисте, а влітку спекотне; користуйтеся метро, трамваями та поромами.",
+      "ar": "المدينة تلالية وحارة في الصيف؛ استخدم المترو والترام والعبّارات.",
+      "nl": "De stad is heuvelachtig en in de zomer heet; gebruik de metro, de tram en de veerboten."
     },
     "stops": [
       {
@@ -99,7 +147,11 @@
           "en": "A quiet start among the arcades.",
           "de": "Ein ruhiger Start zwischen den Arkaden.",
           "ru": "Тихое начало среди аркад.",
-          "tr": "Arkadlar arasında sakin bir başlangıç."
+          "tr": "Arkadlar arasında sakin bir başlangıç.",
+          "pl": "Spokojny początek wśród arkad.",
+          "uk": "Спокійний початок серед аркад.",
+          "ar": "بداية هادئة بين الأروقة.",
+          "nl": "Een rustige start tussen de arcades."
         }
       },
       {
@@ -108,7 +160,11 @@
           "en": "Wander the bazaar and have a snack.",
           "de": "Durch den Basar schlendern und etwas essen.",
           "ru": "Побродите по базару и перекусите.",
-          "tr": "Çarşıda gezin, bir şeyler atıştırın."
+          "tr": "Çarşıda gezin, bir şeyler atıştırın.",
+          "pl": "Spaceruj po bazarze i zjedz przekąskę.",
+          "uk": "Прогуляйтеся базаром і перекусіть.",
+          "ar": "تجوّل في السوق وتناول وجبة خفيفة.",
+          "nl": "Slenter door de bazaar en neem een snack."
         }
       },
       {
@@ -117,7 +173,11 @@
           "en": "Ride up for the view.",
           "de": "Hinauffahren für die Aussicht.",
           "ru": "Поднимитесь ради вида.",
-          "tr": "Manzara için yukarı çıkın."
+          "tr": "Manzara için yukarı çıkın.",
+          "pl": "Wjedź na górę dla widoku.",
+          "uk": "Підніміться заради краєвиду.",
+          "ar": "اصعد للاستمتاع بالمنظر.",
+          "nl": "Ga omhoog voor het uitzicht."
         }
       },
       {
@@ -126,7 +186,11 @@
           "en": "Finish at the waterfront.",
           "de": "Am Wasser ausklingen lassen.",
           "ru": "Завершите на набережной.",
-          "tr": "Sahilde bitirin."
+          "tr": "Sahilde bitirin.",
+          "pl": "Zakończ nad wodą.",
+          "uk": "Завершіть біля води.",
+          "ar": "اختم على الواجهة البحرية.",
+          "nl": "Sluit af aan de waterkant."
         }
       }
     ]
@@ -138,25 +202,41 @@
       "en": "2 days",
       "de": "2 Tage",
       "ru": "2 дня",
-      "tr": "2 gün"
+      "tr": "2 gün",
+      "pl": "2 dni",
+      "uk": "2 дні",
+      "ar": "يومان",
+      "nl": "2 dagen"
     },
     "title": {
       "en": "Weekend: Ephesus and the Aegean Coast",
       "de": "Wochenende: Ephesos und die Ägäisküste",
       "ru": "Выходные: Эфес и эгейское побережье",
-      "tr": "Hafta Sonu: Efes ve Ege Kıyısı"
+      "tr": "Hafta Sonu: Efes ve Ege Kıyısı",
+      "pl": "Weekend: Efez i wybrzeże Morza Egejskiego",
+      "uk": "Вихідні: Ефес і узбережжя Егейського моря",
+      "ar": "عطلة نهاية الأسبوع: أفسس وساحل بحر إيجه",
+      "nl": "Weekend: Efeze en de Egeïsche kust"
     },
     "summary": {
       "en": "A day of ancient sites around Selçuk and Şirince, then a day on the Çeşme and Alaçatı coast.",
       "de": "Ein Tag antike Stätten rund um Selçuk und Şirince, dann ein Tag an der Küste von Çeşme und Alaçatı.",
       "ru": "День древних памятников вокруг Сельчука и Ширинджe, затем день на побережье Чешме и Алачатъ.",
-      "tr": "Selçuk ve Şirince çevresinde antik yerlerle bir gün, sonra Çeşme ve Alaçatı kıyısında bir gün."
+      "tr": "Selçuk ve Şirince çevresinde antik yerlerle bir gün, sonra Çeşme ve Alaçatı kıyısında bir gün.",
+      "pl": "Dzień z antycznymi zabytkami wokół Selçuk i Şirince, potem dzień na wybrzeżu Çeşme i Alaçatı.",
+      "uk": "День стародавніх пам'яток довкола Сельчука та Ширінже, потім день на узбережжі Чешме та Алачати.",
+      "ar": "يوم للمواقع القديمة حول سلجوق وشيرينجه، ثم يوم على ساحل تشيشمه وألاتشاتي.",
+      "nl": "Een dag met oude sites rond Selçuk en Şirince, daarna een dag aan de kust van Çeşme en Alaçatı."
     },
     "tips": {
       "en": "Check coach times between İzmir and Çeşme; the last return can be early.",
       "de": "Prüfen Sie die Busfahrzeiten zwischen İzmir und Çeşme; die letzte Rückfahrt kann früh sein.",
       "ru": "Проверьте расписание автобусов между Измиром и Чешме; последний обратный рейс может быть ранним.",
-      "tr": "İzmir–Çeşme otobüs saatlerini kontrol edin; son dönüş erken olabilir."
+      "tr": "İzmir–Çeşme otobüs saatlerini kontrol edin; son dönüş erken olabilir.",
+      "pl": "Sprawdź godziny autokarów między İzmirem a Çeşme; ostatni powrót bywa wczesny.",
+      "uk": "Перевірте розклад автобусів між Измиром і Чешме; останній рейс назад може бути ранній.",
+      "ar": "تحقق من مواعيد الحافلات بين إزمير وتشيشمه؛ قد تكون آخر رحلة عودة مبكرة.",
+      "nl": "Controleer de busdienstregeling tussen İzmir en Çeşme; de laatste terugrit kan vroeg zijn."
     },
     "stops": [
       {
@@ -165,7 +245,11 @@
           "en": "Morning at the ancient city.",
           "de": "Vormittags in der antiken Stadt.",
           "ru": "Утро в древнем городе.",
-          "tr": "Sabah antik kentte."
+          "tr": "Sabah antik kentte.",
+          "pl": "Poranek w starożytnym mieście.",
+          "uk": "Ранок у стародавньому місті.",
+          "ar": "الصباح في المدينة القديمة.",
+          "nl": "Ochtend in de oude stad."
         },
         "day": 1
       },
@@ -175,7 +259,11 @@
           "en": "Afternoon in Selçuk.",
           "de": "Nachmittags in Selçuk.",
           "ru": "День в Сельчуке.",
-          "tr": "Öğleden sonra Selçuk'ta."
+          "tr": "Öğleden sonra Selçuk'ta.",
+          "pl": "Popołudnie w Selçuk.",
+          "uk": "По обіді в Сельчуку.",
+          "ar": "بعد الظهر في سلجوق.",
+          "nl": "Middag in Selçuk."
         },
         "day": 1
       },
@@ -185,7 +273,11 @@
           "en": "Evening in the hill village.",
           "de": "Abend im Bergdorf.",
           "ru": "Вечер в горной деревне.",
-          "tr": "Akşam dağ köyünde."
+          "tr": "Akşam dağ köyünde.",
+          "pl": "Wieczór w górskiej wsi.",
+          "uk": "Вечір у гірському селі.",
+          "ar": "المساء في القرية الجبلية.",
+          "nl": "Avond in het heuveldorp."
         },
         "day": 1
       },
@@ -195,7 +287,11 @@
           "en": "A day on the peninsula.",
           "de": "Ein Tag auf der Halbinsel.",
           "ru": "День на полуострове.",
-          "tr": "Yarımadada bir gün."
+          "tr": "Yarımadada bir gün.",
+          "pl": "Dzień na półwyspie.",
+          "uk": "День на півострові.",
+          "ar": "يوم على شبه الجزيرة.",
+          "nl": "Een dag op het schiereiland."
         },
         "day": 2
       }

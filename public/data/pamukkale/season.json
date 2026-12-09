@@ -3,7 +3,11 @@
     "en": "Typical ranges from general climate knowledge, not forecasts or official statistics. Check the forecast before you travel.",
     "de": "Typische Spannen aus allgemeinem Klimawissen, keine Vorhersage und keine amtliche Statistik. Prüfen Sie vor der Reise die Wettervorhersage.",
     "ru": "Типичные диапазоны по общим климатическим сведениям, а не прогноз и не официальная статистика. Перед поездкой посмотрите прогноз погоды.",
-    "tr": "Genel iklim bilgisine dayanan tipik aralıklardır; tahmin veya resmî istatistik değildir. Yolculuktan önce hava tahminine bakın."
+    "tr": "Genel iklim bilgisine dayanan tipik aralıklardır; tahmin veya resmî istatistik değildir. Yolculuktan önce hava tahminine bakın.",
+    "pl": "Typowe zakresy wynikają z ogólnej wiedzy o klimacie, a nie z prognoz ani oficjalnych statystyk. Przed podróżą sprawdź prognozę pogody.",
+    "uk": "Типові діапазони — із загальних знань про клімат, а не прогнози чи офіційна статистика. Перед поїздкою перевірте прогноз погоди.",
+    "ar": "النطاقات المعتادة مستمدة من معرفة عامة بالمناخ وليست توقعات أو إحصاءات رسمية. تحقق من توقعات الطقس قبل السفر.",
+    "nl": "Typische bereiken komen uit algemene klimaatkennis, niet uit voorspellingen of officiële statistieken. Controleer de weersverwachting voordat je reist."
   },
   "profiles": {
     "winter": {
@@ -11,19 +15,31 @@
         "en": "Winter",
         "de": "Winter",
         "ru": "Зима",
-        "tr": "Kış"
+        "tr": "Kış",
+        "pl": "Zima",
+        "uk": "Зима",
+        "ar": "الشتاء",
+        "nl": "Winter"
       },
       "expect": {
         "en": "Cool to cold and sometimes rainy; the terraces are quiet and the thermal water feels especially good. Some nights are near freezing and the paths can be wet and slippery.",
         "de": "Kühl bis kalt und manchmal regnerisch; die Terrassen sind ruhig und das Thermalwasser fühlt sich besonders gut an. Manche Nächte sind nahe dem Gefrierpunkt und die Wege können nass und rutschig sein.",
         "ru": "От прохладной до холодной, иногда дождливо; террасы тихие, а термальная вода особенно приятна. Некоторые ночи близки к нулю, а тропы могут быть мокрыми и скользкими.",
-        "tr": "Serinden soğuğa, bazen yağışlı; teraslar sakindir ve termal su özellikle iyi gelir. Bazı geceler donma noktasına yakındır, yollar ıslak ve kaygan olabilir."
+        "tr": "Serinden soğuğa, bazen yağışlı; teraslar sakindir ve termal su özellikle iyi gelir. Bazı geceler donma noktasına yakındır, yollar ıslak ve kaygan olabilir.",
+        "pl": "Chłodno do zimno, czasem deszczowo; tarasy są spokojne, a woda termalna szczególnie dobrze działa. Niektóre noce są bliskie zera, a ścieżki mogą być mokre i śliskie.",
+        "uk": "Прохолодно до холодно, інколи дощово; тераси тихі, а термальна вода особливо приємна. Деякі ночі близькі до замерзання, а стежки можуть бути мокрими й слизькими.",
+        "ar": "بارد إلى شديد البرودة وأحياناً ماطر؛ المدرجات هادئة والماء الحراري ممتع بشكل خاص. بعض الليالي قرب التجمد وقد تكون الممرات مبلولة وزلقة.",
+        "nl": "Koel tot koud en soms regenachtig; de terrassen zijn rustig en het thermale water voelt extra goed. Sommige nachten zijn bijna vorst en de paden kunnen nat en glad zijn."
       },
       "wear": {
         "en": "Warm layers, a rain jacket and non-slip shoes.",
         "de": "Warme Schichten, eine Regenjacke und rutschfeste Schuhe.",
         "ru": "Тёплая многослойная одежда, дождевик и нескользящая обувь.",
-        "tr": "Sıcak katmanlar, yağmurluk ve kaymaz ayakkabı."
+        "tr": "Sıcak katmanlar, yağmurluk ve kaymaz ayakkabı.",
+        "pl": "Ciepłe warstwy, kurtka przeciwdeszczowa i antypoślizgowe buty.",
+        "uk": "Теплі шари, дощовик та нековзне взуття.",
+        "ar": "طبقات دافئة وسترة مطر وحذاء غير قابل للانزلاق.",
+        "nl": "Warme laagjes, een regenjas en antislipschoenen."
       }
     },
     "spring": {
@@ -31,19 +47,31 @@
         "en": "Spring",
         "de": "Frühling",
         "ru": "Весна",
-        "tr": "İlkbahar"
+        "tr": "İlkbahar",
+        "pl": "Wiosna",
+        "uk": "Весна",
+        "ar": "الربيع",
+        "nl": "Lente"
       },
       "expect": {
         "en": "Mild and fresh, with green surroundings; one of the most comfortable times to walk the terraces and the ruins. Showers are possible.",
         "de": "Mild und frisch, mit grüner Umgebung; eine der angenehmsten Zeiten, um die Terrassen und die Ruinen zu begehen. Schauer sind möglich.",
         "ru": "Мягко и свежо, вокруг зелено; одно из самых комфортных времён для прогулок по террасам и руинам. Возможны ливни.",
-        "tr": "Ilıman ve ferah, çevre yeşil; terasları ve kalıntıları yürümek için en rahat zamanlardan biri. Sağanak mümkündür."
+        "tr": "Ilıman ve ferah, çevre yeşil; terasları ve kalıntıları yürümek için en rahat zamanlardan biri. Sağanak mümkündür.",
+        "pl": "Łagodnie i świeżo, wśród zieleni; jedna z najprzyjemniejszych pór na spacer po tarasach i ruinach. Możliwe przelotne opady.",
+        "uk": "М'яко й свіжо, довкола зелено; одна з найприємніших пір для прогулянки терасами та руїнами. Можливі короткі дощі.",
+        "ar": "معتدل ومنعش وحولك الخضرة؛ من أكثر الأوقات راحة للمشي على المدرجات والآثار. الزخات ممكنة.",
+        "nl": "Zacht en fris met groene omgeving; een van de aangenaamste tijden om over de terrassen en de ruïnes te lopen. Buien zijn mogelijk."
       },
       "wear": {
         "en": "Layers, a light rain jacket and shoes you can take off easily.",
         "de": "Schichten, eine leichte Regenjacke und leicht auszuziehende Schuhe.",
         "ru": "Многослойная одежда, лёгкий дождевик и обувь, которую легко снять.",
-        "tr": "Katmanlı giyim, hafif yağmurluk ve kolay çıkan ayakkabılar."
+        "tr": "Katmanlı giyim, hafif yağmurluk ve kolay çıkan ayakkabılar.",
+        "pl": "Warstwy, lekka kurtka przeciwdeszczowa i buty, które łatwo zdjąć.",
+        "uk": "Шари, легкий дощовик та взуття, яке легко зняти.",
+        "ar": "طبقات وسترة مطر خفيفة وحذاء يسهل خلعه.",
+        "nl": "Laagjes, een lichte regenjas en schoenen die je makkelijk uittrekt."
       }
     },
     "summer": {
@@ -51,19 +79,31 @@
         "en": "Summer",
         "de": "Sommer",
         "ru": "Лето",
-        "tr": "Yaz"
+        "tr": "Yaz",
+        "pl": "Lato",
+        "uk": "Літо",
+        "ar": "الصيف",
+        "nl": "Zomer"
       },
       "expect": {
         "en": "Hot and dry, and the white surface reflects the sun strongly. Visit early or late, take water and a hat, and expect crowds at midday.",
         "de": "Heiß und trocken, und die weiße Fläche reflektiert die Sonne stark. Besuchen Sie sie früh oder spät, nehmen Sie Wasser und Hut mit und rechnen Sie mittags mit Gedränge.",
         "ru": "Жарко и сухо, белая поверхность сильно отражает солнце. Приходите рано или поздно, возьмите воду и шляпу и ждите толп в полдень.",
-        "tr": "Sıcak ve kuru; beyaz yüzey güneşi güçlü yansıtır. Erken veya geç gidin, su ve şapka alın, öğlen kalabalık bekleyin."
+        "tr": "Sıcak ve kuru; beyaz yüzey güneşi güçlü yansıtır. Erken veya geç gidin, su ve şapka alın, öğlen kalabalık bekleyin.",
+        "pl": "Gorąco i sucho, a biała powierzchnia mocno odbija słońce. Zwiedzaj wcześnie lub późno, zabierz wodę i kapelusz i licz się z tłumami w południe.",
+        "uk": "Спекотно й сухо, а біла поверхня сильно відбиває сонце. Відвідуйте рано або пізно, візьміть воду й капелюх та готуйтеся до натовпів опівдні.",
+        "ar": "حار وجاف والسطح الأبيض يعكس الشمس بقوة. زر مبكراً أو متأخراً وأحضر ماءً وقبعة وتوقع الزحام في الظهيرة.",
+        "nl": "Heet en droog, en het witte oppervlak weerkaatst de zon sterk. Ga vroeg of laat, neem water en een hoed mee en verwacht drukte rond het middaguur."
       },
       "wear": {
         "en": "Light clothes, sunglasses, hat, sunscreen, swimwear and water.",
         "de": "Leichte Kleidung, Sonnenbrille, Hut, Sonnencreme, Badebekleidung und Wasser.",
         "ru": "Лёгкая одежда, солнцезащитные очки, шляпа, крем, купальник и вода.",
-        "tr": "Hafif giysiler, güneş gözlüğü, şapka, güneş kremi, mayo ve su."
+        "tr": "Hafif giysiler, güneş gözlüğü, şapka, güneş kremi, mayo ve su.",
+        "pl": "Lekkie ubrania, okulary przeciwsłoneczne, kapelusz, krem z filtrem, strój kąpielowy i woda.",
+        "uk": "Легкий одяг, сонцезахисні окуляри, капелюх, сонцезахисний крем, купальник і вода.",
+        "ar": "ملابس خفيفة ونظارات شمسية وقبعة وواقي شمس وملابس سباحة وماء.",
+        "nl": "Lichte kleding, zonnebril, hoed, zonnebrandcrème, zwemkleding en water."
       }
     },
     "autumn": {
@@ -71,19 +111,31 @@
         "en": "Autumn",
         "de": "Herbst",
         "ru": "Осень",
-        "tr": "Sonbahar"
+        "tr": "Sonbahar",
+        "pl": "Jesień",
+        "uk": "Осінь",
+        "ar": "الخريف",
+        "nl": "Herfst"
       },
       "expect": {
         "en": "Warm days and cool evenings; a very good season for the site with fewer people. Rain returns later in the season.",
         "de": "Warme Tage und kühle Abende; eine sehr gute Zeit für die Stätte mit weniger Besuchern. Später in der Saison kehrt der Regen zurück.",
         "ru": "Тёплые дни и прохладные вечера; очень хороший сезон для посещения, людей меньше. Позже возвращаются дожди.",
-        "tr": "Sıcak günler ve serin akşamlar; alanı daha az kalabalıkla gezmek için çok iyi bir mevsim. Mevsimin ilerleyen kısmında yağmur geri döner."
+        "tr": "Sıcak günler ve serin akşamlar; alanı daha az kalabalıkla gezmek için çok iyi bir mevsim. Mevsimin ilerleyen kısmında yağmur geri döner.",
+        "pl": "Ciepłe dni i chłodne wieczory; bardzo dobra pora na zwiedzanie, z mniejszą liczbą ludzi. Później w sezonie wraca deszcz.",
+        "uk": "Теплі дні й прохолодні вечори; дуже добра пора для відвідин, людей менше. Пізніше в сезоні повертаються дощі.",
+        "ar": "أيام دافئة وأمسيات باردة؛ موسم جيد جداً للموقع مع عدد أقل من الناس. يعود المطر لاحقاً في الموسم.",
+        "nl": "Warme dagen en koele avonden; een heel goed seizoen voor de site met minder mensen. Later in het seizoen keert de regen terug."
       },
       "wear": {
         "en": "Light layers, a jacket for the evening and swimwear for the pool.",
         "de": "Leichte Schichten, abends eine Jacke und Badebekleidung für den Pool.",
         "ru": "Лёгкая многослойная одежда, куртка на вечер и купальник для бассейна.",
-        "tr": "Hafif katmanlar, akşam için ceket ve havuz için mayo."
+        "tr": "Hafif katmanlar, akşam için ceket ve havuz için mayo.",
+        "pl": "Lekkie warstwy, kurtka na wieczór i strój kąpielowy do basenu.",
+        "uk": "Легкі шари, куртка на вечір і купальник для басейну.",
+        "ar": "طبقات خفيفة وسترة للمساء وملابس سباحة للمسبح.",
+        "nl": "Lichte laagjes, een jas voor 's avonds en zwemkleding voor het zwembad."
       }
     }
   },

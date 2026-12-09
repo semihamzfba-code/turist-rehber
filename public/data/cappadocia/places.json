@@ -15,31 +15,51 @@
       "en": "Göreme Open-Air Museum",
       "de": "Freilichtmuseum Göreme",
       "ru": "Музей под открытым небом в Гёреме",
-      "tr": "Göreme Açık Hava Müzesi"
+      "tr": "Göreme Açık Hava Müzesi",
+      "pl": "Skansen Göreme",
+      "uk": "Просто неба музей Гьореме",
+      "ar": "متحف غوريمه في الهواء الطلق",
+      "nl": "Openluchtmuseum Göreme"
     },
     "summary": {
       "en": "A group of rock-cut churches, chapels and monastic rooms from the Byzantine period, several with painted frescoes. It is the best-known site in Cappadocia and a good first stop to understand the region's cave architecture.",
       "de": "Eine Gruppe in den Fels gehauener Kirchen, Kapellen und Klosterräume aus byzantinischer Zeit, mehrere mit bemalten Fresken. Es ist die bekannteste Stätte Kappadokiens und ein guter erster Halt, um die Höhlenarchitektur der Region zu verstehen.",
       "ru": "Группа высеченных в скале церквей, часовен и монастырских помещений византийского периода, во многих сохранились фрески. Самая известная достопримечательность Каппадокии и хорошее начало знакомства с пещерной архитектурой региона.",
-      "tr": "Bizans döneminden kayaya oyulmuş kiliseler, şapeller ve manastır odalarından oluşan bir grup; birçoğunda fresk var. Kapadokya'nın en bilinen yeri ve bölgenin kaya mimarisini anlamak için iyi bir ilk durak."
+      "tr": "Bizans döneminden kayaya oyulmuş kiliseler, şapeller ve manastır odalarından oluşan bir grup; birçoğunda fresk var. Kapadokya'nın en bilinen yeri ve bölgenin kaya mimarisini anlamak için iyi bir ilk durak.",
+      "pl": "Grupa wykutych w skale kościołów, kaplic i pomieszczeń klasztornych z okresu bizantyjskiego, w kilku z nich zachowały się malowane freski. To najbardziej znane miejsce w Kapadocji i dobry pierwszy przystanek, by zrozumieć architekturę jaskiniową regionu.",
+      "uk": "Група висічених у скелі церков, каплиць і монастирських приміщень візантійського періоду, у кількох збереглися розписані фрески. Це найвідоміша пам'ятка Каппадокії й гарна перша зупинка, щоб зрозуміти печерну архітектуру регіону.",
+      "ar": "مجموعة من الكنائس والمصليات والغرف الرهبانية المنحوتة في الصخر من العصر البيزنطي، وفي عدد منها جداريات مرسومة. هو أشهر موقع في كابادوكيا ومحطة أولى جيدة لفهم عمارة الكهوف في المنطقة.",
+      "nl": "Een groep in de rots uitgehouwen kerken, kapellen en kloostervertrekken uit de Byzantijnse tijd, meerdere met beschilderde fresco's. Het is de bekendste site in Cappadocië en een goede eerste stop om de grotarchitectuur van de regio te begrijpen."
     },
     "ozet": {
       "en": "Byzantine rock-cut churches and monastic rooms with painted frescoes.",
       "de": "Byzantinische Felsenkirchen und Klosterräume mit Fresken.",
       "ru": "Византийские скальные церкви и кельи с фресками.",
-      "tr": "Fresklı Bizans kaya kiliseleri ve manastır odaları."
+      "tr": "Fresklı Bizans kaya kiliseleri ve manastır odaları.",
+      "pl": "Bizantyjskie kościoły i pomieszczenia klasztorne wykute w skale, z malowanymi freskami.",
+      "uk": "Візантійські скельні церкви й монастирські приміщення з розписаними фресками.",
+      "ar": "كنائس وغرف رهبانية بيزنطية منحوتة في الصخر بجداريات مرسومة.",
+      "nl": "Byzantijnse rotskerken en kloostervertrekken met beschilderde fresco's."
     },
     "best_time": {
       "en": "Right at opening, before tour buses arrive.",
       "de": "Direkt zur Öffnung, bevor die Reisebusse eintreffen.",
       "ru": "Сразу к открытию, до приезда туристических автобусов.",
-      "tr": "Açılışta, tur otobüsleri gelmeden önce."
+      "tr": "Açılışta, tur otobüsleri gelmeden önce.",
+      "pl": "Tuż po otwarciu, zanim przyjadą autokary wycieczkowe.",
+      "uk": "Одразу після відкриття, до приїзду туристичних автобусів.",
+      "ar": "فور الافتتاح قبل وصول الحافلات السياحية.",
+      "nl": "Direct bij opening, voordat de touringcars arriveren."
     },
     "getting_there": {
       "en": "About 2 km from Göreme town: a signed walk of around 25–30 minutes, or a short taxi or shuttle ride.",
       "de": "Etwa 2 km vom Ort Göreme: ausgeschilderter Fußweg von rund 25–30 Minuten oder eine kurze Fahrt mit Taxi oder Shuttle.",
       "ru": "Около 2 км от города Гёреме: пешком по указателям примерно 25–30 минут или короткая поездка на такси или шаттле.",
-      "tr": "Göreme kasabasına yaklaşık 2 km: tabelalı yaklaşık 25–30 dakikalık yürüyüş ya da kısa taksi veya servis yolculuğu."
+      "tr": "Göreme kasabasına yaklaşık 2 km: tabelalı yaklaşık 25–30 dakikalık yürüyüş ya da kısa taksi veya servis yolculuğu.",
+      "pl": "Około 2 km od miasta Göreme: oznakowany spacer trwający około 25–30 minut lub krótka jazda taksówką albo busem.",
+      "uk": "Близько 2 км від містечка Гьореме: позначений шлях пішки близько 25–30 хвилин або коротка поїздка таксі чи шатлом.",
+      "ar": "نحو 2 كم من بلدة غوريمه: مسار مشي معلَّم نحو 25–30 دقيقة أو رحلة قصيرة بالتاكسي أو الحافلة المكوكية.",
+      "nl": "Ongeveer 2 km van de plaats Göreme: een bewegwijzerde wandeling van zo'n 25–30 minuten, of een korte taxi- of shuttlerit."
     },
     "entry": {
       "fee": "paid",
@@ -49,14 +69,22 @@
         "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
         "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
         "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
-        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin.",
+        "pl": "Wymagany jest bilet. Cena i godziny otwarcia nie są tu potwierdzone – sprawdź oficjalne źródło przed wyjazdem.",
+        "uk": "Потрібен квиток. Ціна й години роботи тут не підтверджені — перевірте офіційне джерело перед поїздкою.",
+        "ar": "التذكرة مطلوبة. السعر وساعات العمل غير مؤكدين هنا – تحقق من المصدر الرسمي قبل الذهاب.",
+        "nl": "Een ticket is vereist. Prijs en openingstijden zijn hier niet bevestigd – controleer de officiële bron voordat je gaat."
       }
     },
     "accessibility": {
       "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
       "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
       "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
-      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin.",
+      "pl": "Nierówny kamienny bruk, pochyłości i schody są powszechne; załóż solidne buty. Dostęp bez schodów jest ograniczony – sprawdź na miejscu.",
+      "uk": "Нерівна кам'яна бруківка, схили й сходи трапляються часто; взуйте міцне взуття. Безбар'єрний доступ обмежений — уточніть на місці.",
+      "ar": "الرصف الحجري غير المستوي والمنحدرات والدرجات شائعة؛ ارتدِ حذاء متينا. الوصول بلا درج محدود – تحقق محليا.",
+      "nl": "Ongelijke stenen bestrating, hellingen en trappen komen veel voor; draag stevige schoenen. Trapvrije toegang is beperkt – vraag het ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -78,31 +106,51 @@
       "en": "Göreme town",
       "de": "Ort Göreme",
       "ru": "Город Гёреме",
-      "tr": "Göreme kasabası"
+      "tr": "Göreme kasabası",
+      "pl": "Miasto Göreme",
+      "uk": "Містечко Гьореме",
+      "ar": "بلدة غوريمه",
+      "nl": "Göreme-stad"
     },
     "summary": {
       "en": "The small village at the heart of Cappadocia, built among fairy chimneys, with cave hotels, cafés and restaurants. It is the usual base for visitors and a good place to watch balloons rise at dawn.",
       "de": "Das kleine Dorf im Herzen Kappadokiens, zwischen Feenkaminen gebaut, mit Höhlenhotels, Cafés und Restaurants. Es ist die übliche Basis für Besucher und ein guter Ort, um bei Sonnenaufgang die Ballons aufsteigen zu sehen.",
       "ru": "Небольшая деревня в самом сердце Каппадокии среди «каминов фей» с пещерными отелями, кафе и ресторанами. Обычная база для туристов и хорошее место, чтобы встретить рассвет и увидеть взлёт воздушных шаров.",
-      "tr": "Kapadokya'nın kalbinde, peribacalarının arasına kurulmuş küçük bir köy; mağara oteller, kafeler ve restoranlar var. Ziyaretçilerin olağan üssüdür; şafakta balonların yükselişini izlemek için iyi bir yerdir."
+      "tr": "Kapadokya'nın kalbinde, peribacalarının arasına kurulmuş küçük bir köy; mağara oteller, kafeler ve restoranlar var. Ziyaretçilerin olağan üssüdür; şafakta balonların yükselişini izlemek için iyi bir yerdir.",
+      "pl": "Małe miasteczko w sercu Kapadocji, zbudowane wśród kominów wróżek, z hotelami w jaskiniach, kawiarniami i restauracjami. To zwykła baza dla odwiedzających i dobre miejsce, by obserwować wznoszące się o świcie balony.",
+      "uk": "Невелике село в серці Каппадокії, збудоване серед димарів фей, із печерними готелями, кафе й ресторанами. Це звична база для туристів і гарне місце, щоб споглядати, як на світанку злітають повітряні кулі.",
+      "ar": "القرية الصغيرة في قلب كابادوكيا، بُنيت بين مداخن الجنيات، وفيها فنادق كهفية ومقاهٍ ومطاعم. هي القاعدة المعتادة للزوار ومكان جيد لمشاهدة المناطيد ترتفع عند الفجر.",
+      "nl": "Het dorpje in het hart van Cappadocië, gebouwd tussen de sprookjesschoorstenen, met grothotels, cafés en restaurants. Het is de gebruikelijke uitvalsbasis voor bezoekers en een goede plek om bij zonsopgang ballonnen te zien opstijgen."
     },
     "ozet": {
       "en": "Village among fairy chimneys with cave hotels, the usual base in Cappadocia.",
       "de": "Dorf zwischen Feenkaminen mit Höhlenhotels, übliche Basis in Kappadokien.",
       "ru": "Деревня среди «каминов фей» с пещерными отелями, обычная база в Каппадокии.",
-      "tr": "Peribacalar arasında mağara otelli köy; Kapadokya'nın olağan üssü."
+      "tr": "Peribacalar arasında mağara otelli köy; Kapadokya'nın olağan üssü.",
+      "pl": "Wioska wśród kominów wróżek z hotelami w jaskiniach, zwykła baza w Kapadocji.",
+      "uk": "Село серед димарів фей із печерними готелями, звична база в Каппадокії.",
+      "ar": "قرية بين مداخن الجنيات فيها فنادق كهفية، القاعدة المعتادة في كابادوكيا.",
+      "nl": "Dorp tussen sprookjesschoorstenen met grothotels, de gebruikelijke uitvalsbasis in Cappadocië."
     },
     "best_time": {
       "en": "Dawn for balloons; the rest of the day for strolling and viewpoints.",
       "de": "Morgengrauen für Ballons; den Rest des Tages zum Schlendern und für Aussichtspunkte.",
       "ru": "Рассвет – для шаров; остальную часть дня – для прогулок и смотровых площадок.",
-      "tr": "Balonlar için şafak; günün geri kalanı gezinti ve manzara noktaları için."
+      "tr": "Balonlar için şafak; günün geri kalanı gezinti ve manzara noktaları için.",
+      "pl": "Świt na balony; reszta dnia na spacery i punkty widokowe.",
+      "uk": "Світанок — для повітряних куль; решта дня — для прогулянок і оглядових майданчиків.",
+      "ar": "الفجر للمناطيد؛ وبقية اليوم للتجول ونقاط المشاهدة.",
+      "nl": "Zonsopgang voor de ballonnen; de rest van de dag voor wandelen en uitkijkpunten."
     },
     "getting_there": {
       "en": "Via Nevşehir or Ürgüp by bus or shuttle; local minibuses link the towns but are infrequent – check locally.",
       "de": "Über Nevşehir oder Ürgüp per Bus oder Shuttle; Minibusse verbinden die Orte, fahren aber selten – vor Ort prüfen.",
       "ru": "Через Невшехир или Ургюп на автобусе или шаттле; микроавтобусы между городами ходят редко – уточните на месте.",
-      "tr": "Nevşehir veya Ürgüp üzerinden otobüs ya da servisle; kasabalar arası minibüsler seyrektir, yerinde kontrol edin."
+      "tr": "Nevşehir veya Ürgüp üzerinden otobüs ya da servisle; kasabalar arası minibüsler seyrektir, yerinde kontrol edin.",
+      "pl": "Przez Nevşehir lub Ürgüp autobusem lub busem; lokalne minibusy łączą miasta, ale kursują rzadko – sprawdź na miejscu.",
+      "uk": "Через Невшехір чи Юргюп автобусом або шатлом; місцеві маршрутки сполучають містечка, але ходять рідко — уточніть на місці.",
+      "ar": "عبر نوشهير أو أورغوب بالحافلة أو الحافلة المكوكية؛ تربط ميني باصات محلية البلدات لكنها قليلة التردد – تحقق محليا.",
+      "nl": "Via Nevşehir of Ürgüp met bus of shuttle; lokale minibussen verbinden de plaatsen maar rijden weinig – vraag het ter plaatse."
     },
     "entry": {
       "fee": "free",
@@ -112,14 +160,22 @@
         "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
         "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
         "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
-        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin.",
+        "pl": "Wstęp bezpłatny. Godziny otwarcia i ewentualne dodatkowe opłaty nie są tu potwierdzone – sprawdź na miejscu.",
+        "uk": "Вхід безкоштовний. Години роботи й можливі додаткові збори тут не підтверджені — уточніть на місці.",
+        "ar": "الدخول مجاني. ساعات العمل وأي رسوم إضافية غير مؤكدة هنا – تحقق محليا.",
+        "nl": "Gratis toegang. Openingstijden en eventuele extra kosten zijn hier niet bevestigd – vraag het ter plaatse."
       }
     },
     "accessibility": {
       "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
       "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
       "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
-      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin.",
+      "pl": "Nierówny kamienny bruk, pochyłości i schody są powszechne; załóż solidne buty. Dostęp bez schodów jest ograniczony – sprawdź na miejscu.",
+      "uk": "Нерівна кам'яна бруківка, схили й сходи трапляються часто; взуйте міцне взуття. Безбар'єрний доступ обмежений — уточніть на місці.",
+      "ar": "الرصف الحجري غير المستوي والمنحدرات والدرجات شائعة؛ ارتدِ حذاء متينا. الوصول بلا درج محدود – تحقق محليا.",
+      "nl": "Ongelijke stenen bestrating, hellingen en trappen komen veel voor; draag stevige schoenen. Trapvrije toegang is beperkt – vraag het ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -141,31 +197,51 @@
       "en": "Hot-air balloon flight",
       "de": "Heißluftballonfahrt",
       "ru": "Полёт на воздушном шаре",
-      "tr": "Sıcak hava balonu uçuşu"
+      "tr": "Sıcak hava balonu uçuşu",
+      "pl": "Lot balonem na gorące powietrze",
+      "uk": "Політ на повітряній кулі",
+      "ar": "رحلة المنطاد",
+      "nl": "Ballonvaart"
     },
     "summary": {
       "en": "Sunrise balloon flights over the valleys are the signature Cappadocia experience. Flights depend on the weather and can be cancelled at short notice. Choose a licensed operator, compare what is included and read the safety and cancellation terms.",
       "de": "Ballonfahrten bei Sonnenaufgang über die Täler sind das typische Kappadokien-Erlebnis. Die Fahrten hängen vom Wetter ab und können kurzfristig abgesagt werden. Wählen Sie einen lizenzierten Anbieter, vergleichen Sie die Leistungen und lesen Sie die Sicherheits- und Stornobedingungen.",
       "ru": "Полёты на воздушных шарах на рассвете над долинами – визитная карточка Каппадокии. Они зависят от погоды и могут быть отменены в последний момент. Выбирайте лицензированного оператора, сравнивайте, что входит в цену, и читайте условия безопасности и отмены.",
-      "tr": "Vadilerin üzerinde gün doğumunda balon uçuşları Kapadokya'nın simgesidir. Uçuşlar hava durumuna bağlıdır ve kısa sürede iptal edilebilir. Lisanslı bir işletmeci seçin, nelerin dahil olduğunu karşılaştırın, güvenlik ve iptal koşullarını okuyun."
+      "tr": "Vadilerin üzerinde gün doğumunda balon uçuşları Kapadokya'nın simgesidir. Uçuşlar hava durumuna bağlıdır ve kısa sürede iptal edilebilir. Lisanslı bir işletmeci seçin, nelerin dahil olduğunu karşılaştırın, güvenlik ve iptal koşullarını okuyun.",
+      "pl": "Loty balonem o wschodzie słońca nad dolinami to wizytówka Kapadocji. Loty zależą od pogody i mogą zostać odwołane w ostatniej chwili. Wybierz licencjonowanego operatora, porównaj, co jest w cenie, i przeczytaj warunki bezpieczeństwa i anulowania.",
+      "uk": "Польоти на повітряних кулях на сході сонця над долинами — візитівка Каппадокії. Польоти залежать від погоди й можуть бути скасовані в останню мить. Обирайте ліцензованого оператора, порівнюйте, що входить у вартість, і читайте умови безпеки та скасування.",
+      "ar": "رحلات المناطيد عند الشروق فوق الوديان هي التجربة المميزة لكابادوكيا. تعتمد الرحلات على الطقس وقد تُلغى في وقت قصير. اختر مشغلا مرخّصا وقارن ما يشمله السعر واقرأ شروط السلامة والإلغاء.",
+      "nl": "Ballonvaarten bij zonsopgang over de valleien zijn de kenmerkende ervaring van Cappadocië. Vluchten hangen af van het weer en kunnen op korte termijn worden geannuleerd. Kies een erkende aanbieder, vergelijk wat is inbegrepen en lees de veiligheids- en annuleringsvoorwaarden."
     },
     "ozet": {
       "en": "Sunrise balloon flights over the valleys, weather permitting.",
       "de": "Ballonfahrten über die Täler bei Sonnenaufgang, wetterabhängig.",
       "ru": "Полёты на воздушном шаре над долинами на рассвете, если позволит погода.",
-      "tr": "Vadilerin üstünde gün doğumu balon uçuşları; hava durumuna bağlı."
+      "tr": "Vadilerin üstünde gün doğumu balon uçuşları; hava durumuna bağlı.",
+      "pl": "Loty balonem o wschodzie słońca nad dolinami, jeśli pozwala pogoda.",
+      "uk": "Польоти на повітряних кулях на сході сонця над долинами за сприятливої погоди.",
+      "ar": "رحلات مناطيد عند الشروق فوق الوديان إذا سمح الطقس.",
+      "nl": "Ballonvaarten bij zonsopgang over de valleien, als het weer het toelaat."
     },
     "best_time": {
       "en": "Before and around sunrise; allow a spare day in case of cancellation.",
       "de": "Vor und um den Sonnenaufgang; einen Reservetag für den Fall einer Absage einplanen.",
       "ru": "До и около восхода; оставьте запасной день на случай отмены.",
-      "tr": "Gün doğumundan önce ve doğumda; iptal olursa diye yedek bir gün bırakın."
+      "tr": "Gün doğumundan önce ve doğumda; iptal olursa diye yedek bir gün bırakın.",
+      "pl": "Przed wschodem słońca i około wschodu; zostaw zapasowy dzień na wypadek odwołania.",
+      "uk": "Перед сходом сонця й близько нього; залиште запасний день на випадок скасування.",
+      "ar": "قبل الشروق وحوله؛ اترك يوما احتياطيا تحسبا للإلغاء.",
+      "nl": "Vóór en rond zonsopgang; houd een reservedag vrij voor het geval van annulering."
     },
     "getting_there": {
       "en": "Operators usually collect you from your hotel in the dark. Booking, prices and rules are not confirmed here – check carefully.",
       "de": "Die Anbieter holen Sie meist im Dunkeln am Hotel ab. Buchung, Preise und Regeln sind hier nicht bestätigt – sorgfältig prüfen.",
       "ru": "Операторы обычно забирают вас из отеля в темноте. Бронирование, цены и правила здесь не подтверждены – проверяйте внимательно.",
-      "tr": "İşletmeciler sizi genellikle karanlıkta otelinizden alır. Rezervasyon, fiyat ve kurallar burada doğrulanmadı; dikkatlice kontrol edin."
+      "tr": "İşletmeciler sizi genellikle karanlıkta otelinizden alır. Rezervasyon, fiyat ve kurallar burada doğrulanmadı; dikkatlice kontrol edin.",
+      "pl": "Operatorzy zwykle zabierają z hotelu po ciemku. Rezerwacja, ceny i zasady nie są tu potwierdzone – sprawdź dokładnie.",
+      "uk": "Оператори зазвичай забирають із готелю в темряві. Бронювання, ціни й правила тут не підтверджені — перевіряйте уважно.",
+      "ar": "يقلّك المشغلون عادة من فندقك في الظلام. الحجز والأسعار والقواعد غير مؤكدة هنا – تحقق بعناية.",
+      "nl": "Aanbieders halen je meestal in het donker op bij je hotel. Boeking, prijzen en regels zijn hier niet bevestigd – controleer zorgvuldig."
     },
     "entry": {
       "fee": "varies",
@@ -175,14 +251,22 @@
         "en": "Access and costs depend on what you choose (entry, tours, activities). Nothing is confirmed here – check locally and compare offers.",
         "de": "Zugang und Kosten hängen davon ab, was Sie wählen (Eintritt, Touren, Aktivitäten). Nichts ist hier bestätigt – vor Ort prüfen und Angebote vergleichen.",
         "ru": "Доступ и расходы зависят от выбора (вход, экскурсии, активности). Здесь ничего не подтверждено – уточните на месте и сравните предложения.",
-        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın."
+        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın.",
+        "pl": "Dostęp i koszty zależą od tego, co wybierzesz (wstęp, wycieczki, atrakcje). Nic nie jest tu potwierdzone – sprawdź na miejscu i porównaj oferty.",
+        "uk": "Доступ і вартість залежать від вашого вибору (вхід, екскурсії, активності). Тут нічого не підтверджено — уточніть на місці й порівняйте пропозиції.",
+        "ar": "يعتمد الوصول والتكلفة على ما تختاره (الدخول والجولات والأنشطة). لا شيء مؤكد هنا – تحقق محليا وقارن العروض.",
+        "nl": "Toegang en kosten hangen af van je keuze (entree, excursies, activiteiten). Niets is hier bevestigd – vraag het ter plaatse en vergelijk aanbiedingen."
       }
     },
     "accessibility": {
       "en": "Mixed surfaces with some steps and slopes. Accessibility varies – check locally before you go.",
       "de": "Gemischte Untergründe mit einigen Stufen und Steigungen. Die Barrierefreiheit ist unterschiedlich – vorher vor Ort prüfen.",
       "ru": "Покрытие разное, есть ступени и подъёмы. Доступность различается – уточните на месте перед поездкой.",
-      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin."
+      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin.",
+      "pl": "Zróżnicowane nawierzchnie z kilkoma schodami i pochyłościami. Dostępność jest różna – sprawdź na miejscu przed wizytą.",
+      "uk": "Змішані покриття з кількома сходами та схилами. Доступність різна — уточніть на місці перед відвідуванням.",
+      "ar": "أسطح متفاوتة فيها بعض الدرجات والمنحدرات. تختلف إمكانية الوصول – تحقق محليا قبل الذهاب.",
+      "nl": "Wisselende ondergronden met enkele trappen en hellingen. Toegankelijkheid verschilt – vraag het ter plaatse voordat je gaat."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -204,31 +288,51 @@
       "en": "Uçhisar Castle",
       "de": "Burg Uçhisar",
       "ru": "Крепость Учхисар",
-      "tr": "Uçhisar Kalesi"
+      "tr": "Uçhisar Kalesi",
+      "pl": "Zamek Uçhisar",
+      "uk": "Замок Учхісар",
+      "ar": "قلعة أوتشحصار",
+      "nl": "Kasteel van Uçhisar"
     },
     "summary": {
       "en": "A huge natural rock pinnacle riddled with rooms and passages, with some of the widest views in the region from the top. The village below has cafés and viewpoints.",
       "de": "Ein riesiger natürlicher Felsturm, durchzogen von Räumen und Gängen, mit einer der weitesten Aussichten der Region vom Gipfel. Im Dorf darunter gibt es Cafés und Aussichtspunkte.",
       "ru": "Огромный естественный скальный шпиль, изрезанный помещениями и ходами; сверху открываются одни из самых широких видов в регионе. В деревне внизу есть кафе и смотровые площадки.",
-      "tr": "İçi odalar ve geçitlerle dolu dev bir doğal kaya kule; tepeden bölgenin en geniş manzaralarından biri görülür. Aşağıdaki köyde kafeler ve manzara noktaları var."
+      "tr": "İçi odalar ve geçitlerle dolu dev bir doğal kaya kule; tepeden bölgenin en geniş manzaralarından biri görülür. Aşağıdaki köyde kafeler ve manzara noktaları var.",
+      "pl": "Ogromna naturalna skalna iglica pełna pomieszczeń i korytarzy, z jednymi z najszerszych widoków w regionie ze szczytu. Wioska poniżej ma kawiarnie i punkty widokowe.",
+      "uk": "Величезний природний скельний пік, пронизаний кімнатами й переходами, із однією з найширших панорам регіону зверху. У селі внизу є кафе й оглядові майданчики.",
+      "ar": "صخرة طبيعية ضخمة مليئة بالغرف والممرات، تُطل من قمتها على بعض أوسع المناظر في المنطقة. وفي القرية أسفلها مقاهٍ ونقاط مشاهدة.",
+      "nl": "Een enorme natuurlijke rotspiek vol kamers en gangen, met vanaf de top een van de wijdste uitzichten van de regio. Het dorp eronder heeft cafés en uitkijkpunten."
     },
     "ozet": {
       "en": "Huge rock pinnacle riddled with rooms, with some of the widest views in the region.",
       "de": "Riesiger Felsen mit Räumen und Gängen, mit weiter Aussicht über die Region.",
       "ru": "Огромная скала с комнатами и ходами, оттуда один из лучших видов региона.",
-      "tr": "İçi odalarla oyulmuş dev kaya; bölgenin en geniş manzaralarından biri."
+      "tr": "İçi odalarla oyulmuş dev kaya; bölgenin en geniş manzaralarından biri.",
+      "pl": "Ogromna skalna iglica pełna pomieszczeń, z jednymi z najszerszych widoków w regionie.",
+      "uk": "Величезний скельний пік із кімнатами, з однією з найширших панорам регіону.",
+      "ar": "صخرة ضخمة مليئة بالغرف مع بعض أوسع المناظر في المنطقة.",
+      "nl": "Enorme rotspiek vol kamers, met een van de wijdste uitzichten van de regio."
     },
     "best_time": {
       "en": "Late afternoon for sunset light; midday can be hot and bright.",
       "de": "Später Nachmittag für das Abendlicht; mittags kann es heiß und grell sein.",
       "ru": "Ближе к вечеру ради закатного света; в полдень жарко и ярко.",
-      "tr": "Gün batımı ışığı için öğleden sonra geç; öğle sıcak ve parlak olabilir."
+      "tr": "Gün batımı ışığı için öğleden sonra geç; öğle sıcak ve parlak olabilir.",
+      "pl": "Późne popołudnie dla światła zachodu słońca; w południe bywa gorąco i jasno.",
+      "uk": "Пізній день заради світла заходу сонця; опівдні буває спекотно й надто яскраво.",
+      "ar": "أواخر العصر لضوء الغروب؛ وقد يكون الظهر حارا ومشمسا.",
+      "nl": "Late middag voor het licht van de zonsondergang; om het middaguur kan het heet en fel zijn."
     },
     "getting_there": {
       "en": "About 6 km from Göreme; taxi, tour or a local minibus. Steep, uneven steps lead to the top.",
       "de": "Etwa 6 km von Göreme; Taxi, Tour oder Minibus. Steile, unebene Stufen führen nach oben.",
       "ru": "Около 6 км от Гёреме; такси, тур или маршрутка. К вершине ведут крутые неровные ступени.",
-      "tr": "Göreme'den yaklaşık 6 km; taksi, tur ya da minibüs. Tepeye dik ve düzensiz basamaklarla çıkılır."
+      "tr": "Göreme'den yaklaşık 6 km; taksi, tur ya da minibüs. Tepeye dik ve düzensiz basamaklarla çıkılır.",
+      "pl": "Około 6 km od Göreme; taksówka, wycieczka lub lokalny minibus. Na szczyt prowadzą strome, nierówne schody.",
+      "uk": "Близько 6 км від Гьореме; таксі, екскурсія чи місцева маршрутка. Нагору ведуть круті нерівні сходи.",
+      "ar": "نحو 6 كم من غوريمه؛ تاكسي أو جولة أو ميني باص محلي. تؤدي درجات شديدة الانحدار وغير مستوية إلى القمة.",
+      "nl": "Ongeveer 6 km van Göreme; taxi, excursie of een lokale minibus. Steile, ongelijke trappen leiden naar de top."
     },
     "entry": {
       "fee": "paid",
@@ -238,14 +342,22 @@
         "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
         "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
         "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
-        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin.",
+        "pl": "Wymagany jest bilet. Cena i godziny otwarcia nie są tu potwierdzone – sprawdź oficjalne źródło przed wyjazdem.",
+        "uk": "Потрібен квиток. Ціна й години роботи тут не підтверджені — перевірте офіційне джерело перед поїздкою.",
+        "ar": "التذكرة مطلوبة. السعر وساعات العمل غير مؤكدين هنا – تحقق من المصدر الرسمي قبل الذهاب.",
+        "nl": "Een ticket is vereist. Prijs en openingstijden zijn hier niet bevestigd – controleer de officiële bron voordat je gaat."
       }
     },
     "accessibility": {
       "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
       "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
       "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
-      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin.",
+      "pl": "Nierówny kamienny bruk, pochyłości i schody są powszechne; załóż solidne buty. Dostęp bez schodów jest ograniczony – sprawdź na miejscu.",
+      "uk": "Нерівна кам'яна бруківка, схили й сходи трапляються часто; взуйте міцне взуття. Безбар'єрний доступ обмежений — уточніть на місці.",
+      "ar": "الرصف الحجري غير المستوي والمنحدرات والدرجات شائعة؛ ارتدِ حذاء متينا. الوصول بلا درج محدود – تحقق محليا.",
+      "nl": "Ongelijke stenen bestrating, hellingen en trappen komen veel voor; draag stevige schoenen. Trapvrije toegang is beperkt – vraag het ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -267,31 +379,51 @@
       "en": "Zelve Open-Air Museum",
       "de": "Freilichtmuseum Zelve",
       "ru": "Музей под открытым небом Зельве",
-      "tr": "Zelve Açık Hava Müzesi"
+      "tr": "Zelve Açık Hava Müzesi",
+      "pl": "Skansen Zelve",
+      "uk": "Просто неба музей Зельве",
+      "ar": "متحف زلفه في الهواء الطلق",
+      "nl": "Openluchtmuseum Zelve"
     },
     "summary": {
       "en": "A former cave village in three valleys, inhabited until the middle of the twentieth century, with rock-cut homes, a mill and chapels. It is usually quieter than Göreme.",
       "de": "Ein ehemaliges Höhlendorf in drei Tälern, bis zur Mitte des 20. Jahrhunderts bewohnt, mit Felsenwohnungen, einer Mühle und Kapellen. Meist ruhiger als Göreme.",
       "ru": "Бывшая пещерная деревня в трёх долинах, жилая до середины XX века: жилища в скалах, мельница и часовни. Обычно здесь тише, чем в Гёреме.",
-      "tr": "Üç vadide, yirminci yüzyılın ortasına kadar yaşanmış eski bir mağara köyü; kayaya oyulmuş evler, bir değirmen ve şapeller var. Genellikle Göreme'den daha sakindir."
+      "tr": "Üç vadide, yirminci yüzyılın ortasına kadar yaşanmış eski bir mağara köyü; kayaya oyulmuş evler, bir değirmen ve şapeller var. Genellikle Göreme'den daha sakindir.",
+      "pl": "Dawna wioska jaskiniowa w trzech dolinach, zamieszkana do połowy XX wieku, z domami wykutymi w skale, młynem i kaplicami. Zwykle jest spokojniej niż w Göreme.",
+      "uk": "Колишнє печерне село у трьох долинах, у якому жили до середини ХХ століття, зі скельними будинками, млином і каплицями. Зазвичай тут тихіше, ніж у Гьореме.",
+      "ar": "قرية كهفية سابقة في ثلاثة وديان، سُكنت حتى منتصف القرن العشرين، فيها بيوت منحوتة في الصخر وطاحونة ومصليات. وعادة تكون أهدأ من غوريمه.",
+      "nl": "Een voormalig grotdorp in drie valleien, bewoond tot halverwege de twintigste eeuw, met in de rots uitgehouwen huizen, een molen en kapellen. Meestal rustiger dan Göreme."
     },
     "ozet": {
       "en": "Former cave village in three valleys, with rock-cut homes, a mill and chapels.",
       "de": "Ehemaliges Höhlendorf in drei Tälern mit Felsenwohnungen, Mühle und Kapellen.",
       "ru": "Бывшая пещерная деревня в трёх долинах: жилища, мельница, часовни.",
-      "tr": "Üç vadide eski mağara köyü; kaya evler, değirmen ve kiliseler."
+      "tr": "Üç vadide eski mağara köyü; kaya evler, değirmen ve kiliseler.",
+      "pl": "Dawna wioska jaskiniowa w trzech dolinach z domami wykutymi w skale, młynem i kaplicami.",
+      "uk": "Колишнє печерне село у трьох долинах зі скельними будинками, млином і каплицями.",
+      "ar": "قرية كهفية سابقة في ثلاثة وديان فيها بيوت منحوتة في الصخر وطاحونة ومصليات.",
+      "nl": "Voormalig grotdorp in drie valleien met in de rots uitgehouwen huizen, een molen en kapellen."
     },
     "best_time": {
       "en": "Morning or late afternoon; some paths can close for safety – check.",
       "de": "Vormittags oder später Nachmittag; einige Wege können aus Sicherheitsgründen gesperrt sein – prüfen.",
       "ru": "Утром или ближе к вечеру; некоторые тропы могут быть закрыты из соображений безопасности – уточните.",
-      "tr": "Sabah ya da öğleden sonra geç; bazı yollar güvenlik nedeniyle kapalı olabilir, kontrol edin."
+      "tr": "Sabah ya da öğleden sonra geç; bazı yollar güvenlik nedeniyle kapalı olabilir, kontrol edin.",
+      "pl": "Rano lub późnym popołudniem; niektóre ścieżki mogą być zamknięte ze względów bezpieczeństwa – sprawdź.",
+      "uk": "Зранку або пізно вдень; деякі стежки можуть бути закриті з міркувань безпеки — перевірте.",
+      "ar": "في الصباح أو أواخر العصر؛ قد تُغلق بعض الممرات لأسباب تتعلق بالسلامة – تحقق.",
+      "nl": "'s Ochtends of laat in de middag; sommige paden kunnen om veiligheidsredenen gesloten zijn – controleer."
     },
     "getting_there": {
       "en": "About 10 km from Göreme towards Avanos; taxi or tour.",
       "de": "Etwa 10 km von Göreme Richtung Avanos; Taxi oder Tour.",
       "ru": "Около 10 км от Гёреме в сторону Аваноса; такси или тур.",
-      "tr": "Göreme'den Avanos yönünde yaklaşık 10 km; taksi veya tur."
+      "tr": "Göreme'den Avanos yönünde yaklaşık 10 km; taksi veya tur.",
+      "pl": "Około 10 km od Göreme w stronę Avanos; taksówka lub wycieczka.",
+      "uk": "Близько 10 км від Гьореме в бік Аваноса; таксі чи екскурсія.",
+      "ar": "نحو 10 كم من غوريمه باتجاه أفانوس؛ تاكسي أو جولة.",
+      "nl": "Ongeveer 10 km van Göreme richting Avanos; taxi of excursie."
     },
     "entry": {
       "fee": "paid",
@@ -301,14 +433,22 @@
         "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
         "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
         "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
-        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin.",
+        "pl": "Wymagany jest bilet. Cena i godziny otwarcia nie są tu potwierdzone – sprawdź oficjalne źródło przed wyjazdem.",
+        "uk": "Потрібен квиток. Ціна й години роботи тут не підтверджені — перевірте офіційне джерело перед поїздкою.",
+        "ar": "التذكرة مطلوبة. السعر وساعات العمل غير مؤكدين هنا – تحقق من المصدر الرسمي قبل الذهاب.",
+        "nl": "Een ticket is vereist. Prijs en openingstijden zijn hier niet bevestigd – controleer de officiële bron voordat je gaat."
       }
     },
     "accessibility": {
       "en": "Natural terrain: paths can be rough, steep or slippery. Not step-free; check conditions locally and take water.",
       "de": "Naturgelände: Wege können uneben, steil oder rutschig sein. Nicht stufenlos; Bedingungen vor Ort prüfen und Wasser mitnehmen.",
       "ru": "Природная местность: тропы могут быть неровными, крутыми или скользкими. Без ступеней не обойтись; уточните условия на месте и возьмите воду.",
-      "tr": "Doğal arazi: patikalar engebeli, dik veya kaygan olabilir. Basamaksız değildir; koşulları yerinde kontrol edin, su alın."
+      "tr": "Doğal arazi: patikalar engebeli, dik veya kaygan olabilir. Basamaksız değildir; koşulları yerinde kontrol edin, su alın.",
+      "pl": "Naturalny teren: ścieżki mogą być wyboiste, strome lub śliskie. Bez dostępu bez schodów; sprawdź warunki na miejscu i zabierz wodę.",
+      "uk": "Природна місцевість: стежки можуть бути грубими, крутими чи слизькими. Безбар'єрного доступу немає; уточніть умови на місці й візьміть воду.",
+      "ar": "تضاريس طبيعية: قد تكون الممرات وعرة أو شديدة الانحدار أو زلقة. لا يوجد وصول بلا درج؛ تحقق من الأحوال محليا وأحضر ماء.",
+      "nl": "Natuurlijk terrein: paden kunnen ruw, steil of glad zijn. Niet trapvrij; controleer de omstandigheden ter plaatse en neem water mee."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -330,31 +470,51 @@
       "en": "Paşabağ (Monks Valley)",
       "de": "Paşabağ (Mönchstal)",
       "ru": "Пашабаг (Долина монахов)",
-      "tr": "Paşabağ (Rahipler Vadisi)"
+      "tr": "Paşabağ (Rahipler Vadisi)",
+      "pl": "Paşabağ (Dolina Mnichów)",
+      "uk": "Пашабаг (Долина ченців)",
+      "ar": "باشاباغ (وادي الرهبان)",
+      "nl": "Paşabağ (Monnikenvallei)"
     },
     "summary": {
       "en": "A valley of tall, mushroom-capped fairy chimneys, some with small hermit rooms cut into them. A short stop with good photos and souvenir stalls.",
       "de": "Ein Tal mit hohen Feenkaminen mit Pilzkappen, in einigen sind kleine Eremitenzellen ausgehöhlt. Ein kurzer Halt mit guten Fotomotiven und Souvenirständen.",
       "ru": "Долина высоких «каминов фей» с грибообразными шляпками; в некоторых вырублены маленькие кельи отшельников. Короткая остановка с хорошими кадрами и сувенирными лотками.",
-      "tr": "Mantar başlıklı yüksek peribacalarının bulunduğu bir vadi; bazılarının içine küçük keşiş odaları oyulmuş. Güzel fotoğraflar ve hediyelik eşya tezgâhlarıyla kısa bir durak."
+      "tr": "Mantar başlıklı yüksek peribacalarının bulunduğu bir vadi; bazılarının içine küçük keşiş odaları oyulmuş. Güzel fotoğraflar ve hediyelik eşya tezgâhlarıyla kısa bir durak.",
+      "pl": "Dolina wysokich kominów wróżek z kapeluszami jak grzyby, w niektórych wykuto małe pustelnie. Krótki przystanek z dobrymi zdjęciami i straganami z pamiątkami.",
+      "uk": "Долина високих димарів фей із «грибними капелюхами», у деяких із яких висічено невеликі келії відлюдників. Коротка зупинка з гарними фото та крамничками сувенірів.",
+      "ar": "وادٍ فيه مداخن جنيات طويلة بقبعات على شكل فطر، وفي بعضها غرف صغيرة للنساك منحوتة. محطة قصيرة بصور جميلة وأكشاك تذكارات.",
+      "nl": "Een vallei met hoge sprookjesschoorstenen met paddenstoelkappen, sommige met kleine kluizenaarskamers erin uitgehouwen. Een korte stop met mooie foto's en souvenirkraampjes."
     },
     "ozet": {
       "en": "Valley of mushroom-capped fairy chimneys, a short stop with good photos.",
       "de": "Tal mit pilzförmigen Feenkaminen, kurzer Stopp mit guten Fotomotiven.",
       "ru": "Долина «грибных» каминов фей, короткая остановка для фото.",
-      "tr": "Mantar başlı peribacaları vadisi; kısa fotoğraf durağı."
+      "tr": "Mantar başlı peribacaları vadisi; kısa fotoğraf durağı.",
+      "pl": "Dolina kominów wróżek z kapeluszami jak grzyby, krótki przystanek z dobrymi zdjęciami.",
+      "uk": "Долина димарів фей із «грибними капелюхами», коротка зупинка з гарними фото.",
+      "ar": "وادي مداخن الجنيات بقبعات الفطر، محطة قصيرة بصور جميلة.",
+      "nl": "Vallei van sprookjesschoorstenen met paddenstoelkappen, een korte stop met mooie foto's."
     },
     "best_time": {
       "en": "Sunrise or sunset for the colours.",
       "de": "Sonnenaufgang oder Sonnenuntergang wegen der Farben.",
       "ru": "Рассвет или закат – ради красок.",
-      "tr": "Renkler için gün doğumu ya da batımı."
+      "tr": "Renkler için gün doğumu ya da batımı.",
+      "pl": "Wschód lub zachód słońca dla kolorów.",
+      "uk": "Схід чи захід сонця заради кольорів.",
+      "ar": "الشروق أو الغروب للألوان.",
+      "nl": "Zonsopgang of zonsondergang voor de kleuren."
     },
     "getting_there": {
       "en": "Between Zelve and Çavuşin; stop on a tour or by taxi. Check if there is an entry fee.",
       "de": "Zwischen Zelve und Çavuşin; Halt bei einer Tour oder per Taxi. Prüfen, ob Eintritt erhoben wird.",
       "ru": "Между Зельве и Чавушином; остановка во время тура или на такси. Уточните, есть ли плата за вход.",
-      "tr": "Zelve ile Çavuşin arasında; turda ya da taksiyle durulur. Giriş ücreti olup olmadığını kontrol edin."
+      "tr": "Zelve ile Çavuşin arasında; turda ya da taksiyle durulur. Giriş ücreti olup olmadığını kontrol edin.",
+      "pl": "Między Zelve a Çavuşin; zatrzymaj się podczas wycieczki lub taksówką. Sprawdź, czy jest opłata za wstęp.",
+      "uk": "Між Зельве та Чавушином; зупиніться під час екскурсії чи таксі. Перевірте, чи є плата за вхід.",
+      "ar": "بين زلفه وتشاوشين؛ توقف أثناء جولة أو بالتاكسي. تحقق إن كان هناك رسم دخول.",
+      "nl": "Tussen Zelve en Çavuşin; stop tijdens een excursie of met de taxi. Controleer of er entree is."
     },
     "entry": {
       "fee": "free",
@@ -364,14 +524,22 @@
         "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
         "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
         "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
-        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin.",
+        "pl": "Wstęp bezpłatny. Godziny otwarcia i ewentualne dodatkowe opłaty nie są tu potwierdzone – sprawdź na miejscu.",
+        "uk": "Вхід безкоштовний. Години роботи й можливі додаткові збори тут не підтверджені — уточніть на місці.",
+        "ar": "الدخول مجاني. ساعات العمل وأي رسوم إضافية غير مؤكدة هنا – تحقق محليا.",
+        "nl": "Gratis toegang. Openingstijden en eventuele extra kosten zijn hier niet bevestigd – vraag het ter plaatse."
       }
     },
     "accessibility": {
       "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
       "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
       "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
-      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin.",
+      "pl": "Nierówny kamienny bruk, pochyłości i schody są powszechne; załóż solidne buty. Dostęp bez schodów jest ograniczony – sprawdź na miejscu.",
+      "uk": "Нерівна кам'яна бруківка, схили й сходи трапляються часто; взуйте міцне взуття. Безбар'єрний доступ обмежений — уточніть на місці.",
+      "ar": "الرصف الحجري غير المستوي والمنحدرات والدرجات شائعة؛ ارتدِ حذاء متينا. الوصول بلا درج محدود – تحقق محليا.",
+      "nl": "Ongelijke stenen bestrating, hellingen en trappen komen veel voor; draag stevige schoenen. Trapvrije toegang is beperkt – vraag het ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -393,31 +561,51 @@
       "en": "Avanos pottery town",
       "de": "Töpferstadt Avanos",
       "ru": "Город гончаров Аванос",
-      "tr": "Avanos çömlek kasabası"
+      "tr": "Avanos çömlek kasabası",
+      "pl": "Miasto garncarzy Avanos",
+      "uk": "Гончарне місто Аванос",
+      "ar": "أفانوس بلدة الفخار",
+      "nl": "Aardewerkstad Avanos"
     },
     "summary": {
       "en": "A riverside town on the Kızılırmak known for centuries of red-clay pottery. Many workshops show wheel-throwing; compare handmade pieces with mass-produced ones before you buy.",
       "de": "Eine Stadt am Kızılırmak, seit Jahrhunderten für Töpferwaren aus rotem Ton bekannt. Viele Werkstätten zeigen das Töpfern an der Scheibe; vergleichen Sie handgemachte mit Massenware, bevor Sie kaufen.",
       "ru": "Городок на реке Кызылырмак, веками известный керамикой из красной глины. Во многих мастерских показывают работу на гончарном круге; перед покупкой сравните ручную работу с массовой.",
-      "tr": "Kızılırmak kıyısında, yüzyıllardır kırmızı kil çömleğiyle tanınan bir kasaba. Birçok atölye çarkta çömlek yapımını gösterir; almadan önce el yapımını seri üretimle karşılaştırın."
+      "tr": "Kızılırmak kıyısında, yüzyıllardır kırmızı kil çömleğiyle tanınan bir kasaba. Birçok atölye çarkta çömlek yapımını gösterir; almadan önce el yapımını seri üretimle karşılaştırın.",
+      "pl": "Miasto nad rzeką Kızılırmak, znane od wieków z ceramiki z czerwonej gliny. W wielu warsztatach pokazuje się toczenie na kole; przed zakupem porównaj ręcznie robione wyroby z produkowanymi masowo.",
+      "uk": "Місто на річці Кизилирмак, відоме століттями гончарними виробами з червоної глини. У багатьох майстернях показують роботу на гончарному колі; перед покупкою порівняйте вироби ручної роботи з масовими.",
+      "ar": "بلدة على نهر قيزيل إرماق اشتهرت منذ قرون بفخار الطين الأحمر. تعرض ورش كثيرة الدوران على عجلة الفخار؛ قارن القطع اليدوية بتلك المصنّعة بكثرة قبل الشراء.",
+      "nl": "Een stadje aan de Kızılırmak, al eeuwenlang bekend om aardewerk van rode klei. In veel werkplaatsen zie je draaien op de schijf; vergelijk handgemaakte stukken met massaproductie voordat je koopt."
     },
     "ozet": {
       "en": "Riverside town known for centuries of red-clay pottery workshops.",
       "de": "Flussstadt, bekannt für jahrhundertealte Töpferwerkstätten aus rotem Ton.",
       "ru": "Городок на реке, известный гончарными мастерскими из красной глины.",
-      "tr": "Yüzyıllardır kırmızı kil çömlekçiliğiyle bilinen nehir kasabası."
+      "tr": "Yüzyıllardır kırmızı kil çömlekçiliğiyle bilinen nehir kasabası.",
+      "pl": "Miasto nad rzeką znane od wieków z warsztatów ceramiki z czerwonej gliny.",
+      "uk": "Містечко на річці, відоме століттями майстернями гончарних виробів із червоної глини.",
+      "ar": "بلدة على النهر اشتهرت منذ قرون بورش فخار الطين الأحمر.",
+      "nl": "Stadje aan de rivier, al eeuwenlang bekend om werkplaatsen met aardewerk van rode klei."
     },
     "best_time": {
       "en": "Morning to mid-afternoon, when workshops are open.",
       "de": "Vormittag bis zum frühen Nachmittag, wenn die Werkstätten geöffnet sind.",
       "ru": "С утра до середины дня, пока мастерские открыты.",
-      "tr": "Atölyelerin açık olduğu sabahtan öğleden sonraya kadar."
+      "tr": "Atölyelerin açık olduğu sabahtan öğleden sonraya kadar.",
+      "pl": "Rano do połowy popołudnia, gdy warsztaty są otwarte.",
+      "uk": "Зранку до середини дня, коли майстерні відкриті.",
+      "ar": "من الصباح حتى منتصف العصر حين تكون الورش مفتوحة.",
+      "nl": "'s Ochtends tot halverwege de middag, als de werkplaatsen open zijn."
     },
     "getting_there": {
       "en": "About 18 km from Göreme; local minibus, tour or taxi.",
       "de": "Etwa 18 km von Göreme; Minibus, Tour oder Taxi.",
       "ru": "Около 18 км от Гёреме; маршрутка, тур или такси.",
-      "tr": "Göreme'den yaklaşık 18 km; minibüs, tur veya taksi."
+      "tr": "Göreme'den yaklaşık 18 km; minibüs, tur veya taksi.",
+      "pl": "Około 18 km od Göreme; lokalny minibus, wycieczka lub taksówka.",
+      "uk": "Близько 18 км від Гьореме; місцева маршрутка, екскурсія чи таксі.",
+      "ar": "نحو 18 كم من غوريمه؛ ميني باص محلي أو جولة أو تاكسي.",
+      "nl": "Ongeveer 18 km van Göreme; lokale minibus, excursie of taxi."
     },
     "entry": {
       "fee": "free",
@@ -427,14 +615,22 @@
         "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
         "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
         "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
-        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin.",
+        "pl": "Wstęp bezpłatny. Godziny otwarcia i ewentualne dodatkowe opłaty nie są tu potwierdzone – sprawdź na miejscu.",
+        "uk": "Вхід безкоштовний. Години роботи й можливі додаткові збори тут не підтверджені — уточніть на місці.",
+        "ar": "الدخول مجاني. ساعات العمل وأي رسوم إضافية غير مؤكدة هنا – تحقق محليا.",
+        "nl": "Gratis toegang. Openingstijden en eventuele extra kosten zijn hier niet bevestigd – vraag het ter plaatse."
       }
     },
     "accessibility": {
       "en": "Mostly flat, paved and easy to walk. Check locally for step-free routes and facilities.",
       "de": "Überwiegend flach, befestigt und leicht begehbar. Stufenlose Wege und Einrichtungen vor Ort prüfen.",
       "ru": "В основном ровная, мощёная и удобная для прогулок местность. Пути без ступеней и удобства уточните на месте.",
-      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin."
+      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin.",
+      "pl": "W większości płasko, utwardzone i łatwe do przejścia. Trasy bez schodów i udogodnienia sprawdź na miejscu.",
+      "uk": "Здебільшого рівно, з твердим покриттям, легко ходити. Безбар'єрні маршрути й зручності уточнюйте на місці.",
+      "ar": "مستوٍ في معظمه ومرصوف وسهل المشي. تحقق محليا من المسارات والمرافق بلا درج.",
+      "nl": "Grotendeels vlak, verhard en gemakkelijk te belopen. Vraag ter plaatse naar trapvrije routes en voorzieningen."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -456,31 +652,51 @@
       "en": "Derinkuyu Underground City",
       "de": "Unterirdische Stadt Derinkuyu",
       "ru": "Подземный город Деринкую",
-      "tr": "Derinkuyu Yeraltı Şehri"
+      "tr": "Derinkuyu Yeraltı Şehri",
+      "pl": "Podziemne miasto Derinkuyu",
+      "uk": "Підземне місто Деринкую",
+      "ar": "مدينة ديرينكويو تحت الأرض",
+      "nl": "Ondergrondse stad Derinkuyu"
     },
     "summary": {
       "en": "A multi-level underground settlement dug into soft volcanic rock, with ventilation shafts, stables, kitchens and rolling stone doors. Passages are narrow and low; people who dislike enclosed spaces may find it hard.",
       "de": "Eine mehrstöckige unterirdische Siedlung im weichen Vulkangestein, mit Lüftungsschächten, Ställen, Küchen und rollenden Steintüren. Die Gänge sind eng und niedrig; wer enge Räume nicht mag, könnte Schwierigkeiten haben.",
       "ru": "Многоуровневое подземное поселение в мягкой вулканической породе: вентиляционные шахты, конюшни, кухни и катящиеся каменные двери. Проходы узкие и низкие; тем, кто не любит замкнутые пространства, может быть тяжело.",
-      "tr": "Yumuşak volkanik kayaya oyulmuş çok katlı bir yeraltı yerleşimi; havalandırma bacaları, ahırlar, mutfaklar ve yuvarlanan taş kapılar var. Geçitler dar ve alçaktır; kapalı alanlardan hoşlanmayanlar zorlanabilir."
+      "tr": "Yumuşak volkanik kayaya oyulmuş çok katlı bir yeraltı yerleşimi; havalandırma bacaları, ahırlar, mutfaklar ve yuvarlanan taş kapılar var. Geçitler dar ve alçaktır; kapalı alanlardan hoşlanmayanlar zorlanabilir.",
+      "pl": "Wielopoziomowa podziemna osada wykuta w miękkiej skale wulkanicznej, z szybami wentylacyjnymi, stajniami, kuchniami i toczonymi kamiennymi drzwiami. Korytarze są wąskie i niskie; osoby, które nie lubią zamkniętych przestrzeni, mogą mieć trudności.",
+      "uk": "Багаторівневе підземне поселення, висічене в м'якій вулканічній породі, з вентиляційними шахтами, стайнями, кухнями та круглими кам'яними дверима. Переходи вузькі й низькі; людям, які не люблять замкнені простори, може бути важко.",
+      "ar": "مستوطنة تحت الأرض متعددة الطوابق محفورة في صخر بركاني لين، فيها فتحات تهوية وإسطبلات ومطابخ وأبواب حجرية دوّارة. الممرات ضيقة ومنخفضة؛ وقد يصعب الأمر على من لا يحبون الأماكن المغلقة.",
+      "nl": "Een ondergrondse nederzetting op meerdere niveaus, uitgegraven in zacht vulkanisch gesteente, met ventilatieschachten, stallen, keukens en rollende stenen deuren. De gangen zijn smal en laag; mensen die niet van besloten ruimtes houden kunnen het moeilijk vinden."
     },
     "ozet": {
       "en": "Multi-level underground city in volcanic rock with ventilation shafts and stone doors.",
       "de": "Mehrstöckige unterirdische Stadt im Vulkangestein mit Lüftungsschächten und Rollsteinen.",
       "ru": "Многоярусный подземный город в туфе с вентиляцией и каменными дверями.",
-      "tr": "Volkanik kayaya oyulmuş çok katlı yeraltı şehri; havalandırma bacaları, yuvarlanan taş kapılar."
+      "tr": "Volkanik kayaya oyulmuş çok katlı yeraltı şehri; havalandırma bacaları, yuvarlanan taş kapılar.",
+      "pl": "Wielopoziomowe podziemne miasto w skale wulkanicznej z szybami wentylacyjnymi i kamiennymi drzwiami.",
+      "uk": "Багаторівневе підземне місто у вулканічній породі з вентиляційними шахтами та кам'яними дверима.",
+      "ar": "مدينة تحت الأرض متعددة الطوابق في صخر بركاني فيها فتحات تهوية وأبواب حجرية.",
+      "nl": "Ondergrondse stad op meerdere niveaus in vulkanisch gesteente met ventilatieschachten en stenen deuren."
     },
     "best_time": {
       "en": "Early, to beat the groups; it stays cool inside all year.",
       "de": "Früh, um den Gruppen zuvorzukommen; innen bleibt es das ganze Jahr kühl.",
       "ru": "Рано, чтобы опередить группы; внутри прохладно круглый год.",
-      "tr": "Gruplardan önce erken; içerisi yıl boyu serindir."
+      "tr": "Gruplardan önce erken; içerisi yıl boyu serindir.",
+      "pl": "Wcześnie, by uprzedzić grupy; w środku jest chłodno przez cały rok.",
+      "uk": "Рано, щоб випередити групи; усередині прохолодно цілий рік.",
+      "ar": "مبكرا لتسبق المجموعات؛ يبقى الجو باردا في الداخل طوال العام.",
+      "nl": "Vroeg, om de groepen voor te zijn; binnen blijft het het hele jaar koel."
     },
     "getting_there": {
       "en": "About 30 km south of Nevşehir; tour, rental car or intercity minibus. Check the combined day trips to Ihlara.",
       "de": "Etwa 30 km südlich von Nevşehir; Tour, Mietwagen oder Überlandminibus. Tagesausflüge mit dem Ihlara-Tal prüfen.",
       "ru": "Около 30 км к югу от Невшехира; тур, арендованный автомобиль или междугородняя маршрутка. Посмотрите однодневные туры, совмещённые с долиной Ихлара.",
-      "tr": "Nevşehir'in yaklaşık 30 km güneyinde; tur, kiralık araç veya şehirlerarası minibüs. Ihlara ile birleşik günübirlik turlara bakın."
+      "tr": "Nevşehir'in yaklaşık 30 km güneyinde; tur, kiralık araç veya şehirlerarası minibüs. Ihlara ile birleşik günübirlik turlara bakın.",
+      "pl": "Około 30 km na południe od Nevşehir; wycieczka, wynajęty samochód lub minibus międzymiastowy. Sprawdź połączone wycieczki jednodniowe do Ihlary.",
+      "uk": "Близько 30 км на південь від Невшехіра; екскурсія, орендоване авто чи міжміська маршрутка. Перевірте комбіновані денні екскурсії до Іхлари.",
+      "ar": "نحو 30 كم جنوب نوشهير؛ جولة أو سيارة مستأجرة أو ميني باص بين المدن. تحقق من الرحلات اليومية المشتركة مع إهلارا.",
+      "nl": "Ongeveer 30 km ten zuiden van Nevşehir; excursie, huurauto of een intercityminibus. Bekijk de gecombineerde dagtochten naar Ihlara."
     },
     "entry": {
       "fee": "paid",
@@ -490,14 +706,22 @@
         "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
         "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
         "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
-        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin.",
+        "pl": "Wymagany jest bilet. Cena i godziny otwarcia nie są tu potwierdzone – sprawdź oficjalne źródło przed wyjazdem.",
+        "uk": "Потрібен квиток. Ціна й години роботи тут не підтверджені — перевірте офіційне джерело перед поїздкою.",
+        "ar": "التذكرة مطلوبة. السعر وساعات العمل غير مؤكدين هنا – تحقق من المصدر الرسمي قبل الذهاب.",
+        "nl": "Een ticket is vereist. Prijs en openingstijden zijn hier niet bevestigd – controleer de officiële bron voordat je gaat."
       }
     },
     "accessibility": {
       "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
       "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
       "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
-      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin.",
+      "pl": "Nierówny kamienny bruk, pochyłości i schody są powszechne; załóż solidne buty. Dostęp bez schodów jest ograniczony – sprawdź na miejscu.",
+      "uk": "Нерівна кам'яна бруківка, схили й сходи трапляються часто; взуйте міцне взуття. Безбар'єрний доступ обмежений — уточніть на місці.",
+      "ar": "الرصف الحجري غير المستوي والمنحدرات والدرجات شائعة؛ ارتدِ حذاء متينا. الوصول بلا درج محدود – تحقق محليا.",
+      "nl": "Ongelijke stenen bestrating, hellingen en trappen komen veel voor; draag stevige schoenen. Trapvrije toegang is beperkt – vraag het ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -519,31 +743,51 @@
       "en": "Ihlara Valley",
       "de": "Ihlara-Tal",
       "ru": "Долина Ихлара",
-      "tr": "Ihlara Vadisi"
+      "tr": "Ihlara Vadisi",
+      "pl": "Dolina Ihlara",
+      "uk": "Долина Іхлара",
+      "ar": "وادي إهلارا",
+      "nl": "Ihlara-vallei"
     },
     "summary": {
       "en": "A green river canyon with rock-cut churches along its walls and a walking path through the valley floor. A relaxed day of walking in shade, away from the main tourist areas.",
       "de": "Eine grüne Flussschlucht mit in die Felswände gehauenen Kirchen und einem Wanderweg auf dem Talgrund. Ein entspannter Wandertag im Schatten, abseits der Hauptzentren des Tourismus.",
       "ru": "Зелёный речной каньон с высеченными в стенах церквами и пешей тропой по дну долины. Спокойный день прогулок в тени вдали от главных туристических центров.",
-      "tr": "Duvarlarında kayaya oyulmuş kiliseleri olan, vadi tabanında yürüyüş yolu bulunan yeşil bir nehir kanyonu. Ana turistik bölgelerden uzakta, gölgede rahat bir yürüyüş günü."
+      "tr": "Duvarlarında kayaya oyulmuş kiliseleri olan, vadi tabanında yürüyüş yolu bulunan yeşil bir nehir kanyonu. Ana turistik bölgelerden uzakta, gölgede rahat bir yürüyüş günü.",
+      "pl": "Zielony kanion rzeczny z kościołami wykutymi w skalnych ścianach i ścieżką spacerową po dnie doliny. Spokojny dzień wędrówki w cieniu, z dala od głównych obszarów turystycznych.",
+      "uk": "Зелений річковий каньйон зі скельними церквами на стінах і пішохідною стежкою по дну долини. Неспішний день прогулянки в тіні, подалі від головних туристичних зон.",
+      "ar": "وادٍ نهري أخضر فيه كنائس منحوتة في جدرانه الصخرية وممر مشي في قاع الوادي. يوم مريح من المشي في الظل بعيدا عن المناطق السياحية الرئيسية.",
+      "nl": "Een groene riviercanyon met in de wanden uitgehouwen rotskerken en een wandelpad over de valleibodem. Een ontspannen dag wandelen in de schaduw, weg van de grote toeristengebieden."
     },
     "ozet": {
       "en": "Green river canyon with rock-cut churches and a shaded walking path.",
       "de": "Grüne Flussschlucht mit Felsenkirchen und schattigem Wanderweg.",
       "ru": "Зелёный каньон с высеченными в скалах церквями и тенистой тропой.",
-      "tr": "Kaya kiliseleri ve gölgeli yürüyüş yolu olan yeşil vadi."
+      "tr": "Kaya kiliseleri ve gölgeli yürüyüş yolu olan yeşil vadi.",
+      "pl": "Zielony kanion rzeczny z kościołami wykutymi w skale i zacienioną ścieżką spacerową.",
+      "uk": "Зелений річковий каньйон зі скельними церквами й тінистою пішохідною стежкою.",
+      "ar": "وادٍ نهري أخضر فيه كنائس منحوتة في الصخر وممر مشي مظلل.",
+      "nl": "Groene riviercanyon met rotskerken en een schaduwrijk wandelpad."
     },
     "best_time": {
       "en": "Spring and autumn are most comfortable; start in the morning.",
       "de": "Frühling und Herbst sind am angenehmsten; morgens starten.",
       "ru": "Весна и осень комфортнее всего; начинайте с утра.",
-      "tr": "İlkbahar ve sonbahar en rahatıdır; sabah başlayın."
+      "tr": "İlkbahar ve sonbahar en rahatıdır; sabah başlayın.",
+      "pl": "Wiosna i jesień są najwygodniejsze; zacznij rano.",
+      "uk": "Весна й осінь найкомфортніші; починайте зранку.",
+      "ar": "الربيع والخريف أكثر راحة؛ ابدأ في الصباح.",
+      "nl": "Lente en herfst zijn het aangenaamst; begin 's ochtends."
     },
     "getting_there": {
       "en": "About 80 km from Göreme; best by tour or rental car. Entry points and fees vary – check locally.",
       "de": "Etwa 80 km von Göreme; am besten mit Tour oder Mietwagen. Zugänge und Gebühren variieren – vor Ort prüfen.",
       "ru": "Около 80 км от Гёреме; лучше всего на туре или арендованной машине. Входы и плата различаются – уточните на месте.",
-      "tr": "Göreme'den yaklaşık 80 km; tur veya kiralık araçla en iyisi. Girişler ve ücretler değişir; yerinde kontrol edin."
+      "tr": "Göreme'den yaklaşık 80 km; tur veya kiralık araçla en iyisi. Girişler ve ücretler değişir; yerinde kontrol edin.",
+      "pl": "Około 80 km od Göreme; najlepiej wycieczką lub wynajętym samochodem. Punkty wejścia i opłaty różnią się – sprawdź na miejscu.",
+      "uk": "Близько 80 км від Гьореме; найкраще екскурсією чи орендованим авто. Точки входу й плата різняться — уточніть на місці.",
+      "ar": "نحو 80 كم من غوريمه؛ الأفضل بجولة أو سيارة مستأجرة. تختلف نقاط الدخول والرسوم – تحقق محليا.",
+      "nl": "Ongeveer 80 km van Göreme; het best met een excursie of huurauto. Toegangspunten en kosten verschillen – vraag het ter plaatse."
     },
     "entry": {
       "fee": "paid",
@@ -553,14 +797,22 @@
         "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
         "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
         "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
-        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin.",
+        "pl": "Wymagany jest bilet. Cena i godziny otwarcia nie są tu potwierdzone – sprawdź oficjalne źródło przed wyjazdem.",
+        "uk": "Потрібен квиток. Ціна й години роботи тут не підтверджені — перевірте офіційне джерело перед поїздкою.",
+        "ar": "التذكرة مطلوبة. السعر وساعات العمل غير مؤكدين هنا – تحقق من المصدر الرسمي قبل الذهاب.",
+        "nl": "Een ticket is vereist. Prijs en openingstijden zijn hier niet bevestigd – controleer de officiële bron voordat je gaat."
       }
     },
     "accessibility": {
       "en": "Natural terrain: paths can be rough, steep or slippery. Not step-free; check conditions locally and take water.",
       "de": "Naturgelände: Wege können uneben, steil oder rutschig sein. Nicht stufenlos; Bedingungen vor Ort prüfen und Wasser mitnehmen.",
       "ru": "Природная местность: тропы могут быть неровными, крутыми или скользкими. Без ступеней не обойтись; уточните условия на месте и возьмите воду.",
-      "tr": "Doğal arazi: patikalar engebeli, dik veya kaygan olabilir. Basamaksız değildir; koşulları yerinde kontrol edin, su alın."
+      "tr": "Doğal arazi: patikalar engebeli, dik veya kaygan olabilir. Basamaksız değildir; koşulları yerinde kontrol edin, su alın.",
+      "pl": "Naturalny teren: ścieżki mogą być wyboiste, strome lub śliskie. Bez dostępu bez schodów; sprawdź warunki na miejscu i zabierz wodę.",
+      "uk": "Природна місцевість: стежки можуть бути грубими, крутими чи слизькими. Безбар'єрного доступу немає; уточніть умови на місці й візьміть воду.",
+      "ar": "تضاريس طبيعية: قد تكون الممرات وعرة أو شديدة الانحدار أو زلقة. لا يوجد وصول بلا درج؛ تحقق من الأحوال محليا وأحضر ماء.",
+      "nl": "Natuurlijk terrein: paden kunnen ruw, steil of glad zijn. Niet trapvrij; controleer de omstandigheden ter plaatse en neem water mee."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -582,31 +834,51 @@
       "en": "Rose Valley and Red Valley hike",
       "de": "Wanderung durch Rose Valley und Red Valley",
       "ru": "Пеший маршрут по Розовой и Красной долинам",
-      "tr": "Gül Vadisi ve Kızıl Vadi yürüyüşü"
+      "tr": "Gül Vadisi ve Kızıl Vadi yürüyüşü",
+      "pl": "Wędrówka po Dolinie Różanej i Czerwonej",
+      "uk": "Піший похід Трояндовою та Червоною долинами",
+      "ar": "مسار المشي في وادي الورد والوادي الأحمر",
+      "nl": "Wandeling door de Rozenvallei en de Rode Vallei"
     },
     "summary": {
       "en": "Walking trails through valleys of rose-coloured and red rock, past rock churches and viewpoints. Sunset hikes are popular. Trails are marked in places but not everywhere; take a map and water, or join a guided walk.",
       "de": "Wanderwege durch Täler mit rosafarbenem und rotem Gestein, vorbei an Felsenkirchen und Aussichtspunkten. Wanderungen zum Sonnenuntergang sind beliebt. Die Wege sind stellenweise markiert, aber nicht überall; nehmen Sie eine Karte und Wasser mit oder schließen Sie sich einer geführten Wanderung an.",
       "ru": "Пешие тропы по долинам розовых и красных скал мимо скальных церквей и смотровых площадок. Закатные прогулки популярны. Тропы размечены местами, но не везде; возьмите карту и воду или присоединитесь к экскурсии с гидом.",
-      "tr": "Pembe ve kırmızı kayalı vadilerde, kaya kiliselerinin ve manzara noktalarının yanından geçen yürüyüş yolları. Gün batımı yürüyüşleri popülerdir. Yollar yer yer işaretlidir ama her yerde değil; harita ve su alın ya da rehberli bir yürüyüşe katılın."
+      "tr": "Pembe ve kırmızı kayalı vadilerde, kaya kiliselerinin ve manzara noktalarının yanından geçen yürüyüş yolları. Gün batımı yürüyüşleri popülerdir. Yollar yer yer işaretlidir ama her yerde değil; harita ve su alın ya da rehberli bir yürüyüşe katılın.",
+      "pl": "Szlaki piesze przez doliny różowej i czerwonej skały, obok kościołów skalnych i punktów widokowych. Popularne są wędrówki o zachodzie słońca. Szlaki są miejscami oznakowane, ale nie wszędzie; weź mapę i wodę lub dołącz do wycieczki z przewodnikiem.",
+      "uk": "Піші стежки долинами рожевих і червоних скель повз скельні церкви та оглядові майданчики. Популярні походи на захід сонця. Стежки місцями позначені, але не скрізь; візьміть мапу й воду або приєднайтеся до екскурсії з гідом.",
+      "ar": "مسارات مشي عبر وديان صخور وردية وحمراء، تمر بكنائس صخرية ونقاط مشاهدة. تحظى رحلات المشي عند الغروب بشعبية. المسارات معلَّمة في بعض الأماكن لا في كلها؛ أحضر خريطة وماء أو انضم إلى جولة مشي مع مرشد.",
+      "nl": "Wandelpaden door valleien van rozekleurig en rood gesteente, langs rotskerken en uitkijkpunten. Wandelingen bij zonsondergang zijn populair. Paden zijn op sommige plekken gemarkeerd maar niet overal; neem een kaart en water mee of sluit aan bij een begeleide wandeling."
     },
     "ozet": {
       "en": "Walking trails through rose-coloured rock, rock churches and sunset viewpoints.",
       "de": "Wanderwege durch rosafarbene Felsen, Felsenkirchen und Sonnenuntergangs-Aussichtspunkte.",
       "ru": "Пешие тропы среди розовых скал, скальные церкви и закатные смотровые.",
-      "tr": "Pembe kayalar, kaya kiliseleri ve gün batımı seyir noktalarında yürüyüş yolları."
+      "tr": "Pembe kayalar, kaya kiliseleri ve gün batımı seyir noktalarında yürüyüş yolları.",
+      "pl": "Szlaki piesze przez różową skałę, kościoły skalne i punkty widokowe na zachód słońca.",
+      "uk": "Піші стежки крізь рожеву скелю, скельні церкви й оглядові майданчики для заходу сонця.",
+      "ar": "مسارات مشي عبر صخور وردية وكنائس صخرية ونقاط مشاهدة للغروب.",
+      "nl": "Wandelpaden door rozekleurig gesteente, rotskerken en uitkijkpunten voor de zonsondergang."
     },
     "best_time": {
       "en": "Morning or the two hours before sunset; avoid midday heat.",
       "de": "Vormittags oder in den zwei Stunden vor Sonnenuntergang; die Mittagshitze meiden.",
       "ru": "Утром или за два часа до заката; избегайте полуденной жары.",
-      "tr": "Sabah ya da gün batımından önceki iki saat; öğle sıcağından kaçının."
+      "tr": "Sabah ya da gün batımından önceki iki saat; öğle sıcağından kaçının.",
+      "pl": "Rano lub dwie godziny przed zachodem słońca; unikaj południowego upału.",
+      "uk": "Зранку або за дві години до заходу сонця; уникайте полуденної спеки.",
+      "ar": "في الصباح أو في الساعتين قبل الغروب؛ تجنب حر الظهيرة.",
+      "nl": "'s Ochtends of de twee uur vóór zonsondergang; vermijd de middaghitte."
     },
     "getting_there": {
       "en": "Trailheads are a short drive or walk from Göreme or Çavuşin. Route details are approximate – ask your hotel or a guide.",
       "de": "Die Ausgangspunkte liegen eine kurze Fahrt oder einen Fußweg von Göreme oder Çavuşin entfernt. Routendetails sind ungefähr – fragen Sie Ihr Hotel oder einen Guide.",
       "ru": "Начало маршрутов – недалеко от Гёреме или Чавушина на машине или пешком. Подробности маршрута приблизительны – спросите в отеле или у гида.",
-      "tr": "Başlangıç noktaları Göreme veya Çavuşin'den kısa bir araba ya da yürüyüş mesafesindedir. Güzergâh ayrıntıları yaklaşıktır; otelinize veya bir rehbere sorun."
+      "tr": "Başlangıç noktaları Göreme veya Çavuşin'den kısa bir araba ya da yürüyüş mesafesindedir. Güzergâh ayrıntıları yaklaşıktır; otelinize veya bir rehbere sorun.",
+      "pl": "Początki szlaków są w krótkiej jeździe lub spacerze od Göreme lub Çavuşin. Szczegóły trasy są przybliżone – zapytaj w hotelu lub przewodnika.",
+      "uk": "Початки стежок — на невеликій відстані пішки чи авто від Гьореме або Чавушина. Деталі маршруту приблизні — запитайте в готелі чи в гіда.",
+      "ar": "بدايات المسارات على بعد مشي أو قيادة قصيرة من غوريمه أو تشاوشين. تفاصيل المسار تقريبية – اسأل فندقك أو مرشدا.",
+      "nl": "De startpunten liggen op korte rij- of loopafstand van Göreme of Çavuşin. Routedetails zijn bij benadering – vraag het je hotel of een gids."
     },
     "entry": {
       "fee": "free",
@@ -616,14 +888,22 @@
         "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
         "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
         "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
-        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin.",
+        "pl": "Wstęp bezpłatny. Godziny otwarcia i ewentualne dodatkowe opłaty nie są tu potwierdzone – sprawdź na miejscu.",
+        "uk": "Вхід безкоштовний. Години роботи й можливі додаткові збори тут не підтверджені — уточніть на місці.",
+        "ar": "الدخول مجاني. ساعات العمل وأي رسوم إضافية غير مؤكدة هنا – تحقق محليا.",
+        "nl": "Gratis toegang. Openingstijden en eventuele extra kosten zijn hier niet bevestigd – vraag het ter plaatse."
       }
     },
     "accessibility": {
       "en": "Natural terrain: paths can be rough, steep or slippery. Not step-free; check conditions locally and take water.",
       "de": "Naturgelände: Wege können uneben, steil oder rutschig sein. Nicht stufenlos; Bedingungen vor Ort prüfen und Wasser mitnehmen.",
       "ru": "Природная местность: тропы могут быть неровными, крутыми или скользкими. Без ступеней не обойтись; уточните условия на месте и возьмите воду.",
-      "tr": "Doğal arazi: patikalar engebeli, dik veya kaygan olabilir. Basamaksız değildir; koşulları yerinde kontrol edin, su alın."
+      "tr": "Doğal arazi: patikalar engebeli, dik veya kaygan olabilir. Basamaksız değildir; koşulları yerinde kontrol edin, su alın.",
+      "pl": "Naturalny teren: ścieżki mogą być wyboiste, strome lub śliskie. Bez dostępu bez schodów; sprawdź warunki na miejscu i zabierz wodę.",
+      "uk": "Природна місцевість: стежки можуть бути грубими, крутими чи слизькими. Безбар'єрного доступу немає; уточніть умови на місці й візьміть воду.",
+      "ar": "تضاريس طبيعية: قد تكون الممرات وعرة أو شديدة الانحدار أو زلقة. لا يوجد وصول بلا درج؛ تحقق من الأحوال محليا وأحضر ماء.",
+      "nl": "Natuurlijk terrein: paden kunnen ruw, steil of glad zijn. Niet trapvrij; controleer de omstandigheden ter plaatse en neem water mee."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,

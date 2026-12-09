@@ -12,7 +12,7 @@ WHAT YOU GET
 • Practical: transport, AntalyaKart, taxis, pharmacies on duty, tipping, how to check a fair price, culture and safety tips.
 • Money: currency converter (saves the last rates for offline use) and tip calculator.
 • Emergency: one tap to 112 and tips for lost items and common problems.
-• Four languages: English, German, Russian and Turkish.
+• Eight languages: English, German, Russian, Turkish, Polish, Ukrainian, Arabic (right-to-left) and Dutch.
 • Dark mode, three text sizes and screen-reader support.
 
 HONEST BY DESIGN

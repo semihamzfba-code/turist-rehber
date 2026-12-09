@@ -50,7 +50,7 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] Faz sonu: build + test, PR #5, main'e birleştirme, yayın linki
 
 ## FAZ 6 – Android (Google Play)
-- [x] Capacitor ile Android projesi; uygulama adı, paket adı (com.YERTUTUCU.turistrehber), ikon, açılış ekranı (imzalı .aab yerelde derlenip doğrulandı; paket adı yer tutucu → yayından önce değişmeli, bkz. ANDROID.md)
+- [x] Capacitor ile Android projesi; uygulama adı, paket adı (com.semihamzfba.turistrehber), ikon, açılış ekranı (imzalı .aab yerelde derlenip doğrulandı; paket adı sonradan com.semihamzfba.turistrehber yapıldı)
 - [x] GitHub Actions ile imzalı .aab; keystore/şifreler yalnızca GitHub Secrets; telefondan yapılabilir adım adım README anlatımı
 - [x] Mağaza metinleri (4 dil): kısa açıklama, uzun açıklama, anahtar kelimeler
 - [x] Mağaza ekran görüntüleri (telefon boyutu, 4-6 adet) ve özellik görseli

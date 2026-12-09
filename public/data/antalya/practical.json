@@ -7,13 +7,21 @@
       "en": "Money",
       "de": "Geld",
       "ru": "Деньги",
-      "tr": "Para"
+      "tr": "Para",
+      "pl": "Pieniądze",
+      "uk": "Гроші",
+      "ar": "المال",
+      "nl": "Geld"
     },
     "body": {
       "en": "The currency is the Turkish lira (TRY, ₺). Cards are widely accepted in cities and tourist areas; keep some cash for small shops, markets and minibuses. Exchange money at banks or licensed exchange offices, not with street offers.",
       "de": "Die Währung ist die Türkische Lira (TRY, ₺). Karten werden in Städten und Touristengebieten meist akzeptiert; etwas Bargeld ist für kleine Läden, Märkte und Minibusse sinnvoll. Wechseln Sie Geld bei Banken oder zugelassenen Wechselstuben, nicht bei Angeboten auf der Straße.",
       "ru": "Валюта – турецкая лира (TRY, ₺). В городах и туристических зонах карты принимают широко; немного наличных пригодится для небольших магазинов, рынков и маршруток. Меняйте деньги в банках или лицензированных обменных пунктах, а не с рук на улице.",
-      "tr": "Para birimi Türk lirasıdır (TRY, ₺). Şehirlerde ve turistik bölgelerde kartlar yaygın olarak kabul edilir; küçük dükkânlar, pazarlar ve dolmuşlar için biraz nakit bulundurun. Parayı bankalarda veya ruhsatlı döviz bürolarında bozdurun, sokaktaki tekliflerle değil."
+      "tr": "Para birimi Türk lirasıdır (TRY, ₺). Şehirlerde ve turistik bölgelerde kartlar yaygın olarak kabul edilir; küçük dükkânlar, pazarlar ve dolmuşlar için biraz nakit bulundurun. Parayı bankalarda veya ruhsatlı döviz bürolarında bozdurun, sokaktaki tekliflerle değil.",
+      "pl": "Walutą jest turecka lira (TRY, ₺). Karty są powszechnie akceptowane w miastach i miejscach turystycznych; miej trochę gotówki na małe sklepy, targi i minibusy. Wymieniaj pieniądze w bankach lub licencjonowanych kantorach, nie u ludzi z ulicy.",
+      "uk": "Валюта — турецька ліра (TRY, ₺). Картки широко приймають у містах і туристичних зонах; майте трохи готівки для дрібних крамниць, ринків і маршруток. Обмінюйте гроші в банках або ліцензованих обмінниках, а не в пропозицій на вулиці.",
+      "ar": "العملة هي الليرة التركية (TRY, ₺). تُقبل البطاقات على نطاق واسع في المدن والمناطق السياحية؛ احتفظ ببعض النقد للمتاجر الصغيرة والأسواق والميني باصات. غيّر النقود في البنوك أو مكاتب الصرافة المرخّصة لا مع عروض الشارع.",
+      "nl": "De munteenheid is de Turkse lira (TRY, ₺). Pinpassen worden in steden en toeristengebieden breed geaccepteerd; houd wat contant geld voor kleine winkels, markten en minibussen. Wissel geld bij banken of erkende wisselkantoren, niet bij aanbiedingen op straat."
     }
   },
   {
@@ -24,13 +32,21 @@
       "en": "Electricity",
       "de": "Strom",
       "ru": "Электричество",
-      "tr": "Elektrik"
+      "tr": "Elektrik",
+      "pl": "Prąd",
+      "uk": "Електрика",
+      "ar": "الكهرباء",
+      "nl": "Elektriciteit"
     },
     "body": {
       "en": "230 V, 50 Hz. Sockets take the standard European two-round-pin plug (types C and F). Visitors from the UK, US and other regions usually need an adapter.",
       "de": "230 V, 50 Hz. Die Steckdosen nehmen den europäischen Standardstecker mit zwei runden Stiften (Typ C und F). Gäste aus Großbritannien, den USA und anderen Regionen brauchen meist einen Adapter.",
       "ru": "230 В, 50 Гц. Розетки рассчитаны на стандартную европейскую вилку с двумя круглыми штырями (типы C и F). Гостям из Великобритании, США и других регионов обычно нужен переходник.",
-      "tr": "230 V, 50 Hz. Prizler standart Avrupa tipi, iki yuvarlak uçlu fişe uygundur (C ve F tipi). Birleşik Krallık, ABD ve diğer bölgelerden gelenlerin genellikle adaptöre ihtiyacı olur."
+      "tr": "230 V, 50 Hz. Prizler standart Avrupa tipi, iki yuvarlak uçlu fişe uygundur (C ve F tipi). Birleşik Krallık, ABD ve diğer bölgelerden gelenlerin genellikle adaptöre ihtiyacı olur.",
+      "pl": "230 V, 50 Hz. Gniazdka przyjmują standardową europejską wtyczkę z dwoma okrągłymi bolcami (typy C i F). Odwiedzający z Wielkiej Brytanii, USA i innych regionów zwykle potrzebują adaptera.",
+      "uk": "230 В, 50 Гц. Розетки підходять до стандартної європейської вилки з двома круглими штирями (типи C і F). Відвідувачам із Великої Британії, США та інших регіонів зазвичай потрібен адаптер.",
+      "ar": "230 فولت، 50 هرتز. تناسب المقابس القابس الأوروبي القياسي بدبوسين دائريين (النوعان C وF). يحتاج الزوار من بريطانيا والولايات المتحدة ومناطق أخرى عادة إلى محوّل.",
+      "nl": "230 V, 50 Hz. De stopcontacten passen bij de standaard Europese stekker met twee ronde pennen (type C en F). Bezoekers uit het VK, de VS en andere regio's hebben meestal een adapter nodig."
     }
   },
   {
@@ -41,13 +57,21 @@
       "en": "Emergency number",
       "de": "Notrufnummer",
       "ru": "Номер экстренной помощи",
-      "tr": "Acil durum numarası"
+      "tr": "Acil durum numarası",
+      "pl": "Numer alarmowy",
+      "uk": "Номер екстреної допомоги",
+      "ar": "رقم الطوارئ",
+      "nl": "Alarmnummer"
     },
     "body": {
       "en": "Dial 112 for ambulance, police and fire. Operators may not speak your language – stay calm, say where you are and the one word you need (“ambulance”, “police”, “fire”).",
       "de": "Wählen Sie 112 für Rettungsdienst, Polizei und Feuerwehr. Die Mitarbeiter sprechen eventuell nicht Ihre Sprache – bleiben Sie ruhig, nennen Sie Ihren Standort und das eine nötige Wort („Ambulance“, „Police“, „Fire“).",
       "ru": "Набирайте 112 – скорая, полиция и пожарные. Оператор может не говорить на вашем языке: сохраняйте спокойствие, назовите место и нужное слово («ambulance», «police», «fire»).",
-      "tr": "Ambulans, polis ve itfaiye için 112'yi arayın. Operatör dilinizi bilmeyebilir; sakin kalın, bulunduğunuz yeri ve ihtiyacınız olan kelimeyi söyleyin (“ambulance”, “police”, “fire”)."
+      "tr": "Ambulans, polis ve itfaiye için 112'yi arayın. Operatör dilinizi bilmeyebilir; sakin kalın, bulunduğunuz yeri ve ihtiyacınız olan kelimeyi söyleyin (“ambulance”, “police”, “fire”).",
+      "pl": "Zadzwoń pod 112 po karetkę, policję i straż pożarną. Operatorzy mogą nie mówić w Twoim języku – zachowaj spokój, powiedz, gdzie jesteś, i jedno potrzebne słowo („karetka”, „policja”, „pożar”).",
+      "uk": "Телефонуйте 112 — швидка, поліція, пожежна служба. Оператори можуть не говорити вашою мовою — збережіть спокій, скажіть, де ви, і одне потрібне слово («швидка», «поліція», «пожежа»).",
+      "ar": "اتصل بـ 112 للإسعاف والشرطة والإطفاء. قد لا يتحدث المشغّلون لغتك – حافظ على هدوئك وقل أين أنت والكلمة التي تحتاجها («إسعاف» أو «شرطة» أو «حريق»).",
+      "nl": "Bel 112 voor ambulance, politie en brandweer. De telefonisten spreken misschien je taal niet – blijf kalm, zeg waar je bent en het ene woord dat je nodig hebt (“ambulance”, “politie”, “brand”)."
     }
   },
   {
@@ -58,13 +82,21 @@
       "en": "Drinking water",
       "de": "Trinkwasser",
       "ru": "Питьевая вода",
-      "tr": "İçme suyu"
+      "tr": "İçme suyu",
+      "pl": "Woda pitna",
+      "uk": "Питна вода",
+      "ar": "مياه الشرب",
+      "nl": "Drinkwater"
     },
     "body": {
       "en": "Visitors are generally advised to drink bottled or filtered water rather than straight from the tap. Bottled water is cheap and sold everywhere. In summer drink more than you think you need.",
       "de": "Gästen wird allgemein geraten, abgefülltes oder gefiltertes Wasser statt direkt aus dem Hahn zu trinken. Wasser in Flaschen ist günstig und überall erhältlich. Im Sommer trinken Sie mehr, als Sie meinen zu brauchen.",
       "ru": "Туристам обычно советуют пить бутилированную или фильтрованную воду, а не из-под крана. Бутилированная вода недорога и продаётся везде. Летом пейте больше, чем кажется нужным.",
-      "tr": "Ziyaretçilere genellikle musluktan değil, şişe veya filtrelenmiş su içmeleri önerilir. Şişe suyu ucuzdur ve her yerde satılır. Yazın ihtiyacınız olduğunu düşündüğünüzden fazla için."
+      "tr": "Ziyaretçilere genellikle musluktan değil, şişe veya filtrelenmiş su içmeleri önerilir. Şişe suyu ucuzdur ve her yerde satılır. Yazın ihtiyacınız olduğunu düşündüğünüzden fazla için.",
+      "pl": "Odwiedzającym zazwyczaj zaleca się pić wodę butelkowaną lub filtrowaną, a nie prosto z kranu. Woda butelkowana jest tania i sprzedawana wszędzie. Latem pij więcej, niż Ci się wydaje, że potrzebujesz.",
+      "uk": "Відвідувачам зазвичай радять пити воду з пляшок або фільтровану, а не прямо з-під крана. Бутильована вода дешева й продається скрізь. Улітку пийте більше, ніж здається потрібним.",
+      "ar": "يُنصح الزوار عموما بشرب الماء المعبأ أو المفلتر بدل الشرب مباشرة من الصنبور. الماء المعبأ رخيص ويُباع في كل مكان. اشرب في الصيف أكثر مما تظن أنك تحتاج.",
+      "nl": "Bezoekers wordt over het algemeen geadviseerd flessen- of gefilterd water te drinken in plaats van rechtstreeks uit de kraan. Flessenwater is goedkoop en overal te koop. Drink in de zomer meer dan je denkt nodig te hebben."
     }
   },
   {
@@ -75,13 +107,21 @@
       "en": "Sun and heat",
       "de": "Sonne und Hitze",
       "ru": "Солнце и жара",
-      "tr": "Güneş ve sıcak"
+      "tr": "Güneş ve sıcak",
+      "pl": "Słońce i upał",
+      "uk": "Сонце й спека",
+      "ar": "الشمس والحر",
+      "nl": "Zon en hitte"
     },
     "body": {
       "en": "Summers are hot. Use sun cream, a hat and sunglasses, rest in shade around midday, and plan outdoor sightseeing for the morning or late afternoon. Dizziness, headache or nausea can be signs of heat illness – move to shade, cool down and drink.",
       "de": "Die Sommer sind heiß. Verwenden Sie Sonnencreme, Hut und Sonnenbrille, ruhen Sie mittags im Schatten und legen Sie Besichtigungen im Freien auf den Vormittag oder späten Nachmittag. Schwindel, Kopfschmerz oder Übelkeit können Anzeichen einer Hitzeerkrankung sein – gehen Sie in den Schatten, kühlen Sie sich ab und trinken Sie.",
       "ru": "Лето жаркое. Пользуйтесь солнцезащитным кремом, головным убором и очками, в полдень отдыхайте в тени, а осмотр на открытом воздухе планируйте на утро или поздний день. Головокружение, головная боль или тошнота могут быть признаками перегрева – уйдите в тень, охладитесь и пейте.",
-      "tr": "Yazlar sıcaktır. Güneş kremi, şapka ve güneş gözlüğü kullanın, öğle saatlerinde gölgede dinlenin, açık hava gezilerini sabaha veya geç öğleden sonraya planlayın. Baş dönmesi, baş ağrısı veya mide bulantısı sıcak çarpmasının belirtisi olabilir; gölgeye geçin, serinleyin ve su için."
+      "tr": "Yazlar sıcaktır. Güneş kremi, şapka ve güneş gözlüğü kullanın, öğle saatlerinde gölgede dinlenin, açık hava gezilerini sabaha veya geç öğleden sonraya planlayın. Baş dönmesi, baş ağrısı veya mide bulantısı sıcak çarpmasının belirtisi olabilir; gölgeye geçin, serinleyin ve su için.",
+      "pl": "Lata są gorące. Używaj kremu z filtrem, czapki i okularów przeciwsłonecznych, odpoczywaj w cieniu około południa i planuj zwiedzanie na świeżym powietrzu na rano lub późne popołudnie. Zawroty głowy, ból głowy lub nudności mogą być objawami udaru cieplnego – przejdź w cień, ochłodź się i pij.",
+      "uk": "Літо спекотне. Користуйтеся сонцезахисним кремом, капелюхом і сонцезахисними окулярами, відпочивайте в тіні близько полудня й плануйте огляд просто неба на ранок або пізній день. Запаморочення, головний біль чи нудота можуть бути ознаками теплового удару — перейдіть у тінь, охолодьтеся й пийте.",
+      "ar": "الصيف حار. استخدم كريما واقيا من الشمس وقبعة ونظارات شمسية، واسترح في الظل وقت الظهيرة، وخطط للتجول في الهواء الطلق صباحا أو في أواخر العصر. قد يدل الدوار أو الصداع أو الغثيان على ضربة حرارة – انتقل إلى الظل وبرّد جسمك واشرب.",
+      "nl": "De zomers zijn heet. Gebruik zonnecrème, een hoed en een zonnebril, rust rond het middaguur in de schaduw en plan buitenactiviteiten 's ochtends of laat in de middag. Duizeligheid, hoofdpijn of misselijkheid kunnen tekenen zijn van een hitteziekte – ga naar de schaduw, koel af en drink."
     }
   },
   {
@@ -92,13 +132,21 @@
       "en": "Visiting mosques",
       "de": "Moscheen besuchen",
       "ru": "Посещение мечетей",
-      "tr": "Camileri ziyaret"
+      "tr": "Camileri ziyaret",
+      "pl": "Zwiedzanie meczetów",
+      "uk": "Відвідування мечетей",
+      "ar": "زيارة المساجد",
+      "nl": "Moskeeën bezoeken"
     },
     "body": {
       "en": "Cover shoulders and knees, and women usually carry a scarf to cover their hair. Take off your shoes at the entrance, speak quietly, and avoid visiting during prayer times. Ask before taking photos of people praying.",
       "de": "Bedecken Sie Schultern und Knie; Frauen haben meist ein Tuch für das Haar dabei. Schuhe am Eingang ausziehen, leise sprechen und Gebetszeiten meiden. Fragen Sie, bevor Sie betende Menschen fotografieren.",
       "ru": "Закройте плечи и колени; женщинам обычно нужен платок для волос. Снимайте обувь у входа, говорите тихо и избегайте времени молитвы. Спрашивайте разрешения, прежде чем фотографировать молящихся.",
-      "tr": "Omuz ve dizleri örtün; kadınlar genellikle saçlarını örtmek için bir eşarp taşır. Girişte ayakkabıları çıkarın, sessiz konuşun ve namaz vakitlerinden kaçının. Namaz kılanları fotoğraflamadan önce izin isteyin."
+      "tr": "Omuz ve dizleri örtün; kadınlar genellikle saçlarını örtmek için bir eşarp taşır. Girişte ayakkabıları çıkarın, sessiz konuşun ve namaz vakitlerinden kaçının. Namaz kılanları fotoğraflamadan önce izin isteyin.",
+      "pl": "Zakryj ramiona i kolana, a kobiety zwykle mają chustę do zakrycia włosów. Zdejmij buty przy wejściu, mów cicho i unikaj wizyt w czasie modlitwy. Przed fotografowaniem modlących się osób zapytaj o zgodę.",
+      "uk": "Прикрийте плечі та коліна, а жінки зазвичай мають із собою хустку, щоб накрити волосся. Зніміть взуття біля входу, говоріть тихо й не заходьте під час молитви. Питайте дозволу, перш ніж фотографувати людей, які моляться.",
+      "ar": "غطِّ كتفيك وركبتيك، وعادة تحمل النساء وشاحا لتغطية الشعر. اخلع حذاءك عند المدخل وتحدث بهدوء وتجنب الزيارة في أوقات الصلاة. اسأل قبل تصوير من يصلّون.",
+      "nl": "Bedek schouders en knieën; vrouwen hebben meestal een sjaal bij om hun haar te bedekken. Doe bij de ingang je schoenen uit, praat zacht en bezoek geen moskee tijdens gebedstijden. Vraag toestemming voordat je biddende mensen fotografeert."
     }
   },
   {
@@ -109,13 +157,21 @@
       "en": "Entry rules",
       "de": "Einreise",
       "ru": "Въезд",
-      "tr": "Giriş kuralları"
+      "tr": "Giriş kuralları",
+      "pl": "Zasady wjazdu",
+      "uk": "Правила в'їзду",
+      "ar": "قواعد الدخول",
+      "nl": "Inreisregels"
     },
     "body": {
       "en": "Visa and passport rules depend on your nationality and change. Check the official government e-visa and foreign ministry pages before you travel.",
       "de": "Visa- und Passregeln hängen von Ihrer Staatsangehörigkeit ab und ändern sich. Prüfen Sie vor der Reise die offiziellen Seiten der Regierung (E-Visum) und des Auswärtigen Amts.",
       "ru": "Правила визы и паспорта зависят от вашего гражданства и меняются. Перед поездкой проверьте официальные государственные страницы по электронной визе и сайт МИД.",
-      "tr": "Vize ve pasaport kuralları uyruğunuza göre değişir ve güncellenir. Seyahatten önce resmî e-vize ve dışişleri sayfalarını kontrol edin."
+      "tr": "Vize ve pasaport kuralları uyruğunuza göre değişir ve güncellenir. Seyahatten önce resmî e-vize ve dışişleri sayfalarını kontrol edin.",
+      "pl": "Zasady dotyczące wiz i paszportów zależą od Twojego obywatelstwa i się zmieniają. Przed podróżą sprawdź oficjalne strony rządowe dotyczące e-wizy i ministerstwa spraw zagranicznych.",
+      "uk": "Правила щодо віз і паспортів залежать від вашого громадянства й змінюються. Перед поїздкою перевірте офіційні урядові сторінки про е-візу та сторінки міністерства закордонних справ.",
+      "ar": "تعتمد قواعد التأشيرة وجواز السفر على جنسيتك وتتغير. تحقق من صفحات الحكومة الرسمية للتأشيرة الإلكترونية ووزارة الخارجية قبل السفر.",
+      "nl": "Visum- en paspoortregels hangen af van je nationaliteit en veranderen. Raadpleeg vóór je reis de officiële e-visum- en ministeriepagina's."
     }
   },
   {
@@ -126,13 +182,21 @@
       "en": "Time and language",
       "de": "Zeit und Sprache",
       "ru": "Время и язык",
-      "tr": "Saat ve dil"
+      "tr": "Saat ve dil",
+      "pl": "Czas i język",
+      "uk": "Час і мова",
+      "ar": "الوقت واللغة",
+      "nl": "Tijd en taal"
     },
     "body": {
       "en": "Turkey uses UTC+3 all year (no daylight saving time). Turkish is the official language; in tourist areas many people also speak English, German or Russian.",
       "de": "Die Türkei nutzt das ganze Jahr UTC+3 (keine Sommerzeit). Amtssprache ist Türkisch; in Touristengebieten sprechen viele auch Englisch, Deutsch oder Russisch.",
       "ru": "В Турции круглый год время UTC+3 (перехода на летнее время нет). Государственный язык – турецкий; в туристических зонах многие говорят также по-английски, по-немецки или по-русски.",
-      "tr": "Türkiye tüm yıl UTC+3 saatini kullanır (yaz saati uygulaması yok). Resmî dil Türkçedir; turistik bölgelerde birçok kişi İngilizce, Almanca veya Rusça da konuşur."
+      "tr": "Türkiye tüm yıl UTC+3 saatini kullanır (yaz saati uygulaması yok). Resmî dil Türkçedir; turistik bölgelerde birçok kişi İngilizce, Almanca veya Rusça da konuşur.",
+      "pl": "Turcja używa UTC+3 przez cały rok (bez czasu letniego). Językiem urzędowym jest turecki; w miejscach turystycznych wiele osób mówi też po angielsku, niemiecku lub rosyjsku.",
+      "uk": "Туреччина живе за UTC+3 цілий рік (без переходу на літній час). Офіційна мова — турецька; у туристичних місцях багато людей також говорять англійською, німецькою чи російською.",
+      "ar": "تعتمد تركيا التوقيت UTC+3 طوال العام (دون توقيت صيفي). التركية هي اللغة الرسمية؛ وفي المناطق السياحية يتحدث كثيرون أيضا الإنجليزية أو الألمانية أو الروسية.",
+      "nl": "Turkije hanteert het hele jaar UTC+3 (geen zomertijd). Turks is de officiële taal; in toeristische gebieden spreken veel mensen ook Engels, Duits of Russisch."
     }
   },
   {
@@ -143,13 +207,21 @@
       "en": "Airport",
       "de": "Flughafen",
       "ru": "Аэропорт",
-      "tr": "Havalimanı"
+      "tr": "Havalimanı",
+      "pl": "Lotnisko",
+      "uk": "Аеропорт",
+      "ar": "المطار",
+      "nl": "Luchthaven"
     },
     "body": {
       "en": "Antalya Airport (AYT) lies roughly 10–15 km east of the city centre. Taxi, airport shuttle or a hotel transfer are the usual ways in. See “Getting around” for the options.",
       "de": "Der Flughafen Antalya (AYT) liegt etwa 10–15 km östlich des Stadtzentrums. Üblich sind Taxi, Flughafenshuttle oder Hotelabholung. Optionen finden Sie unter „Unterwegs“.",
       "ru": "Аэропорт Антальи (AYT) находится примерно в 10–15 км к востоку от центра. Обычно добираются на такси, аэропортовом шаттле или по трансферу от отеля. Варианты – в разделе «Транспорт».",
-      "tr": "Antalya Havalimanı (AYT) şehir merkezinin yaklaşık 10–15 km doğusundadır. Taksi, havalimanı servisi veya otel transferi olağan yollardır. Seçenekler için “Ulaşım” bölümüne bakın."
+      "tr": "Antalya Havalimanı (AYT) şehir merkezinin yaklaşık 10–15 km doğusundadır. Taksi, havalimanı servisi veya otel transferi olağan yollardır. Seçenekler için “Ulaşım” bölümüne bakın.",
+      "pl": "Lotnisko Antalya (AYT) leży około 10–15 km na wschód od centrum miasta. Zwykle dojeżdża się taksówką, autobusem lotniskowym lub transferem z hotelu. Opcje znajdziesz w „Jak się poruszać”.",
+      "uk": "Аеропорт Анталії (AYT) розташований приблизно за 10–15 км на схід від центру міста. Зазвичай туди добираються таксі, аеропортним шатлом або трансфером від готелю. Варіанти див. у розділі «Як пересуватися».",
+      "ar": "يقع مطار أنطاليا (AYT) على بعد نحو 10–15 كم شرق وسط المدينة. الطرق المعتادة للوصول إليه تاكسي أو حافلة المطار أو نقل الفندق. انظر «التنقل» لمعرفة الخيارات.",
+      "nl": "Luchthaven Antalya (AYT) ligt ongeveer 10–15 km ten oosten van het stadscentrum. Gebruikelijk zijn taxi, luchthavenshuttle of een hoteltransfer. Zie “Je verplaatsen” voor de opties."
     }
   }
 ]

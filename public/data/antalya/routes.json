@@ -6,19 +6,31 @@
       "en": "Half day",
       "de": "Halber Tag",
       "ru": "Полдня",
-      "tr": "Yarım gün"
+      "tr": "Yarım gün",
+      "pl": "Pół dnia",
+      "uk": "Півдня",
+      "ar": "نصف يوم",
+      "nl": "Halve dag"
     },
     "title": {
       "en": "Old Town Walk",
       "de": "Altstadt-Spaziergang",
       "ru": "Прогулка по Старому городу",
-      "tr": "Eski Şehir Yürüyüşü"
+      "tr": "Eski Şehir Yürüyüşü",
+      "pl": "Spacer po starym mieście",
+      "uk": "Прогулянка старим містом",
+      "ar": "جولة مشي في المدينة القديمة",
+      "nl": "Wandeling door de oude stad"
     },
     "summary": {
       "en": "An easy, mostly flat-to-gentle walk through Kaleiçi from the main gate to the cliff-top viewpoint. Go in the morning or toward evening.",
       "de": "Ein einfacher, überwiegend flacher bis sanft ansteigender Spaziergang durch Kaleiçi vom Haupttor bis zum Aussichtspunkt an der Klippe. Am besten morgens oder gegen Abend.",
       "ru": "Лёгкая прогулка по Калеичи, в основном по ровной или слегка наклонной местности: от главных ворот до смотровой площадки на скале. Лучше утром или ближе к вечеру.",
-      "tr": "Ana kapıdan falez üstündeki manzara noktasına kadar Kaleiçi'nde, çoğunlukla düz ya da hafif eğimli, kolay bir yürüyüş. Sabah veya akşama doğru gidin."
+      "tr": "Ana kapıdan falez üstündeki manzara noktasına kadar Kaleiçi'nde, çoğunlukla düz ya da hafif eğimli, kolay bir yürüyüş. Sabah veya akşama doğru gidin.",
+      "pl": "Łatwy spacer, głównie po płaskim lub łagodnym terenie, przez Kaleiçi od głównej bramy do punktu widokowego na klifie. Idź rano lub pod wieczór.",
+      "uk": "Легка прогулянка здебільшого рівною або пологою місцевістю через Калеїчі від головної брами до оглядового майданчика на скелі. Ідіть зранку або ближче до вечора.",
+      "ar": "جولة سهلة مستوية أو معتدلة الانحدار في معظمها عبر كاليتشي من البوابة الرئيسية إلى نقطة المشاهدة على قمة الجرف. اذهب صباحا أو قرب المساء.",
+      "nl": "Een gemakkelijke wandeling, grotendeels vlak tot licht hellend, door Kaleiçi van de hoofdpoort naar het uitkijkpunt op de klif. Ga 's ochtends of tegen de avond."
     },
     "stops": [
       {
@@ -27,7 +39,11 @@
           "en": "Start at the three-arched gate and step through into the old town.",
           "de": "Beginnen Sie am dreibogigen Tor und gehen Sie in die Altstadt hinein.",
           "ru": "Начните у ворот с тремя арками и войдите в старый город.",
-          "tr": "Üç kemerli kapıdan başlayın ve eski şehre girin."
+          "tr": "Üç kemerli kapıdan başlayın ve eski şehre girin.",
+          "pl": "Zacznij przy bramie z trzema łukami i wejdź do starego miasta.",
+          "uk": "Почніть біля брами з трьома арками й увійдіть до старого міста.",
+          "ar": "ابدأ عند البوابة ذات الأقواس الثلاثة وادخل المدينة القديمة.",
+          "nl": "Begin bij de poort met drie bogen en stap de oude stad in."
         }
       },
       {
@@ -36,7 +52,11 @@
           "en": "Follow the lanes to the fluted minaret; stop for tea nearby.",
           "de": "Folgen Sie den Gassen zum gerillten Minarett; machen Sie in der Nähe eine Teepause.",
           "ru": "По улочкам дойдите до рифлёного минарета; рядом можно выпить чаю.",
-          "tr": "Sokaklardan yivli minareye ilerleyin; yakınlarda çay molası verin."
+          "tr": "Sokaklardan yivli minareye ilerleyin; yakınlarda çay molası verin.",
+          "pl": "Idź uliczkami do żłobkowanego minaretu; w pobliżu zatrzymaj się na herbatę.",
+          "uk": "Ідіть вуличками до рифленого мінарету; поблизу зупиніться випити чаю.",
+          "ar": "اتبع الأزقة إلى المئذنة المضلّعة؛ وتوقف لشرب الشاي قريبا منها.",
+          "nl": "Volg de steegjes naar de gegroefde minaret; stop in de buurt voor een thee."
         }
       },
       {
@@ -45,7 +65,11 @@
           "en": "Wander toward the old harbour; there is no fixed path – let the lanes lead you.",
           "de": "Schlendern Sie Richtung Alter Hafen; es gibt keinen festen Weg – lassen Sie sich von den Gassen leiten.",
           "ru": "Идите к старой гавани; чёткого маршрута нет – доверьтесь улочкам.",
-          "tr": "Eski limana doğru dolaşın; sabit bir yol yok, sokaklar sizi yönlendirsin."
+          "tr": "Eski limana doğru dolaşın; sabit bir yol yok, sokaklar sizi yönlendirsin.",
+          "pl": "Powłócz się w stronę starego portu; nie ma wyznaczonej trasy – pozwól się prowadzić uliczkom.",
+          "uk": "Прогуляйтеся до старої гавані; фіксованого маршруту немає — нехай вас ведуть вулички.",
+          "ar": "تجوّل نحو الميناء القديم؛ لا يوجد مسار محدد – دع الأزقة تقودك.",
+          "nl": "Slenter richting de oude haven; er is geen vaste route – laat de steegjes je leiden."
         }
       },
       {
@@ -54,7 +78,11 @@
           "en": "Finish at the cliff-edge tower for sea views, ideally close to sunset.",
           "de": "Enden Sie am Turm am Klippenrand mit Meerblick, am besten kurz vor Sonnenuntergang.",
           "ru": "Закончите у башни на краю скалы с видом на море, лучше ближе к закату.",
-          "tr": "Falez kenarındaki kulede deniz manzarasıyla bitirin; ideal olarak gün batımına yakın."
+          "tr": "Falez kenarındaki kulede deniz manzarasıyla bitirin; ideal olarak gün batımına yakın.",
+          "pl": "Zakończ przy wieży na krawędzi klifu z widokiem na morze, najlepiej blisko zachodu słońca.",
+          "uk": "Завершіть біля вежі на краю скелі з краєвидами на море, найкраще ближче до заходу сонця.",
+          "ar": "اختم عند البرج على حافة الجرف لإطلالة على البحر، ويفضّل قرب الغروب.",
+          "nl": "Eindig bij de toren op de klifrand met zeezicht, bij voorkeur rond zonsondergang."
         }
       }
     ],
@@ -62,7 +90,11 @@
       "en": "Wear shoes with grip: the stone lanes are polished and slippery. Carry water in summer.",
       "de": "Tragen Sie Schuhe mit Profil: Die Steingassen sind blank poliert und rutschig. Im Sommer Wasser mitnehmen.",
       "ru": "Обувь с протектором: каменные улочки отполированы и скользкие. Летом берите воду.",
-      "tr": "Tabanı tutuşlu ayakkabı giyin: taş sokaklar cilalanmış ve kaygandır. Yazın su taşıyın."
+      "tr": "Tabanı tutuşlu ayakkabı giyin: taş sokaklar cilalanmış ve kaygandır. Yazın su taşıyın.",
+      "pl": "Załóż buty z dobrą przyczepnością: kamienne uliczki są wypolerowane i śliskie. Latem noś ze sobą wodę.",
+      "uk": "Взуйте взуття з добрим зчепленням: кам'яні вулички відполіровані й слизькі. Влітку беріть із собою воду.",
+      "ar": "ارتدِ حذاء بقبضة جيدة: الأزقة الحجرية مصقولة وزلقة. احمل ماء في الصيف.",
+      "nl": "Draag schoenen met grip: de stenen steegjes zijn gepolijst en glad. Neem 's zomers water mee."
     }
   },
   {
@@ -72,19 +104,31 @@
       "en": "Full day",
       "de": "Ganzer Tag",
       "ru": "Целый день",
-      "tr": "Tam gün"
+      "tr": "Tam gün",
+      "pl": "Cały dzień",
+      "uk": "Цілий день",
+      "ar": "يوم كامل",
+      "nl": "Hele dag"
     },
     "title": {
       "en": "Perge and Aspendos in One Day",
       "de": "Perge und Aspendos an einem Tag",
       "ru": "Перге и Аспендос за один день",
-      "tr": "Bir Günde Perge ve Aspendos"
+      "tr": "Bir Günde Perge ve Aspendos",
+      "pl": "Perge i Aspendos w jeden dzień",
+      "uk": "Перге та Аспендос за один день",
+      "ar": "برغة وأسبندوس في يوم واحد",
+      "nl": "Perge en Aspendos in één dag"
     },
     "summary": {
       "en": "Two of the best-known ancient sites near Antalya on one trip. Easiest by tour, taxi or rental car. Start early; both sites are exposed to the sun.",
       "de": "Zwei der bekanntesten antiken Stätten bei Antalya an einem Ausflug. Am einfachsten per Tour, Taxi oder Mietwagen. Früh starten; beide Stätten liegen in der Sonne.",
       "ru": "Две самые известные античные достопримечательности близ Антальи за одну поездку. Проще всего – экскурсия, такси или аренда машины. Начинайте рано: оба места открыты солнцу.",
-      "tr": "Antalya yakınındaki en bilinen iki antik alan tek gezide. En kolayı tur, taksi veya kiralık araçtır. Erken başlayın; iki alan da güneşe açıktır."
+      "tr": "Antalya yakınındaki en bilinen iki antik alan tek gezide. En kolayı tur, taksi veya kiralık araçtır. Erken başlayın; iki alan da güneşe açıktır.",
+      "pl": "Dwa z najbardziej znanych starożytnych stanowisk w pobliżu Antalyi w jednej wycieczce. Najłatwiej wycieczką, taksówką lub wynajętym samochodem. Zacznij wcześnie; oba miejsca są odsłonięte na słońce.",
+      "uk": "Дві з найвідоміших античних пам'яток поблизу Анталії за одну поїздку. Найзручніше екскурсією, таксі або орендованим авто. Починайте рано; обидві пам'ятки відкриті сонцю.",
+      "ar": "اثنان من أشهر المواقع الأثرية قرب أنطاليا في رحلة واحدة. الأسهل بجولة سياحية أو تاكسي أو سيارة مستأجرة. ابدأ مبكرا؛ كلا الموقعين مكشوف للشمس.",
+      "nl": "Twee van de bekendste antieke sites bij Antalya in één trip. Het makkelijkst met een excursie, taxi of huurauto. Begin vroeg; beide sites staan bloot aan de zon."
     },
     "stops": [
       {
@@ -93,7 +137,11 @@
           "en": "Start here in the morning. Allow time for the colonnaded street and the stadium.",
           "de": "Beginnen Sie hier am Vormittag. Planen Sie Zeit für die Säulenstraße und das Stadion ein.",
           "ru": "Начните здесь с утра. Оставьте время на колоннаду и стадион.",
-          "tr": "Sabah burada başlayın. Sütunlu cadde ve stadyum için zaman ayırın."
+          "tr": "Sabah burada başlayın. Sütunlu cadde ve stadyum için zaman ayırın.",
+          "pl": "Zacznij tutaj rano. Zaplanuj czas na ulicę z kolumnadą i stadion.",
+          "uk": "Почніть тут зранку. Залиште час на вулицю з колонадою та стадіон.",
+          "ar": "ابدأ هنا في الصباح. خصص وقتا للشارع ذي الأعمدة والملعب.",
+          "nl": "Begin hier 's ochtends. Reken tijd voor de zuilenstraat en het stadion."
         }
       },
       {
@@ -102,7 +150,11 @@
           "en": "Continue east for the theatre in the afternoon; the stage is a good place to test the acoustics.",
           "de": "Fahren Sie am Nachmittag weiter nach Osten zum Theater; auf der Bühne lässt sich die Akustik gut testen.",
           "ru": "Во второй половине дня поезжайте на восток к театру; на сцене можно проверить акустику.",
-          "tr": "Öğleden sonra doğuya, tiyatroya devam edin; sahnede akustiği denemek güzeldir."
+          "tr": "Öğleden sonra doğuya, tiyatroya devam edin; sahnede akustiği denemek güzeldir.",
+          "pl": "Jedź dalej na wschód do teatru po południu; scena to dobre miejsce, by sprawdzić akustykę.",
+          "uk": "Рушайте далі на схід до театру пополудні; сцена — гарне місце, щоб випробувати акустику.",
+          "ar": "تابع شرقا إلى المسرح بعد الظهر؛ والخشبة مكان جيد لتجربة الصوتيات.",
+          "nl": "Rijd 's middags verder oostwaarts naar het theater; het toneel is een mooie plek om de akoestiek te testen."
         }
       }
     ],
@@ -110,7 +162,11 @@
       "en": "Bring water, hat and sun protection. Check opening hours and ticket prices in advance, and agree on a taxi price before you set off.",
       "de": "Wasser, Hut und Sonnenschutz mitnehmen. Öffnungszeiten und Eintrittspreise vorher prüfen und den Taxipreis vor der Abfahrt vereinbaren.",
       "ru": "Возьмите воду, головной убор и солнцезащитный крем. Заранее уточните часы работы и цены на билеты, а цену такси согласуйте до выезда.",
-      "tr": "Su, şapka ve güneş koruyucu alın. Çalışma saatlerini ve bilet fiyatlarını önceden kontrol edin; yola çıkmadan önce taksi ücretini konuşun."
+      "tr": "Su, şapka ve güneş koruyucu alın. Çalışma saatlerini ve bilet fiyatlarını önceden kontrol edin; yola çıkmadan önce taksi ücretini konuşun.",
+      "pl": "Zabierz wodę, czapkę i ochronę przeciwsłoneczną. Wcześniej sprawdź godziny otwarcia i ceny biletów, a cenę taksówki uzgodnij przed wyjazdem.",
+      "uk": "Візьміть воду, капелюх і сонцезахисний засіб. Заздалегідь перевірте години роботи та ціни квитків, а ціну таксі узгодьте до виїзду.",
+      "ar": "أحضر ماء وقبعة وواقيا من الشمس. تحقق مسبقا من ساعات العمل وأسعار التذاكر، واتفق على سعر التاكسي قبل الانطلاق.",
+      "nl": "Neem water, een hoed en zonbescherming mee. Controleer vooraf openingstijden en ticketprijzen, en spreek de taxiprijs af voordat je vertrekt."
     }
   },
   {
@@ -120,19 +176,31 @@
       "en": "1 day",
       "de": "1 Tag",
       "ru": "1 день",
-      "tr": "1 gün"
+      "tr": "1 gün",
+      "pl": "1 dzień",
+      "uk": "1 день",
+      "ar": "يوم واحد",
+      "nl": "1 dag"
     },
     "title": {
       "en": "Antalya in One Day",
       "de": "Antalya an einem Tag",
       "ru": "Анталья за один день",
-      "tr": "Bir Günde Antalya"
+      "tr": "Bir Günde Antalya",
+      "pl": "Antalya w jeden dzień",
+      "uk": "Анталія за один день",
+      "ar": "أنطاليا في يوم واحد",
+      "nl": "Antalya in één dag"
     },
     "summary": {
       "en": "The old town in the cool morning, a museum in the midday heat, then the beach and a sunset viewpoint. All within the city, no car needed.",
       "de": "Die Altstadt am kühlen Morgen, ein Museum in der Mittagshitze, dann Strand und ein Aussichtspunkt zum Sonnenuntergang. Alles in der Stadt, kein Auto nötig.",
       "ru": "Старый город прохладным утром, музей в полуденную жару, затем пляж и смотровая площадка на закате. Всё в черте города, машина не нужна.",
-      "tr": "Serin sabahta eski şehir, öğle sıcağında müze, sonra plaj ve gün batımı manzara noktası. Hepsi şehir içinde, araç gerekmez."
+      "tr": "Serin sabahta eski şehir, öğle sıcağında müze, sonra plaj ve gün batımı manzara noktası. Hepsi şehir içinde, araç gerekmez.",
+      "pl": "Stare miasto w chłodny poranek, muzeum w południowym upale, potem plaża i punkt widokowy na zachód słońca. Wszystko w mieście, bez samochodu.",
+      "uk": "Старе місто прохолодного ранку, музей у полуденну спеку, потім пляж і оглядовий майданчик для заходу сонця. Усе в межах міста, без авто.",
+      "ar": "المدينة القديمة في صباح بارد، ومتحف في حر الظهيرة، ثم الشاطئ ونقطة مشاهدة للغروب. كله داخل المدينة ودون سيارة.",
+      "nl": "De oude stad in de koele ochtend, een museum in de middaghitte, daarna het strand en een uitkijkpunt voor de zonsondergang. Alles binnen de stad, geen auto nodig."
     },
     "stops": [
       {
@@ -141,7 +209,11 @@
           "en": "Start at the gate before the crowds.",
           "de": "Starten Sie am Tor, bevor es voll wird.",
           "ru": "Начните у ворот до наплыва людей.",
-          "tr": "Kalabalık başlamadan kapıdan başlayın."
+          "tr": "Kalabalık başlamadan kapıdan başlayın.",
+          "pl": "Zacznij przy bramie, zanim pojawią się tłumy.",
+          "uk": "Почніть біля брами до натовпів.",
+          "ar": "ابدأ عند البوابة قبل الزحام.",
+          "nl": "Begin bij de poort vóór de drukte."
         }
       },
       {
@@ -150,7 +222,11 @@
           "en": "Short stop at the symbol of the city.",
           "de": "Kurzer Halt am Wahrzeichen der Stadt.",
           "ru": "Короткая остановка у символа города.",
-          "tr": "Şehrin simgesinde kısa bir mola."
+          "tr": "Şehrin simgesinde kısa bir mola.",
+          "pl": "Krótki postój przy symbolu miasta.",
+          "uk": "Коротка зупинка біля символу міста.",
+          "ar": "توقف قصير عند رمز المدينة.",
+          "nl": "Korte stop bij het symbool van de stad."
         }
       },
       {
@@ -159,7 +235,11 @@
           "en": "Wander the lanes and have lunch in the old town.",
           "de": "Schlendern Sie durch die Gassen und essen Sie in der Altstadt zu Mittag.",
           "ru": "Погуляйте по улочкам и пообедайте в старом городе.",
-          "tr": "Sokaklarda dolaşın, öğle yemeğini eski şehirde yiyin."
+          "tr": "Sokaklarda dolaşın, öğle yemeğini eski şehirde yiyin.",
+          "pl": "Powłócz się po uliczkach i zjedz obiad w starym mieście.",
+          "uk": "Побродіть вуличками й пообідайте в старому місті.",
+          "ar": "تجوّل في الأزقة وتناول الغداء في المدينة القديمة.",
+          "nl": "Slenter door de steegjes en lunch in de oude stad."
         }
       },
       {
@@ -168,7 +248,11 @@
           "en": "Spend the hottest hours indoors.",
           "de": "Verbringen Sie die heißesten Stunden drinnen.",
           "ru": "Самые жаркие часы проведите в помещении.",
-          "tr": "En sıcak saatleri içeride geçirin."
+          "tr": "En sıcak saatleri içeride geçirin.",
+          "pl": "Najgorętsze godziny spędź w pomieszczeniach.",
+          "uk": "Найспекотніші години проведіть у приміщенні.",
+          "ar": "اقضِ ساعات الحر الشديد في الداخل.",
+          "nl": "Breng de heetste uren binnen door."
         }
       },
       {
@@ -177,7 +261,11 @@
           "en": "A swim and a walk on the promenade.",
           "de": "Baden und ein Spaziergang auf der Promenade.",
           "ru": "Купание и прогулка по набережной.",
-          "tr": "Yüzme ve yürüyüş yolunda gezinti."
+          "tr": "Yüzme ve yürüyüş yolunda gezinti.",
+          "pl": "Kąpiel i spacer promenadą.",
+          "uk": "Купання й прогулянка набережною.",
+          "ar": "سباحة ومشي على الكورنيش.",
+          "nl": "Zwemmen en wandelen over de promenade."
         }
       },
       {
@@ -186,7 +274,11 @@
           "en": "Finish with sunset above the sea.",
           "de": "Beenden Sie den Tag mit dem Sonnenuntergang über dem Meer.",
           "ru": "Завершите день закатом над морем.",
-          "tr": "Günü denizin üstünde gün batımıyla bitirin."
+          "tr": "Günü denizin üstünde gün batımıyla bitirin.",
+          "pl": "Zakończ zachodem słońca nad morzem.",
+          "uk": "Завершіть заходом сонця над морем.",
+          "ar": "اختم بغروب الشمس فوق البحر.",
+          "nl": "Sluit af met de zonsondergang boven de zee."
         }
       }
     ],
@@ -194,7 +286,11 @@
       "en": "Check the museum's opening day and ticket price before you go. Carry water and sun protection.",
       "de": "Prüfen Sie Ruhetag und Eintrittspreis des Museums vorher. Wasser und Sonnenschutz mitnehmen.",
       "ru": "Заранее проверьте выходной день и цену билета в музее. Возьмите воду и солнцезащитный крем.",
-      "tr": "Gitmeden önce müzenin kapalı olduğu günü ve bilet fiyatını kontrol edin. Su ve güneş koruyucu taşıyın."
+      "tr": "Gitmeden önce müzenin kapalı olduğu günü ve bilet fiyatını kontrol edin. Su ve güneş koruyucu taşıyın.",
+      "pl": "Przed wizytą sprawdź dzień zamknięcia muzeum i cenę biletu. Noś ze sobą wodę i ochronę przeciwsłoneczną.",
+      "uk": "Перед візитом перевірте вихідний день музею та ціну квитка. Беріть воду й сонцезахисний засіб.",
+      "ar": "تحقق من يوم إغلاق المتحف وسعر التذكرة قبل الذهاب. احمل ماء وواقيا من الشمس.",
+      "nl": "Controleer vóór je bezoek de sluitingsdag en ticketprijs van het museum. Neem water en zonbescherming mee."
     }
   },
   {
@@ -204,19 +300,31 @@
       "en": "3 days",
       "de": "3 Tage",
       "ru": "3 дня",
-      "tr": "3 gün"
+      "tr": "3 gün",
+      "pl": "3 dni",
+      "uk": "3 дні",
+      "ar": "3 أيام",
+      "nl": "3 dagen"
     },
     "title": {
       "en": "Antalya in Three Days",
       "de": "Antalya in drei Tagen",
       "ru": "Анталья за три дня",
-      "tr": "Üç Günde Antalya"
+      "tr": "Üç Günde Antalya",
+      "pl": "Antalya w trzy dni",
+      "uk": "Анталія за три дні",
+      "ar": "أنطاليا في ثلاثة أيام",
+      "nl": "Antalya in drie dagen"
     },
     "summary": {
       "en": "Day 1 old town and museum, day 2 two ancient cities east of Antalya, day 3 waterfalls and the sea. The ancient-city day is easiest by tour, taxi or rental car.",
       "de": "Tag 1 Altstadt und Museum, Tag 2 zwei antike Städte östlich von Antalya, Tag 3 Wasserfälle und Meer. Der Tag der antiken Städte ist am einfachsten per Tour, Taxi oder Mietwagen.",
       "ru": "День 1 – старый город и музей, день 2 – два античных города к востоку от Антальи, день 3 – водопады и море. День античных городов проще всего провести с экскурсией, такси или арендованной машиной.",
-      "tr": "1. gün eski şehir ve müze, 2. gün Antalya'nın doğusundaki iki antik kent, 3. gün şelaleler ve deniz. Antik kent günü en kolay tur, taksi veya kiralık araçla geçer."
+      "tr": "1. gün eski şehir ve müze, 2. gün Antalya'nın doğusundaki iki antik kent, 3. gün şelaleler ve deniz. Antik kent günü en kolay tur, taksi veya kiralık araçla geçer.",
+      "pl": "Dzień 1 stare miasto i muzeum, dzień 2 dwa starożytne miasta na wschód od Antalyi, dzień 3 wodospady i morze. Dzień ze starożytnymi miastami najłatwiej zorganizować wycieczką, taksówką lub wynajętym samochodem.",
+      "uk": "День 1 — старе місто й музей, день 2 — два стародавні міста на схід від Анталії, день 3 — водоспади й море. День зі стародавніми містами найзручніше провести з екскурсією, таксі чи орендованим авто.",
+      "ar": "اليوم الأول المدينة القديمة والمتحف، اليوم الثاني مدينتان أثريتان شرق أنطاليا، اليوم الثالث الشلالات والبحر. يوم المدن القديمة أسهل بجولة سياحية أو تاكسي أو سيارة مستأجرة.",
+      "nl": "Dag 1 oude stad en museum, dag 2 twee antieke steden ten oosten van Antalya, dag 3 watervallen en de zee. De dag met de antieke steden gaat het makkelijkst met een excursie, taxi of huurauto."
     },
     "stops": [
       {
@@ -225,7 +333,11 @@
           "en": "Begin the old town walk.",
           "de": "Beginnen Sie den Altstadt-Spaziergang.",
           "ru": "Начните прогулку по старому городу.",
-          "tr": "Eski şehir yürüyüşüne başlayın."
+          "tr": "Eski şehir yürüyüşüne başlayın.",
+          "pl": "Zacznij spacer po starym mieście.",
+          "uk": "Почніть прогулянку старим містом.",
+          "ar": "ابدأ جولة المشي في المدينة القديمة.",
+          "nl": "Begin de wandeling door de oude stad."
         },
         "day": 1
       },
@@ -235,7 +347,11 @@
           "en": "Lanes, harbour and lunch.",
           "de": "Gassen, Hafen und Mittagessen.",
           "ru": "Улочки, гавань и обед.",
-          "tr": "Sokaklar, liman ve öğle yemeği."
+          "tr": "Sokaklar, liman ve öğle yemeği.",
+          "pl": "Uliczki, port i obiad.",
+          "uk": "Вулички, гавань і обід.",
+          "ar": "الأزقة والميناء والغداء.",
+          "nl": "Steegjes, haven en lunch."
         },
         "day": 1
       },
@@ -245,7 +361,11 @@
           "en": "Afternoon indoors; a good preview of Perge and Aspendos.",
           "de": "Nachmittag drinnen; ein guter Vorgeschmack auf Perge und Aspendos.",
           "ru": "Вторая половина дня в музее – хорошая подготовка к Перге и Аспендосу.",
-          "tr": "Öğleden sonra içeride; Perge ve Aspendos'a güzel bir hazırlık."
+          "tr": "Öğleden sonra içeride; Perge ve Aspendos'a güzel bir hazırlık.",
+          "pl": "Popołudnie w środku; dobre wprowadzenie do Perge i Aspendos.",
+          "uk": "Пополудні — у приміщенні; гарний вступ до Перге та Аспендоса.",
+          "ar": "بعد الظهر في الداخل؛ مدخل جيد لبرغة وأسبندوس.",
+          "nl": "'s Middags binnen; een goede introductie op Perge en Aspendos."
         },
         "day": 1
       },
@@ -255,7 +375,11 @@
           "en": "Sunset on the cliff edge.",
           "de": "Sonnenuntergang am Klippenrand.",
           "ru": "Закат на краю скалы.",
-          "tr": "Falez kenarında gün batımı."
+          "tr": "Falez kenarında gün batımı.",
+          "pl": "Zachód słońca na krawędzi klifu.",
+          "uk": "Захід сонця на краю скелі.",
+          "ar": "غروب الشمس على حافة الجرف.",
+          "nl": "Zonsondergang op de klifrand."
         },
         "day": 1
       },
@@ -265,7 +389,11 @@
           "en": "Go early; walk the colonnaded street.",
           "de": "Fahren Sie früh; gehen Sie die Säulenstraße entlang.",
           "ru": "Поезжайте пораньше; пройдитесь по колоннаде.",
-          "tr": "Erken gidin; sütunlu caddede yürüyün."
+          "tr": "Erken gidin; sütunlu caddede yürüyün.",
+          "pl": "Jedź wcześnie; przejdź ulicą z kolumnadą.",
+          "uk": "Їдьте рано; пройдіться вулицею з колонадою.",
+          "ar": "اذهب مبكرا؛ وامشِ في الشارع ذي الأعمدة.",
+          "nl": "Ga vroeg; loop door de zuilenstraat."
         },
         "day": 2
       },
@@ -275,7 +403,11 @@
           "en": "The theatre in the afternoon light.",
           "de": "Das Theater im Nachmittagslicht.",
           "ru": "Театр в свете второй половины дня.",
-          "tr": "Öğleden sonra ışığında tiyatro."
+          "tr": "Öğleden sonra ışığında tiyatro.",
+          "pl": "Teatr w popołudniowym świetle.",
+          "uk": "Театр у післяобідньому світлі.",
+          "ar": "المسرح في ضوء العصر.",
+          "nl": "Het theater in het middaglicht."
         },
         "day": 2
       },
@@ -285,7 +417,11 @@
           "en": "Shade and running water in the morning.",
           "de": "Schatten und fließendes Wasser am Vormittag.",
           "ru": "Тень и вода утром.",
-          "tr": "Sabah gölge ve akan su."
+          "tr": "Sabah gölge ve akan su.",
+          "pl": "Cień i płynąca woda rano.",
+          "uk": "Тінь і проточна вода зранку.",
+          "ar": "ظل وماء جارٍ في الصباح.",
+          "nl": "'s Ochtends schaduw en stromend water."
         },
         "day": 3
       },
@@ -295,7 +431,11 @@
           "en": "See where the stream meets the sea.",
           "de": "Sehen Sie, wo der Bach auf das Meer trifft.",
           "ru": "Посмотрите, где ручей встречается с морем.",
-          "tr": "Derenin denizle buluştuğu yeri görün."
+          "tr": "Derenin denizle buluştuğu yeri görün.",
+          "pl": "Zobacz, gdzie strumień wpada do morza.",
+          "uk": "Побачте, де струмок впадає в море.",
+          "ar": "شاهد أين يلتقي الجدول بالبحر.",
+          "nl": "Zie waar de beek de zee ontmoet."
         },
         "day": 3
       },
@@ -305,7 +445,11 @@
           "en": "End the trip with a swim.",
           "de": "Beenden Sie die Reise mit einem Bad.",
           "ru": "Завершите поездку купанием.",
-          "tr": "Gezinizi yüzmeyle bitirin."
+          "tr": "Gezinizi yüzmeyle bitirin.",
+          "pl": "Zakończ wyjazd kąpielą.",
+          "uk": "Завершіть подорож купанням.",
+          "ar": "اختم الرحلة بسباحة.",
+          "nl": "Sluit de reis af met een duik."
         },
         "day": 3
       }
@@ -314,7 +458,11 @@
       "en": "Day 2 is long: agree on a price with a taxi driver or book a tour with a registered agency. Check opening hours first.",
       "de": "Tag 2 ist lang: Preis mit dem Taxifahrer vereinbaren oder bei einer registrierten Agentur buchen. Öffnungszeiten vorher prüfen.",
       "ru": "День 2 длинный: договоритесь о цене с таксистом или забронируйте экскурсию в зарегистрированном агентстве. Заранее проверьте часы работы.",
-      "tr": "2. gün uzundur: taksiciyle fiyat konuşun veya kayıtlı bir acentadan tur alın. Önce çalışma saatlerini kontrol edin."
+      "tr": "2. gün uzundur: taksiciyle fiyat konuşun veya kayıtlı bir acentadan tur alın. Önce çalışma saatlerini kontrol edin.",
+      "pl": "Dzień 2 jest długi: uzgodnij cenę z taksówkarzem lub zarezerwuj wycieczkę w zarejestrowanej agencji. Najpierw sprawdź godziny otwarcia.",
+      "uk": "День 2 довгий: домовтеся про ціну з водієм таксі або забронюйте екскурсію в зареєстрованому агентстві. Спершу перевірте години роботи.",
+      "ar": "اليوم الثاني طويل: اتفق على السعر مع سائق التاكسي أو احجز جولة عبر وكالة مسجّلة. تحقق من ساعات العمل أولا.",
+      "nl": "Dag 2 is lang: spreek een prijs af met een taxichauffeur of boek een excursie bij een geregistreerd bureau. Controleer eerst de openingstijden."
     }
   },
   {
@@ -324,19 +472,31 @@
       "en": "5 days",
       "de": "5 Tage",
       "ru": "5 дней",
-      "tr": "5 gün"
+      "tr": "5 gün",
+      "pl": "5 dni",
+      "uk": "5 днів",
+      "ar": "5 أيام",
+      "nl": "5 dagen"
     },
     "title": {
       "en": "Antalya in Five Days",
       "de": "Antalya in fünf Tagen",
       "ru": "Анталья за пять дней",
-      "tr": "Beş Günde Antalya"
+      "tr": "Beş Günde Antalya",
+      "pl": "Antalya w pięć dni",
+      "uk": "Анталія за п'ять днів",
+      "ar": "أنطاليا في خمسة أيام",
+      "nl": "Antalya in vijf dagen"
     },
     "summary": {
       "en": "City, ancient cities, a mountain city, the Kemer coast with Phaselis and Olimpos, and a river canyon. A car or tours are strongly recommended for days 2–5.",
       "de": "Stadt, antike Städte, eine Bergstadt, die Küste um Kemer mit Phaselis und Olympos und eine Flussschlucht. Für die Tage 2–5 werden Auto oder Touren dringend empfohlen.",
       "ru": "Город, античные города, горный город, побережье Кемера с Фазелисом и Олимпосом и речной каньон. Для дней 2–5 настоятельно рекомендуются машина или экскурсии.",
-      "tr": "Şehir, antik kentler, bir dağ kenti, Phaselis ve Olimpos ile Kemer kıyısı ve bir nehir kanyonu. 2–5. günler için araç veya tur şiddetle önerilir."
+      "tr": "Şehir, antik kentler, bir dağ kenti, Phaselis ve Olimpos ile Kemer kıyısı ve bir nehir kanyonu. 2–5. günler için araç veya tur şiddetle önerilir.",
+      "pl": "Miasto, starożytne miasta, górskie miasto, wybrzeże Kemer z Phaselis i Olimpos oraz kanion rzeczny. Na dni 2–5 zdecydowanie polecany samochód lub wycieczki.",
+      "uk": "Місто, стародавні міста, гірське місто, узбережжя Кемера з Фаселісом і Олімпосом та річковий каньйон. На дні 2–5 настійно радимо авто або екскурсії.",
+      "ar": "المدينة والمدن القديمة ومدينة جبلية وساحل كيمر مع فاسيليس وأوليمبوس ووادٍ نهري. يُنصح بشدة بسيارة أو جولات في الأيام 2–5.",
+      "nl": "De stad, antieke steden, een bergstad, de kust van Kemer met Phaselis en Olimpos, en een riviercanyon. Voor dag 2–5 wordt een auto of excursies sterk aanbevolen."
     },
     "stops": [
       {
@@ -345,7 +505,11 @@
           "en": "Old town walk and sunset at the tower.",
           "de": "Altstadt-Spaziergang und Sonnenuntergang am Turm.",
           "ru": "Прогулка по старому городу и закат у башни.",
-          "tr": "Eski şehir yürüyüşü ve kulede gün batımı."
+          "tr": "Eski şehir yürüyüşü ve kulede gün batımı.",
+          "pl": "Spacer po starym mieście i zachód słońca przy wieży.",
+          "uk": "Прогулянка старим містом і захід сонця біля вежі.",
+          "ar": "جولة في المدينة القديمة وغروب الشمس عند البرج.",
+          "nl": "Wandeling door de oude stad en zonsondergang bij de toren."
         },
         "day": 1
       },
@@ -355,7 +519,11 @@
           "en": "Museum in the midday heat.",
           "de": "Museum in der Mittagshitze.",
           "ru": "Музей в полуденную жару.",
-          "tr": "Öğle sıcağında müze."
+          "tr": "Öğle sıcağında müze.",
+          "pl": "Muzeum w południowym upale.",
+          "uk": "Музей у полуденну спеку.",
+          "ar": "المتحف في حر الظهيرة.",
+          "nl": "Museum in de middaghitte."
         },
         "day": 1
       },
@@ -365,7 +533,11 @@
           "en": "Early start.",
           "de": "Früher Start.",
           "ru": "Ранний старт.",
-          "tr": "Erken başlangıç."
+          "tr": "Erken başlangıç.",
+          "pl": "Wczesny start.",
+          "uk": "Ранній початок.",
+          "ar": "بداية مبكرة.",
+          "nl": "Vroege start."
         },
         "day": 2
       },
@@ -375,7 +547,11 @@
           "en": "Theatre in the afternoon.",
           "de": "Theater am Nachmittag.",
           "ru": "Театр во второй половине дня.",
-          "tr": "Öğleden sonra tiyatro."
+          "tr": "Öğleden sonra tiyatro.",
+          "pl": "Teatr po południu.",
+          "uk": "Театр пополудні.",
+          "ar": "المسرح بعد الظهر.",
+          "nl": "Theater in de middag."
         },
         "day": 2
       },
@@ -385,7 +561,11 @@
           "en": "Evening at the harbour and the temple.",
           "de": "Abend am Hafen und am Tempel.",
           "ru": "Вечер в гавани и у храма.",
-          "tr": "Akşam limanda ve tapınakta."
+          "tr": "Akşam limanda ve tapınakta.",
+          "pl": "Wieczór w porcie i przy świątyni.",
+          "uk": "Вечір у гавані та біля храму.",
+          "ar": "المساء عند الميناء والمعبد.",
+          "nl": "Avond bij de haven en de tempel."
         },
         "day": 2
       },
@@ -395,7 +575,11 @@
           "en": "Mountain city, a half-day hike in the cooler hours.",
           "de": "Bergstadt, eine halbtägige Wanderung in den kühleren Stunden.",
           "ru": "Горный город, полдня похода в прохладные часы.",
-          "tr": "Dağ kenti; serin saatlerde yarım günlük yürüyüş."
+          "tr": "Dağ kenti; serin saatlerde yarım günlük yürüyüş.",
+          "pl": "Górskie miasto, półdniowa wędrówka w chłodniejszych godzinach.",
+          "uk": "Гірське місто, піший похід на півдня в прохолодні години.",
+          "ar": "مدينة جبلية، نزهة جبلية نصف يوم في الساعات الأبرد.",
+          "nl": "Bergstad, een halve dag wandelen in de koelere uren."
         },
         "day": 3
       },
@@ -405,7 +589,11 @@
           "en": "Afternoon rest at the sea.",
           "de": "Nachmittags Erholung am Meer.",
           "ru": "Отдых у моря во второй половине дня.",
-          "tr": "Öğleden sonra deniz kenarında dinlenme."
+          "tr": "Öğleden sonra deniz kenarında dinlenme.",
+          "pl": "Popołudniowy odpoczynek nad morzem.",
+          "uk": "Післяобідній відпочинок біля моря.",
+          "ar": "استراحة بعد الظهر عند البحر.",
+          "nl": "Middagrust aan zee."
         },
         "day": 3
       },
@@ -415,7 +603,11 @@
           "en": "Ruins, then swim in the bays.",
           "de": "Ruinen, dann Baden in den Buchten.",
           "ru": "Руины, затем купание в бухтах.",
-          "tr": "Kalıntılar, sonra koylarda yüzme."
+          "tr": "Kalıntılar, sonra koylarda yüzme.",
+          "pl": "Ruiny, potem kąpiel w zatokach.",
+          "uk": "Руїни, потім купання в затоках.",
+          "ar": "الآثار ثم السباحة في الخلجان.",
+          "nl": "Ruïnes, daarna zwemmen in de baaien."
         },
         "day": 4
       },
@@ -425,7 +617,11 @@
           "en": "Ruins by day and the Chimaera flames after dark.",
           "de": "Ruinen tagsüber und die Flammen der Chimaira nach Einbruch der Dunkelheit.",
           "ru": "Руины днём и огни Химеры после темноты.",
-          "tr": "Gündüz kalıntılar, karanlıkta Yanartaş alevleri."
+          "tr": "Gündüz kalıntılar, karanlıkta Yanartaş alevleri.",
+          "pl": "Ruiny w dzień i płomienie Chimery po zmroku.",
+          "uk": "Руїни вдень і полум'я Хімери після настання темряви.",
+          "ar": "الآثار نهارا وألسنة لهب الكيميرا بعد الظلام.",
+          "nl": "Ruïnes overdag en de Chimaera-vlammen na donker."
         },
         "day": 4
       },
@@ -435,7 +631,11 @@
           "en": "Stop at the waterfall on the way.",
           "de": "Halt am Wasserfall auf dem Weg.",
           "ru": "Остановка у водопада по пути.",
-          "tr": "Yolda şelalede mola."
+          "tr": "Yolda şelalede mola.",
+          "pl": "Po drodze zatrzymaj się przy wodospadzie.",
+          "uk": "По дорозі зупиніться біля водоспаду.",
+          "ar": "توقف عند الشلال في الطريق.",
+          "nl": "Stop onderweg bij de waterval."
         },
         "day": 5
       },
@@ -445,7 +645,11 @@
           "en": "Canyon viewpoints and a riverside lunch.",
           "de": "Aussichtspunkte der Schlucht und Mittagessen am Fluss.",
           "ru": "Смотровые площадки каньона и обед у реки.",
-          "tr": "Kanyon seyir noktaları ve nehir kenarında öğle yemeği."
+          "tr": "Kanyon seyir noktaları ve nehir kenarında öğle yemeği.",
+          "pl": "Punkty widokowe na kanion i obiad nad rzeką.",
+          "uk": "Оглядові майданчики над каньйоном і обід біля річки.",
+          "ar": "نقاط مشاهدة الوادي وغداء على ضفة النهر.",
+          "nl": "Uitkijkpunten over de canyon en lunch aan de rivier."
         },
         "day": 5
       }
@@ -454,7 +658,11 @@
       "en": "Distances are long; check driving times and opening hours before each day. Leave buffer time.",
       "de": "Die Strecken sind lang; Fahrzeiten und Öffnungszeiten vor jedem Tag prüfen. Pufferzeit einplanen.",
       "ru": "Расстояния большие; перед каждым днём проверяйте время в пути и часы работы. Оставляйте запас времени.",
-      "tr": "Mesafeler uzundur; her günden önce yolculuk sürelerini ve çalışma saatlerini kontrol edin. Tampon süre bırakın."
+      "tr": "Mesafeler uzundur; her günden önce yolculuk sürelerini ve çalışma saatlerini kontrol edin. Tampon süre bırakın.",
+      "pl": "Odległości są duże; przed każdym dniem sprawdź czas dojazdu i godziny otwarcia. Zostaw zapas czasu.",
+      "uk": "Відстані великі; перед кожним днем перевіряйте час у дорозі та години роботи. Залишайте запас часу.",
+      "ar": "المسافات طويلة؛ تحقق من أوقات القيادة وساعات العمل قبل كل يوم. اترك وقتا احتياطيا.",
+      "nl": "De afstanden zijn groot; controleer vóór elke dag de rijtijden en openingstijden. Laat ruimte in je planning."
     }
   },
   {
@@ -464,19 +672,31 @@
       "en": "1–2 days",
       "de": "1–2 Tage",
       "ru": "1–2 дня",
-      "tr": "1–2 gün"
+      "tr": "1–2 gün",
+      "pl": "1–2 dni",
+      "uk": "1–2 дні",
+      "ar": "يوم إلى يومين",
+      "nl": "1–2 dagen"
     },
     "title": {
       "en": "Family with Children",
       "de": "Familie mit Kindern",
       "ru": "Семья с детьми",
-      "tr": "Çocuklu Aile"
+      "tr": "Çocuklu Aile",
+      "pl": "Rodzina z dziećmi",
+      "uk": "Сім'я з дітьми",
+      "ar": "عائلة مع أطفال",
+      "nl": "Gezin met kinderen"
     },
     "summary": {
       "en": "Short stops with water, shade and a view. Plan beach and park in the morning, and keep afternoons for rest.",
       "de": "Kurze Stopps mit Wasser, Schatten und Aussicht. Strand und Park am Vormittag, den Nachmittag zum Ausruhen.",
       "ru": "Короткие остановки с водой, тенью и видами. Пляж и парк – утром, во второй половине дня – отдых.",
-      "tr": "Su, gölge ve manzaralı kısa duraklar. Plaj ve parkı sabaha, öğleden sonrayı dinlenmeye ayırın."
+      "tr": "Su, gölge ve manzaralı kısa duraklar. Plaj ve parkı sabaha, öğleden sonrayı dinlenmeye ayırın.",
+      "pl": "Krótkie postoje z wodą, cieniem i widokiem. Plażę i park zaplanuj na rano, a popołudnia zostaw na odpoczynek.",
+      "uk": "Короткі зупинки з водою, тінню та краєвидом. Пляж і парк плануйте на ранок, а день залиште для відпочинку.",
+      "ar": "محطات قصيرة فيها ماء وظل ومنظر. خطط للشاطئ والحديقة صباحا وأبقِ فترة ما بعد الظهر للراحة.",
+      "nl": "Korte stops met water, schaduw en uitzicht. Plan strand en park 's ochtends en bewaar de middagen om uit te rusten."
     },
     "stops": [
       {
@@ -485,7 +705,11 @@
           "en": "Shady park and waterfall; kids can run around. Watch slippery steps.",
           "de": "Schattiger Park und Wasserfall; Kinder können herumlaufen. Vorsicht bei rutschigen Stufen.",
           "ru": "Тенистый парк и водопад; детям есть где побегать. Осторожно со скользкими ступенями.",
-          "tr": "Gölgeli park ve şelale; çocuklar koşabilir. Kaygan basamaklara dikkat."
+          "tr": "Gölgeli park ve şelale; çocuklar koşabilir. Kaygan basamaklara dikkat.",
+          "pl": "Zacieniony park i wodospad; dzieci mogą pobiegać. Uważaj na śliskie schody.",
+          "uk": "Тінистий парк і водоспад; діти можуть побігати. Пильнуйте слизькі сходи.",
+          "ar": "حديقة مظللة وشلال؛ يمكن للأطفال الركض. انتبه للدرجات الزلقة.",
+          "nl": "Beschaduwd park en waterval; kinderen kunnen rennen. Pas op voor gladde trappen."
         },
         "day": 1
       },
@@ -495,7 +719,11 @@
           "en": "Swimming; bring water shoes for the pebbles.",
           "de": "Baden; Wasserschuhe für die Kiesel mitnehmen.",
           "ru": "Купание; для гальки возьмите коралловые тапочки.",
-          "tr": "Yüzme; çakıl için deniz ayakkabısı alın."
+          "tr": "Yüzme; çakıl için deniz ayakkabısı alın.",
+          "pl": "Pływanie; zabierz buty do wody na kamyki.",
+          "uk": "Купання; візьміть взуття для води через гальку.",
+          "ar": "السباحة؛ أحضر أحذية الماء بسبب الحصى.",
+          "nl": "Zwemmen; neem waterschoenen mee voor de kiezels."
         },
         "day": 1
       },
@@ -505,7 +733,11 @@
           "en": "Cable car ride and sunset view; check the age and height rules.",
           "de": "Seilbahnfahrt und Sonnenuntergangsblick; Alters- und Größenregeln prüfen.",
           "ru": "Подъём на канатной дороге и вид на закат; уточните правила по возрасту и росту.",
-          "tr": "Teleferik yolculuğu ve gün batımı manzarası; yaş ve boy kurallarını kontrol edin."
+          "tr": "Teleferik yolculuğu ve gün batımı manzarası; yaş ve boy kurallarını kontrol edin.",
+          "pl": "Przejazd kolejką linową i widok na zachód słońca; sprawdź zasady dotyczące wieku i wzrostu.",
+          "uk": "Поїздка канатною дорогою й краєвид на захід сонця; перевірте вікові та зростові обмеження.",
+          "ar": "ركوب التلفريك ومنظر الغروب؛ تحقق من قواعد العمر والطول.",
+          "nl": "Rit met de kabelbaan en uitzicht op de zonsondergang; controleer de leeftijds- en lengteregels."
         },
         "day": 2
       },
@@ -515,7 +747,11 @@
           "en": "Sandy beach with gentle water entry.",
           "de": "Sandstrand mit flachem Einstieg.",
           "ru": "Песчаный пляж с пологим входом.",
-          "tr": "Yavaş derinleşen kumlu plaj."
+          "tr": "Yavaş derinleşen kumlu plaj.",
+          "pl": "Piaszczysta plaża z łagodnym wejściem do wody.",
+          "uk": "Піщаний пляж із пологим заходженням у воду.",
+          "ar": "شاطئ رملي بدخول متدرج إلى الماء.",
+          "nl": "Zandstrand met geleidelijke instap in het water."
         },
         "day": 2
       }
@@ -524,7 +760,11 @@
       "en": "Heat is the main risk: hats, sun cream, shade breaks and plenty of water. Strollers struggle in the old town lanes – use a carrier there.",
       "de": "Hitze ist das Hauptrisiko: Hüte, Sonnencreme, Schattenpausen und viel Wasser. Kinderwagen kommen in den Altstadtgassen schlecht voran – nutzen Sie dort eine Trage.",
       "ru": "Главный риск – жара: головные уборы, солнцезащитный крем, перерывы в тени и много воды. В улочках старого города трудно с коляской – используйте эргорюкзак.",
-      "tr": "Asıl risk sıcaktır: şapka, güneş kremi, gölgede molalar ve bol su. Eski şehir sokaklarında bebek arabası zorlanır; orada kanguru kullanın."
+      "tr": "Asıl risk sıcaktır: şapka, güneş kremi, gölgede molalar ve bol su. Eski şehir sokaklarında bebek arabası zorlanır; orada kanguru kullanın.",
+      "pl": "Głównym zagrożeniem jest upał: czapki, krem z filtrem, przerwy w cieniu i dużo wody. Wózki mają trudności w uliczkach starego miasta – używaj tam nosidła.",
+      "uk": "Головна небезпека — спека: капелюхи, сонцезахисний крем, перерви в тіні й багато води. Візки ускладнені на вуличках старого міста — користуйтеся там переноскою.",
+      "ar": "الحر هو الخطر الرئيسي: قبعات وكريم واقٍ من الشمس واستراحات في الظل وماء كثير. تعاني عربات الأطفال في أزقة المدينة القديمة – استخدم حاملة للطفل هناك.",
+      "nl": "Hitte is het grootste risico: hoeden, zonnecrème, pauzes in de schaduw en veel water. Kinderwagens hebben het moeilijk in de steegjes van de oude stad – gebruik daar een draagzak."
     }
   },
   {
@@ -534,19 +774,31 @@
       "en": "1–2 days",
       "de": "1–2 Tage",
       "ru": "1–2 дня",
-      "tr": "1–2 gün"
+      "tr": "1–2 gün",
+      "pl": "1–2 dni",
+      "uk": "1–2 дні",
+      "ar": "يوم إلى يومين",
+      "nl": "1–2 dagen"
     },
     "title": {
       "en": "Budget-Friendly Antalya",
       "de": "Antalya günstig",
       "ru": "Анталья с небольшим бюджетом",
-      "tr": "Bütçe Dostu Antalya"
+      "tr": "Bütçe Dostu Antalya",
+      "pl": "Antalya na budżecie",
+      "uk": "Анталія за невеликі гроші",
+      "ar": "أنطاليا بميزانية محدودة",
+      "nl": "Antalya met een klein budget"
     },
     "summary": {
       "en": "Sights that are free to see from outside or on foot: the old town, its gate and minaret, a cliff-top tower and the public beach. Cheap eats and local transport make the rest affordable.",
       "de": "Sehenswürdigkeiten, die man kostenlos von außen oder zu Fuß sehen kann: die Altstadt mit Tor und Minarett, ein Turm am Klippenrand und der öffentliche Strand. Günstiges Essen und lokaler Nahverkehr halten den Rest bezahlbar.",
       "ru": "Достопримечательности, которые можно бесплатно увидеть снаружи или пешком: старый город с воротами и минаретом, башня на краю скалы и общественный пляж. Недорогая еда и местный транспорт делают остальное доступным.",
-      "tr": "Dışarıdan veya yürüyerek ücretsiz görülebilen yerler: eski şehir, kapısı ve minaresi, falez üstündeki kule ve halk plajı. Ucuz yemekler ve yerel ulaşım gerisini ekonomik kılar."
+      "tr": "Dışarıdan veya yürüyerek ücretsiz görülebilen yerler: eski şehir, kapısı ve minaresi, falez üstündeki kule ve halk plajı. Ucuz yemekler ve yerel ulaşım gerisini ekonomik kılar.",
+      "pl": "Atrakcje, które można zobaczyć za darmo z zewnątrz lub na piechotę: stare miasto, jego brama i minaret, wieża na klifie oraz plaża publiczna. Tanie jedzenie i lokalny transport sprawiają, że reszta jest przystępna.",
+      "uk": "Пам'ятки, які можна безкоштовно побачити зовні чи пішки: старе місто, його брама й мінарет, вежа на скелі та громадський пляж. Недорога їжа й місцевий транспорт роблять решту доступною.",
+      "ar": "معالم يمكن مشاهدتها مجانا من الخارج أو سيرا: المدينة القديمة وبوابتها ومئذنتها وبرج على الجرف والشاطئ العام. الطعام الرخيص والمواصلات المحلية يجعلان الباقي في المتناول.",
+      "nl": "Bezienswaardigheden die je gratis van buiten of te voet kunt zien: de oude stad, de poort en minaret, een toren op de klif en het openbare strand. Goedkoop eten en lokaal vervoer houden de rest betaalbaar."
     },
     "stops": [
       {
@@ -555,7 +807,11 @@
           "en": "Free to view.",
           "de": "Kostenlos zu besichtigen.",
           "ru": "Осмотр бесплатный.",
-          "tr": "Görmek ücretsiz."
+          "tr": "Görmek ücretsiz.",
+          "pl": "Wstęp bezpłatny.",
+          "uk": "Вхід безкоштовний.",
+          "ar": "المشاهدة مجانية.",
+          "nl": "Gratis te bekijken."
         },
         "day": 1
       },
@@ -565,7 +821,11 @@
           "en": "Admire it from outside.",
           "de": "Von außen bewundern.",
           "ru": "Любуйтесь снаружи.",
-          "tr": "Dışarıdan hayranlıkla izleyin."
+          "tr": "Dışarıdan hayranlıkla izleyin.",
+          "pl": "Podziwiaj z zewnątrz.",
+          "uk": "Милуйтеся зовні.",
+          "ar": "استمتع بمشاهدتها من الخارج.",
+          "nl": "Bewonder het van buiten."
         },
         "day": 1
       },
@@ -575,7 +835,11 @@
           "en": "Free to wander; skip the touts and look at the posted prices.",
           "de": "Kostenlos zum Schlendern; lassen Sie Schlepper links liegen und achten Sie auf ausgehängte Preise.",
           "ru": "Гуляйте бесплатно; не поддавайтесь зазывалам и смотрите на выставленные цены.",
-          "tr": "Dolaşmak ücretsiz; çağrıcılara aldırmayın, asılı fiyatlara bakın."
+          "tr": "Dolaşmak ücretsiz; çağrıcılara aldırmayın, asılı fiyatlara bakın.",
+          "pl": "Spaceruj za darmo; omijaj naganiaczy i patrz na wywieszone ceny.",
+          "uk": "Прогулянка безкоштовна; оминайте зазивал і дивіться на вивішені ціни.",
+          "ar": "التجول مجاني؛ تجاهل المتسولين والمروّجين وانظر إلى الأسعار المعلنة.",
+          "nl": "Gratis wandelen; negeer de ronselaars en kijk naar de uitgehangen prijzen."
         },
         "day": 1
       },
@@ -585,7 +849,11 @@
           "en": "Cliff-top viewpoint for sunset.",
           "de": "Aussichtspunkt am Klippenrand für den Sonnenuntergang.",
           "ru": "Смотровая площадка на краю скалы для заката.",
-          "tr": "Gün batımı için falez üstü manzara noktası."
+          "tr": "Gün batımı için falez üstü manzara noktası.",
+          "pl": "Punkt widokowy na klifie o zachodzie słońca.",
+          "uk": "Оглядовий майданчик на скелі на заході сонця.",
+          "ar": "نقطة مشاهدة على الجرف عند الغروب.",
+          "nl": "Uitkijkpunt op de klif bij zonsondergang."
         },
         "day": 1
       },
@@ -595,7 +863,11 @@
           "en": "Use a public stretch rather than a paid sunbed area.",
           "de": "Nutzen Sie einen öffentlichen Abschnitt statt eines kostenpflichtigen Liegenbereichs.",
           "ru": "Выбирайте общественный участок вместо платной зоны с лежаками.",
-          "tr": "Ücretli şezlong alanı yerine halka açık bölümü kullanın."
+          "tr": "Ücretli şezlong alanı yerine halka açık bölümü kullanın.",
+          "pl": "Wybierz odcinek publiczny zamiast płatnej strefy z leżakami.",
+          "uk": "Оберіть громадську ділянку замість платної зони з лежаками.",
+          "ar": "استخدم جزءا عاما بدل منطقة مقاعد الاستلقاء المدفوعة.",
+          "nl": "Kies een openbaar stuk in plaats van een betaald ligbedgedeelte."
         },
         "day": 2
       }
@@ -604,7 +876,11 @@
       "en": "Eat where locals eat, check prices on the menu before you order, drink bottled water from shops rather than cafés, and use local buses or dolmuş. Ask whether a museum pass fits your plans.",
       "de": "Essen Sie dort, wo Einheimische essen, prüfen Sie die Preise auf der Karte vor dem Bestellen, kaufen Sie Wasser im Laden statt im Café und nutzen Sie lokale Busse oder Dolmuş. Fragen Sie, ob sich ein Museumspass lohnt.",
       "ru": "Ешьте там, где едят местные, перед заказом смотрите цены в меню, покупайте воду в магазинах, а не в кафе, и пользуйтесь городскими автобусами или маршрутками. Узнайте, подойдёт ли вам музейная карта.",
-      "tr": "Yerlilerin yediği yerde yiyin, sipariş vermeden önce menüdeki fiyatlara bakın, suyu kafeden değil marketten alın, şehir otobüsü veya dolmuş kullanın. Müze kartının planınıza uyup uymadığına bakın."
+      "tr": "Yerlilerin yediği yerde yiyin, sipariş vermeden önce menüdeki fiyatlara bakın, suyu kafeden değil marketten alın, şehir otobüsü veya dolmuş kullanın. Müze kartının planınıza uyup uymadığına bakın.",
+      "pl": "Jedz tam, gdzie jedzą miejscowi, sprawdzaj ceny w menu przed zamówieniem, kupuj wodę butelkowaną w sklepach, a nie w kawiarniach, i korzystaj z lokalnych autobusów lub dolmuşów. Zapytaj, czy karta muzealna pasuje do Twoich planów.",
+      "uk": "Їжте там, де їдять місцеві, перевіряйте ціни в меню до замовлення, купуйте воду в пляшках у магазинах, а не в кафе, і їздіть місцевими автобусами чи маршрутками. Запитайте, чи підійде вам музейна картка.",
+      "ar": "كل حيث يأكل السكان المحليون، وتحقق من الأسعار في القائمة قبل الطلب، واشرب الماء المعبأ من المتاجر لا من المقاهي، واستخدم الحافلات المحلية أو الدولموش. اسأل إن كانت بطاقة المتاحف تناسب خططك.",
+      "nl": "Eet waar de locals eten, controleer de prijzen op de kaart voordat je bestelt, koop flessenwater in winkels in plaats van in cafés en gebruik lokale bussen of dolmuş. Vraag of een museumpas bij je plannen past."
     }
   },
   {
@@ -614,19 +890,31 @@
       "en": "3 days",
       "de": "3 Tage",
       "ru": "3 дня",
-      "tr": "3 gün"
+      "tr": "3 gün",
+      "pl": "3 dni",
+      "uk": "3 дні",
+      "ar": "3 أيام",
+      "nl": "3 dagen"
     },
     "title": {
       "en": "Ancient Cities of the Coast",
       "de": "Antike Städte der Küste",
       "ru": "Античные города побережья",
-      "tr": "Kıyının Antik Kentleri"
+      "tr": "Kıyının Antik Kentleri",
+      "pl": "Starożytne miasta wybrzeża",
+      "uk": "Стародавні міста узбережжя",
+      "ar": "مدن الساحل القديمة",
+      "nl": "Antieke steden van de kust"
     },
     "summary": {
       "en": "Pamphylian and Lycian sites in three long days: Perge, Aspendos and Side east of Antalya, Termessos and Phaselis to the west, then Myra and Kekova further along the coast. Consider a stay in Demre or Kaş for day 3.",
       "de": "Pamphylische und lykische Stätten an drei langen Tagen: Perge, Aspendos und Side östlich von Antalya, Termessos und Phaselis im Westen, dann Myra und Kekova weiter an der Küste. Für Tag 3 lohnt eine Übernachtung in Demre oder Kaş.",
       "ru": "Памфилийские и ликийские памятники за три насыщенных дня: Перге, Аспендос и Сиде к востоку от Антальи, Термессос и Фазелис к западу, затем Мира и Кекова дальше по побережью. Для дня 3 стоит заночевать в Демре или Каше.",
-      "tr": "Üç uzun günde Pamphylia ve Likya alanları: Antalya'nın doğusunda Perge, Aspendos ve Side; batısında Termessos ve Phaselis; kıyı boyunca daha ileride Myra ve Kekova. 3. gün için Demre veya Kaş'ta konaklamayı düşünün."
+      "tr": "Üç uzun günde Pamphylia ve Likya alanları: Antalya'nın doğusunda Perge, Aspendos ve Side; batısında Termessos ve Phaselis; kıyı boyunca daha ileride Myra ve Kekova. 3. gün için Demre veya Kaş'ta konaklamayı düşünün.",
+      "pl": "Stanowiska pamfilijskie i licyjskie w trzech długich dniach: Perge, Aspendos i Side na wschód od Antalyi, Termessos i Phaselis na zachód, potem Myra i Kekova dalej wzdłuż wybrzeża. Na dzień 3 rozważ nocleg w Demre lub Kaş.",
+      "uk": "Памфілійські й лікійські пам'ятки за три довгі дні: Перге, Аспендос і Сіде на схід від Анталії, Термесос і Фаселіс на захід, потім Міра й Кекова далі узбережжям. На день 3 розгляньте ночівлю в Демре чи Каші.",
+      "ar": "مواقع بمفيلية وليكية في ثلاثة أيام طويلة: برغة وأسبندوس وسيدة شرق أنطاليا، وتيرميسوس وفاسيليس غربها، ثم ميرا وكيكوفا على امتداد الساحل. فكّر بالمبيت في ديمره أو قاش لليوم الثالث.",
+      "nl": "Pamfylische en Lycische sites in drie lange dagen: Perge, Aspendos en Side ten oosten van Antalya, Termessos en Phaselis ten westen, daarna Myra en Kekova verder langs de kust. Overweeg voor dag 3 een overnachting in Demre of Kaş."
     },
     "stops": [
       {
@@ -635,7 +923,11 @@
           "en": "Start with the colonnaded city.",
           "de": "Beginnen Sie mit der Stadt der Säulenstraße.",
           "ru": "Начните с города с колоннадой.",
-          "tr": "Sütunlu kentle başlayın."
+          "tr": "Sütunlu kentle başlayın.",
+          "pl": "Zacznij od miasta z kolumnadą.",
+          "uk": "Почніть із міста з колонадою.",
+          "ar": "ابدأ بالمدينة ذات الأعمدة.",
+          "nl": "Begin met de stad met de zuilengalerij."
         },
         "day": 1
       },
@@ -645,7 +937,11 @@
           "en": "The best-preserved theatre.",
           "de": "Das am besten erhaltene Theater.",
           "ru": "Лучше всего сохранившийся театр.",
-          "tr": "En iyi korunmuş tiyatro."
+          "tr": "En iyi korunmuş tiyatro.",
+          "pl": "Najlepiej zachowany teatr.",
+          "uk": "Найкраще збережений театр.",
+          "ar": "أفضل مسرح محفوظ.",
+          "nl": "Het best bewaarde theater."
         },
         "day": 1
       },
@@ -655,7 +951,11 @@
           "en": "Temple by the sea at sunset.",
           "de": "Tempel am Meer bei Sonnenuntergang.",
           "ru": "Храм у моря на закате.",
-          "tr": "Gün batımında deniz kenarındaki tapınak."
+          "tr": "Gün batımında deniz kenarındaki tapınak.",
+          "pl": "Świątynia nad morzem o zachodzie słońca.",
+          "uk": "Храм біля моря на заході сонця.",
+          "ar": "المعبد على البحر عند الغروب.",
+          "nl": "Tempel aan zee bij zonsondergang."
         },
         "day": 1
       },
@@ -665,7 +965,11 @@
           "en": "Morning hike up the mountain city.",
           "de": "Morgendliche Wanderung zur Bergstadt.",
           "ru": "Утренний подъём в горный город.",
-          "tr": "Dağ kentine sabah yürüyüşü."
+          "tr": "Dağ kentine sabah yürüyüşü.",
+          "pl": "Poranna wędrówka do górskiego miasta.",
+          "uk": "Ранковий похід до гірського міста.",
+          "ar": "نزهة صباحية إلى المدينة الجبلية.",
+          "nl": "Ochtendwandeling naar de bergstad."
         },
         "day": 2
       },
@@ -675,7 +979,11 @@
           "en": "Afternoon ruins and a swim.",
           "de": "Ruinen am Nachmittag und ein Bad.",
           "ru": "Руины днём и купание.",
-          "tr": "Öğleden sonra kalıntılar ve yüzme."
+          "tr": "Öğleden sonra kalıntılar ve yüzme.",
+          "pl": "Popołudniowe ruiny i kąpiel.",
+          "uk": "Післяобідні руїни та купання.",
+          "ar": "آثار بعد الظهر وسباحة.",
+          "nl": "Ruïnes in de middag en een duik."
         },
         "day": 2
       },
@@ -685,7 +993,11 @@
           "en": "Rock tombs, theatre and the church of St Nicholas.",
           "de": "Felsgräber, Theater und die Nikolauskirche.",
           "ru": "Скальные гробницы, театр и церковь Св. Николая.",
-          "tr": "Kaya mezarları, tiyatro ve Aziz Nikolaos Kilisesi."
+          "tr": "Kaya mezarları, tiyatro ve Aziz Nikolaos Kilisesi.",
+          "pl": "Groby skalne, teatr i kościół św. Mikołaja.",
+          "uk": "Скельні гробниці, театр і церква святого Миколая.",
+          "ar": "مقابر صخرية ومسرح وكنيسة القديس نيقولاوس.",
+          "nl": "Rotsgraven, theater en de Sint-Nicolaaskerk."
         },
         "day": 3
       },
@@ -695,7 +1007,11 @@
           "en": "Boat over the sunken ruins.",
           "de": "Bootsfahrt über die versunkenen Ruinen.",
           "ru": "Прогулка на лодке над затонувшими руинами.",
-          "tr": "Batık kalıntıların üzerinde tekne turu."
+          "tr": "Batık kalıntıların üzerinde tekne turu.",
+          "pl": "Rejs łodzią nad zatopionymi ruinami.",
+          "uk": "Прогулянка на катері над затопленими руїнами.",
+          "ar": "رحلة قارب فوق الآثار الغارقة.",
+          "nl": "Boottocht over de gezonken ruïnes."
         },
         "day": 3
       }
@@ -704,7 +1020,11 @@
       "en": "Buy tickets and check hours at each site; a museum pass may cover several. Day 3 is far from Antalya – book a bed in Demre or Kaş if you do not want a very long day.",
       "de": "Kaufen Sie Tickets und prüfen Sie Zeiten an jeder Stätte; ein Museumspass kann mehrere abdecken. Tag 3 liegt weit von Antalya – buchen Sie ein Bett in Demre oder Kaş, wenn Sie keinen sehr langen Tag wollen.",
       "ru": "Покупайте билеты и проверяйте часы работы на каждом объекте; музейная карта может действовать на несколько. День 3 – далеко от Антальи: забронируйте ночлег в Демре или Каше, если не хотите очень долгого дня.",
-      "tr": "Her alanda bilet alın ve saatleri kontrol edin; müze kartı birkaçını kapsayabilir. 3. gün Antalya'dan uzaktır; çok uzun bir gün istemiyorsanız Demre veya Kaş'ta bir yatak ayırtın."
+      "tr": "Her alanda bilet alın ve saatleri kontrol edin; müze kartı birkaçını kapsayabilir. 3. gün Antalya'dan uzaktır; çok uzun bir gün istemiyorsanız Demre veya Kaş'ta bir yatak ayırtın.",
+      "pl": "Kupuj bilety i sprawdzaj godziny na każdym stanowisku; karta muzealna może obejmować kilka z nich. Dzień 3 jest daleko od Antalyi – zarezerwuj nocleg w Demre lub Kaş, jeśli nie chcesz bardzo długiego dnia.",
+      "uk": "Купуйте квитки й перевіряйте години на кожній пам'ятці; музейна картка може діяти на кілька з них. День 3 далеко від Анталії — забронюйте ночівлю в Демре чи Каші, якщо не хочете дуже довгого дня.",
+      "ar": "اشترِ التذاكر وتحقق من ساعات العمل في كل موقع؛ وقد تغطي بطاقة المتاحف عدة مواقع. اليوم الثالث بعيد عن أنطاليا – احجز مبيتا في ديمره أو قاش إن لم ترغب بيوم طويل جدا.",
+      "nl": "Koop tickets en controleer de tijden bij elke site; een museumpas kan er meerdere dekken. Dag 3 ligt ver van Antalya – boek een bed in Demre of Kaş als je geen zeer lange dag wilt."
     }
   },
   {
@@ -714,19 +1034,31 @@
       "en": "3 days",
       "de": "3 Tage",
       "ru": "3 дня",
-      "tr": "3 gün"
+      "tr": "3 gün",
+      "pl": "3 dni",
+      "uk": "3 дні",
+      "ar": "3 أيام",
+      "nl": "3 dagen"
     },
     "title": {
       "en": "Waterfalls, Canyon and Forest Coast",
       "de": "Wasserfälle, Schlucht und Waldküste",
       "ru": "Водопады, каньон и лесное побережье",
-      "tr": "Şelaleler, Kanyon ve Ormanlık Kıyı"
+      "tr": "Şelaleler, Kanyon ve Ormanlık Kıyı",
+      "pl": "Wodospady, kanion i leśne wybrzeże",
+      "uk": "Водоспади, каньйон і лісисте узбережжя",
+      "ar": "شلالات ووادٍ وساحل مشجّر",
+      "nl": "Watervallen, canyon en beboste kust"
     },
     "summary": {
       "en": "Green, cool and wet places: the waterfalls near the city, Manavgat and the Köprülü canyon, then the forested coast of Phaselis and Olimpos.",
       "de": "Grüne, kühle, feuchte Orte: die Wasserfälle bei der Stadt, Manavgat und die Köprülü-Schlucht, dann die bewaldete Küste um Phaselis und Olympos.",
       "ru": "Зелёные, прохладные, влажные места: водопады рядом с городом, Манавгат и каньон Кёпрюлю, затем лесное побережье Фазелиса и Олимпоса.",
-      "tr": "Yeşil, serin ve sulak yerler: şehre yakın şelaleler, Manavgat ve Köprülü Kanyon, ardından Phaselis ve Olimpos'un ormanlık kıyısı."
+      "tr": "Yeşil, serin ve sulak yerler: şehre yakın şelaleler, Manavgat ve Köprülü Kanyon, ardından Phaselis ve Olimpos'un ormanlık kıyısı.",
+      "pl": "Zielone, chłodne i wilgotne miejsca: wodospady blisko miasta, Manavgat i kanion Köprülü, potem zalesione wybrzeże Phaselis i Olimpos.",
+      "uk": "Зелені, прохолодні й вологі місця: водоспади поблизу міста, Манавгат і каньйон Кепрюлю, потім залісене узбережжя Фаселіса й Олімпоса.",
+      "ar": "أماكن خضراء باردة ورطبة: الشلالات القريبة من المدينة ومانافغات ووادي كوبرولو، ثم الساحل المشجّر في فاسيليس وأوليمبوس.",
+      "nl": "Groene, koele en natte plekken: de watervallen bij de stad, Manavgat en de Köprülü-canyon, daarna de beboste kust van Phaselis en Olimpos."
     },
     "stops": [
       {
@@ -735,7 +1067,11 @@
           "en": "Start with the shaded park.",
           "de": "Beginnen Sie mit dem schattigen Park.",
           "ru": "Начните с тенистого парка.",
-          "tr": "Gölgeli parkla başlayın."
+          "tr": "Gölgeli parkla başlayın.",
+          "pl": "Zacznij od zacienionego parku.",
+          "uk": "Почніть із тінистого парку.",
+          "ar": "ابدأ بالحديقة المظللة.",
+          "nl": "Begin met het beschaduwde park."
         },
         "day": 1
       },
@@ -745,7 +1081,11 @@
           "en": "Nature park with a waterfall (check the location on a current map).",
           "de": "Naturpark mit Wasserfall (Lage auf aktueller Karte prüfen).",
           "ru": "Природный парк с водопадом (уточните расположение на актуальной карте).",
-          "tr": "Şelaleli tabiat parkı (konumu güncel haritadan kontrol edin)."
+          "tr": "Şelaleli tabiat parkı (konumu güncel haritadan kontrol edin).",
+          "pl": "Park przyrody z wodospadem (sprawdź lokalizację na aktualnej mapie).",
+          "uk": "Природний парк із водоспадом (перевірте розташування на актуальній мапі).",
+          "ar": "منتزه طبيعي فيه شلال (تحقق من الموقع على خريطة محدّثة).",
+          "nl": "Natuurpark met een waterval (controleer de locatie op een actuele kaart)."
         },
         "day": 1
       },
@@ -755,7 +1095,11 @@
           "en": "End where the stream meets the sea.",
           "de": "Beenden Sie den Tag dort, wo der Bach auf das Meer trifft.",
           "ru": "Завершите день там, где ручей встречается с морем.",
-          "tr": "Günü derenin denizle buluştuğu yerde bitirin."
+          "tr": "Günü derenin denizle buluştuğu yerde bitirin.",
+          "pl": "Zakończ tam, gdzie strumień wpada do morza.",
+          "uk": "Завершіть там, де струмок впадає в море.",
+          "ar": "اختم حيث يلتقي الجدول بالبحر.",
+          "nl": "Eindig waar de beek de zee ontmoet."
         },
         "day": 1
       },
@@ -765,7 +1109,11 @@
           "en": "Morning stop by the river.",
           "de": "Morgendlicher Halt am Fluss.",
           "ru": "Утренняя остановка у реки.",
-          "tr": "Sabah nehir kenarında mola."
+          "tr": "Sabah nehir kenarında mola.",
+          "pl": "Poranny postój nad rzeką.",
+          "uk": "Ранкова зупинка біля річки.",
+          "ar": "توقف صباحي عند النهر.",
+          "nl": "Ochtendstop aan de rivier."
         },
         "day": 2
       },
@@ -775,7 +1123,11 @@
           "en": "Canyon, Roman bridge and optional rafting.",
           "de": "Schlucht, römische Brücke und optional Rafting.",
           "ru": "Каньон, римский мост и по желанию рафтинг.",
-          "tr": "Kanyon, Roma köprüsü ve isteğe bağlı rafting."
+          "tr": "Kanyon, Roma köprüsü ve isteğe bağlı rafting.",
+          "pl": "Kanion, rzymski most i opcjonalny rafting.",
+          "uk": "Каньйон, римський міст і за бажанням рафтинг.",
+          "ar": "الوادي والجسر الروماني وتجديف اختياري.",
+          "nl": "Canyon, Romeinse brug en optioneel raften."
         },
         "day": 2
       },
@@ -785,7 +1137,11 @@
           "en": "Ruins and swimming in the bays.",
           "de": "Ruinen und Baden in den Buchten.",
           "ru": "Руины и купание в бухтах.",
-          "tr": "Kalıntılar ve koylarda yüzme."
+          "tr": "Kalıntılar ve koylarda yüzme.",
+          "pl": "Ruiny i kąpiel w zatokach.",
+          "uk": "Руїни та купання в затоках.",
+          "ar": "الآثار والسباحة في الخلجان.",
+          "nl": "Ruïnes en zwemmen in de baaien."
         },
         "day": 3
       },
@@ -795,7 +1151,11 @@
           "en": "Valley walk to the beach; Chimaera after dusk.",
           "de": "Talwanderung zum Strand; Chimaira nach der Dämmerung.",
           "ru": "Прогулка по долине к пляжу; Химера после сумерек.",
-          "tr": "Vadiden plaja yürüyüş; akşam karanlığında Yanartaş."
+          "tr": "Vadiden plaja yürüyüş; akşam karanlığında Yanartaş.",
+          "pl": "Spacer doliną na plażę; Chimera po zmierzchu.",
+          "uk": "Прогулянка долиною до пляжу; Хімера після настання темряви.",
+          "ar": "مشي في الوادي إلى الشاطئ؛ والكيميرا بعد الغروب.",
+          "nl": "Wandeling door de vallei naar het strand; de Chimaera na zonsondergang."
         },
         "day": 3
       }
@@ -804,7 +1164,11 @@
       "en": "Wear shoes with grip and bring water shoes. Rafting only with an operator that provides life jackets, helmets and a guide.",
       "de": "Tragen Sie Schuhe mit Profil und nehmen Sie Wasserschuhe mit. Rafting nur mit einem Anbieter, der Schwimmwesten, Helme und einen Guide stellt.",
       "ru": "Обувь с протектором и коралловые тапочки. Рафтинг – только с оператором, который выдаёт спасжилеты, каски и работает с гидом.",
-      "tr": "Tabanı tutuşlu ayakkabı giyin, deniz ayakkabısı alın. Rafting yalnızca can yeleği, kask ve rehber sağlayan firmayla."
+      "tr": "Tabanı tutuşlu ayakkabı giyin, deniz ayakkabısı alın. Rafting yalnızca can yeleği, kask ve rehber sağlayan firmayla.",
+      "pl": "Załóż buty z dobrą przyczepnością i zabierz buty do wody. Rafting tylko z organizatorem zapewniającym kamizelki, kaski i przewodnika.",
+      "uk": "Взуйте взуття з добрим зчепленням і візьміть взуття для води. Рафтинг — лише з оператором, який надає рятувальні жилети, шоломи та інструктора.",
+      "ar": "ارتدِ حذاء بقبضة جيدة وأحضر أحذية الماء. لا تجدّف إلا مع مشغّل يوفّر سترات النجاة والخوذ ومرشدا.",
+      "nl": "Draag schoenen met grip en neem waterschoenen mee. Raft alleen met een aanbieder die zwemvesten, helmen en een gids levert."
     }
   }
 ]

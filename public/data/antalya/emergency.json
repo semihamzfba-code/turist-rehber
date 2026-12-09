@@ -7,13 +7,21 @@
       "en": "Hospitals and medical help",
       "de": "Krankenhäuser und ärztliche Hilfe",
       "ru": "Больницы и медицинская помощь",
-      "tr": "Hastaneler ve tıbbi yardım"
+      "tr": "Hastaneler ve tıbbi yardım",
+      "pl": "Szpitale i pomoc medyczna",
+      "uk": "Лікарні та медична допомога",
+      "ar": "المستشفيات والمساعدة الطبية",
+      "nl": "Ziekenhuizen en medische hulp"
     },
     "body": {
       "en": "In an emergency call 112 for an ambulance. Use the buttons above to look for hospitals near your current position on your map app. Private hospitals are widely used by visitors; public university and training hospitals in Antalya also take emergencies. Bring your passport and insurance details. Say “hastane” (hospital) to a taxi driver.",
       "de": "Rufen Sie im Notfall 112 für einen Krankenwagen. Mit den Schaltflächen oben suchen Sie in Ihrer Karten-App nach Krankenhäusern in Ihrer Nähe. Private Krankenhäuser werden von Besuchern häufig genutzt; auch öffentliche Universitäts- und Ausbildungskrankenhäuser in Antalya nehmen Notfälle auf. Nehmen Sie Pass und Versicherungsdaten mit. Sagen Sie dem Taxifahrer „hastane“ (Krankenhaus).",
       "ru": "В экстренном случае звоните 112 для скорой помощи. Кнопками выше найдите больницы рядом с вами в приложении с картами. Частные больницы широко используются туристами; государственные университетские и учебные больницы Антальи тоже принимают экстренных пациентов. Возьмите паспорт и данные страховки. Скажите таксисту «hastane» (больница).",
-      "tr": "Acil durumda ambulans için 112'yi arayın. Yukarıdaki düğmelerle harita uygulamanızda bulunduğunuz yere yakın hastaneleri arayın. Özel hastaneler ziyaretçiler tarafından sık kullanılır; Antalya'daki kamu üniversite ve eğitim hastaneleri de acil hastaları kabul eder. Pasaportunuzu ve sigorta bilgilerinizi yanınıza alın. Taksiciye “hastane” deyin."
+      "tr": "Acil durumda ambulans için 112'yi arayın. Yukarıdaki düğmelerle harita uygulamanızda bulunduğunuz yere yakın hastaneleri arayın. Özel hastaneler ziyaretçiler tarafından sık kullanılır; Antalya'daki kamu üniversite ve eğitim hastaneleri de acil hastaları kabul eder. Pasaportunuzu ve sigorta bilgilerinizi yanınıza alın. Taksiciye “hastane” deyin.",
+      "pl": "W nagłym wypadku dzwoń pod 112 po karetkę. Użyj przycisków powyżej, aby wyszukać szpitale w pobliżu Twojej aktualnej pozycji w aplikacji map. Odwiedzający często korzystają ze szpitali prywatnych; publiczne szpitale uniwersyteckie i kliniczne w Antalyi również przyjmują nagłe przypadki. Zabierz paszport i dane ubezpieczenia. Powiedz taksówkarzowi „hastane” (szpital).",
+      "uk": "У невідкладному випадку телефонуйте 112, щоб викликати швидку. Скористайтеся кнопками вище, щоб знайти лікарні поблизу вашого поточного місця у додатку з мапами. Відвідувачі часто користуються приватними лікарнями; державні університетські й навчальні лікарні Анталії також приймають екстрені випадки. Візьміть паспорт і дані страховки. Скажіть таксисту «hastane» (лікарня).",
+      "ar": "في الطوارئ اتصل بـ 112 لطلب الإسعاف. استخدم الأزرار أعلاه للبحث عن مستشفيات قرب موقعك الحالي في تطبيق الخرائط. يستخدم الزوار المستشفيات الخاصة على نطاق واسع؛ كما تستقبل مستشفيات الجامعة والتدريب الحكومية في أنطاليا حالات الطوارئ. أحضر جواز سفرك وبيانات التأمين. قل لسائق التاكسي «hastane» (مستشفى).",
+      "nl": "Bel in een noodgeval 112 voor een ambulance. Gebruik de knoppen hierboven om in je kaartenapp naar ziekenhuizen bij je huidige positie te zoeken. Bezoekers gebruiken vaak privéziekenhuizen; ook openbare universiteits- en opleidingsziekenhuizen in Antalya behandelen spoedgevallen. Neem je paspoort en verzekeringsgegevens mee. Zeg tegen een taxichauffeur “hastane” (ziekenhuis)."
     }
   },
   {
@@ -24,13 +32,21 @@
       "en": "Police and tourism police",
       "de": "Polizei und Touristenpolizei",
       "ru": "Полиция и туристическая полиция",
-      "tr": "Polis ve turizm polisi"
+      "tr": "Polis ve turizm polisi",
+      "pl": "Policja i policja turystyczna",
+      "uk": "Поліція й туристична поліція",
+      "ar": "الشرطة وشرطة السياحة",
+      "nl": "Politie en toeristenpolitie"
     },
     "body": {
       "en": "For police help call 112. Tourist areas have tourism police units that can assist visitors; ask the operator or any police officer where the nearest one is. For theft or loss, report it at the nearest police station and get a copy of the report – insurers usually need it.",
       "de": "Für Polizeihilfe rufen Sie 112 an. In Touristengebieten gibt es Touristenpolizei-Einheiten, die Besuchern helfen; fragen Sie die Leitstelle oder einen Polizisten nach der nächsten. Bei Diebstahl oder Verlust erstatten Sie Anzeige auf der nächsten Wache und lassen sich eine Kopie geben – Versicherungen verlangen sie meist.",
       "ru": "За помощью полиции звоните 112. В туристических районах есть подразделения туристической полиции, которые помогают гостям; спросите у оператора или любого полицейского, где ближайшее. При краже или потере заявите в ближайший отдел полиции и возьмите копию заявления – страховщики обычно её требуют.",
-      "tr": "Polis yardımı için 112'yi arayın. Turistik bölgelerde ziyaretçilere yardım eden turizm polisi birimleri vardır; en yakınının nerede olduğunu operatöre veya bir polise sorun. Hırsızlık veya kayıpta en yakın karakola başvurun ve tutanağın bir kopyasını alın; sigortalar genellikle ister."
+      "tr": "Polis yardımı için 112'yi arayın. Turistik bölgelerde ziyaretçilere yardım eden turizm polisi birimleri vardır; en yakınının nerede olduğunu operatöre veya bir polise sorun. Hırsızlık veya kayıpta en yakın karakola başvurun ve tutanağın bir kopyasını alın; sigortalar genellikle ister.",
+      "pl": "Pomoc policji: dzwoń pod 112. W miejscach turystycznych działają jednostki policji turystycznej, które mogą pomagać odwiedzającym; zapytaj operatora lub dowolnego policjanta, gdzie jest najbliższa. W przypadku kradzieży lub zgubienia zgłoś to na najbliższym komisariacie i weź kopię zgłoszenia – ubezpieczyciele zwykle jej wymagają.",
+      "uk": "Допомога поліції: телефонуйте 112. У туристичних зонах працюють підрозділи туристичної поліції, які можуть допомагати відвідувачам; запитайте оператора чи будь-якого поліцейського, де найближчий. У разі крадіжки чи втрати повідомте до найближчого відділку й візьміть копію заяви — страховики зазвичай її вимагають.",
+      "ar": "لطلب مساعدة الشرطة اتصل بـ 112. في المناطق السياحية وحدات شرطة سياحية يمكنها مساعدة الزوار؛ اسأل المشغّل أو أي شرطي عن أقرب وحدة. عند السرقة أو الضياع أبلغ أقرب مركز شرطة واحصل على نسخة من المحضر – فشركات التأمين تطلبها عادة.",
+      "nl": "Bel voor politiehulp 112. In toeristische gebieden zijn eenheden van de toeristenpolitie die bezoekers kunnen helpen; vraag de telefonist of een agent waar de dichtstbijzijnde is. Meld diefstal of verlies bij het dichtstbijzijnde politiebureau en vraag een kopie van het proces-verbaal – verzekeraars hebben dat meestal nodig."
     }
   },
   {
@@ -41,13 +57,21 @@
       "en": "Lost belongings",
       "de": "Verlorene Gegenstände",
       "ru": "Потерянные вещи",
-      "tr": "Kayıp eşya"
+      "tr": "Kayıp eşya",
+      "pl": "Zagubione rzeczy",
+      "uk": "Загублені речі",
+      "ar": "المفقودات",
+      "nl": "Verloren spullen"
     },
     "body": {
       "en": "1. Retrace your steps and ask at the last place you were (hotel, restaurant, shop).\n2. If you lost something on a bus, tram, taxi or at the airport, contact that operator; keep ticket or booking details.\n3. Report the loss or theft at the nearest police station and keep the report.\n4. Lost passport: report it to the police, then contact your country's embassy or consulate for an emergency document.\n5. Block lost bank cards with your bank right away.",
       "de": "1. Gehen Sie Ihren Weg zurück und fragen Sie am letzten Ort nach (Hotel, Restaurant, Geschäft).\n2. Haben Sie etwas in Bus, Straßenbahn, Taxi oder am Flughafen verloren, wenden Sie sich an den jeweiligen Betreiber; halten Sie Fahrschein- oder Buchungsdaten bereit.\n3. Melden Sie Verlust oder Diebstahl auf der nächsten Polizeiwache und bewahren Sie die Anzeige auf.\n4. Verlorener Pass: bei der Polizei melden, dann Botschaft oder Konsulat Ihres Landes für ein Notfalldokument kontaktieren.\n5. Sperren Sie verlorene Bankkarten sofort bei Ihrer Bank.",
       "ru": "1. Вернитесь по своему маршруту и спросите в последнем месте (отель, ресторан, магазин).\n2. Если вы потеряли вещь в автобусе, трамвае, такси или аэропорту, свяжитесь с соответствующим оператором; сохраняйте данные билета или бронирования.\n3. Заявите о потере или краже в ближайшем отделе полиции и сохраните заявление.\n4. Потерян паспорт: сообщите в полицию, затем обратитесь в посольство или консульство своей страны за временным документом.\n5. Немедленно заблокируйте потерянные банковские карты в своём банке.",
-      "tr": "1. Geldiğiniz yolu tekrar gezin ve son bulunduğunuz yerde (otel, restoran, dükkân) sorun.\n2. Otobüs, tramvay, taksi veya havalimanında kaybettiyseniz ilgili işletmeyle iletişime geçin; bilet veya rezervasyon bilgilerini saklayın.\n3. Kayıp veya hırsızlığı en yakın karakola bildirin ve tutanağı saklayın.\n4. Pasaport kaybı: polise bildirin, sonra acil belge için ülkenizin büyükelçiliği veya konsolosluğuyla iletişime geçin.\n5. Kaybolan banka kartlarını hemen bankanıza bildirip bloke ettirin."
+      "tr": "1. Geldiğiniz yolu tekrar gezin ve son bulunduğunuz yerde (otel, restoran, dükkân) sorun.\n2. Otobüs, tramvay, taksi veya havalimanında kaybettiyseniz ilgili işletmeyle iletişime geçin; bilet veya rezervasyon bilgilerini saklayın.\n3. Kayıp veya hırsızlığı en yakın karakola bildirin ve tutanağı saklayın.\n4. Pasaport kaybı: polise bildirin, sonra acil belge için ülkenizin büyükelçiliği veya konsolosluğuyla iletişime geçin.\n5. Kaybolan banka kartlarını hemen bankanıza bildirip bloke ettirin.",
+      "pl": "1. Przejdź swoją trasę wstecz i zapytaj w ostatnim miejscu, w którym byłeś (hotel, restauracja, sklep).\n2. Jeśli zgubiłeś coś w autobusie, tramwaju, taksówce lub na lotnisku, skontaktuj się z danym przewoźnikiem; zachowaj bilet lub dane rezerwacji.\n3. Zgłoś zgubę lub kradzież na najbliższym komisariacie i zachowaj zgłoszenie.\n4. Zgubiony paszport: zgłoś to policji, potem skontaktuj się z ambasadą lub konsulatem swojego kraju w sprawie dokumentu tymczasowego.\n5. Zgubione karty bankowe natychmiast zablokuj w swoim banku.",
+      "uk": "1. Пройдіть своїм шляхом назад і запитайте в останньому місці, де були (готель, ресторан, крамниця).\n2. Якщо загубили річ в автобусі, трамваї, таксі чи в аеропорту, зверніться до відповідного перевізника; збережіть квиток чи дані бронювання.\n3. Повідомте про втрату чи крадіжку до найближчого відділку поліції й збережіть заяву.\n4. Загублений паспорт: повідомте поліцію, потім зверніться до посольства чи консульства своєї країни по тимчасовий документ.\n5. Загублені банківські картки негайно заблокуйте у своєму банку.",
+      "ar": "1. عُد على خطواتك واسأل في آخر مكان كنت فيه (فندق أو مطعم أو متجر).\n2. إن فقدت شيئا في حافلة أو ترام أو تاكسي أو في المطار فتواصل مع الجهة المشغّلة؛ واحتفظ بالتذكرة أو بيانات الحجز.\n3. أبلغ عن الفقدان أو السرقة في أقرب مركز شرطة واحتفظ بالمحضر.\n4. جواز السفر المفقود: أبلغ الشرطة ثم تواصل مع سفارة بلدك أو قنصليتها للحصول على وثيقة طوارئ.\n5. أوقف بطاقاتك المصرفية المفقودة لدى مصرفك فورا.",
+      "nl": "1. Loop je route terug en vraag het bij de laatste plek waar je was (hotel, restaurant, winkel).\n2. Heb je iets verloren in een bus, tram, taxi of op de luchthaven, neem dan contact op met die vervoerder; bewaar kaartje of boekingsgegevens.\n3. Meld het verlies of de diefstal bij het dichtstbijzijnde politiebureau en bewaar het proces-verbaal.\n4. Verloren paspoort: meld het bij de politie en neem dan contact op met de ambassade of het consulaat van je land voor een noodpaspoort.\n5. Blokkeer verloren bankpassen meteen bij je bank."
     }
   },
   {
@@ -58,13 +82,21 @@
       "en": "Your embassy or consulate",
       "de": "Ihre Botschaft oder Ihr Konsulat",
       "ru": "Посольство или консульство вашей страны",
-      "tr": "Büyükelçiliğiniz veya konsolosluğunuz"
+      "tr": "Büyükelçiliğiniz veya konsolosluğunuz",
+      "pl": "Twoja ambasada lub konsulat",
+      "uk": "Ваше посольство чи консульство",
+      "ar": "سفارتك أو قنصليتك",
+      "nl": "Je ambassade of consulaat"
     },
     "body": {
       "en": "Contact details for foreign missions are not listed here because they change. Before you travel, look up your own country's official foreign ministry page for its embassy in Ankara and any consulate in Antalya, and save the emergency number offline.",
       "de": "Kontaktdaten ausländischer Vertretungen sind hier nicht aufgeführt, da sie sich ändern. Suchen Sie vor der Reise auf der offiziellen Seite des Außenministeriums Ihres Landes die Botschaft in Ankara und ein eventuelles Konsulat in Antalya und speichern Sie die Notrufnummer offline.",
       "ru": "Контакты иностранных представительств здесь не приводятся, так как они меняются. Перед поездкой найдите на официальном сайте МИД своей страны посольство в Анкаре и возможное консульство в Анталье и сохраните экстренный номер офлайн.",
-      "tr": "Yabancı temsilciliklerin iletişim bilgileri değiştiği için burada yer almaz. Yolculuktan önce kendi ülkenizin dışişleri bakanlığının resmî sayfasından Ankara'daki büyükelçiliği ve varsa Antalya'daki konsolosluğu bulun, acil durum numarasını çevrimdışı kaydedin."
+      "tr": "Yabancı temsilciliklerin iletişim bilgileri değiştiği için burada yer almaz. Yolculuktan önce kendi ülkenizin dışişleri bakanlığının resmî sayfasından Ankara'daki büyükelçiliği ve varsa Antalya'daki konsolosluğu bulun, acil durum numarasını çevrimdışı kaydedin.",
+      "pl": "Dane kontaktowe misji zagranicznych nie są tu podane, ponieważ się zmieniają. Przed podróżą znajdź oficjalną stronę ministerstwa spraw zagranicznych swojego kraju z adresem ambasady w Ankarze i konsulatu w Antalyi i zapisz numer alarmowy offline.",
+      "uk": "Контакти іноземних представництв тут не наведені, бо вони змінюються. Перед поїздкою знайдіть офіційну сторінку міністерства закордонних справ вашої країни з даними про посольство в Анкарі та консульство в Анталії й збережіть екстрений номер офлайн.",
+      "ar": "لا تُدرج هنا بيانات الاتصال بالبعثات الأجنبية لأنها تتغير. قبل السفر ابحث عن الصفحة الرسمية لوزارة خارجية بلدك لمعرفة سفارتها في أنقرة وأي قنصلية في أنطاليا واحفظ رقم الطوارئ دون اتصال.",
+      "nl": "Contactgegevens van buitenlandse vertegenwoordigingen staan hier niet omdat ze veranderen. Zoek vóór je reis de officiële pagina van het ministerie van Buitenlandse Zaken van je eigen land op voor de ambassade in Ankara en een eventueel consulaat in Antalya en sla het noodnummer offline op."
     }
   },
   {
@@ -75,13 +107,21 @@
       "en": "On-duty pharmacies",
       "de": "Notdienst-Apotheken",
       "ru": "Дежурные аптеки",
-      "tr": "Nöbetçi eczaneler"
+      "tr": "Nöbetçi eczaneler",
+      "pl": "Apteki dyżurne",
+      "uk": "Чергові аптеки",
+      "ar": "الصيدليات المناوبة",
+      "nl": "Apotheken met dienst"
     },
     "body": {
       "en": "Pharmacies (eczane) rotate night and weekend duty. The list changes every day, so use the official list from the Antalya Chamber of Pharmacists or look at the sign on any pharmacy door, which names the on-duty pharmacies nearby.",
       "de": "Apotheken (eczane) wechseln sich beim Nacht- und Wochenenddienst ab. Die Liste ändert sich täglich: Nutzen Sie die offizielle Liste der Apothekerkammer Antalya oder das Schild an der Tür jeder Apotheke, das die diensthabenden Apotheken in der Nähe nennt.",
       "ru": "Аптеки (eczane) дежурят по очереди ночью и в выходные. Список меняется каждый день, поэтому пользуйтесь официальным списком Антальинской палаты фармацевтов или объявлением на двери любой аптеки, где указаны дежурные аптеки поблизости.",
-      "tr": "Eczaneler gece ve hafta sonu nöbeti için sırayla görev yapar. Liste her gün değişir; Antalya Eczacı Odası'nın resmî listesine veya her eczanenin kapısındaki, yakındaki nöbetçi eczaneleri gösteren tabelaya bakın."
+      "tr": "Eczaneler gece ve hafta sonu nöbeti için sırayla görev yapar. Liste her gün değişir; Antalya Eczacı Odası'nın resmî listesine veya her eczanenin kapısındaki, yakındaki nöbetçi eczaneleri gösteren tabelaya bakın.",
+      "pl": "Apteki (eczane) pełnią dyżury nocne i weekendowe w systemie rotacyjnym. Lista zmienia się codziennie, więc skorzystaj z oficjalnej listy Antalyjskiej Izby Aptekarskiej lub spójrz na tabliczkę na drzwiach dowolnej apteki, na której są podane pobliskie apteki dyżurne.",
+      "uk": "Аптеки (eczane) чергують уночі та у вихідні за графіком. Список змінюється щодня, тож скористайтеся офіційним списком Палати фармацевтів Анталії або погляньте на табличку на дверях будь-якої аптеки, де вказано найближчі чергові аптеки.",
+      "ar": "تتناوب الصيدليات (eczane) على المناوبة الليلية وفي عطلات نهاية الأسبوع. تتغير القائمة يوميا، فاستخدم القائمة الرسمية لغرفة صيادلة أنطاليا أو انظر إلى اللافتة على باب أي صيدلية التي تذكر الصيدليات المناوبة القريبة.",
+      "nl": "Apotheken (eczane) draaien om beurten nacht- en weekenddiensten. De lijst verandert dagelijks, dus gebruik de officiële lijst van de Apothekerskamer van Antalya of kijk naar het bord op de deur van een willekeurige apotheek, waarop de dienstdoende apotheken in de buurt staan."
     },
     "links": [
       {
@@ -89,7 +129,11 @@
           "en": "Official on-duty pharmacy list",
           "de": "Offizielle Liste der Notdienst-Apotheken",
           "ru": "Официальный список дежурных аптек",
-          "tr": "Resmî nöbetçi eczane listesi"
+          "tr": "Resmî nöbetçi eczane listesi",
+          "pl": "Oficjalna lista aptek dyżurnych",
+          "uk": "Офіційний список чергових аптек",
+          "ar": "القائمة الرسمية للصيدليات المناوبة",
+          "nl": "Officiële lijst van apotheken met dienst"
         },
         "url": "https://www.antalyaeo.org.tr/nobetci-eczaneler"
       }

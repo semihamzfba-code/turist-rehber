@@ -15,31 +15,51 @@
       "en": "Ephesus ancient city",
       "de": "Antike Stadt Ephesos",
       "ru": "Древний город Эфес",
-      "tr": "Efes Antik Kenti"
+      "tr": "Efes Antik Kenti",
+      "pl": "Starożytne miasto Efez",
+      "uk": "Стародавнє місто Ефес",
+      "ar": "مدينة أفسس القديمة",
+      "nl": "Oude stad Efeze"
     },
     "summary": {
       "en": "One of the best-preserved ancient cities in the Mediterranean, with the Library of Celsus, the Great Theatre, the marble Curetes Street and terraced houses. Allow at least half a day; there is little shade.",
       "de": "Eine der am besten erhaltenen antiken Städte des Mittelmeerraums, mit der Celsus-Bibliothek, dem Großen Theater, der Marmorstraße der Kureten und Hanghäusern. Planen Sie mindestens einen halben Tag ein; es gibt wenig Schatten.",
       "ru": "Один из лучше всего сохранившихся древних городов Средиземноморья: библиотека Цельса, Большой театр, мраморная улица Куретов и террасные дома. Заложите минимум полдня; тени мало.",
-      "tr": "Akdeniz'in en iyi korunmuş antik kentlerinden biri; Celsus Kütüphanesi, Büyük Tiyatro, mermer Kuretler Caddesi ve yamaç evleri. En az yarım gün ayırın; gölge azdır."
+      "tr": "Akdeniz'in en iyi korunmuş antik kentlerinden biri; Celsus Kütüphanesi, Büyük Tiyatro, mermer Kuretler Caddesi ve yamaç evleri. En az yarım gün ayırın; gölge azdır.",
+      "pl": "Jedno z najlepiej zachowanych starożytnych miast basenu Morza Śródziemnego: Biblioteka Celsusa, Wielki Teatr, marmurowa ulica Kuretów i tarasowe domy. Zaplanuj co najmniej pół dnia; cienia jest mało.",
+      "uk": "Одне з найкраще збережених стародавніх міст Середземномор'я: бібліотека Цельса, Великий театр, мармурова вулиця Куретів і тераси будинків. Заплануйте щонайменше пів дня; тіні мало.",
+      "ar": "من أفضل المدن القديمة حفظاً في البحر المتوسط، وفيها مكتبة سلسوس والمسرح الكبير وشارع الكوريتيس الرخامي والبيوت المدرّجة. خصّص نصف يوم على الأقل؛ الظل قليل.",
+      "nl": "Een van de best bewaarde oude steden van het Middellandse Zeegebied, met de Bibliotheek van Celsus, het Grote Theater, de marmeren Curetenstraat en terrashuizen. Reken op minstens een halve dag; er is weinig schaduw."
     },
     "ozet": {
       "en": "Remarkably preserved ancient city with the Library of Celsus and Great Theatre.",
       "de": "Hervorragend erhaltene antike Stadt mit Celsusbibliothek und Großem Theater.",
       "ru": "Прекрасно сохранившийся античный город с библиотекой Цельса и Большим театром.",
-      "tr": "İyi korunmuş antik kent; Celsus Kütüphanesi ve Büyük Tiyatro."
+      "tr": "İyi korunmuş antik kent; Celsus Kütüphanesi ve Büyük Tiyatro.",
+      "pl": "Znakomicie zachowane starożytne miasto z Biblioteką Celsusa i Wielkim Teatrem.",
+      "uk": "Чудово збережене стародавнє місто з бібліотекою Цельса та Великим театром.",
+      "ar": "مدينة قديمة محفوظة بشكل رائع فيها مكتبة سلسوس والمسرح الكبير.",
+      "nl": "Opmerkelijk goed bewaarde oude stad met de Bibliotheek van Celsus en het Grote Theater."
     },
     "best_time": {
       "en": "Arrive at opening time or late afternoon to avoid cruise-ship crowds and midday heat.",
       "de": "Zur Öffnung oder am späten Nachmittag kommen, um Kreuzfahrtgruppen und Mittagshitze zu meiden.",
       "ru": "Приходите к открытию или ближе к вечеру, чтобы избежать круизных групп и полуденной жары.",
-      "tr": "Gemi turlarının kalabalığından ve öğle sıcağından kaçınmak için açılışta ya da öğleden sonra geç gelin."
+      "tr": "Gemi turlarının kalabalığından ve öğle sıcağından kaçınmak için açılışta ya da öğleden sonra geç gelin.",
+      "pl": "Przyjdź przy otwarciu lub późnym popołudniem, by uniknąć tłumów z wycieczkowców i południowego upału.",
+      "uk": "Приходьте на відкриття або пізно по обіді, щоб уникнути натовпів з круїзних лайнерів і полуденної спеки.",
+      "ar": "احضر عند الافتتاح أو في وقت متأخر بعد الظهر لتتجنب زحام السفن السياحية وحرّ الظهيرة.",
+      "nl": "Kom bij opening of laat in de middag om de drukte van cruiseschepen en de middaghitte te vermijden."
     },
     "getting_there": {
       "en": "About 3 km from Selçuk, reachable by taxi, a long walk or a dolmuş towards Pamucak. Ticket and hours are not confirmed – check locally.",
       "de": "Etwa 3 km von Selçuk, per Taxi, langem Fußweg oder Dolmuş Richtung Pamucak erreichbar. Ticket und Öffnungszeiten sind nicht bestätigt – vor Ort prüfen.",
       "ru": "Около 3 км от Сельчука, добраться можно на такси, долгой прогулкой или на долмуше в сторону Памуджака. Билет и часы работы не подтверждены – уточните на месте.",
-      "tr": "Selçuk'a yaklaşık 3 km; taksi, uzun bir yürüyüş veya Pamucak yönünde dolmuşla ulaşılır. Bilet ve saatler doğrulanmadı; yerinde kontrol edin."
+      "tr": "Selçuk'a yaklaşık 3 km; taksi, uzun bir yürüyüş veya Pamucak yönünde dolmuşla ulaşılır. Bilet ve saatler doğrulanmadı; yerinde kontrol edin.",
+      "pl": "Około 3 km od Selçuk; dojazd taksówką, na piechotę lub dolmuşem w kierunku Pamucak. Bilet i godziny nie są potwierdzone – sprawdź na miejscu.",
+      "uk": "Близько 3 км від Сельчука; дістатися можна таксі, пішки або дольмушем у напрямку Памуджак. Квиток і години роботи не підтверджені – уточніть на місці.",
+      "ar": "على بعد نحو 3 كم من سلجوق؛ يمكن الوصول بسيارة أجرة أو مشياً طويلاً أو بدولموش باتجاه باموجاك. التذكرة والمواعيد غير مؤكدة – تحقق محلياً.",
+      "nl": "Ongeveer 3 km van Selçuk; bereikbaar per taxi, een lange wandeling of een dolmuş richting Pamucak. Ticket en openingstijden zijn niet bevestigd – controleer ter plaatse."
     },
     "entry": {
       "fee": "paid",
@@ -49,14 +69,22 @@
         "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
         "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
         "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
-        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin.",
+        "pl": "Wymagany jest bilet. Cena i godziny otwarcia nie są tu potwierdzone – sprawdź oficjalne źródło przed wyjazdem.",
+        "uk": "Потрібен квиток. Ціна й години роботи тут не підтверджені — перевірте офіційне джерело перед поїздкою.",
+        "ar": "التذكرة مطلوبة. السعر وساعات العمل غير مؤكدين هنا – تحقق من المصدر الرسمي قبل الذهاب.",
+        "nl": "Een ticket is vereist. Prijs en openingstijden zijn hier niet bevestigd – controleer de officiële bron voordat je gaat."
       }
     },
     "accessibility": {
       "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
       "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
       "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
-      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin.",
+      "pl": "Nierówny kamienny bruk, pochyłości i schody są powszechne; załóż solidne buty. Dostęp bez schodów jest ograniczony – sprawdź na miejscu.",
+      "uk": "Нерівна кам'яна бруківка, схили й сходи трапляються часто; взуйте міцне взуття. Безбар'єрний доступ обмежений — уточніть на місці.",
+      "ar": "الرصف الحجري غير المستوي والمنحدرات والدرجات شائعة؛ ارتدِ حذاء متينا. الوصول بلا درج محدود – تحقق محليا.",
+      "nl": "Ongelijke stenen bestrating, hellingen en trappen komen veel voor; draag stevige schoenen. Trapvrije toegang is beperkt – vraag het ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -78,31 +106,51 @@
       "en": "House of the Virgin Mary",
       "de": "Haus der Jungfrau Maria",
       "ru": "Дом Девы Марии",
-      "tr": "Meryem Ana Evi"
+      "tr": "Meryem Ana Evi",
+      "pl": "Dom Marii Panny",
+      "uk": "Дім Діви Марії",
+      "ar": "بيت السيدة مريم العذراء",
+      "nl": "Huis van de Maagd Maria"
     },
     "summary": {
       "en": "A small stone chapel in a wooded hillside that, according to Christian tradition, was the last home of Mary. It is a pilgrimage site for Christians and also visited by Muslims; behave quietly and respectfully.",
       "de": "Eine kleine Steinkapelle an einem bewaldeten Hang, die nach christlicher Überlieferung das letzte Zuhause Marias war. Sie ist ein Wallfahrtsort für Christen und wird auch von Muslimen besucht; verhalten Sie sich ruhig und respektvoll.",
       "ru": "Небольшая каменная часовня на лесистом склоне; по христианскому преданию, последний дом Марии. Место паломничества христиан, его посещают и мусульмане; ведите себя тихо и уважительно.",
-      "tr": "Ormanlık bir yamaçta, Hristiyan geleneğine göre Meryem'in son evi olduğu söylenen küçük bir taş şapel. Hristiyanlar için hac yeridir, Müslümanlar da ziyaret eder; sessiz ve saygılı davranın."
+      "tr": "Ormanlık bir yamaçta, Hristiyan geleneğine göre Meryem'in son evi olduğu söylenen küçük bir taş şapel. Hristiyanlar için hac yeridir, Müslümanlar da ziyaret eder; sessiz ve saygılı davranın.",
+      "pl": "Mała kamienna kaplica na zalesionym wzgórzu, która według tradycji chrześcijańskiej była ostatnim domem Marii. To miejsce pielgrzymek chrześcijan, odwiedzane także przez muzułmanów; zachowuj się cicho i z szacunkiem.",
+      "uk": "Невелика кам'яна каплиця на залісненому схилі, яка за християнською традицією була останнім домом Марії. Це місце паломництва християн, його відвідують і мусульмани; поводьтеся тихо та шанобливо.",
+      "ar": "كنيسة صغيرة من الحجر على سفح مشجّر، تُعدّ وفق التقليد المسيحي آخر بيت للسيدة مريم. هي مكان حجّ للمسيحيين ويزورها المسلمون أيضاً؛ التزم الهدوء والاحترام.",
+      "nl": "Een kleine stenen kapel op een beboste heuvel die volgens de christelijke traditie het laatste huis van Maria was. Het is een bedevaartsoord voor christenen en wordt ook door moslims bezocht; gedraag je rustig en respectvol."
     },
     "ozet": {
       "en": "Small stone chapel on a wooded hill, held to be Mary's last home.",
       "de": "Kleine Steinkapelle auf einem Waldhügel, nach Überlieferung Marias letztes Zuhause.",
       "ru": "Небольшая каменная часовня на лесистом холме, по преданию последний дом Марии.",
-      "tr": "Ormanlık tepede küçük taş kilise; geleneğe göre Meryem'in son evi."
+      "tr": "Ormanlık tepede küçük taş kilise; geleneğe göre Meryem'in son evi.",
+      "pl": "Mała kamienna kaplica na zalesionym wzgórzu, uznawana za ostatni dom Marii.",
+      "uk": "Невелика кам'яна каплиця на залісненому пагорбі, вважається останнім домом Марії.",
+      "ar": "كنيسة حجرية صغيرة على تلة مشجّرة، يُعتقد أنها آخر بيت للسيدة مريم.",
+      "nl": "Kleine stenen kapel op een beboste heuvel, beschouwd als het laatste huis van Maria."
     },
     "best_time": {
       "en": "Morning, when it is quieter and cooler.",
       "de": "Vormittags, wenn es ruhiger und kühler ist.",
       "ru": "Утром, когда тише и прохладнее.",
-      "tr": "Daha sessiz ve serin olan sabah saatleri."
+      "tr": "Daha sessiz ve serin olan sabah saatleri.",
+      "pl": "Rano, gdy jest ciszej i chłodniej.",
+      "uk": "Вранці, коли тихіше й прохолодніше.",
+      "ar": "في الصباح حين يكون أهدأ وأبرد.",
+      "nl": "'s Ochtends, als het rustiger en koeler is."
     },
     "getting_there": {
       "en": "About 7 km from Selçuk; taxi or a tour combined with Ephesus. Whether it is a historically proven site is debated; it is a place of faith for visitors.",
       "de": "Etwa 7 km von Selçuk; Taxi oder Tour in Kombination mit Ephesos. Ob es historisch belegt ist, ist umstritten; für Besucher ist es ein Ort des Glaubens.",
       "ru": "Около 7 км от Сельчука; такси или тур вместе с Эфесом. Подлинность места исторически оспаривается; для посетителей это место веры.",
-      "tr": "Selçuk'tan yaklaşık 7 km; taksi veya Efes ile birleşik tur. Tarihsel olarak kanıtlanıp kanıtlanmadığı tartışmalıdır; ziyaretçiler için bir inanç yeridir."
+      "tr": "Selçuk'tan yaklaşık 7 km; taksi veya Efes ile birleşik tur. Tarihsel olarak kanıtlanıp kanıtlanmadığı tartışmalıdır; ziyaretçiler için bir inanç yeridir.",
+      "pl": "Około 7 km od Selçuk; taksówka lub wycieczka połączona z Efezem. Czy miejsce jest historycznie potwierdzone, jest przedmiotem sporów; dla odwiedzających to miejsce wiary.",
+      "uk": "Близько 7 км від Сельчука; таксі або екскурсія разом з Ефесом. Чи є це місце історично доведеним – питання дискусійне; для відвідувачів це місце віри.",
+      "ar": "على بعد نحو 7 كم من سلجوق؛ سيارة أجرة أو جولة مدمجة مع أفسس. ثبوت المكان تاريخياً موضع نقاش؛ لكنه مكان إيمان للزوار.",
+      "nl": "Ongeveer 7 km van Selçuk; taxi of een tour in combinatie met Efeze. Of de plek historisch bewezen is, wordt betwist; voor bezoekers is het een plaats van geloof."
     },
     "entry": {
       "fee": "varies",
@@ -112,14 +160,22 @@
         "en": "Access and costs depend on what you choose (entry, tours, activities). Nothing is confirmed here – check locally and compare offers.",
         "de": "Zugang und Kosten hängen davon ab, was Sie wählen (Eintritt, Touren, Aktivitäten). Nichts ist hier bestätigt – vor Ort prüfen und Angebote vergleichen.",
         "ru": "Доступ и расходы зависят от выбора (вход, экскурсии, активности). Здесь ничего не подтверждено – уточните на месте и сравните предложения.",
-        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın."
+        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın.",
+        "pl": "Dostęp i koszty zależą od tego, co wybierzesz (wstęp, wycieczki, atrakcje). Nic nie jest tu potwierdzone – sprawdź na miejscu i porównaj oferty.",
+        "uk": "Доступ і вартість залежать від вашого вибору (вхід, екскурсії, активності). Тут нічого не підтверджено — уточніть на місці й порівняйте пропозиції.",
+        "ar": "يعتمد الوصول والتكلفة على ما تختاره (الدخول والجولات والأنشطة). لا شيء مؤكد هنا – تحقق محليا وقارن العروض.",
+        "nl": "Toegang en kosten hangen af van je keuze (entree, excursies, activiteiten). Niets is hier bevestigd – vraag het ter plaatse en vergelijk aanbiedingen."
       }
     },
     "accessibility": {
       "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
       "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
       "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
-      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin.",
+      "pl": "Nierówny kamienny bruk, pochyłości i schody są powszechne; załóż solidne buty. Dostęp bez schodów jest ograniczony – sprawdź na miejscu.",
+      "uk": "Нерівна кам'яна бруківка, схили й сходи трапляються часто; взуйте міцне взуття. Безбар'єрний доступ обмежений — уточніть на місці.",
+      "ar": "الرصف الحجري غير المستوي والمنحدرات والدرجات شائعة؛ ارتدِ حذاء متينا. الوصول بلا درج محدود – تحقق محليا.",
+      "nl": "Ongelijke stenen bestrating, hellingen en trappen komen veel voor; draag stevige schoenen. Trapvrije toegang is beperkt – vraag het ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -141,31 +197,51 @@
       "en": "Basilica of St John and Selçuk",
       "de": "Johannesbasilika und Selçuk",
       "ru": "Базилика Св. Иоанна и Сельчук",
-      "tr": "St. Jean Bazilikası ve Selçuk"
+      "tr": "St. Jean Bazilikası ve Selçuk",
+      "pl": "Bazylika św. Jana i Selçuk",
+      "uk": "Базиліка святого Івана та Сельчук",
+      "ar": "كنيسة القديس يوحنا وسلجوق",
+      "nl": "Basiliek van Johannes en Selçuk"
     },
     "summary": {
       "en": "The ruins of a large sixth-century basilica on Ayasuluk Hill, traditionally built over the tomb of St John, with the Isabey Mosque and Selçuk castle nearby. Selçuk is a calm town and a good base for Ephesus.",
       "de": "Die Ruinen einer großen Basilika aus dem 6. Jahrhundert auf dem Ayasuluk-Hügel, der Überlieferung nach über dem Grab des heiligen Johannes errichtet, mit der İsa-Bey-Moschee und der Burg von Selçuk in der Nähe. Selçuk ist eine ruhige Stadt und eine gute Basis für Ephesos.",
       "ru": "Руины большой базилики VI века на холме Аясулук, по преданию возведённой над гробницей св. Иоанна; рядом мечеть Иса-бея и крепость Сельчука. Сельчук – спокойный городок и удобная база для Эфеса.",
-      "tr": "Ayasuluk Tepesi'nde, geleneğe göre Aziz Yuhanna'nın mezarı üzerine yapılan altıncı yüzyıldan kalma büyük bir bazilikanın kalıntıları; yakında İsa Bey Camii ve Selçuk Kalesi. Selçuk sakin bir kasabadır ve Efes için iyi bir üstür."
+      "tr": "Ayasuluk Tepesi'nde, geleneğe göre Aziz Yuhanna'nın mezarı üzerine yapılan altıncı yüzyıldan kalma büyük bir bazilikanın kalıntıları; yakında İsa Bey Camii ve Selçuk Kalesi. Selçuk sakin bir kasabadır ve Efes için iyi bir üstür.",
+      "pl": "Ruiny wielkiej bazyliki z VI wieku na wzgórzu Ayasuluk, zbudowanej tradycyjnie nad grobem św. Jana; w pobliżu meczet İsa Bey i zamek w Selçuk. Selçuk to spokojne miasteczko i dobra baza wypadowa do Efezu.",
+      "uk": "Руїни великої базиліки VI століття на пагорбі Аясулук, за переказом зведеної над гробницею святого Івана; поруч мечеть Іса-бея та фортеця Сельчука. Сельчук – спокійне містечко і добра база для відвідин Ефеса.",
+      "ar": "أطلال كنيسة كبيرة من القرن السادس على تلة أياسولوك، بُنيت وفق التقليد فوق قبر القديس يوحنا، وبالقرب منها مسجد عيسى بك وقلعة سلجوق. سلجوق بلدة هادئة وقاعدة جيدة لزيارة أفسس.",
+      "nl": "De ruïnes van een grote basiliek uit de zesde eeuw op de Ayasulukheuvel, traditioneel gebouwd boven het graf van Johannes, met de Isabey-moskee en het kasteel van Selçuk in de buurt. Selçuk is een rustig stadje en een goede uitvalsbasis voor Efeze."
     },
     "ozet": {
       "en": "Ruins of a sixth-century basilica over the traditional tomb of St John.",
       "de": "Ruinen einer Basilika des 6. Jh. über dem überlieferten Grab des Johannes.",
       "ru": "Руины базилики VI века над традиционной гробницей св. Иоанна.",
-      "tr": "Aziz Yuhanna'nın geleneksel mezarı üzerinde 6. yüzyıl bazilikası kalıntıları."
+      "tr": "Aziz Yuhanna'nın geleneksel mezarı üzerinde 6. yüzyıl bazilikası kalıntıları.",
+      "pl": "Ruiny bazyliki z VI wieku nad tradycyjnym grobem św. Jana.",
+      "uk": "Руїни базиліки VI століття над традиційною гробницею святого Івана.",
+      "ar": "أطلال كنيسة من القرن السادس فوق القبر التقليدي للقديس يوحنا.",
+      "nl": "Ruïnes van een basiliek uit de zesde eeuw boven het traditionele graf van Johannes."
     },
     "best_time": {
       "en": "Late afternoon for the view and light over the plain.",
       "de": "Später Nachmittag für Aussicht und Licht über der Ebene.",
       "ru": "Ближе к вечеру ради вида и света над равниной.",
-      "tr": "Ova üzerindeki manzara ve ışık için öğleden sonra geç."
+      "tr": "Ova üzerindeki manzara ve ışık için öğleden sonra geç.",
+      "pl": "Późne popołudnie – widok i światło nad równiną.",
+      "uk": "Пізнє надвечір'я – вид і світло над рівниною.",
+      "ar": "في وقت متأخر بعد الظهر لمشاهدة المنظر والضوء فوق السهل.",
+      "nl": "Laat in de middag voor het uitzicht en het licht over de vlakte."
     },
     "getting_there": {
       "en": "A walk from the Selçuk centre and station. Fees and hours are not confirmed – check locally.",
       "de": "Zu Fuß vom Zentrum und Bahnhof von Selçuk. Eintritt und Öffnungszeiten sind nicht bestätigt – vor Ort prüfen.",
       "ru": "Пешком от центра и вокзала Сельчука. Плата и часы работы не подтверждены – уточните на месте.",
-      "tr": "Selçuk merkezinden ve garından yürüyerek. Ücret ve saatler doğrulanmadı; yerinde kontrol edin."
+      "tr": "Selçuk merkezinden ve garından yürüyerek. Ücret ve saatler doğrulanmadı; yerinde kontrol edin.",
+      "pl": "Spacer z centrum Selçuk i od dworca. Opłaty i godziny nie są potwierdzone – sprawdź na miejscu.",
+      "uk": "Пішки від центру Сельчука та вокзалу. Вартість і години роботи не підтверджені – уточніть на місці.",
+      "ar": "مشياً من وسط سلجوق ومن المحطة. الرسوم والمواعيد غير مؤكدة – تحقق محلياً.",
+      "nl": "Te voet vanuit het centrum en het station van Selçuk. Prijzen en openingstijden zijn niet bevestigd – controleer ter plaatse."
     },
     "entry": {
       "fee": "paid",
@@ -175,14 +251,22 @@
         "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
         "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
         "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
-        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin.",
+        "pl": "Wymagany jest bilet. Cena i godziny otwarcia nie są tu potwierdzone – sprawdź oficjalne źródło przed wyjazdem.",
+        "uk": "Потрібен квиток. Ціна й години роботи тут не підтверджені — перевірте офіційне джерело перед поїздкою.",
+        "ar": "التذكرة مطلوبة. السعر وساعات العمل غير مؤكدين هنا – تحقق من المصدر الرسمي قبل الذهاب.",
+        "nl": "Een ticket is vereist. Prijs en openingstijden zijn hier niet bevestigd – controleer de officiële bron voordat je gaat."
       }
     },
     "accessibility": {
       "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
       "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
       "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
-      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin.",
+      "pl": "Nierówny kamienny bruk, pochyłości i schody są powszechne; załóż solidne buty. Dostęp bez schodów jest ograniczony – sprawdź na miejscu.",
+      "uk": "Нерівна кам'яна бруківка, схили й сходи трапляються часто; взуйте міцне взуття. Безбар'єрний доступ обмежений — уточніть на місці.",
+      "ar": "الرصف الحجري غير المستوي والمنحدرات والدرجات شائعة؛ ارتدِ حذاء متينا. الوصول بلا درج محدود – تحقق محليا.",
+      "nl": "Ongelijke stenen bestrating, hellingen en trappen komen veel voor; draag stevige schoenen. Trapvrije toegang is beperkt – vraag het ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -204,31 +288,51 @@
       "en": "Temple of Artemis (site)",
       "de": "Artemistempel (Stätte)",
       "ru": "Храм Артемиды (место)",
-      "tr": "Artemis Tapınağı (alan)"
+      "tr": "Artemis Tapınağı (alan)",
+      "pl": "Świątynia Artemidy (stanowisko)",
+      "uk": "Храм Артеміди (місце)",
+      "ar": "معبد أرتميس (الموقع)",
+      "nl": "Tempel van Artemis (locatie)"
     },
     "summary": {
       "en": "The site of the Temple of Artemis, one of the Seven Wonders of the Ancient World. Only a single re-erected column and foundations remain, but the place is easy to reach and quick to see.",
       "de": "Die Stätte des Artemistempels, eines der sieben Weltwunder der Antike. Erhalten sind nur eine wieder aufgerichtete Säule und Fundamente, doch der Ort ist leicht erreichbar und schnell besichtigt.",
       "ru": "Место храма Артемиды – одного из семи чудес света. Сохранились лишь одна заново установленная колонна и фундаменты, но место легко найти и быстро осмотреть.",
-      "tr": "Antik Dünya'nın yedi harikasından biri olan Artemis Tapınağı'nın alanı. Yalnızca yeniden dikilmiş tek bir sütun ve temeller kalmıştır; ancak ulaşımı kolay, görmesi kısadır."
+      "tr": "Antik Dünya'nın yedi harikasından biri olan Artemis Tapınağı'nın alanı. Yalnızca yeniden dikilmiş tek bir sütun ve temeller kalmıştır; ancak ulaşımı kolay, görmesi kısadır.",
+      "pl": "Miejsce Świątyni Artemidy, jednego z siedmiu cudów świata starożytnego. Zostały tylko jedna odbudowana kolumna i fundamenty, ale miejsce łatwo dostępne i szybkie do zwiedzenia.",
+      "uk": "Місце Храму Артеміди, одного із семи див стародавнього світу. Залишилися лише одна відновлена колона та фундаменти, але місце легкодоступне й швидке для огляду.",
+      "ar": "موقع معبد أرتميس، أحد عجائب الدنيا السبع القديمة. لم يبقَ سوى عمود واحد أُعيد نصبه وبعض الأساسات، لكن المكان سهل الوصول ولا يستغرق زيارته وقتاً طويلاً.",
+      "nl": "De plek van de Tempel van Artemis, een van de zeven wereldwonderen van de oudheid. Alleen één herplaatste zuil en fundamenten zijn over, maar de plek is makkelijk bereikbaar en snel te bekijken."
     },
     "ozet": {
       "en": "Site of a Wonder of the Ancient World; one re-erected column remains.",
       "de": "Ort eines antiken Weltwunders; eine wiedererrichtete Säule ist geblieben.",
       "ru": "Место одного из чудес света; осталась одна восстановленная колонна.",
-      "tr": "Antik dünya harikasının yeri; yalnızca tek bir dikilmiş sütun duruyor."
+      "tr": "Antik dünya harikasının yeri; yalnızca tek bir dikilmiş sütun duruyor.",
+      "pl": "Miejsce cudu świata starożytnego; zachowała się jedna odbudowana kolumna.",
+      "uk": "Місце одного з див стародавнього світу; збереглася одна відновлена колона.",
+      "ar": "موقع إحدى عجائب الدنيا القديمة؛ بقي عمود واحد أُعيد نصبه.",
+      "nl": "Plek van een wereldwonder uit de oudheid; één herplaatste zuil is overgebleven."
     },
     "best_time": {
       "en": "Any time; a short stop on the way between sites.",
       "de": "Jederzeit; ein kurzer Halt zwischen den Stätten.",
       "ru": "В любое время; короткая остановка между объектами.",
-      "tr": "Her zaman; yerler arasında kısa bir mola."
+      "tr": "Her zaman; yerler arasında kısa bir mola.",
+      "pl": "O każdej porze; krótki przystanek w drodze między zabytkami.",
+      "uk": "У будь-який час; коротка зупинка по дорозі між пам'ятками.",
+      "ar": "في أي وقت؛ توقف قصير في الطريق بين المواقع.",
+      "nl": "Op elk moment; een korte stop onderweg tussen de bezienswaardigheden."
     },
     "getting_there": {
       "en": "A short walk from the centre of Selçuk. Access conditions are not confirmed – check locally.",
       "de": "Ein kurzer Fußweg vom Zentrum von Selçuk. Zugangsbedingungen sind nicht bestätigt – vor Ort prüfen.",
       "ru": "Недалеко пешком от центра Сельчука. Условия доступа не подтверждены – уточните на месте.",
-      "tr": "Selçuk merkezinden kısa bir yürüyüş. Giriş koşulları doğrulanmadı; yerinde kontrol edin."
+      "tr": "Selçuk merkezinden kısa bir yürüyüş. Giriş koşulları doğrulanmadı; yerinde kontrol edin.",
+      "pl": "Krótki spacer z centrum Selçuk. Warunki wstępu nie są potwierdzone – sprawdź na miejscu.",
+      "uk": "Недалека прогулянка від центру Сельчука. Умови відвідування не підтверджені – уточніть на місці.",
+      "ar": "مسافة قصيرة سيراً من وسط سلجوق. شروط الدخول غير مؤكدة – تحقق محلياً.",
+      "nl": "Korte wandeling vanaf het centrum van Selçuk. Toegangsvoorwaarden zijn niet bevestigd – controleer ter plaatse."
     },
     "entry": {
       "fee": "free",
@@ -238,14 +342,22 @@
         "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
         "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
         "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
-        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin.",
+        "pl": "Wstęp bezpłatny. Godziny otwarcia i ewentualne dodatkowe opłaty nie są tu potwierdzone – sprawdź na miejscu.",
+        "uk": "Вхід безкоштовний. Години роботи й можливі додаткові збори тут не підтверджені — уточніть на місці.",
+        "ar": "الدخول مجاني. ساعات العمل وأي رسوم إضافية غير مؤكدة هنا – تحقق محليا.",
+        "nl": "Gratis toegang. Openingstijden en eventuele extra kosten zijn hier niet bevestigd – vraag het ter plaatse."
       }
     },
     "accessibility": {
       "en": "Mostly flat, paved and easy to walk. Check locally for step-free routes and facilities.",
       "de": "Überwiegend flach, befestigt und leicht begehbar. Stufenlose Wege und Einrichtungen vor Ort prüfen.",
       "ru": "В основном ровная, мощёная и удобная для прогулок местность. Пути без ступеней и удобства уточните на месте.",
-      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin."
+      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin.",
+      "pl": "W większości płasko, utwardzone i łatwe do przejścia. Trasy bez schodów i udogodnienia sprawdź na miejscu.",
+      "uk": "Здебільшого рівно, з твердим покриттям, легко ходити. Безбар'єрні маршрути й зручності уточнюйте на місці.",
+      "ar": "مستوٍ في معظمه ومرصوف وسهل المشي. تحقق محليا من المسارات والمرافق بلا درج.",
+      "nl": "Grotendeels vlak, verhard en gemakkelijk te belopen. Vraag ter plaatse naar trapvrije routes en voorzieningen."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -267,31 +379,51 @@
       "en": "Şirince village",
       "de": "Dorf Şirince",
       "ru": "Деревня Ширинджe",
-      "tr": "Şirince Köyü"
+      "tr": "Şirince Köyü",
+      "pl": "Wieś Şirince",
+      "uk": "Село Ширінже",
+      "ar": "قرية شيرينجه",
+      "nl": "Dorp Şirince"
     },
     "summary": {
       "en": "A hill village of stone and whitewashed houses with fruit wine shops, olive oil, crafts and small restaurants. It is touristy but pleasant on an evening, with views over vines and orchards.",
       "de": "Ein Bergdorf aus Stein- und weißen Häusern mit Fruchtweinläden, Olivenöl, Kunsthandwerk und kleinen Restaurants. Es ist touristisch, aber an einem Abend angenehm, mit Blick auf Reben und Obstgärten.",
       "ru": "Деревня на склоне из каменных и побелённых домов с лавками фруктовых вин, оливковым маслом, ремёслами и небольшими ресторанами. Туристическая, но приятная вечером, с видами на виноградники и сады.",
-      "tr": "Taş ve beyaz badanalı evlerden oluşan, meyve şarabı dükkânları, zeytinyağı, el sanatları ve küçük restoranlarıyla bir dağ köyü. Turistik ama akşamları hoştur; bağlara ve bahçelere bakar."
+      "tr": "Taş ve beyaz badanalı evlerden oluşan, meyve şarabı dükkânları, zeytinyağı, el sanatları ve küçük restoranlarıyla bir dağ köyü. Turistik ama akşamları hoştur; bağlara ve bahçelere bakar.",
+      "pl": "Górska wieś z kamiennych i bielonych domów, ze sklepami z winem owocowym, oliwą, rękodziełem i małymi restauracjami. Jest turystyczna, ale wieczorem przyjemna, z widokiem na winnice i sady.",
+      "uk": "Гірське село з кам'яних і побілених будинків, де є крамниці з фруктовим вином, оливковою олією, ремеслами та невеликі ресторани. Воно туристичне, але ввечері приємне, з видом на виноградники та сади.",
+      "ar": "قرية جبلية من بيوت حجرية ومبيّضة فيها محلات نبيذ الفواكه وزيت الزيتون والحرف وصغار المطاعم. سياحية لكنها لطيفة في المساء مع إطلالة على الكروم والبساتين.",
+      "nl": "Een heuveldorp met stenen en witgekalkte huizen, winkels met vruchtenwijn, olijfolie en ambachten en kleine restaurants. Het is toeristisch, maar 's avonds aangenaam, met uitzicht op wijngaarden en boomgaarden."
     },
     "ozet": {
       "en": "Hill village of stone houses with fruit wine, olive oil and small restaurants.",
       "de": "Bergdorf mit Steinhäusern, Fruchtwein, Olivenöl und kleinen Restaurants.",
       "ru": "Горная деревня с каменными домами, фруктовым вином и оливковым маслом.",
-      "tr": "Taş evleri, meyve şarapları ve zeytinyağıyla tepe köyü."
+      "tr": "Taş evleri, meyve şarapları ve zeytinyağıyla tepe köyü.",
+      "pl": "Górska wieś z kamiennych domów, z winem owocowym, oliwą i małymi restauracjami.",
+      "uk": "Гірське село з кам'яних будинків із фруктовим вином, оливковою олією та невеликими ресторанами.",
+      "ar": "قرية جبلية من بيوت حجرية فيها نبيذ فواكه وزيت زيتون ومطاعم صغيرة.",
+      "nl": "Heuveldorp met stenen huizen, vruchtenwijn, olijfolie en kleine restaurants."
     },
     "best_time": {
       "en": "Late afternoon to evening, after the day-tour groups have left.",
       "de": "Später Nachmittag bis Abend, nachdem die Tagesgruppen abgereist sind.",
       "ru": "Ближе к вечеру, после отъезда дневных групп.",
-      "tr": "Günübirlik gruplar gittikten sonra öğleden sonra geç ve akşam."
+      "tr": "Günübirlik gruplar gittikten sonra öğleden sonra geç ve akşam.",
+      "pl": "Późne popołudnie i wieczór, gdy wyjadą grupy z wycieczek jednodniowych.",
+      "uk": "Пізнє надвечір'я та вечір, коли їдуть групи з одноденних турів.",
+      "ar": "في وقت متأخر بعد الظهر وحتى المساء بعد مغادرة مجموعات الرحلات اليومية.",
+      "nl": "Late middag tot avond, nadat de groepen van dagtochten vertrokken zijn."
     },
     "getting_there": {
       "en": "About 8 km from Selçuk by dolmuş or taxi. Prices in shops are not fixed – compare and taste before buying.",
       "de": "Etwa 8 km von Selçuk per Dolmuş oder Taxi. Die Preise in den Läden sind nicht festgelegt – vergleichen und vor dem Kauf probieren.",
       "ru": "Около 8 км от Сельчука на долмуше или такси. Цены в магазинах не фиксированы – сравнивайте и пробуйте перед покупкой.",
-      "tr": "Selçuk'tan yaklaşık 8 km; dolmuş veya taksi. Dükkânlardaki fiyatlar sabit değildir; karşılaştırın, almadan önce tadın."
+      "tr": "Selçuk'tan yaklaşık 8 km; dolmuş veya taksi. Dükkânlardaki fiyatlar sabit değildir; karşılaştırın, almadan önce tadın.",
+      "pl": "Około 8 km od Selçuk dolmuşem lub taksówką. Ceny w sklepach nie są stałe – porównaj i spróbuj przed zakupem.",
+      "uk": "Близько 8 км від Сельчука дольмушем або таксі. Ціни в крамницях не фіксовані – порівняйте й скуштуйте перед купівлею.",
+      "ar": "على بعد نحو 8 كم من سلجوق بالدولموش أو سيارة الأجرة. الأسعار في المحلات غير ثابتة – قارن وتذوّق قبل الشراء.",
+      "nl": "Ongeveer 8 km van Selçuk per dolmuş of taxi. Prijzen in winkels zijn niet vast – vergelijk en proef voordat je koopt."
     },
     "entry": {
       "fee": "free",
@@ -301,14 +433,22 @@
         "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
         "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
         "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
-        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin.",
+        "pl": "Wstęp bezpłatny. Godziny otwarcia i ewentualne dodatkowe opłaty nie są tu potwierdzone – sprawdź na miejscu.",
+        "uk": "Вхід безкоштовний. Години роботи й можливі додаткові збори тут не підтверджені — уточніть на місці.",
+        "ar": "الدخول مجاني. ساعات العمل وأي رسوم إضافية غير مؤكدة هنا – تحقق محليا.",
+        "nl": "Gratis toegang. Openingstijden en eventuele extra kosten zijn hier niet bevestigd – vraag het ter plaatse."
       }
     },
     "accessibility": {
       "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
       "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
       "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
-      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin.",
+      "pl": "Nierówny kamienny bruk, pochyłości i schody są powszechne; załóż solidne buty. Dostęp bez schodów jest ograniczony – sprawdź na miejscu.",
+      "uk": "Нерівна кам'яна бруківка, схили й сходи трапляються часто; взуйте міцне взуття. Безбар'єрний доступ обмежений — уточніть на місці.",
+      "ar": "الرصف الحجري غير المستوي والمنحدرات والدرجات شائعة؛ ارتدِ حذاء متينا. الوصول بلا درج محدود – تحقق محليا.",
+      "nl": "Ongelijke stenen bestrating, hellingen en trappen komen veel voor; draag stevige schoenen. Trapvrije toegang is beperkt – vraag het ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -330,31 +470,51 @@
       "en": "Kemeraltı Bazaar",
       "de": "Kemeraltı-Basar",
       "ru": "Базар Кемералты",
-      "tr": "Kemeraltı Çarşısı"
+      "tr": "Kemeraltı Çarşısı",
+      "pl": "Bazar Kemeraltı",
+      "uk": "Базар Кемеральти",
+      "ar": "سوق كمرألتي",
+      "nl": "Kemeraltı-bazaar"
     },
     "summary": {
       "en": "A sprawling old market district of lanes, caravanserais, mosques and tiny shops, with food stalls, coffee houses and traditional crafts. It is the historic heart of İzmir; expect crowds and a maze of side streets.",
       "de": "Ein weitläufiges altes Marktviertel aus Gassen, Karawansereien, Moscheen und winzigen Läden mit Imbissständen, Kaffeehäusern und traditionellem Kunsthandwerk. Es ist das historische Herz von İzmir; erwarten Sie Gedränge und ein Gewirr von Seitengassen.",
       "ru": "Обширный старый рыночный квартал с переулками, караван-сараями, мечетями и крошечными лавками, ларьками с едой, кофейнями и традиционными ремёслами. Это исторический центр Измира; будьте готовы к толпе и лабиринту улочек.",
-      "tr": "Sokaklar, hanlar, camiler ve minik dükkânlardan oluşan geniş eski bir çarşı bölgesi; yemek tezgâhları, kahvehaneler ve geleneksel el sanatları var. İzmir'in tarihi kalbidir; kalabalık ve dolambaçlı ara sokaklar bekleyin."
+      "tr": "Sokaklar, hanlar, camiler ve minik dükkânlardan oluşan geniş eski bir çarşı bölgesi; yemek tezgâhları, kahvehaneler ve geleneksel el sanatları var. İzmir'in tarihi kalbidir; kalabalık ve dolambaçlı ara sokaklar bekleyin.",
+      "pl": "Rozległa dzielnica starego targu z uliczkami, karawanserajami, meczetami i maleńkimi sklepikami, z jadłem ulicznym, kawiarniami i tradycyjnym rzemiosłem. To historyczne serce İzmiru; spodziewaj się tłumów i labiryntu bocznych uliczek.",
+      "uk": "Розлогий район старого ринку з вуличками, караван-сараями, мечетями й крихітними крамничками, з вуличною їжею, кав'ярні та традиційними ремеслами. Це історичне серце Ізміра; готуйтеся до натовпів і лабіринту бічних вулиць.",
+      "ar": "حيّ سوق قديم واسع من أزقة وخانات ومساجد ودكاكين صغيرة، مع أكشاك طعام ومقاهٍ وحرف تقليدية. هو القلب التاريخي لإزمير؛ توقع الزحام ومتاهة من الأزقة الجانبية.",
+      "nl": "Een uitgestrekte oude marktwijk met steegjes, karavanserais, moskeeën en piepkleine winkeltjes, met eetkraampjes, koffiehuizen en traditioneel ambacht. Het is het historische hart van İzmir; reken op drukte en een doolhof van zijstraten."
     },
     "ozet": {
       "en": "Sprawling old bazaar district of lanes, caravanserais, mosques and food stalls.",
       "de": "Weitläufiges Basarviertel mit Gassen, Karawansereien, Moscheen und Imbissen.",
       "ru": "Большой старый рынок: улочки, караван-сараи, мечети и еда.",
-      "tr": "Sokaklar, hanlar, camiler ve yemek tezgâhlarıyla geniş tarihî çarşı."
+      "tr": "Sokaklar, hanlar, camiler ve yemek tezgâhlarıyla geniş tarihî çarşı.",
+      "pl": "Rozległy stary bazar z uliczkami, karawanserajami, meczetami i straganami z jedzeniem.",
+      "uk": "Розлогий старий базар із вуличками, караван-сараями, мечетями й стравами вуличної їжі.",
+      "ar": "سوق قديم واسع من أزقة وخانات ومساجد وأكشاك طعام.",
+      "nl": "Uitgestrekte oude bazaarwijk met steegjes, karavanserais, moskeeën en eetkraampjes."
     },
     "best_time": {
       "en": "Morning to mid-afternoon; many shops close on Sundays and in the evening.",
       "de": "Vormittag bis zum frühen Nachmittag; viele Läden schließen sonntags und abends.",
       "ru": "С утра до середины дня; многие лавки закрыты по воскресеньям и вечером.",
-      "tr": "Sabahtan öğleden sonraya; birçok dükkân pazar günleri ve akşamları kapalıdır."
+      "tr": "Sabahtan öğleden sonraya; birçok dükkân pazar günleri ve akşamları kapalıdır.",
+      "pl": "Od rana do połowy popołudnia; wiele sklepów jest zamkniętych w niedziele i wieczorem.",
+      "uk": "Від ранку до середини дня; багато крамниць зачинені в неділю та ввечері.",
+      "ar": "من الصباح حتى منتصف العصر؛ كثير من المحلات تُغلق يوم الأحد وفي المساء.",
+      "nl": "Ochtend tot halverwege de middag; veel winkels zijn op zondag en 's avonds gesloten."
     },
     "getting_there": {
       "en": "Walkable from the Konak waterfront and the Konak metro station. Bargain politely and check prices first.",
       "de": "Zu Fuß von der Uferpromenade und der Metrostation Konak erreichbar. Handeln Sie höflich und fragen Sie zuerst nach dem Preis.",
       "ru": "Пешком от набережной Конак и станции метро Конак. Торгуйтесь вежливо и сначала узнавайте цену.",
-      "tr": "Konak sahilinden ve Konak metro istasyonundan yürünür. Kibarca pazarlık edin, önce fiyatı sorun."
+      "tr": "Konak sahilinden ve Konak metro istasyonundan yürünür. Kibarca pazarlık edin, önce fiyatı sorun.",
+      "pl": "Można dojść pieszo znad nabrzeża Konak i ze stacji metra Konak. Targuj się uprzejmie i najpierw sprawdź ceny.",
+      "uk": "Дійти можна пішки від набережної Конак і станції метро Конак. Торгуйтеся ввічливо та спершу дізнайтеся ціни.",
+      "ar": "يمكن الوصول إليه مشياً من واجهة كوناك البحرية ومن محطة مترو كوناك. ساوم بأدب وتحقق من الأسعار أولاً.",
+      "nl": "Te voet bereikbaar vanaf de kade van Konak en het metrostation Konak. Onderhandel beleefd en check eerst de prijzen."
     },
     "entry": {
       "fee": "free",
@@ -364,14 +524,22 @@
         "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
         "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
         "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
-        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin.",
+        "pl": "Wstęp bezpłatny. Godziny otwarcia i ewentualne dodatkowe opłaty nie są tu potwierdzone – sprawdź na miejscu.",
+        "uk": "Вхід безкоштовний. Години роботи й можливі додаткові збори тут не підтверджені — уточніть на місці.",
+        "ar": "الدخول مجاني. ساعات العمل وأي رسوم إضافية غير مؤكدة هنا – تحقق محليا.",
+        "nl": "Gratis toegang. Openingstijden en eventuele extra kosten zijn hier niet bevestigd – vraag het ter plaatse."
       }
     },
     "accessibility": {
       "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
       "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
       "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
-      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin.",
+      "pl": "Nierówny kamienny bruk, pochyłości i schody są powszechne; załóż solidne buty. Dostęp bez schodów jest ograniczony – sprawdź na miejscu.",
+      "uk": "Нерівна кам'яна бруківка, схили й сходи трапляються часто; взуйте міцне взуття. Безбар'єрний доступ обмежений — уточніть на місці.",
+      "ar": "الرصف الحجري غير المستوي والمنحدرات والدرجات شائعة؛ ارتدِ حذاء متينا. الوصول بلا درج محدود – تحقق محليا.",
+      "nl": "Ongelijke stenen bestrating, hellingen en trappen komen veel voor; draag stevige schoenen. Trapvrije toegang is beperkt – vraag het ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -393,31 +561,51 @@
       "en": "Kordon and Alsancak waterfront",
       "de": "Kordon und Uferpromenade Alsancak",
       "ru": "Кордон и набережная Алсанджак",
-      "tr": "Kordon ve Alsancak sahili"
+      "tr": "Kordon ve Alsancak sahili",
+      "pl": "Kordon i nabrzeże Alsancak",
+      "uk": "Кордон і набережна Альсанджак",
+      "ar": "الكوردون وواجهة ألسنجق البحرية",
+      "nl": "Kordon en de waterkant van Alsancak"
     },
     "summary": {
       "en": "A long seafront promenade along the Gulf of İzmir with cafés, ferries, street musicians and sunset views. Behind it, the lanes of Alsancak are lined with restaurants, bars and shops.",
       "de": "Eine lange Uferpromenade am Golf von İzmir mit Cafés, Fähren, Straßenmusikern und Sonnenuntergangsblick. Dahinter säumen Restaurants, Bars und Läden die Gassen von Alsancak.",
       "ru": "Длинная набережная вдоль залива Измир с кафе, паромами, уличными музыкантами и видами на закат. За ней улочки Алсанджака, застроенные ресторанами, барами и магазинами.",
-      "tr": "İzmir Körfezi boyunca kafeler, vapurlar, sokak müzisyenleri ve gün batımı manzarasıyla uzanan sahil yolu. Arkasında Alsancak'ın restoranlar, barlar ve dükkânlarla dolu sokakları vardır."
+      "tr": "İzmir Körfezi boyunca kafeler, vapurlar, sokak müzisyenleri ve gün batımı manzarasıyla uzanan sahil yolu. Arkasında Alsancak'ın restoranlar, barlar ve dükkânlarla dolu sokakları vardır.",
+      "pl": "Długa nadmorska promenada wzdłuż Zatoki İzmirskiej z kawiarniami, promami, ulicznymi muzykami i widokami na zachód słońca. Za nią uliczki Alsancak pełne są restauracji, barów i sklepów.",
+      "uk": "Довга набережна вздовж Ізмірської затоки з кафе, поромами, вуличними музикантами та видами на захід сонця. За нею вулички Альсанджака заповнені ресторанами, барами й крамницями.",
+      "ar": "كورنيش طويل على خليج إزمير فيه مقاهٍ وعبّارات وعازفون في الشوارع ومناظر غروب. وخلفه أزقة ألسنجق المصطفّة بالمطاعم والحانات والمحلات.",
+      "nl": "Een lange boulevard langs de Golf van İzmir met cafés, veerboten, straatmuzikanten en zonsondergangen. Erachter zijn de straatjes van Alsancak gevuld met restaurants, bars en winkels."
     },
     "ozet": {
       "en": "Seafront promenade along the gulf with cafés, ferries and sunset views.",
       "de": "Uferpromenade am Golf mit Cafés, Fähren und Sonnenuntergängen.",
       "ru": "Набережная вдоль залива: кафе, паромы и закаты.",
-      "tr": "Körfez boyunca kafeler, vapurlar ve gün batımlı sahil yolu."
+      "tr": "Körfez boyunca kafeler, vapurlar ve gün batımlı sahil yolu.",
+      "pl": "Nadmorska promenada wzdłuż zatoki z kawiarniami, promami i widokami na zachód słońca.",
+      "uk": "Набережна вздовж затоки з кафе, поромами та краєвидами заходу сонця.",
+      "ar": "كورنيش على الخليج فيه مقاهٍ وعبّارات ومناظر غروب.",
+      "nl": "Boulevard langs de golf met cafés, veerboten en zonsondergangen."
     },
     "best_time": {
       "en": "Late afternoon until sunset, then dinner in Alsancak.",
       "de": "Später Nachmittag bis Sonnenuntergang, dann Abendessen in Alsancak.",
       "ru": "С позднего дня до заката, затем ужин в Алсанджаке.",
-      "tr": "Öğleden sonra geç gün batımına kadar; sonra Alsancak'ta akşam yemeği."
+      "tr": "Öğleden sonra geç gün batımına kadar; sonra Alsancak'ta akşam yemeği.",
+      "pl": "Późne popołudnie do zachodu słońca, potem kolacja w Alsancak.",
+      "uk": "Пізнє надвечір'я до заходу сонця, потім вечеря в Альсанджаку.",
+      "ar": "وقت متأخر بعد الظهر حتى الغروب ثم العشاء في ألسنجق.",
+      "nl": "Late middag tot zonsondergang, daarna diner in Alsancak."
     },
     "getting_there": {
       "en": "Flat and mostly step-free. Reach it by metro, tram or ferry; the Alsancak station is nearby.",
       "de": "Flach und überwiegend stufenlos. Erreichbar mit Metro, Straßenbahn oder Fähre; der Bahnhof Alsancak ist in der Nähe.",
       "ru": "Ровно и в основном без ступеней. Добраться можно на метро, трамвае или пароме; рядом вокзал Алсанджак.",
-      "tr": "Düz ve çoğunlukla basamaksız. Metro, tramvay veya vapurla ulaşılır; Alsancak garı yakındır."
+      "tr": "Düz ve çoğunlukla basamaksız. Metro, tramvay veya vapurla ulaşılır; Alsancak garı yakındır.",
+      "pl": "Płasko i w większości bez schodów. Dojedziesz metrem, tramwajem lub promem; w pobliżu jest stacja Alsancak.",
+      "uk": "Рівна місцевість, переважно без сходів. Дістатися можна метро, трамваєм або поромом; поруч станція Альсанджак.",
+      "ar": "مسطّح وبلا درج في معظمه. يمكن الوصول بالمترو أو الترام أو العبّارة؛ محطة ألسنجق قريبة.",
+      "nl": "Vlak en grotendeels zonder trappen. Bereikbaar per metro, tram of veerboot; het station Alsancak ligt vlakbij."
     },
     "entry": {
       "fee": "free",
@@ -427,14 +615,22 @@
         "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
         "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
         "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
-        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin.",
+        "pl": "Wstęp bezpłatny. Godziny otwarcia i ewentualne dodatkowe opłaty nie są tu potwierdzone – sprawdź na miejscu.",
+        "uk": "Вхід безкоштовний. Години роботи й можливі додаткові збори тут не підтверджені — уточніть на місці.",
+        "ar": "الدخول مجاني. ساعات العمل وأي رسوم إضافية غير مؤكدة هنا – تحقق محليا.",
+        "nl": "Gratis toegang. Openingstijden en eventuele extra kosten zijn hier niet bevestigd – vraag het ter plaatse."
       }
     },
     "accessibility": {
       "en": "Mostly flat, paved and easy to walk. Check locally for step-free routes and facilities.",
       "de": "Überwiegend flach, befestigt und leicht begehbar. Stufenlose Wege und Einrichtungen vor Ort prüfen.",
       "ru": "В основном ровная, мощёная и удобная для прогулок местность. Пути без ступеней и удобства уточните на месте.",
-      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin."
+      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin.",
+      "pl": "W większości płasko, utwardzone i łatwe do przejścia. Trasy bez schodów i udogodnienia sprawdź na miejscu.",
+      "uk": "Здебільшого рівно, з твердим покриттям, легко ходити. Безбар'єрні маршрути й зручності уточнюйте на місці.",
+      "ar": "مستوٍ في معظمه ومرصوف وسهل المشي. تحقق محليا من المسارات والمرافق بلا درج.",
+      "nl": "Grotendeels vlak, verhard en gemakkelijk te belopen. Vraag ter plaatse naar trapvrije routes en voorzieningen."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -456,31 +652,51 @@
       "en": "Agora of Smyrna",
       "de": "Agora von Smyrna",
       "ru": "Агора Смирны",
-      "tr": "Smyrna Agorası"
+      "tr": "Smyrna Agorası",
+      "pl": "Agora Smyrny",
+      "uk": "Агора Смірни",
+      "ar": "أغورا إزمير (سميرنا)",
+      "nl": "Agora van Smyrna"
     },
     "summary": {
       "en": "The remains of the Roman market square of ancient Smyrna, with arcades, columns and underground vaults, set among modern city blocks. A quiet, compact visit away from the bazaar crowds.",
       "de": "Die Überreste des römischen Marktplatzes des antiken Smyrna mit Arkaden, Säulen und unterirdischen Gewölben, umgeben von modernen Häuserblöcken. Ein ruhiger, kompakter Besuch abseits des Basartrubels.",
       "ru": "Остатки римской рыночной площади древней Смирны с аркадами, колоннами и подземными сводами среди современных кварталов. Тихий, компактный визит вдали от базарной толпы.",
-      "tr": "Antik Smyrna'nın Roma dönemi pazar meydanından kalan arkadlar, sütunlar ve yeraltı tonozları; modern şehir bloklarının arasında. Çarşı kalabalığından uzak, sakin ve kompakt bir ziyaret."
+      "tr": "Antik Smyrna'nın Roma dönemi pazar meydanından kalan arkadlar, sütunlar ve yeraltı tonozları; modern şehir bloklarının arasında. Çarşı kalabalığından uzak, sakin ve kompakt bir ziyaret.",
+      "pl": "Pozostałości rzymskiego rynku starożytnej Smyrny z arkadami, kolumnami i podziemnymi sklepieniami, wśród nowoczesnych kwartałów miasta. Spokojna, zwarta wizyta z dala od tłumów bazaru.",
+      "uk": "Залишки римської ринкової площі стародавньої Смірни з аркадами, колонами та підземними склепіннями серед сучасних міських кварталів. Спокійний, компактний візит подалі від натовпів базару.",
+      "ar": "بقايا ساحة السوق الرومانية في سميرنا القديمة بأروقتها وأعمدتها وأقبيتها تحت الأرض، وسط أحياء المدينة الحديثة. زيارة هادئة وسريعة بعيداً عن زحام السوق.",
+      "nl": "Overblijfselen van het Romeinse marktplein van het oude Smyrna, met arcades, zuilen en ondergrondse gewelven tussen moderne stadsblokken. Een rustig, compact bezoek weg van de drukte van de bazaar."
     },
     "ozet": {
       "en": "Remains of the Roman market square of ancient Smyrna among city blocks.",
       "de": "Reste des römischen Marktplatzes des antiken Smyrna zwischen modernen Häusern.",
       "ru": "Остатки римской агоры древней Смирны среди городских кварталов.",
-      "tr": "Antik Smyrna'nın Roma agorasının kalıntıları; şehrin içinde sakin bir durak."
+      "tr": "Antik Smyrna'nın Roma agorasının kalıntıları; şehrin içinde sakin bir durak.",
+      "pl": "Pozostałości rzymskiego rynku starożytnej Smyrny wśród miejskich kwartałów.",
+      "uk": "Залишки римської ринкової площі стародавньої Смірни серед міських кварталів.",
+      "ar": "بقايا ساحة السوق الرومانية في سميرنا القديمة بين أحياء المدينة.",
+      "nl": "Overblijfselen van het Romeinse marktplein van het oude Smyrna tussen stadsblokken."
     },
     "best_time": {
       "en": "Morning or afternoon; short visit.",
       "de": "Vormittags oder nachmittags; kurzer Besuch.",
       "ru": "Утром или днём; визит недолгий.",
-      "tr": "Sabah veya öğleden sonra; kısa ziyaret."
+      "tr": "Sabah veya öğleden sonra; kısa ziyaret.",
+      "pl": "Rano lub po południu; krótka wizyta.",
+      "uk": "Вранці або по обіді; короткий візит.",
+      "ar": "صباحاً أو بعد الظهر؛ زيارة قصيرة.",
+      "nl": "'s Ochtends of 's middags; kort bezoek."
     },
     "getting_there": {
       "en": "Uphill from Kemeraltı; a short taxi or a walk. Ticket and hours are not confirmed – check locally.",
       "de": "Bergauf von Kemeraltı; kurze Taxifahrt oder zu Fuß. Ticket und Öffnungszeiten sind nicht bestätigt – vor Ort prüfen.",
       "ru": "В гору от Кемералты; недолго на такси или пешком. Билет и часы работы не подтверждены – уточните на месте.",
-      "tr": "Kemeraltı'ndan yokuş yukarı; kısa bir taksi yolculuğu veya yürüyüş. Bilet ve saatler doğrulanmadı; yerinde kontrol edin."
+      "tr": "Kemeraltı'ndan yokuş yukarı; kısa bir taksi yolculuğu veya yürüyüş. Bilet ve saatler doğrulanmadı; yerinde kontrol edin.",
+      "pl": "W górę od Kemeraltı; krótka podróż taksówką lub spacer. Bilet i godziny nie są potwierdzone – sprawdź na miejscu.",
+      "uk": "Угору від Кемеральти; недалеко на таксі або пішки. Квиток і години роботи не підтверджені – уточніть на місці.",
+      "ar": "في الأعلى من كمرألتي؛ مسافة قصيرة بسيارة أجرة أو مشياً. التذكرة والمواعيد غير مؤكدة – تحقق محلياً.",
+      "nl": "Bergop vanaf Kemeraltı; korte taxirit of wandeling. Ticket en openingstijden zijn niet bevestigd – controleer ter plaatse."
     },
     "entry": {
       "fee": "paid",
@@ -490,14 +706,22 @@
         "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
         "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
         "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
-        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin.",
+        "pl": "Wymagany jest bilet. Cena i godziny otwarcia nie są tu potwierdzone – sprawdź oficjalne źródło przed wyjazdem.",
+        "uk": "Потрібен квиток. Ціна й години роботи тут не підтверджені — перевірте офіційне джерело перед поїздкою.",
+        "ar": "التذكرة مطلوبة. السعر وساعات العمل غير مؤكدين هنا – تحقق من المصدر الرسمي قبل الذهاب.",
+        "nl": "Een ticket is vereist. Prijs en openingstijden zijn hier niet bevestigd – controleer de officiële bron voordat je gaat."
       }
     },
     "accessibility": {
       "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
       "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
       "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
-      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin.",
+      "pl": "Nierówny kamienny bruk, pochyłości i schody są powszechne; załóż solidne buty. Dostęp bez schodów jest ograniczony – sprawdź na miejscu.",
+      "uk": "Нерівна кам'яна бруківка, схили й сходи трапляються часто; взуйте міцне взуття. Безбар'єрний доступ обмежений — уточніть на місці.",
+      "ar": "الرصف الحجري غير المستوي والمنحدرات والدرجات شائعة؛ ارتدِ حذاء متينا. الوصول بلا درج محدود – تحقق محليا.",
+      "nl": "Ongelijke stenen bestrating, hellingen en trappen komen veel voor; draag stevige schoenen. Trapvrije toegang is beperkt – vraag het ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -519,31 +743,51 @@
       "en": "Asansör tower and Konak Square",
       "de": "Asansör-Turm und Konak-Platz",
       "ru": "Башня-лифт Асансёр и площадь Конак",
-      "tr": "Asansör ve Konak Meydanı"
+      "tr": "Asansör ve Konak Meydanı",
+      "pl": "Wieża Asansör i plac Konak",
+      "uk": "Вежа Асансьор і площа Конак",
+      "ar": "برج أسانسور وساحة كوناك",
+      "nl": "Asansör-toren en het Konak-plein"
     },
     "summary": {
       "en": "A historic lift tower from the early twentieth century that carries visitors up a steep street to a terrace with a café and a wide view over the gulf. Konak Square below has the clock tower, a symbol of İzmir.",
       "de": "Ein historischer Aufzugsturm aus dem frühen 20. Jahrhundert, der Besucher eine steile Straße hinauf zu einer Terrasse mit Café und weitem Blick über den Golf bringt. Der Konak-Platz unten hat den Uhrturm, ein Wahrzeichen von İzmir.",
       "ru": "Исторический лифт-башня начала XX века, поднимающий посетителей по крутой улице на террасу с кафе и широким видом на залив. На площади Конак внизу – часовая башня, символ Измира.",
-      "tr": "Yirminci yüzyıl başından kalma, ziyaretçileri dik bir sokaktan körfeze bakan, kafeli bir terasa çıkaran tarihî asansör kulesi. Aşağıdaki Konak Meydanı'nda İzmir'in simgesi saat kulesi bulunur."
+      "tr": "Yirminci yüzyıl başından kalma, ziyaretçileri dik bir sokaktan körfeze bakan, kafeli bir terasa çıkaran tarihî asansör kulesi. Aşağıdaki Konak Meydanı'nda İzmir'in simgesi saat kulesi bulunur.",
+      "pl": "Zabytkowa wieża windy z początku XX wieku, która wwozi odwiedzających stromą ulicą na taras z kawiarnią i szerokim widokiem na zatokę. Na placu Konak poniżej stoi wieża zegarowa, symbol İzmiru.",
+      "uk": "Історична вежа ліфта початку ХХ століття, що підіймає відвідувачів стрімкою вулицею на терасу з кафе та широким видом на затоку. На площі Конак внизу стоїть годинникова вежа – символ Ізміра.",
+      "ar": "برج مصعد تاريخي من أوائل القرن العشرين يرفع الزوار في شارع شديد الانحدار إلى شرفة فيها مقهى وإطلالة واسعة على الخليج. وفي ساحة كوناك أسفله برج الساعة، رمز إزمير.",
+      "nl": "Een historische liftoren uit het begin van de twintigste eeuw die bezoekers via een steile straat naar een terras met café en een wijds uitzicht over de golf brengt. Op het Konak-plein beneden staat de klokkentoren, een symbool van İzmir."
     },
     "ozet": {
       "en": "Historic lift tower leading to a terrace café with a wide view of the gulf.",
       "de": "Historischer Aufzugsturm zu einer Café-Terrasse mit weitem Blick auf den Golf.",
       "ru": "Исторический лифт-башня к террасе с кафе и видом на залив.",
-      "tr": "Körfeze bakan kafe terasına çıkan tarihî asansör kulesi."
+      "tr": "Körfeze bakan kafe terasına çıkan tarihî asansör kulesi.",
+      "pl": "Zabytkowa wieża windy prowadząca na taras z kawiarnią i szerokim widokiem na zatokę.",
+      "uk": "Історична вежа ліфта, що веде на терасу з кафе та широким видом на затоку.",
+      "ar": "برج مصعد تاريخي يؤدي إلى شرفة مقهى بإطلالة واسعة على الخليج.",
+      "nl": "Historische liftoren naar een terrascafé met wijds uitzicht over de golf."
     },
     "best_time": {
       "en": "Late afternoon for the view and sunset.",
       "de": "Später Nachmittag für Aussicht und Sonnenuntergang.",
       "ru": "Ближе к вечеру ради вида и заката.",
-      "tr": "Manzara ve gün batımı için öğleden sonra geç."
+      "tr": "Manzara ve gün batımı için öğleden sonra geç.",
+      "pl": "Późne popołudnie – widok i zachód słońca.",
+      "uk": "Пізнє надвечір'я – вид і захід сонця.",
+      "ar": "وقت متأخر بعد الظهر للمنظر والغروب.",
+      "nl": "Late middag voor het uitzicht en de zonsondergang."
     },
     "getting_there": {
       "en": "Near the Karataş ferry and tram stops; taxi or metro to Konak. Opening hours and lift fare are not confirmed – check locally.",
       "de": "In der Nähe der Fähr- und Straßenbahnhaltestellen Karataş; Taxi oder Metro nach Konak. Öffnungszeiten und Fahrpreis sind nicht bestätigt – vor Ort prüfen.",
       "ru": "Рядом с паромом и трамваем Караташ; такси или метро до Конака. Часы работы и цена лифта не подтверждены – уточните на месте.",
-      "tr": "Karataş vapur ve tramvay duraklarının yakınında; Konak'a taksi veya metro. Çalışma saatleri ve asansör ücreti doğrulanmadı; yerinde kontrol edin."
+      "tr": "Karataş vapur ve tramvay duraklarının yakınında; Konak'a taksi veya metro. Çalışma saatleri ve asansör ücreti doğrulanmadı; yerinde kontrol edin.",
+      "pl": "W pobliżu przystanków promu i tramwaju Karataş; taksówka lub metro do Konak. Godziny otwarcia i cena windy nie są potwierdzone – sprawdź na miejscu.",
+      "uk": "Поблизу зупинок порому та трамвая Караташ; таксі або метро до Конака. Години роботи та вартість ліфта не підтверджені – уточніть на місці.",
+      "ar": "قرب محطتي عبّارة وترام كاراتاش؛ سيارة أجرة أو مترو إلى كوناك. ساعات العمل وأجرة المصعد غير مؤكدة – تحقق محلياً.",
+      "nl": "Bij de veer- en tramhaltes van Karataş; taxi of metro naar Konak. Openingstijden en liftprijs zijn niet bevestigd – controleer ter plaatse."
     },
     "entry": {
       "fee": "varies",
@@ -553,14 +797,22 @@
         "en": "Access and costs depend on what you choose (entry, tours, activities). Nothing is confirmed here – check locally and compare offers.",
         "de": "Zugang und Kosten hängen davon ab, was Sie wählen (Eintritt, Touren, Aktivitäten). Nichts ist hier bestätigt – vor Ort prüfen und Angebote vergleichen.",
         "ru": "Доступ и расходы зависят от выбора (вход, экскурсии, активности). Здесь ничего не подтверждено – уточните на месте и сравните предложения.",
-        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın."
+        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın.",
+        "pl": "Dostęp i koszty zależą od tego, co wybierzesz (wstęp, wycieczki, atrakcje). Nic nie jest tu potwierdzone – sprawdź na miejscu i porównaj oferty.",
+        "uk": "Доступ і вартість залежать від вашого вибору (вхід, екскурсії, активності). Тут нічого не підтверджено — уточніть на місці й порівняйте пропозиції.",
+        "ar": "يعتمد الوصول والتكلفة على ما تختاره (الدخول والجولات والأنشطة). لا شيء مؤكد هنا – تحقق محليا وقارن العروض.",
+        "nl": "Toegang en kosten hangen af van je keuze (entree, excursies, activiteiten). Niets is hier bevestigd – vraag het ter plaatse en vergelijk aanbiedingen."
       }
     },
     "accessibility": {
       "en": "Mixed surfaces with some steps and slopes. Accessibility varies – check locally before you go.",
       "de": "Gemischte Untergründe mit einigen Stufen und Steigungen. Die Barrierefreiheit ist unterschiedlich – vorher vor Ort prüfen.",
       "ru": "Покрытие разное, есть ступени и подъёмы. Доступность различается – уточните на месте перед поездкой.",
-      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin."
+      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin.",
+      "pl": "Zróżnicowane nawierzchnie z kilkoma schodami i pochyłościami. Dostępność jest różna – sprawdź na miejscu przed wizytą.",
+      "uk": "Змішані покриття з кількома сходами та схилами. Доступність різна — уточніть на місці перед відвідуванням.",
+      "ar": "أسطح متفاوتة فيها بعض الدرجات والمنحدرات. تختلف إمكانية الوصول – تحقق محليا قبل الذهاب.",
+      "nl": "Wisselende ondergronden met enkele trappen en hellingen. Toegankelijkheid verschilt – vraag het ter plaatse voordat je gaat."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -582,31 +834,51 @@
       "en": "Çeşme and the Alaçatı coast",
       "de": "Çeşme und die Küste von Alaçatı",
       "ru": "Чешме и побережье Алачатъ",
-      "tr": "Çeşme ve Alaçatı sahili"
+      "tr": "Çeşme ve Alaçatı sahili",
+      "pl": "Çeşme i wybrzeże Alaçatı",
+      "uk": "Чешме та узбережжя Алачати",
+      "ar": "تشيشمه وساحل ألاتشاتي",
+      "nl": "Çeşme en de kust van Alaçatı"
     },
     "summary": {
       "en": "A peninsula resort area west of İzmir with a harbour castle, long beaches and the stone-house town of Alaçatı, known for windsurfing, boutique hotels and cafés. A longer day or overnight trip.",
       "de": "Eine Halbinsel-Urlaubsregion westlich von İzmir mit Hafenburg, langen Stränden und dem Steinhausstädtchen Alaçatı, bekannt für Windsurfen, Boutiquehotels und Cafés. Ein längerer Tagesausflug oder eine Übernachtung.",
       "ru": "Курортный полуостров к западу от Измира с портовой крепостью, длинными пляжами и городком каменных домов Алачатъ, известным виндсёрфингом, бутик-отелями и кафе. Длинная однодневная или ночная поездка.",
-      "tr": "İzmir'in batısında, liman kalesi, uzun plajlar ve rüzgâr sörfü, butik oteller ve kafeleriyle bilinen taş evli Alaçatı kasabasına sahip yarımada tatil bölgesi. Uzun bir gün veya konaklamalı gezi."
+      "tr": "İzmir'in batısında, liman kalesi, uzun plajlar ve rüzgâr sörfü, butik oteller ve kafeleriyle bilinen taş evli Alaçatı kasabasına sahip yarımada tatil bölgesi. Uzun bir gün veya konaklamalı gezi.",
+      "pl": "Półwyspiarski kurort na zachód od İzmiru z zamkiem przy porcie, długimi plażami i miasteczkiem Alaçatı z kamiennymi domami, znanym z windsurfingu, hoteli butikowych i kawiarni. Dłuższa wycieczka jednodniowa lub z noclegiem.",
+      "uk": "Курортний півострів на захід від Ізміра із фортецею в гавані, довгими пляжами та містечком Алачати з кам'яними будинками, відомим віндсерфінгом, бутик-готелями й кафе. Довша одноденна поїздка або з ночівлею.",
+      "ar": "منطقة منتجعات على شبه جزيرة غرب إزمير فيها قلعة في الميناء وشواطئ طويلة وبلدة ألاتشاتي ذات البيوت الحجرية المعروفة بركوب الأمواج بالشراع وفنادقها الصغيرة ومقاهيها. رحلة يوم طويل أو مع مبيت.",
+      "nl": "Een schiereilandresort ten westen van İzmir met een havenkasteel, lange stranden en het stenen huizenstadje Alaçatı, bekend om windsurfen, boetiekhotels en cafés. Een langere dagtrip of tocht met overnachting."
     },
     "ozet": {
       "en": "Peninsula resort west of İzmir with a castle, long beaches and stone-house Alaçatı.",
       "de": "Halbinsel-Urlaubsort westlich von İzmir mit Burg, Stränden und Steinhaus-Ort Alaçatı.",
       "ru": "Курорт на полуострове к западу от Измира: крепость, пляжи и каменный Алачатты.",
-      "tr": "İzmir'in batısında kalesi, plajları ve taş evli Alaçatı'sı olan yarımada beldesi."
+      "tr": "İzmir'in batısında kalesi, plajları ve taş evli Alaçatı'sı olan yarımada beldesi.",
+      "pl": "Półwyspiarski kurort na zachód od İzmiru z zamkiem, długimi plażami i Alaçatı z kamiennymi domami.",
+      "uk": "Курортний півострів на захід від Ізміра з фортецею, довгими пляжами та Алачати з кам'яними будинками.",
+      "ar": "منتجع على شبه جزيرة غرب إزمير فيه قلعة وشواطئ طويلة وألاتشاتي ببيوتها الحجرية.",
+      "nl": "Schiereilandresort ten westen van İzmir met kasteel, lange stranden en Alaçatı met stenen huizen."
     },
     "best_time": {
       "en": "Summer for beaches; spring and autumn are calmer and cheaper.",
       "de": "Sommer für Strände; Frühling und Herbst sind ruhiger und günstiger.",
       "ru": "Летом для пляжей; весна и осень спокойнее и дешевле.",
-      "tr": "Plajlar için yaz; ilkbahar ve sonbahar daha sakin ve ucuzdur."
+      "tr": "Plajlar için yaz; ilkbahar ve sonbahar daha sakin ve ucuzdur.",
+      "pl": "Latem na plaże; wiosną i jesienią jest spokojniej i taniej.",
+      "uk": "Влітку – для пляжів; навесні й восени спокійніше та дешевше.",
+      "ar": "الصيف للشواطئ؛ الربيع والخريف أهدأ وأرخص.",
+      "nl": "Zomer voor de stranden; lente en herfst zijn rustiger en goedkoper."
     },
     "getting_there": {
       "en": "About 80 km from İzmir by coach or car; allow roughly 1–1.5 hours. Times are approximate.",
       "de": "Etwa 80 km von İzmir per Bus oder Auto; rechnen Sie mit etwa 1–1,5 Stunden. Zeiten sind ungefähr.",
       "ru": "Около 80 км от Измира на автобусе или машине; примерно 1–1,5 часа. Время приблизительное.",
-      "tr": "İzmir'den otobüs veya araçla yaklaşık 80 km; yaklaşık 1–1,5 saat sayın. Süreler yaklaşıktır."
+      "tr": "İzmir'den otobüs veya araçla yaklaşık 80 km; yaklaşık 1–1,5 saat sayın. Süreler yaklaşıktır.",
+      "pl": "Około 80 km od İzmiru autokarem lub samochodem; licz mniej więcej 1–1,5 godziny. Czasy są przybliżone.",
+      "uk": "Близько 80 км від Ізміра автобусом або автомобілем; закладіть приблизно 1–1,5 години. Час приблизний.",
+      "ar": "على بعد نحو 80 كم من إزمير بالحافلة أو السيارة؛ احسب ساعة إلى ساعة ونصف تقريباً. الأوقات تقريبية.",
+      "nl": "Ongeveer 80 km van İzmir per bus of auto; reken op circa 1–1,5 uur. Tijden zijn bij benadering."
     },
     "entry": {
       "fee": "free",
@@ -616,14 +888,22 @@
         "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
         "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
         "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
-        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin.",
+        "pl": "Wstęp bezpłatny. Godziny otwarcia i ewentualne dodatkowe opłaty nie są tu potwierdzone – sprawdź na miejscu.",
+        "uk": "Вхід безкоштовний. Години роботи й можливі додаткові збори тут не підтверджені — уточніть на місці.",
+        "ar": "الدخول مجاني. ساعات العمل وأي رسوم إضافية غير مؤكدة هنا – تحقق محليا.",
+        "nl": "Gratis toegang. Openingstijden en eventuele extra kosten zijn hier niet bevestigd – vraag het ter plaatse."
       }
     },
     "accessibility": {
       "en": "Mixed surfaces with some steps and slopes. Accessibility varies – check locally before you go.",
       "de": "Gemischte Untergründe mit einigen Stufen und Steigungen. Die Barrierefreiheit ist unterschiedlich – vorher vor Ort prüfen.",
       "ru": "Покрытие разное, есть ступени и подъёмы. Доступность различается – уточните на месте перед поездкой.",
-      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin."
+      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin.",
+      "pl": "Zróżnicowane nawierzchnie z kilkoma schodami i pochyłościami. Dostępność jest różna – sprawdź na miejscu przed wizytą.",
+      "uk": "Змішані покриття з кількома сходами та схилами. Доступність різна — уточніть на місці перед відвідуванням.",
+      "ar": "أسطح متفاوتة فيها بعض الدرجات والمنحدرات. تختلف إمكانية الوصول – تحقق محليا قبل الذهاب.",
+      "nl": "Wisselende ondergronden met enkele trappen en hellingen. Toegankelijkheid verschilt – vraag het ter plaatse voordat je gaat."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,

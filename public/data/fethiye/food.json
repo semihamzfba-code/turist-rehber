@@ -10,13 +10,21 @@
       "en": "Trout (alabalık)",
       "de": "Forelle (Alabalık)",
       "ru": "Форель (алабалык)",
-      "tr": "Alabalık"
+      "tr": "Alabalık",
+      "pl": "Pstrąg (alabalık)",
+      "uk": "Форель (alabalık)",
+      "ar": "سمك السلمون المرقط (alabalık)",
+      "nl": "Forel (alabalık)"
     },
     "description": {
       "en": "Grilled or fried river trout, typically eaten at riverside restaurants near Saklıkent and in the valley. Served with salad and bread; ask how it is cooked.",
       "de": "Gegrillte oder gebratene Flussforelle, typischerweise in Restaurants am Fluss bei Saklıkent und im Tal. Mit Salat und Brot serviert; fragen Sie, wie sie zubereitet wird.",
       "ru": "Жареная на гриле или во фритюре речная форель, обычно её едят в ресторанах у реки около Саклыкента и в долине. Подаётся с салатом и хлебом; спросите, как она приготовлена.",
-      "tr": "Izgara ya da kızarmış nehir alabalığı; genellikle Saklıkent yakınında ve vadide nehir kıyısındaki restoranlarda yenir. Salata ve ekmekle servis edilir; nasıl pişirildiğini sorun."
+      "tr": "Izgara ya da kızarmış nehir alabalığı; genellikle Saklıkent yakınında ve vadide nehir kıyısındaki restoranlarda yenir. Salata ve ekmekle servis edilir; nasıl pişirildiğini sorun.",
+      "pl": "Grillowany lub smażony pstrąg rzeczny, zwykle jadany w restauracjach nad rzeką w pobliżu Saklıkent i w dolinie. Podawany z sałatką i chlebem; zapytaj, jak jest przyrządzony.",
+      "uk": "Смажена на грилі чи на пательні річкова форель, яку зазвичай їдять у ресторанах біля річки поблизу Саклікента та в долині. Подається із салатом і хлібом; запитайте, як вона приготована.",
+      "ar": "سلمون مرقط نهري مشوي أو مقلي يؤكل عادة في مطاعم ضفة النهر قرب ساكليكنت وفي الوادي. يُقدَّم مع السلطة والخبز؛ اسأل عن طريقة طهيه.",
+      "nl": "Gegrilde of gebakken riviertrouw, meestal gegeten in restaurants aan de rivier bij Saklıkent en in de vallei. Geserveerd met salade en brood; vraag hoe hij is bereid."
     }
   },
   {
@@ -30,13 +38,21 @@
       "en": "Fish market and grill",
       "de": "Fischmarkt und Grill",
       "ru": "Рыбный рынок и гриль",
-      "tr": "Balık pazarı ve ızgara"
+      "tr": "Balık pazarı ve ızgara",
+      "pl": "Targ rybny i grill",
+      "uk": "Рибний ринок і гриль",
+      "ar": "سوق السمك والشواء",
+      "nl": "Visafslag en grill"
     },
     "description": {
       "en": "In Fethiye you can pick fish from the stalls at the fish market and have a nearby restaurant cook it for a fee. Agree the fish, the weight and the cooking charge in advance.",
       "de": "In Fethiye können Sie am Fischmarkt Fisch an den Ständen auswählen und ihn in einem Restaurant in der Nähe gegen Gebühr zubereiten lassen. Vereinbaren Sie Fisch, Gewicht und Zubereitungsgebühr vorab.",
       "ru": "В Фетхие можно выбрать рыбу на рыбном рынке и за плату приготовить её в ближайшем ресторане. Заранее договоритесь о рыбе, весе и плате за приготовление.",
-      "tr": "Fethiye'de balık pazarındaki tezgâhlardan balık seçip yakındaki bir restoranda ücret karşılığı pişirtebilirsiniz. Balığı, ağırlığı ve pişirme ücretini önceden konuşun."
+      "tr": "Fethiye'de balık pazarındaki tezgâhlardan balık seçip yakındaki bir restoranda ücret karşılığı pişirtebilirsiniz. Balığı, ağırlığı ve pişirme ücretini önceden konuşun.",
+      "pl": "W Fethiye możesz wybrać rybę ze stoisk na targu rybnym i poprosić pobliską restaurację o jej przyrządzenie za opłatą. Ustal z góry rybę, wagę i opłatę za przyrządzenie.",
+      "uk": "У Фетхіє можна обрати рибу на прилавках рибного ринку й попросити сусідній ресторан приготувати її за плату. Домовтеся заздалегідь про рибу, вагу та плату за приготування.",
+      "ar": "في فتحية يمكنك اختيار سمكة من أكشاك سوق السمك وجعل مطعم قريب يطهوها لقاء رسم. اتفق مسبقا على السمكة ووزنها ورسم الطهي.",
+      "nl": "In Fethiye kun je vis kiezen bij de kraampjes op de visafslag en laat je hem tegen betaling in een restaurant in de buurt bereiden. Spreek vooraf de vis, het gewicht en de bereidingskosten af."
     }
   },
   {
@@ -52,13 +68,21 @@
       "en": "Village breakfast",
       "de": "Dorffrühstück",
       "ru": "Деревенский завтрак",
-      "tr": "Köy kahvaltısı"
+      "tr": "Köy kahvaltısı",
+      "pl": "Śniadanie wiejskie",
+      "uk": "Сільський сніданок",
+      "ar": "فطور ريفي",
+      "nl": "Dorpsontbijt"
     },
     "description": {
       "en": "A spread of cheese, olives, tomatoes, cucumbers, eggs, jams, honey and fresh bread, often with gözleme or menemen. Common in villages around Fethiye and a good, filling way to start a hot day.",
       "de": "Eine Auswahl aus Käse, Oliven, Tomaten, Gurken, Eiern, Marmeladen, Honig und frischem Brot, oft mit Gözleme oder Menemen. In den Dörfern um Fethiye üblich und ein guter, sättigender Start in einen heißen Tag.",
       "ru": "Набор из сыра, оливок, помидоров, огурцов, яиц, варенья, мёда и свежего хлеба, часто с гёзлеме или менеменом. Обычен в деревнях вокруг Фетхие и хорошо подкрепляет перед жарким днём.",
-      "tr": "Peynir, zeytin, domates, salatalık, yumurta, reçel, bal ve taze ekmekten oluşan sofra; çoğu kez gözleme veya menemenle. Fethiye çevresindeki köylerde yaygındır; sıcak bir güne doyurucu bir başlangıç."
+      "tr": "Peynir, zeytin, domates, salatalık, yumurta, reçel, bal ve taze ekmekten oluşan sofra; çoğu kez gözleme veya menemenle. Fethiye çevresindeki köylerde yaygındır; sıcak bir güne doyurucu bir başlangıç.",
+      "pl": "Zestaw sera, oliwek, pomidorów, ogórków, jajek, dżemów, miodu i świeżego chleba, często z gözleme lub menemen. Powszechne we wsiach wokół Fethiye i dobry, sycący początek upalnego dnia.",
+      "uk": "Добірка сиру, оливок, помідорів, огірків, яєць, варення, меду й свіжого хліба, часто з гьозлеме чи менеменом. Поширений у селах навколо Фетхіє й гарний ситний початок спекотного дня.",
+      "ar": "تشكيلة من الجبن والزيتون والطماطم والخيار والبيض والمربيات والعسل والخبز الطازج، غالبا مع غوزليمه أو منمن. شائعة في القرى حول فتحية وطريقة جيدة ومشبعة لبدء يوم حار.",
+      "nl": "Een uitgebreid ontbijt met kaas, olijven, tomaten, komkommers, eieren, jam, honing en vers brood, vaak met gözleme of menemen. Gebruikelijk in dorpen rond Fethiye en een goede, vullende start van een hete dag."
     }
   },
   {
@@ -79,7 +103,11 @@
       "en": "Thin flatbread folded around cheese, spinach or potato and cooked on a griddle, often in village cafés. A cheap, filling lunch.",
       "de": "Dünnes Fladenbrot, um Käse, Spinat oder Kartoffeln gefaltet und auf der Platte gebacken, oft in Dorfcafés. Ein günstiges, sättigendes Mittagessen.",
       "ru": "Тонкая лепёшка с сыром, шпинатом или картофелем, обжаренная на листе, часто в деревенских кафе. Недорогой сытный обед.",
-      "tr": "Peynir, ıspanak veya patatesle katlanıp sacda pişirilen ince yufka; çoğu kez köy kafelerinde. Ucuz ve doyurucu bir öğle yemeği."
+      "tr": "Peynir, ıspanak veya patatesle katlanıp sacda pişirilen ince yufka; çoğu kez köy kafelerinde. Ucuz ve doyurucu bir öğle yemeği.",
+      "pl": "Cienki placek składany wokół sera, szpinaku lub ziemniaków i smażony na blasze, często w wiejskich kawiarniach. Tani, sycący lunch.",
+      "uk": "Тонкий корж, складений навколо сиру, шпинату чи картоплі й спечений на пательні, часто в сільських кафе. Дешевий ситний обід.",
+      "ar": "خبز رقيق مطوي حول الجبن أو السبانخ أو البطاطا ويُطهى على صاج، غالبا في مقاهي القرى. غداء رخيص ومشبع.",
+      "nl": "Dun platbrood gevouwen om kaas, spinazie of aardappel en gebakken op een plaat, vaak in dorpscafés. Een goedkope, vullende lunch."
     }
   },
   {
@@ -91,13 +119,21 @@
       "en": "Pine honey (çam balı)",
       "de": "Kiefernhonig (Çam balı)",
       "ru": "Сосновый мёд (чам балы)",
-      "tr": "Çam balı"
+      "tr": "Çam balı",
+      "pl": "Miód sosnowy (çam balı)",
+      "uk": "Сосновий мед (çam balı)",
+      "ar": "عسل الصنوبر (çam balı)",
+      "nl": "Dennenhoning (çam balı)"
     },
     "description": {
       "en": "The Muğla region is known for dark, aromatic pine honey, sold in jars at markets and shops. Buy from a seller you trust and taste first if you can.",
       "de": "Die Region Muğla ist für dunklen, aromatischen Kiefernhonig bekannt, der in Gläsern auf Märkten und in Läden verkauft wird. Kaufen Sie bei einem vertrauenswürdigen Verkäufer und probieren Sie, wenn möglich, vorher.",
       "ru": "Регион Мугла известен тёмным ароматным сосновым мёдом, который продают в банках на рынках и в магазинах. Покупайте у надёжного продавца и по возможности сначала пробуйте.",
-      "tr": "Muğla yöresi koyu ve aromatik çam balıyla tanınır; pazarlarda ve dükkânlarda kavanozla satılır. Güvendiğiniz satıcıdan alın, mümkünse önce tadın."
+      "tr": "Muğla yöresi koyu ve aromatik çam balıyla tanınır; pazarlarda ve dükkânlarda kavanozla satılır. Güvendiğiniz satıcıdan alın, mümkünse önce tadın.",
+      "pl": "Region Muğla słynie z ciemnego, aromatycznego miodu sosnowego, sprzedawanego w słoikach na targach i w sklepach. Kupuj od zaufanego sprzedawcy i jeśli możesz, najpierw spróbuj.",
+      "uk": "Регіон Мугла славиться темним ароматним сосновим медом, який продають у банках на ринках і в крамницях. Купуйте в продавця, якому довіряєте, і за можливості спершу скуштуйте.",
+      "ar": "اشتهرت منطقة موغلا بعسل الصنوبر الداكن العطري الذي يُباع في برطمانات في الأسواق والمتاجر. اشترِ من بائع تثق به وتذوّقه أولا إن أمكن.",
+      "nl": "De regio Muğla staat bekend om donkere, aromatische dennenhoning, verkocht in potten op markten en in winkels. Koop bij een verkoper die je vertrouwt en proef eerst als dat kan."
     }
   }
 ]

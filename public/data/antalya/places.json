@@ -14,31 +14,51 @@
       "en": "Kaleiçi (Old Town)",
       "de": "Kaleiçi (Altstadt)",
       "ru": "Калеичи (Старый город)",
-      "tr": "Kaleiçi"
+      "tr": "Kaleiçi",
+      "pl": "Kaleiçi (Stare Miasto)",
+      "uk": "Калеїчі (Старе місто)",
+      "ar": "كاليتشي (المدينة القديمة)",
+      "nl": "Kaleiçi (oude stad)"
     },
     "summary": {
       "en": "Antalya's walled old town: narrow lanes, restored Ottoman houses, small hotels, cafés and an old harbour below the cliffs. Roman, Byzantine, Seljuk and Ottoman layers sit side by side, so you can simply wander.",
       "de": "Antalyas ummauerte Altstadt: enge Gassen, restaurierte osmanische Häuser, kleine Hotels, Cafés und ein alter Hafen unter den Klippen. Römische, byzantinische, seldschukische und osmanische Spuren liegen dicht beieinander – am besten einfach schlendern.",
       "ru": "Старый город Антальи в крепостных стенах: узкие улочки, отреставрированные османские дома, небольшие отели, кафе и старая гавань под скалами. Римская, византийская, сельджукская и османская эпохи соседствуют рядом – здесь лучше просто гулять.",
-      "tr": "Antalya'nın surlarla çevrili eski şehri: dar sokaklar, restore edilmiş Osmanlı evleri, küçük oteller, kafeler ve falezlerin altında eski bir liman. Roma, Bizans, Selçuklu ve Osmanlı izleri yan yana; yürüyerek keşfetmek en iyisi."
+      "tr": "Antalya'nın surlarla çevrili eski şehri: dar sokaklar, restore edilmiş Osmanlı evleri, küçük oteller, kafeler ve falezlerin altında eski bir liman. Roma, Bizans, Selçuklu ve Osmanlı izleri yan yana; yürüyerek keşfetmek en iyisi.",
+      "pl": "Otoczone murami stare miasto Antalyi: wąskie uliczki, odrestaurowane osmańskie domy, małe hotele, kawiarnie i stary port pod klifami. Warstwy rzymskie, bizantyjskie, seldżuckie i osmańskie leżą obok siebie, więc wystarczy po prostu spacerować.",
+      "uk": "Старе місто Анталії в оточенні мурів: вузькі вулички, відреставровані османські будинки, невеликі готелі, кафе та старий порт під скелями. Римські, візантійські, сельджуцькі й османські нашарування стоять поруч, тож можна просто блукати.",
+      "ar": "المدينة القديمة المسوّرة في أنطاليا: أزقة ضيقة وبيوت عثمانية مرمَّمة وفنادق صغيرة ومقاهٍ وميناء قديم تحت المنحدرات. تتجاور فيها الطبقات الرومانية والبيزنطية والسلجوقية والعثمانية، فيكفي أن تتجول فيها.",
+      "nl": "De ommuurde oude stad van Antalya: smalle steegjes, gerestaureerde Ottomaanse huizen, kleine hotels, cafés en een oude haven onder de kliffen. Romeinse, Byzantijnse, Seltsjoekse en Ottomaanse lagen liggen naast elkaar, dus je kunt gewoon rondslenteren."
     },
     "ozet": {
       "en": "Walled old town with Ottoman houses, small hotels and a harbour below the cliffs.",
       "de": "Ummauerte Altstadt mit osmanischen Häusern, kleinen Hotels und Hafen unter den Klippen.",
       "ru": "Старый город в стенах: османские дома, небольшие отели и гавань под скалами.",
-      "tr": "Surlarla çevrili eski şehir: Osmanlı evleri, butik oteller ve falez altında liman."
+      "tr": "Surlarla çevrili eski şehir: Osmanlı evleri, butik oteller ve falez altında liman.",
+      "pl": "Stare miasto z murami, osmańskimi domami, małymi hotelami i portem pod klifami.",
+      "uk": "Старе місто з мурами, османськими будинками, невеликими готелями та портом під скелями.",
+      "ar": "مدينة قديمة مسوّرة فيها بيوت عثمانية وفنادق صغيرة وميناء تحت المنحدرات.",
+      "nl": "Ommuurde oude stad met Ottomaanse huizen, kleine hotels en een haven onder de kliffen."
     },
     "best_time": {
       "en": "Early morning or evening, when it is cooler and the lanes are calm.",
       "de": "Früh am Morgen oder am Abend – kühler und ruhiger.",
       "ru": "Рано утром или вечером: прохладнее и спокойнее.",
-      "tr": "Sabah erken veya akşam; daha serin ve sakin."
+      "tr": "Sabah erken veya akşam; daha serin ve sakin.",
+      "pl": "Wczesnym rankiem lub wieczorem, gdy jest chłodniej, a uliczki są spokojne.",
+      "uk": "Рано вранці або ввечері, коли прохолодніше й на вуличках тихо.",
+      "ar": "في الصباح الباكر أو المساء حين يكون الجو أبرد والأزقة هادئة.",
+      "nl": "Vroeg in de ochtend of 's avonds, als het koeler is en de steegjes rustig zijn."
     },
     "getting_there": {
       "en": "Reachable on foot from the city centre. Cars are restricted in parts of the old town, so park outside the walls.",
       "de": "Vom Stadtzentrum zu Fuß erreichbar. In Teilen der Altstadt ist der Autoverkehr eingeschränkt – parken Sie außerhalb der Mauern.",
       "ru": "От центра города можно дойти пешком. В части старого города движение машин ограничено – паркуйтесь за стенами.",
-      "tr": "Şehir merkezinden yürüyerek ulaşılır. Eski şehrin bazı bölümlerinde araç girişi kısıtlıdır; aracı surların dışına bırakın."
+      "tr": "Şehir merkezinden yürüyerek ulaşılır. Eski şehrin bazı bölümlerinde araç girişi kısıtlıdır; aracı surların dışına bırakın.",
+      "pl": "Dojście pieszo z centrum miasta. W części starego miasta obowiązują ograniczenia ruchu samochodów, więc zaparkuj poza murami.",
+      "uk": "До нього можна дійти пішки з центру міста. У деяких частинах старого міста обмежено рух автомобілів, тому паркуйтеся за мурами.",
+      "ar": "يمكن الوصول إليها سيرا على الأقدام من وسط المدينة. تُقيَّد السيارات في أجزاء من المدينة القديمة، فاركن خارج الأسوار.",
+      "nl": "Te voet bereikbaar vanuit het centrum. Auto's zijn in delen van de oude stad beperkt, dus parkeer buiten de muren."
     },
     "entry": {
       "fee": "free",
@@ -47,7 +67,11 @@
         "en": "Walking the streets is free. Individual museums, houses and boat trips from the harbour charge their own fees.",
         "de": "Der Spaziergang durch die Gassen ist kostenlos. Einzelne Museen, Häuser und Bootsfahrten ab dem Hafen kosten extra.",
         "ru": "Прогулка по улицам бесплатна. Отдельные музеи, дома и прогулки на лодке из гавани оплачиваются отдельно.",
-        "tr": "Sokaklarda yürümek ücretsizdir. Tek tek müzeler, evler ve limandan kalkan tekne turları ayrı ücretlidir."
+        "tr": "Sokaklarda yürümek ücretsizdir. Tek tek müzeler, evler ve limandan kalkan tekne turları ayrı ücretlidir.",
+        "pl": "Spacer po ulicach jest bezpłatny. Poszczególne muzea, domy i rejsy łodzią z portu mają własne opłaty.",
+        "uk": "Прогулянки вулицями безкоштовні. Окремі музеї, будинки та прогулянки на катері з гавані платні за окремими тарифами.",
+        "ar": "التجول في الشوارع مجاني. أما المتاحف والبيوت ورحلات القوارب من الميناء فلها رسومها الخاصة.",
+        "nl": "Door de straten lopen is gratis. Afzonderlijke musea, huizen en boottochten vanuit de haven rekenen eigen tarieven."
       },
       "written": "2026-12"
     },
@@ -55,7 +79,11 @@
       "en": "Cobbled, uneven and sloping lanes – wheelchairs and pushchairs are difficult. Wear sturdy shoes.",
       "de": "Kopfsteinpflaster, unebene und abschüssige Gassen – mit Rollstuhl oder Kinderwagen schwierig. Festes Schuhwerk tragen.",
       "ru": "Булыжные, неровные улицы с уклонами – на коляске сложно. Надевайте удобную обувь.",
-      "tr": "Arnavut kaldırımlı, düzensiz ve eğimli sokaklar; tekerlekli sandalye ve bebek arabası için zor. Sağlam ayakkabı giyin."
+      "tr": "Arnavut kaldırımlı, düzensiz ve eğimli sokaklar; tekerlekli sandalye ve bebek arabası için zor. Sağlam ayakkabı giyin.",
+      "pl": "Brukowane, nierówne i pochyłe uliczki – wózkiem inwalidzkim lub dziecięcym trudno się poruszać. Załóż wygodne, solidne buty.",
+      "uk": "Брукованi, нерівні й похилі вулички — на інвалідному візку чи з дитячим візком складно. Взуйте міцне взуття.",
+      "ar": "أزقة مرصوفة بالحجارة وغير مستوية ومنحدرة – يصعب استخدام الكراسي المتحركة وعربات الأطفال. ارتدِ حذاء متينا.",
+      "nl": "Geplaveide, ongelijke en hellende steegjes – lastig met rolstoel of kinderwagen. Draag stevige schoenen."
     },
     "coords_approx": false,
     "one_cikan": false,
@@ -77,31 +105,51 @@
       "en": "Hadrian's Gate (Üçkapılar)",
       "de": "Hadrianstor (Üçkapılar)",
       "ru": "Ворота Адриана (Учкапылар)",
-      "tr": "Hadrian Kapısı (Üçkapılar)"
+      "tr": "Hadrian Kapısı (Üçkapılar)",
+      "pl": "Brama Hadriana (Üçkapılar)",
+      "uk": "Брама Адріана (Учкапилар)",
+      "ar": "بوابة هادريان (أوتشكابيلار)",
+      "nl": "Hadrianuspoort (Üçkapılar)"
     },
     "summary": {
       "en": "A marble triumphal gate with three arches, built in the 2nd century AD in honour of the Roman emperor Hadrian's visit. It is the classic entrance to Kaleiçi, flanked by city-wall towers.",
       "de": "Ein marmornes Triumphtor mit drei Bögen aus dem 2. Jahrhundert n. Chr., errichtet zu Ehren des Besuchs von Kaiser Hadrian. Der klassische Eingang nach Kaleiçi, flankiert von Türmen der Stadtmauer.",
       "ru": "Мраморная триумфальная арка с тремя проёмами, построенная во II веке н. э. в честь визита римского императора Адриана. Классический вход в Калеичи, по бокам – башни городской стены.",
-      "tr": "MS 2. yüzyılda Roma İmparatoru Hadrianus'un ziyareti onuruna yapılmış, üç kemerli mermer bir zafer takı. Kaleiçi'nin klasik girişidir; iki yanında sur kuleleri bulunur."
+      "tr": "MS 2. yüzyılda Roma İmparatoru Hadrianus'un ziyareti onuruna yapılmış, üç kemerli mermer bir zafer takı. Kaleiçi'nin klasik girişidir; iki yanında sur kuleleri bulunur.",
+      "pl": "Marmurowa brama triumfalna z trzema łukami, zbudowana w II wieku n.e. na cześć wizyty rzymskiego cesarza Hadriana. To klasyczne wejście do Kaleiçi, flankowane wieżami murów miejskich.",
+      "uk": "Мармурова тріумфальна брама з трьома арками, споруджена у II столітті н. е. на честь візиту римського імператора Адріана. Це класичний вхід до Калеїчі, обабіч якого стоять вежі міських мурів.",
+      "ar": "بوابة نصر رخامية بثلاثة أقواس، بُنيت في القرن الثاني الميلادي تكريما لزيارة الإمبراطور الروماني هادريان. هي المدخل التقليدي إلى كاليتشي وتحيط بها أبراج أسوار المدينة.",
+      "nl": "Een marmeren triomfpoort met drie bogen, gebouwd in de 2e eeuw n.Chr. ter ere van het bezoek van de Romeinse keizer Hadrianus. Dit is de klassieke toegang tot Kaleiçi, omringd door torens van de stadsmuur."
     },
     "ozet": {
       "en": "Marble triumphal gate with three arches, the classic entrance to Kaleiçi.",
       "de": "Dreibogiges Triumphtor aus Marmor, klassischer Eingang nach Kaleiçi.",
       "ru": "Мраморная триумфальная арка с тремя пролётами, главный вход в Калеичи.",
-      "tr": "Üç gözlü mermer zafer takı, Kaleiçi'nin klasik girişi."
+      "tr": "Üç gözlü mermer zafer takı, Kaleiçi'nin klasik girişi.",
+      "pl": "Marmurowa brama triumfalna z trzema łukami, klasyczne wejście do Kaleiçi.",
+      "uk": "Мармурова тріумфальна брама з трьома арками, класичний вхід до Калеїчі.",
+      "ar": "بوابة نصر رخامية بثلاثة أقواس، المدخل التقليدي إلى كاليتشي.",
+      "nl": "Marmeren triomfpoort met drie bogen, de klassieke ingang van Kaleiçi."
     },
     "best_time": {
       "en": "Morning for photos without crowds; evening when it is lit.",
       "de": "Morgens für Fotos ohne Andrang; abends, wenn es beleuchtet ist.",
       "ru": "Утром – для снимков без толпы; вечером – при подсветке.",
-      "tr": "Kalabalıksız fotoğraf için sabah; aydınlatıldığı akşam saatleri."
+      "tr": "Kalabalıksız fotoğraf için sabah; aydınlatıldığı akşam saatleri.",
+      "pl": "Rano na zdjęcia bez tłumów; wieczorem, gdy jest podświetlona.",
+      "uk": "Зранку — для фото без натовпу; ввечері, коли її підсвічують.",
+      "ar": "في الصباح لالتقاط صور بلا زحام؛ وفي المساء حين تُضاء.",
+      "nl": "'s Ochtends voor foto's zonder drukte; 's avonds als ze verlicht is."
     },
     "getting_there": {
       "en": "On the edge of the old town, a short walk from the clock tower area and the main street.",
       "de": "Am Rand der Altstadt, wenige Gehminuten vom Uhrturm und der Hauptstraße.",
       "ru": "На границе старого города, в нескольких минутах ходьбы от Часовой башни и главной улицы.",
-      "tr": "Eski şehrin kenarında, Saat Kulesi çevresinden ve ana caddeden kısa bir yürüyüş mesafesi."
+      "tr": "Eski şehrin kenarında, Saat Kulesi çevresinden ve ana caddeden kısa bir yürüyüş mesafesi.",
+      "pl": "Na skraju starego miasta, krótki spacer od okolic wieży zegarowej i głównej ulicy.",
+      "uk": "На краю старого міста, недалеко від Годинникової вежі та головної вулиці.",
+      "ar": "على حافة المدينة القديمة، على مسافة قصيرة سيرا من منطقة برج الساعة والشارع الرئيسي.",
+      "nl": "Aan de rand van de oude stad, een korte wandeling van de klokkentoren en de hoofdstraat."
     },
     "entry": {
       "fee": "free",
@@ -110,7 +158,11 @@
         "en": "The gate stands in a public street and can be viewed freely.",
         "de": "Das Tor steht an einer öffentlichen Straße und kann frei besichtigt werden.",
         "ru": "Ворота стоят на общественной улице, осмотр свободный.",
-        "tr": "Kapı herkese açık bir caddede yer alır; serbestçe görülebilir."
+        "tr": "Kapı herkese açık bir caddede yer alır; serbestçe görülebilir.",
+        "pl": "Brama stoi przy publicznej ulicy i można ją oglądać bezpłatnie.",
+        "uk": "Брама стоїть на громадській вулиці, її можна оглядати безкоштовно.",
+        "ar": "تقف البوابة في شارع عام ويمكن مشاهدتها مجانا.",
+        "nl": "De poort staat aan een openbare straat en kan vrij worden bekeken."
       },
       "written": "2026-12"
     },
@@ -118,7 +170,11 @@
       "en": "Viewable from the street; the paving around it is old and uneven in places.",
       "de": "Von der Straße aus zu sehen; der Belag ist stellenweise alt und uneben.",
       "ru": "Виден с улицы; покрытие вокруг местами старое и неровное.",
-      "tr": "Sokaktan görülebilir; çevredeki zemin yer yer eski ve düzensizdir."
+      "tr": "Sokaktan görülebilir; çevredeki zemin yer yer eski ve düzensizdir.",
+      "pl": "Można ją oglądać z ulicy; bruk wokół jest stary i miejscami nierówny.",
+      "uk": "Оглядати можна з вулиці; бруківка навколо стара, місцями нерівна.",
+      "ar": "يمكن مشاهدتها من الشارع؛ والرصف حولها قديم وغير مستوٍ في بعض الأماكن.",
+      "nl": "Te bekijken vanaf de straat; de bestrating eromheen is oud en op sommige plekken oneffen."
     },
     "coords_approx": false,
     "one_cikan": false,
@@ -140,31 +196,51 @@
       "en": "Yivli Minaret",
       "de": "Yivli-Minarett (Gerilltes Minarett)",
       "ru": "Минарет Ивли (Рифлёный минарет)",
-      "tr": "Yivli Minare"
+      "tr": "Yivli Minare",
+      "pl": "Minaret Yivli",
+      "uk": "Мінарет Івлі",
+      "ar": "مئذنة يفلي",
+      "nl": "Yivli-minaret"
     },
     "summary": {
       "en": "The fluted brick minaret from the Seljuk period (13th century) is the symbol of Antalya. It stands beside a mosque and a former dervish lodge in the heart of Kaleiçi.",
       "de": "Das gerillte Backsteinminarett aus der Seldschukenzeit (13. Jahrhundert) ist das Wahrzeichen Antalyas. Es steht neben einer Moschee und einem ehemaligen Derwischkloster im Herzen von Kaleiçi.",
       "ru": "Рифлёный кирпичный минарет сельджукской эпохи (XIII век) – символ Антальи. Он стоит рядом с мечетью и бывшей обителью дервишей в самом сердце Калеичи.",
-      "tr": "Selçuklu döneminden (13. yüzyıl) kalma yivli tuğla minare, Antalya'nın simgesidir. Kaleiçi'nin kalbinde, bir cami ve eski bir derviş tekkesinin yanında yer alır."
+      "tr": "Selçuklu döneminden (13. yüzyıl) kalma yivli tuğla minare, Antalya'nın simgesidir. Kaleiçi'nin kalbinde, bir cami ve eski bir derviş tekkesinin yanında yer alır.",
+      "pl": "Żłobkowany ceglany minaret z okresu seldżuckiego (XIII w.) jest symbolem Antalyi. Stoi obok meczetu i dawnego klasztoru derwiszów w sercu Kaleiçi.",
+      "uk": "Рифлений цегляний мінарет сельджуцького періоду (XIII ст.) — символ Анталії. Він стоїть поруч із мечеттю та колишнім монастирем дервішів у серці Калеїчі.",
+      "ar": "المئذنة المضلّعة المبنية بالطوب من العهد السلجوقي (القرن الثالث عشر) هي رمز أنطاليا. تقف بجوار مسجد وتكية دراويش سابقة في قلب كاليتشي.",
+      "nl": "De gegroefde bakstenen minaret uit de Seltsjoekse tijd (13e eeuw) is het symbool van Antalya. Hij staat naast een moskee en een voormalig derwisjklooster in het hart van Kaleiçi."
     },
     "ozet": {
       "en": "Fluted brick Seljuk minaret, the symbol of Antalya.",
       "de": "Kannelliertes Backstein-Minarett der Seldschuken, Wahrzeichen Antalyas.",
       "ru": "Кирпичный сельджукский минарет с рёбрами, символ Антальи.",
-      "tr": "Selçuklu dönemi tuğla yivli minare, Antalya'nın simgesi."
+      "tr": "Selçuklu dönemi tuğla yivli minare, Antalya'nın simgesi.",
+      "pl": "Żłobkowany ceglany minaret seldżucki, symbol Antalyi.",
+      "uk": "Рифлений цегляний сельджуцький мінарет, символ Анталії.",
+      "ar": "مئذنة سلجوقية مضلّعة من الطوب، رمز أنطاليا.",
+      "nl": "Gegroefde bakstenen Seltsjoekse minaret, het symbool van Antalya."
     },
     "best_time": {
       "en": "Any time; the surroundings are quietest in the morning.",
       "de": "Jederzeit; am ruhigsten ist es morgens.",
       "ru": "В любое время; тише всего утром.",
-      "tr": "Her zaman; çevresi en sakin sabah saatlerindedir."
+      "tr": "Her zaman; çevresi en sakin sabah saatlerindedir.",
+      "pl": "O każdej porze; okolica jest najcichsza rano.",
+      "uk": "У будь-який час; навколо найтихіше зранку.",
+      "ar": "في أي وقت؛ ويكون المكان أهدأ في الصباح.",
+      "nl": "Op elk moment; de omgeving is 's ochtends het rustigst."
     },
     "getting_there": {
       "en": "A few minutes' walk from Hadrian's Gate, inside the old town.",
       "de": "Wenige Gehminuten vom Hadrianstor, innerhalb der Altstadt.",
       "ru": "В нескольких минутах ходьбы от ворот Адриана, внутри старого города.",
-      "tr": "Hadrian Kapısı'ndan birkaç dakikalık yürüyüş, eski şehrin içinde."
+      "tr": "Hadrian Kapısı'ndan birkaç dakikalık yürüyüş, eski şehrin içinde.",
+      "pl": "Kilka minut spacerem od Bramy Hadriana, wewnątrz starego miasta.",
+      "uk": "Кілька хвилин пішки від Брами Адріана, у межах старого міста.",
+      "ar": "على بعد دقائق قليلة سيرا من بوابة هادريان، داخل المدينة القديمة.",
+      "nl": "Een paar minuten lopen van de Hadrianuspoort, binnen de oude stad."
     },
     "entry": {
       "fee": "varies",
@@ -173,7 +249,11 @@
         "en": "The minaret can be seen from outside. Part of the complex is an active mosque – see the etiquette notes before going in.",
         "de": "Das Minarett ist von außen zu sehen. Ein Teil der Anlage ist eine aktive Moschee – beachten Sie vor dem Eintreten die Verhaltenshinweise.",
         "ru": "Минарет можно осмотреть снаружи. Часть комплекса – действующая мечеть: перед входом ознакомьтесь с правилами поведения.",
-        "tr": "Minare dışarıdan görülebilir. Külliyenin bir bölümü ibadete açık camidir; girmeden önce görgü kurallarına bakın."
+        "tr": "Minare dışarıdan görülebilir. Külliyenin bir bölümü ibadete açık camidir; girmeden önce görgü kurallarına bakın.",
+        "pl": "Minaret można oglądać z zewnątrz. Część kompleksu to czynny meczet – przed wejściem zapoznaj się z zasadami etykiety.",
+        "uk": "Мінарет можна оглядати зовні. Частина комплексу — діюча мечеть; перед входом ознайомтеся з правилами етикету.",
+        "ar": "يمكن مشاهدة المئذنة من الخارج. جزء من المجمع مسجد عامل – اطّلع على آداب الدخول قبل أن تدخل.",
+        "nl": "De minaret is van buiten te zien. Een deel van het complex is een actieve moskee – lees de etiquetteregels voordat je naar binnen gaat."
       },
       "written": "2026-12"
     },
@@ -181,7 +261,11 @@
       "en": "The outer area is mostly flat but paved with old stone; check access to the mosque yard locally.",
       "de": "Der Außenbereich ist überwiegend eben, aber mit altem Stein gepflastert; Zugang zum Moscheehof vor Ort prüfen.",
       "ru": "Территория снаружи в основном ровная, но вымощена старым камнем; доступ во двор мечети уточняйте на месте.",
-      "tr": "Dış alan çoğunlukla düz ama eski taşla döşelidir; cami avlusuna erişimi yerinde kontrol edin."
+      "tr": "Dış alan çoğunlukla düz ama eski taşla döşelidir; cami avlusuna erişimi yerinde kontrol edin.",
+      "pl": "Teren wokół jest w większości płaski, ale wyłożony starym kamieniem; dostęp na dziedziniec meczetu sprawdź na miejscu.",
+      "uk": "Територія навколо здебільшого рівна, але вимощена старим каменем; доступ до подвір'я мечеті уточнюйте на місці.",
+      "ar": "المنطقة الخارجية مستوية في معظمها لكنها مرصوفة بحجارة قديمة؛ تحقق محليا من الوصول إلى فناء المسجد.",
+      "nl": "Het buitengebied is grotendeels vlak maar met oude steen bestraat; vraag ter plaatse naar de toegang tot het moskeeplein."
     },
     "coords_approx": false,
     "one_cikan": false,
@@ -203,31 +287,51 @@
       "en": "Hıdırlık Tower",
       "de": "Hıdırlık-Turm",
       "ru": "Башня Хыдырлык",
-      "tr": "Hıdırlık Kulesi"
+      "tr": "Hıdırlık Kulesi",
+      "pl": "Wieża Hıdırlık",
+      "uk": "Вежа Хидирлик",
+      "ar": "برج هيدرليك",
+      "nl": "Hıdırlık-toren"
     },
     "summary": {
       "en": "A round Roman-era tower at the edge of the cliffs on the south-west corner of Kaleiçi. It is a good spot for sea views and sunset, next to the park above the Mediterranean.",
       "de": "Ein runder Turm aus römischer Zeit am Klippenrand im Südwesten von Kaleiçi. Gut für Meerblick und Sonnenuntergang, neben dem Park über dem Mittelmeer.",
       "ru": "Круглая башня римской эпохи на краю скал в юго-западной части Калеичи. Хорошее место для видов на море и заката, рядом с парком над Средиземным морем.",
-      "tr": "Kaleiçi'nin güneybatı ucunda, falezlerin kenarında Roma dönemine ait yuvarlak bir kule. Deniz manzarası ve gün batımı için iyi bir nokta; Akdeniz'e bakan parkın hemen yanında."
+      "tr": "Kaleiçi'nin güneybatı ucunda, falezlerin kenarında Roma dönemine ait yuvarlak bir kule. Deniz manzarası ve gün batımı için iyi bir nokta; Akdeniz'e bakan parkın hemen yanında.",
+      "pl": "Okrągła wieża z czasów rzymskich na skraju klifów w południowo-zachodnim narożniku Kaleiçi. To dobre miejsce na widoki na morze i zachód słońca, obok parku nad Morzem Śródziemnym.",
+      "uk": "Кругла вежа римських часів на краю скель у південно-західному куті Калеїчі. Гарне місце для краєвидів на море та заходу сонця поруч із парком над Середземним морем.",
+      "ar": "برج دائري من العصر الروماني على حافة المنحدرات في الركن الجنوبي الغربي من كاليتشي. مكان جيد لمشاهدة البحر والغروب، بجوار الحديقة المطلة على البحر المتوسط.",
+      "nl": "Een ronde toren uit de Romeinse tijd aan de rand van de kliffen in de zuidwesthoek van Kaleiçi. Een goede plek voor uitzicht op zee en zonsondergang, naast het park boven de Middellandse Zee."
     },
     "ozet": {
       "en": "Round Roman-era tower on the cliff edge with sea views and sunsets.",
       "de": "Runder römischer Turm an der Klippe mit Meerblick und Sonnenuntergang.",
       "ru": "Круглая римская башня на краю скалы: вид на море и закаты.",
-      "tr": "Falez kenarında yuvarlak Roma dönemi kule; deniz manzarası ve gün batımı."
+      "tr": "Falez kenarında yuvarlak Roma dönemi kule; deniz manzarası ve gün batımı.",
+      "pl": "Okrągła wieża z czasów rzymskich na krawędzi klifu z widokiem na morze i zachody słońca.",
+      "uk": "Кругла римська вежа на краю скелі з краєвидами на море та заходом сонця.",
+      "ar": "برج دائري من العصر الروماني على حافة المنحدر مع إطلالة على البحر والغروب.",
+      "nl": "Ronde toren uit de Romeinse tijd aan de klifrand met uitzicht op zee en zonsondergangen."
     },
     "best_time": {
       "en": "Late afternoon to sunset.",
       "de": "Später Nachmittag bis Sonnenuntergang.",
       "ru": "Поздний день – закат.",
-      "tr": "Geç öğleden sonra ile gün batımı arası."
+      "tr": "Geç öğleden sonra ile gün batımı arası.",
+      "pl": "Późne popołudnie aż do zachodu słońca.",
+      "uk": "Пізня пора дня до заходу сонця.",
+      "ar": "من أواخر العصر حتى الغروب.",
+      "nl": "Late middag tot zonsondergang."
     },
     "getting_there": {
       "en": "A 10–15 minute walk through Kaleiçi from the harbour side, or along the park path.",
       "de": "10–15 Gehminuten durch Kaleiçi vom Hafen aus oder über den Parkweg.",
       "ru": "10–15 минут пешком через Калеичи от гавани или по парковой дорожке.",
-      "tr": "Limandan Kaleiçi'nin içinden veya park yolundan 10–15 dakikalık yürüyüş."
+      "tr": "Limandan Kaleiçi'nin içinden veya park yolundan 10–15 dakikalık yürüyüş.",
+      "pl": "10–15 minut spacerem przez Kaleiçi od strony portu lub ścieżką parkową.",
+      "uk": "10–15 хвилин пішки через Калеїчі від гавані або парковою стежкою.",
+      "ar": "مشي من 10 إلى 15 دقيقة عبر كاليتشي من جهة الميناء أو على طول ممر الحديقة.",
+      "nl": "10–15 minuten lopen door Kaleiçi vanaf de haven, of langs het parkpad."
     },
     "entry": {
       "fee": "varies",
@@ -236,7 +340,11 @@
         "en": "The tower is easy to see from outside. Whether and when it can be entered is not confirmed – check locally.",
         "de": "Der Turm ist von außen gut zu sehen. Ob und wann man hineinkann, ist nicht bestätigt – vor Ort prüfen.",
         "ru": "Башню легко осмотреть снаружи. Можно ли и когда войти внутрь – не подтверждено, уточняйте на месте.",
-        "tr": "Kule dışarıdan rahatça görülür. İçeri girilip girilemeyeceği ve saatleri doğrulanmadı; yerinde kontrol edin."
+        "tr": "Kule dışarıdan rahatça görülür. İçeri girilip girilemeyeceği ve saatleri doğrulanmadı; yerinde kontrol edin.",
+        "pl": "Wieżę łatwo zobaczyć z zewnątrz. Czy i kiedy można wejść do środka, nie jest potwierdzone – sprawdź na miejscu.",
+        "uk": "Вежу легко побачити зовні. Чи можна зайти досередини й коли саме — не підтверджено, уточніть на місці.",
+        "ar": "يسهل رؤية البرج من الخارج. لم يُؤكَّد ما إذا كان يمكن دخوله ومتى – تحقق محليا.",
+        "nl": "De toren is gemakkelijk van buiten te zien. Of en wanneer je naar binnen kunt, is niet bevestigd – vraag het ter plaatse."
       },
       "written": "2026-12"
     },
@@ -244,7 +352,11 @@
       "en": "Park paths are generally easier than the old town lanes, but there are steps and slopes nearby.",
       "de": "Die Parkwege sind meist einfacher als die Altstadtgassen, in der Nähe gibt es aber Stufen und Steigungen.",
       "ru": "Парковые дорожки обычно удобнее улочек старого города, но рядом есть ступени и уклоны.",
-      "tr": "Park yolları genelde eski şehir sokaklarından kolaydır; yakınlarda merdiven ve eğimler vardır."
+      "tr": "Park yolları genelde eski şehir sokaklarından kolaydır; yakınlarda merdiven ve eğimler vardır.",
+      "pl": "Ścieżki parkowe są zazwyczaj łatwiejsze niż uliczki starego miasta, ale w pobliżu są schody i pochyłości.",
+      "uk": "Паркові стежки зазвичай легші, ніж вулички старого міста, але поряд є сходи й схили.",
+      "ar": "ممرات الحديقة عموما أسهل من أزقة المدينة القديمة، لكن توجد درجات ومنحدرات قريبة.",
+      "nl": "Parkpaden zijn meestal makkelijker dan de steegjes van de oude stad, maar er zijn trappen en hellingen in de buurt."
     },
     "coords_approx": false,
     "one_cikan": false,
@@ -266,31 +378,51 @@
       "en": "Antalya Museum",
       "de": "Archäologisches Museum Antalya",
       "ru": "Музей Анталии",
-      "tr": "Antalya Müzesi"
+      "tr": "Antalya Müzesi",
+      "pl": "Muzeum Antalyi",
+      "uk": "Музей Анталії",
+      "ar": "متحف أنطاليا",
+      "nl": "Antalya Museum"
     },
     "summary": {
       "en": "One of Turkey's major archaeological museums, with statues, sarcophagi and finds from Perge, Aspendos and the surrounding region. A good rainy-day or midday-heat option and a helpful primer before visiting the ancient cities.",
       "de": "Eines der bedeutenden archäologischen Museen der Türkei mit Statuen, Sarkophagen und Funden aus Perge, Aspendos und der Umgebung. Gut bei Regen oder Mittagshitze und eine hilfreiche Einführung vor den antiken Städten.",
       "ru": "Один из крупных археологических музеев Турции: статуи, саркофаги и находки из Перге, Аспендоса и окрестностей. Хороший вариант в дождь или полуденную жару и полезное введение перед посещением античных городов.",
-      "tr": "Türkiye'nin önemli arkeoloji müzelerinden biri; Perge, Aspendos ve çevresinden heykeller, lahitler ve buluntular sergiler. Yağmurlu günler ve öğle sıcağı için iyi bir seçenek; antik kentlere gitmeden önce güzel bir hazırlık."
+      "tr": "Türkiye'nin önemli arkeoloji müzelerinden biri; Perge, Aspendos ve çevresinden heykeller, lahitler ve buluntular sergiler. Yağmurlu günler ve öğle sıcağı için iyi bir seçenek; antik kentlere gitmeden önce güzel bir hazırlık.",
+      "pl": "Jedno z największych muzeów archeologicznych Turcji, z posągami, sarkofagami i znaleziskami z Perge, Aspendos i okolicy. Dobra opcja na deszcz lub upał w południe oraz przydatne wprowadzenie przed wizytą w starożytnych miastach.",
+      "uk": "Один із найбільших археологічних музеїв Туреччини зі статуями, саркофагами та знахідками з Перге, Аспендоса й околиць. Добрий варіант на дощ чи полуденну спеку та корисний вступ перед відвідинами стародавніх міст.",
+      "ar": "من أهم المتاحف الأثرية في تركيا، يضم تماثيل وتوابيت وقطعا أثرية من برغة وأسبندوس والمنطقة المحيطة. خيار جيد في يوم ممطر أو في حر الظهيرة، ومدخل مفيد قبل زيارة المدن القديمة.",
+      "nl": "Een van de grote archeologische musea van Turkije, met beelden, sarcofagen en vondsten uit Perge, Aspendos en de omgeving. Een goede keuze bij regen of middaghitte en een nuttige inleiding voordat je de oude steden bezoekt."
     },
     "ozet": {
       "en": "Major archaeology museum with statues and sarcophagi from Perge and Aspendos.",
       "de": "Großes Archäologiemuseum mit Statuen und Sarkophagen aus Perge und Aspendos.",
       "ru": "Крупный археологический музей: статуи и саркофаги из Перге и Аспендоса.",
-      "tr": "Perge ve Aspendos'tan heykeller ve lahitler sergileyen büyük arkeoloji müzesi."
+      "tr": "Perge ve Aspendos'tan heykeller ve lahitler sergileyen büyük arkeoloji müzesi.",
+      "pl": "Duże muzeum archeologiczne z posągami i sarkofagami z Perge i Aspendos.",
+      "uk": "Великий археологічний музей зі статуями й саркофагами з Перге та Аспендоса.",
+      "ar": "متحف أثري كبير فيه تماثيل وتوابيت من برغة وأسبندوس.",
+      "nl": "Groot archeologisch museum met beelden en sarcofagen uit Perge en Aspendos."
     },
     "best_time": {
       "en": "Midday heat or a rainy day; arrive early to avoid tour groups.",
       "de": "Mittagshitze oder Regentag; früh kommen, um Reisegruppen zu meiden.",
       "ru": "В полуденную жару или в дождь; приходите пораньше, чтобы избежать туристических групп.",
-      "tr": "Öğle sıcağında veya yağmurlu günde; tur gruplarından kaçınmak için erken gidin."
+      "tr": "Öğle sıcağında veya yağmurlu günde; tur gruplarından kaçınmak için erken gidin.",
+      "pl": "Upał w południe lub deszczowy dzień; przyjdź wcześnie, by uniknąć grup zorganizowanych.",
+      "uk": "Полуденна спека або дощовий день; приходьте рано, щоб уникнути туристичних груп.",
+      "ar": "حر الظهيرة أو يوم ممطر؛ احضر مبكرا لتتجنب المجموعات السياحية.",
+      "nl": "Middaghitte of een regenachtige dag; kom vroeg om groepen te vermijden."
     },
     "getting_there": {
       "en": "On the western side of the city towards Konyaaltı. Reachable by taxi, local bus or the heritage tram – check current routes.",
       "de": "Im Westen der Stadt Richtung Konyaaltı. Per Taxi, Stadtbus oder historischer Straßenbahn erreichbar – aktuelle Linien prüfen.",
       "ru": "В западной части города в сторону Коньяалты. Добраться можно на такси, городском автобусе или ретро-трамвае – уточняйте актуальные маршруты.",
-      "tr": "Şehrin batısında, Konyaaltı yönünde. Taksi, şehir otobüsü veya nostaljik tramvayla ulaşılır; güncel hatları kontrol edin."
+      "tr": "Şehrin batısında, Konyaaltı yönünde. Taksi, şehir otobüsü veya nostaljik tramvayla ulaşılır; güncel hatları kontrol edin.",
+      "pl": "Po zachodniej stronie miasta w kierunku Konyaaltı. Dojazd taksówką, autobusem miejskim lub zabytkowym tramwajem – sprawdź aktualne trasy.",
+      "uk": "У західній частині міста в напрямку Коньяалти. Добратися можна таксі, міським автобусом або історичним трамваєм — уточніть актуальні маршрути.",
+      "ar": "في الجهة الغربية من المدينة باتجاه كونيالتي. يمكن الوصول بالتاكسي أو الحافلة المحلية أو الترام التراثي – تحقق من المسارات الحالية.",
+      "nl": "Aan de westkant van de stad richting Konyaaltı. Bereikbaar met taxi, stadsbus of de nostalgische tram – controleer de actuele routes."
     },
     "entry": {
       "fee": "paid",
@@ -299,7 +431,11 @@
         "en": "A ticket is required. The price and closing day are not confirmed here – check the museum's official page or a museum pass.",
         "de": "Eintrittskarte erforderlich. Preis und Ruhetag sind hier nicht bestätigt – offizielle Museumsseite oder Museumspass prüfen.",
         "ru": "Нужен билет. Цена и выходной день здесь не подтверждены – проверьте официальную страницу музея или музейную карту.",
-        "tr": "Bilet gereklidir. Ücret ve kapalı olduğu gün burada doğrulanmadı; müzenin resmi sayfasına veya müze kartına bakın."
+        "tr": "Bilet gereklidir. Ücret ve kapalı olduğu gün burada doğrulanmadı; müzenin resmi sayfasına veya müze kartına bakın.",
+        "pl": "Wymagany jest bilet. Cena i dzień zamknięcia nie są tu potwierdzone – sprawdź oficjalną stronę muzeum lub kartę muzealną.",
+        "uk": "Потрібен квиток. Ціна й вихідний день тут не підтверджені — перевірте офіційну сторінку музею або музейну картку.",
+        "ar": "التذكرة مطلوبة. السعر ويوم الإغلاق غير مؤكدين هنا – تحقق من الصفحة الرسمية للمتحف أو بطاقة المتاحف.",
+        "nl": "Een ticket is vereist. De prijs en de sluitingsdag zijn hier niet bevestigd – bekijk de officiële pagina van het museum of een museumpas."
       },
       "written": "2026-12"
     },
@@ -307,7 +443,11 @@
       "en": "Modern building. Step-free access and lifts are not confirmed – ask the museum before you go.",
       "de": "Modernes Gebäude. Stufenloser Zugang und Aufzüge sind nicht bestätigt – fragen Sie vorab beim Museum nach.",
       "ru": "Современное здание. Безбарьерный доступ и лифты не подтверждены – уточните в музее заранее.",
-      "tr": "Modern bir bina. Basamaksız erişim ve asansör doğrulanmadı; gitmeden önce müzeye sorun."
+      "tr": "Modern bir bina. Basamaksız erişim ve asansör doğrulanmadı; gitmeden önce müzeye sorun.",
+      "pl": "Nowoczesny budynek. Dostęp bez schodów i windy nie są potwierdzone – zapytaj w muzeum przed wizytą.",
+      "uk": "Сучасна будівля. Безбар'єрний доступ і ліфти не підтверджені — запитайте в музеї перед візитом.",
+      "ar": "مبنى حديث. لم يُؤكَّد وجود مدخل بلا درج أو مصاعد – اسأل المتحف قبل الذهاب.",
+      "nl": "Modern gebouw. Trapvrije toegang en liften zijn niet bevestigd – vraag het het museum voordat je gaat."
     },
     "coords_approx": false,
     "one_cikan": false,
@@ -329,31 +469,51 @@
       "en": "Upper Düden Waterfalls",
       "de": "Obere Düden-Wasserfälle",
       "ru": "Верхний водопад Дюден",
-      "tr": "Yukarı Düden Şelalesi"
+      "tr": "Yukarı Düden Şelalesi",
+      "pl": "Górny wodospad Düden",
+      "uk": "Верхній водоспад Дюден",
+      "ar": "شلالات دودن العليا",
+      "nl": "Bovenste Düden-watervallen"
     },
     "summary": {
       "en": "The Düden stream tumbles through a shaded park north of the city, with paths along the water and a cool spot to escape summer heat. The lower falls drop into the sea on the Lara side.",
       "de": "Der Düden-Bach stürzt in einem schattigen Park nördlich der Stadt herab, mit Wegen am Wasser und einem kühlen Ort gegen die Sommerhitze. Die unteren Fälle stürzen auf der Lara-Seite ins Meer.",
       "ru": "Ручей Дюден падает каскадами в тенистом парке к северу от города, вдоль воды проложены дорожки – прохладное место в летнюю жару. Нижний водопад падает в море со стороны Лары.",
-      "tr": "Düden Çayı, şehrin kuzeyindeki gölgeli bir parkta akarak şelaleler oluşturur; suyun kenarında yürüyüş yolları ve yaz sıcağından kaçmak için serin bir köşe sunar. Aşağı şelale Lara tarafında denize dökülür."
+      "tr": "Düden Çayı, şehrin kuzeyindeki gölgeli bir parkta akarak şelaleler oluşturur; suyun kenarında yürüyüş yolları ve yaz sıcağından kaçmak için serin bir köşe sunar. Aşağı şelale Lara tarafında denize dökülür.",
+      "pl": "Strumień Düden spływa kaskadami przez zacieniony park na północ od miasta; ścieżki wzdłuż wody i chłodne miejsce na ucieczkę przed letnim upałem. Dolne wodospady spadają do morza po stronie Lara.",
+      "uk": "Струмок Дюден спадає каскадами крізь тінистий парк на північ від міста; уздовж води є стежки й прохолодне місце, де можна сховатися від літньої спеки. Нижній водоспад падає в море з боку Лари.",
+      "ar": "ينساب جدول دودن بين الشلالات عبر حديقة مظللة شمال المدينة، وتمتد الممرات على طول الماء مع مكان بارد للهروب من حر الصيف. أما الشلالات السفلى فتسقط في البحر من جهة لارا.",
+      "nl": "De Düden-beek stroomt in cascades door een beschaduwd park ten noorden van de stad, met paden langs het water en een koele plek tegen de zomerhitte. De onderste watervallen storten zich aan de Lara-kant in zee."
     },
     "ozet": {
       "en": "Shaded park where the Düden stream tumbles over cascades, cool in summer.",
       "de": "Schattiger Park mit den Düden-Kaskaden, im Sommer angenehm kühl.",
       "ru": "Тенистый парк с каскадами реки Дюден, летом здесь прохладно.",
-      "tr": "Düden Çayı'nın şelalelerinin aktığı gölgeli park; yazın serin bir mola."
+      "tr": "Düden Çayı'nın şelalelerinin aktığı gölgeli park; yazın serin bir mola.",
+      "pl": "Zacieniony park z kaskadami strumienia Düden, chłodny latem.",
+      "uk": "Тінистий парк із каскадами струмка Дюден, прохолодний улітку.",
+      "ar": "حديقة مظللة فيها شلالات جدول دودن، باردة في الصيف.",
+      "nl": "Beschaduwd park met cascades van de Düden-beek, koel in de zomer."
     },
     "best_time": {
       "en": "Morning or late afternoon; weekends can be busy with local families.",
       "de": "Morgens oder später Nachmittag; am Wochenende kommen viele einheimische Familien.",
       "ru": "Утром или поздно днём; в выходные много местных семей.",
-      "tr": "Sabah veya geç öğleden sonra; hafta sonları yerel ailelerle kalabalık olabilir."
+      "tr": "Sabah veya geç öğleden sonra; hafta sonları yerel ailelerle kalabalık olabilir.",
+      "pl": "Rano lub późnym popołudniem; w weekendy bywa tłoczno od lokalnych rodzin.",
+      "uk": "Зранку або пізно вдень; у вихідні тут буває людно від місцевих родин.",
+      "ar": "في الصباح أو أواخر العصر؛ وقد يكون المكان مزدحما في عطلات نهاية الأسبوع بالعائلات المحلية.",
+      "nl": "'s Ochtends of laat in de middag; in het weekend kan het druk zijn met lokale gezinnen."
     },
     "getting_there": {
       "en": "About 10 km north of the centre. Taxi or city bus – check the current line; allow extra time in traffic.",
       "de": "Rund 10 km nördlich des Zentrums. Taxi oder Stadtbus – aktuelle Linie prüfen; im Verkehr mehr Zeit einplanen.",
       "ru": "Около 10 км к северу от центра. Такси или городской автобус – уточните актуальную линию; в пробках закладывайте запас времени.",
-      "tr": "Merkezin yaklaşık 10 km kuzeyinde. Taksi veya şehir otobüsü; güncel hattı kontrol edin, trafikte fazladan süre ayırın."
+      "tr": "Merkezin yaklaşık 10 km kuzeyinde. Taksi veya şehir otobüsü; güncel hattı kontrol edin, trafikte fazladan süre ayırın.",
+      "pl": "Około 10 km na północ od centrum. Taksówka lub autobus miejski – sprawdź aktualną linię; w korkach zaplanuj więcej czasu.",
+      "uk": "Близько 10 км на північ від центру. Таксі або міський автобус — уточніть актуальну лінію; у заторах закладайте додатковий час.",
+      "ar": "نحو 10 كم شمال الوسط. تاكسي أو حافلة المدينة – تحقق من الخط الحالي؛ واترك وقتا إضافيا عند الازدحام.",
+      "nl": "Ongeveer 10 km ten noorden van het centrum. Taxi of stadsbus – controleer de actuele lijn; reken extra tijd bij verkeer."
     },
     "entry": {
       "fee": "varies",
@@ -362,7 +522,11 @@
         "en": "Parks like this sometimes charge a small entry fee – not confirmed here, check at the gate.",
         "de": "Parks wie dieser verlangen teils eine kleine Eintrittsgebühr – hier nicht bestätigt, am Eingang prüfen.",
         "ru": "В подобных парках иногда берут небольшую плату за вход – здесь не подтверждено, уточните у входа.",
-        "tr": "Bu tür parklar bazen küçük bir giriş ücreti alır; burada doğrulanmadı, girişte kontrol edin."
+        "tr": "Bu tür parklar bazen küçük bir giriş ücreti alır; burada doğrulanmadı, girişte kontrol edin.",
+        "pl": "Takie parki czasem pobierają niewielką opłatę wstępu – nie jest to tu potwierdzone, sprawdź przy bramie.",
+        "uk": "Такі парки іноді беруть невелику плату за вхід — тут це не підтверджено, перевірте біля входу.",
+        "ar": "تفرض حدائق كهذه أحيانا رسم دخول صغيرا – غير مؤكد هنا، تحقق عند البوابة.",
+        "nl": "Dit soort parken vraagt soms een kleine entreeprijs – hier niet bevestigd, vraag het bij de poort."
       },
       "written": "2026-12"
     },
@@ -370,7 +534,11 @@
       "en": "Paths and steps near the water can be wet and slippery; wear shoes with grip.",
       "de": "Wege und Stufen am Wasser können nass und rutschig sein; Schuhe mit Profil tragen.",
       "ru": "Дорожки и ступени у воды могут быть мокрыми и скользкими; берите обувь с протектором.",
-      "tr": "Suyun yanındaki yollar ve basamaklar ıslak ve kaygan olabilir; tabanı tutuşlu ayakkabı giyin."
+      "tr": "Suyun yanındaki yollar ve basamaklar ıslak ve kaygan olabilir; tabanı tutuşlu ayakkabı giyin.",
+      "pl": "Ścieżki i schody przy wodzie mogą być mokre i śliskie; załóż buty z dobrą przyczepnością.",
+      "uk": "Стежки та сходи біля води можуть бути мокрими й слизькими; взуйте взуття з доброю підошвою.",
+      "ar": "قد تكون الممرات والدرجات قرب الماء مبللة وزلقة؛ ارتدِ حذاء بقبضة جيدة.",
+      "nl": "Paden en trappen bij het water kunnen nat en glad zijn; draag schoenen met grip."
     },
     "coords_approx": false,
     "one_cikan": false,
@@ -392,31 +560,51 @@
       "en": "Perge Ancient City",
       "de": "Antike Stadt Perge",
       "ru": "Античный город Перге",
-      "tr": "Perge Antik Kenti"
+      "tr": "Perge Antik Kenti",
+      "pl": "Starożytne miasto Perge",
+      "uk": "Античне місто Перге",
+      "ar": "مدينة برغة القديمة",
+      "nl": "Antieke stad Perge"
     },
     "summary": {
       "en": "A major city of ancient Pamphylia east of Antalya. Walk the colonnaded main street, the Hellenistic city gate with its two towers, the large stadium and the baths. Much of the site is open and exposed.",
       "de": "Eine bedeutende Stadt des antiken Pamphylien östlich von Antalya. Sie laufen über die Säulenstraße, durch das hellenistische Stadttor mit zwei Türmen, vorbei am großen Stadion und den Thermen. Das Gelände ist weitgehend offen und sonnig.",
       "ru": "Крупный город античной Памфилии к востоку от Антальи. Колоннада главной улицы, эллинистические городские ворота с двумя башнями, большой стадион и термы. Территория в основном открытая, тени мало.",
-      "tr": "Antalya'nın doğusunda, antik Pamphylia'nın önemli şehirlerinden biri. Sütunlu ana cadde, iki kuleli Helenistik şehir kapısı, büyük stadyum ve hamamlar gezilir. Alanın büyük kısmı açık ve gölgesizdir."
+      "tr": "Antalya'nın doğusunda, antik Pamphylia'nın önemli şehirlerinden biri. Sütunlu ana cadde, iki kuleli Helenistik şehir kapısı, büyük stadyum ve hamamlar gezilir. Alanın büyük kısmı açık ve gölgesizdir.",
+      "pl": "Ważne miasto starożytnej Pamfilii na wschód od Antalyi. Przejdź główną ulicę z kolumnadą, hellenistyczną bramę miejską z dwiema wieżami, duży stadion i łaźnie. Duża część stanowiska jest otwarta i odsłonięta na słońce.",
+      "uk": "Важливе місто стародавньої Памфілії на схід від Анталії. Пройдіться головною вулицею з колонадою, елліністичною міською брамою з двома вежами, великим стадіоном і лазнями. Значна частина території відкрита й незахищена від сонця.",
+      "ar": "مدينة مهمة في بمفيليا القديمة شرق أنطاليا. تجوّل في الشارع الرئيسي ذي الأعمدة وبوابة المدينة الهلنستية ذات البرجين والملعب الكبير والحمامات. معظم الموقع مكشوف وتحت الشمس.",
+      "nl": "Een belangrijke stad van het oude Pamfylië ten oosten van Antalya. Loop door de hoofdstraat met zuilengalerij, de Hellenistische stadspoort met twee torens, het grote stadion en de baden. Een groot deel van de site is open en in de zon."
     },
     "ozet": {
       "en": "Ancient Pamphylian city with a colonnaded street, city gate and large stadium.",
       "de": "Antike Stadt Pamphyliens mit Säulenstraße, Stadttor und großem Stadion.",
       "ru": "Античный город Памфилии: улица с колоннадой, городские ворота и стадион.",
-      "tr": "Sütunlu cadde, şehir kapısı ve büyük stadyumu olan antik Pamfilya kenti."
+      "tr": "Sütunlu cadde, şehir kapısı ve büyük stadyumu olan antik Pamfilya kenti.",
+      "pl": "Starożytne miasto Pamfilii z ulicą z kolumnadą, bramą miejską i dużym stadionem.",
+      "uk": "Стародавнє місто Памфілії з вулицею з колонадою, міською брамою та великим стадіоном.",
+      "ar": "مدينة بمفيلية قديمة فيها شارع ذو أعمدة وبوابة مدينة وملعب كبير.",
+      "nl": "Oude Pamfylische stad met zuilenstraat, stadspoort en groot stadion."
     },
     "best_time": {
       "en": "Right at opening or late afternoon in summer; bring water, a hat and sun protection.",
       "de": "Im Sommer gleich zur Öffnung oder am späten Nachmittag; Wasser, Hut und Sonnenschutz mitnehmen.",
       "ru": "Летом – сразу после открытия или поздно днём; возьмите воду, головной убор и солнцезащитный крем.",
-      "tr": "Yazın açılışta veya geç öğleden sonra; su, şapka ve güneş koruyucu alın."
+      "tr": "Yazın açılışta veya geç öğleden sonra; su, şapka ve güneş koruyucu alın.",
+      "pl": "Tuż po otwarciu lub późnym popołudniem latem; zabierz wodę, czapkę i ochronę przeciwsłoneczną.",
+      "uk": "Одразу після відкриття або пізно вдень улітку; візьміть воду, капелюх і сонцезахисний засіб.",
+      "ar": "فور الافتتاح أو أواخر العصر في الصيف؛ أحضر ماء وقبعة وواقيا من الشمس.",
+      "nl": "Direct bij opening of laat in de middag in de zomer; neem water, een hoed en zonbescherming mee."
     },
     "getting_there": {
       "en": "About 15 km east of the city centre (Aksu district). Taxi, tour or a local bus/minibus towards Aksu – check current lines.",
       "de": "Rund 15 km östlich des Zentrums (Bezirk Aksu). Taxi, Tour oder Stadtbus/Dolmuş Richtung Aksu – aktuelle Linien prüfen.",
       "ru": "Около 15 км к востоку от центра (район Аксу). Такси, экскурсия или городской автобус/маршрутка в сторону Аксу – уточняйте актуальные линии.",
-      "tr": "Şehir merkezinin yaklaşık 15 km doğusunda (Aksu). Taksi, tur veya Aksu yönüne giden otobüs/dolmuş; güncel hatları kontrol edin."
+      "tr": "Şehir merkezinin yaklaşık 15 km doğusunda (Aksu). Taksi, tur veya Aksu yönüne giden otobüs/dolmuş; güncel hatları kontrol edin.",
+      "pl": "Około 15 km na wschód od centrum miasta (dzielnica Aksu). Taksówka, wycieczka lub lokalny autobus/dolmuş w kierunku Aksu – sprawdź aktualne linie.",
+      "uk": "Близько 15 км на схід від центру міста (район Аксу). Таксі, екскурсія або місцевий автобус/маршрутка в напрямку Аксу — уточніть актуальні лінії.",
+      "ar": "نحو 15 كم شرق وسط المدينة (منطقة أكسو). تاكسي أو جولة أو حافلة/ميني باص محلي باتجاه أكسو – تحقق من الخطوط الحالية.",
+      "nl": "Ongeveer 15 km ten oosten van het stadscentrum (district Aksu). Taxi, excursie of een lokale bus/minibus richting Aksu – controleer de actuele lijnen."
     },
     "entry": {
       "fee": "paid",
@@ -425,7 +613,11 @@
         "en": "A ticket is required (a museum pass may apply). Price and opening hours are not confirmed here – check the official source.",
         "de": "Eintrittskarte erforderlich (ggf. gilt ein Museumspass). Preis und Öffnungszeiten sind hier nicht bestätigt – offizielle Quelle prüfen.",
         "ru": "Нужен билет (возможно, действует музейная карта). Цена и часы работы здесь не подтверждены – проверьте официальный источник.",
-        "tr": "Bilet gereklidir (müze kartı geçerli olabilir). Ücret ve çalışma saatleri burada doğrulanmadı; resmî kaynaktan kontrol edin."
+        "tr": "Bilet gereklidir (müze kartı geçerli olabilir). Ücret ve çalışma saatleri burada doğrulanmadı; resmî kaynaktan kontrol edin.",
+        "pl": "Wymagany jest bilet (może obowiązywać karta muzealna). Cena i godziny otwarcia nie są tu potwierdzone – sprawdź oficjalne źródło.",
+        "uk": "Потрібен квиток (може діяти музейна картка). Ціна й години роботи тут не підтверджені — перевірте офіційне джерело.",
+        "ar": "التذكرة مطلوبة (وقد تسري بطاقة المتاحف). السعر وساعات العمل غير مؤكدين هنا – تحقق من المصدر الرسمي.",
+        "nl": "Een ticket is vereist (een museumpas kan gelden). Prijs en openingstijden zijn hier niet bevestigd – controleer de officiële bron."
       },
       "written": "2026-12"
     },
@@ -433,7 +625,11 @@
       "en": "Uneven ancient stone paving and long distances in the sun; difficult for wheelchairs and for people with limited mobility.",
       "de": "Unebenes antikes Steinpflaster und lange Wege in der Sonne; für Rollstühle und eingeschränkte Mobilität schwierig.",
       "ru": "Неровная античная каменная мостовая и длинные дистанции под солнцем; сложно для колясок и людей с ограниченной подвижностью.",
-      "tr": "Düzensiz antik taş zemin ve güneşte uzun mesafeler; tekerlekli sandalye ve hareket kısıtlılığı olanlar için zor."
+      "tr": "Düzensiz antik taş zemin ve güneşte uzun mesafeler; tekerlekli sandalye ve hareket kısıtlılığı olanlar için zor.",
+      "pl": "Nierówny starożytny bruk i duże odległości na słońcu; trudne dla wózków inwalidzkich i osób o ograniczonej sprawności.",
+      "uk": "Нерівна давня бруківка й великі відстані на сонці; складно для інвалідних візків і людей з обмеженою рухливістю.",
+      "ar": "رصف حجري قديم غير مستوٍ ومسافات طويلة تحت الشمس؛ صعب على الكراسي المتحركة وذوي الحركة المحدودة.",
+      "nl": "Ongelijke antieke bestrating en grote afstanden in de zon; moeilijk voor rolstoelen en mensen met beperkte mobiliteit."
     },
     "coords_approx": false,
     "one_cikan": false,
@@ -455,31 +651,51 @@
       "en": "Aspendos Theatre",
       "de": "Theater von Aspendos",
       "ru": "Театр Аспендоса",
-      "tr": "Aspendos Antik Tiyatrosu"
+      "tr": "Aspendos Antik Tiyatrosu",
+      "pl": "Teatr w Aspendos",
+      "uk": "Театр в Аспендосі",
+      "ar": "مسرح أسبندوس",
+      "nl": "Theater van Aspendos"
     },
     "summary": {
       "en": "A Roman theatre of the 2nd century AD, among the best preserved from antiquity, with its stage building still standing. A Roman aqueduct is also nearby. Concerts and performances are sometimes held here.",
       "de": "Ein römisches Theater aus dem 2. Jahrhundert n. Chr., eines der am besten erhaltenen der Antike, mit noch stehendem Bühnenhaus. In der Nähe liegt auch ein römisches Aquädukt. Gelegentlich finden hier Konzerte und Aufführungen statt.",
       "ru": "Римский театр II века н. э., один из лучше всего сохранившихся с античности: сценическое здание до сих пор стоит. Рядом – римский акведук. Иногда здесь проходят концерты и спектакли.",
-      "tr": "MS 2. yüzyıldan kalma, antik çağdan günümüze en iyi korunmuş Roma tiyatrolarından biri; sahne binası hâlâ ayakta. Yakınında bir Roma su kemeri de vardır. Zaman zaman konser ve gösteriler yapılır."
+      "tr": "MS 2. yüzyıldan kalma, antik çağdan günümüze en iyi korunmuş Roma tiyatrolarından biri; sahne binası hâlâ ayakta. Yakınında bir Roma su kemeri de vardır. Zaman zaman konser ve gösteriler yapılır.",
+      "pl": "Rzymski teatr z II wieku n.e., jeden z najlepiej zachowanych z antyku; budynek sceny wciąż stoi. W pobliżu znajduje się też rzymski akwedukt. Czasem odbywają się tu koncerty i spektakle.",
+      "uk": "Римський театр II століття н. е., один із найкраще збережених з античності; будівля сцени досі стоїть. Поруч також є римський акведук. Іноді тут проходять концерти та вистави.",
+      "ar": "مسرح روماني من القرن الثاني الميلادي، من أفضل ما بقي من العصور القديمة، وما زال مبنى خشبته قائما. وبالقرب منه قناة مياه رومانية. تُقام فيه أحيانا حفلات وعروض.",
+      "nl": "Een Romeins theater uit de 2e eeuw n.Chr., een van de best bewaarde uit de oudheid, met nog altijd het toneelgebouw. Een Romeins aquaduct ligt ook in de buurt. Soms worden hier concerten en voorstellingen gehouden."
     },
     "ozet": {
       "en": "Roman theatre of the 2nd century AD, among the best preserved from antiquity.",
       "de": "Römisches Theater aus dem 2. Jh. n. Chr., eines der besterhaltenen der Antike.",
       "ru": "Римский театр II века, один из лучших сохранившихся театров античности.",
-      "tr": "İ.S. 2. yüzyıldan Roma tiyatrosu; antik çağın en iyi korunmuşlarından."
+      "tr": "İ.S. 2. yüzyıldan Roma tiyatrosu; antik çağın en iyi korunmuşlarından.",
+      "pl": "Rzymski teatr z II wieku n.e., jeden z najlepiej zachowanych z antyku.",
+      "uk": "Римський театр II століття н. е., один із найкраще збережених з античності.",
+      "ar": "مسرح روماني من القرن الثاني الميلادي، من أفضل ما بقي من العصور القديمة.",
+      "nl": "Romeins theater uit de 2e eeuw n.Chr., een van de best bewaarde uit de oudheid."
     },
     "best_time": {
       "en": "Early morning or late afternoon; the stone seats get very hot in summer.",
       "de": "Früh am Morgen oder am späten Nachmittag; die Steinsitze werden im Sommer sehr heiß.",
       "ru": "Рано утром или поздно днём; каменные сиденья летом сильно нагреваются.",
-      "tr": "Sabah erken veya geç öğleden sonra; taş oturaklar yazın çok ısınır."
+      "tr": "Sabah erken veya geç öğleden sonra; taş oturaklar yazın çok ısınır.",
+      "pl": "Wczesnym rankiem lub późnym popołudniem; kamienne siedzenia latem bardzo się nagrzewają.",
+      "uk": "Рано вранці або пізно вдень; кам'яні сидіння влітку дуже нагріваються.",
+      "ar": "في الصباح الباكر أو أواخر العصر؛ تسخن المقاعد الحجرية كثيرا في الصيف.",
+      "nl": "Vroeg in de ochtend of laat in de middag; de stenen zitplaatsen worden 's zomers erg heet."
     },
     "getting_there": {
       "en": "About 45 km east of Antalya. A tour, taxi or a rental car is easiest; public transport usually needs a change – check locally.",
       "de": "Rund 45 km östlich von Antalya. Tour, Taxi oder Mietwagen sind am einfachsten; mit öffentlichen Verkehrsmitteln muss man meist umsteigen – vor Ort prüfen.",
       "ru": "Около 45 км к востоку от Антальи. Проще всего – экскурсия, такси или аренда машины; на общественном транспорте обычно нужна пересадка – уточняйте на месте.",
-      "tr": "Antalya'nın yaklaşık 45 km doğusunda. Tur, taksi veya kiralık araç en kolayıdır; toplu taşımada genellikle aktarma gerekir, yerinde kontrol edin."
+      "tr": "Antalya'nın yaklaşık 45 km doğusunda. Tur, taksi veya kiralık araç en kolayıdır; toplu taşımada genellikle aktarma gerekir, yerinde kontrol edin.",
+      "pl": "Około 45 km na wschód od Antalyi. Najłatwiej wycieczką, taksówką lub wynajętym samochodem; komunikacja publiczna zwykle wymaga przesiadki – sprawdź na miejscu.",
+      "uk": "Близько 45 км на схід від Анталії. Найзручніше екскурсією, таксі або орендованим авто; громадський транспорт зазвичай потребує пересадки — уточніть на місці.",
+      "ar": "نحو 45 كم شرق أنطاليا. أسهل وسيلة جولة سياحية أو تاكسي أو سيارة مستأجرة؛ وغالبا تتطلب المواصلات العامة تغيير الحافلة – تحقق محليا.",
+      "nl": "Ongeveer 45 km ten oosten van Antalya. Het makkelijkst met een excursie, taxi of huurauto; openbaar vervoer vraagt meestal een overstap – vraag het ter plaatse."
     },
     "entry": {
       "fee": "paid",
@@ -488,7 +704,11 @@
         "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
         "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
         "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
-        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin.",
+        "pl": "Wymagany jest bilet. Cena i godziny otwarcia nie są tu potwierdzone – sprawdź oficjalne źródło przed wyjazdem.",
+        "uk": "Потрібен квиток. Ціна й години роботи тут не підтверджені — перевірте офіційне джерело перед поїздкою.",
+        "ar": "التذكرة مطلوبة. السعر وساعات العمل غير مؤكدين هنا – تحقق من المصدر الرسمي قبل الذهاب.",
+        "nl": "Een ticket is vereist. Prijs en openingstijden zijn hier niet bevestigd – controleer de officiële bron voordat je gaat."
       },
       "written": "2026-12"
     },
@@ -496,7 +716,11 @@
       "en": "Steep stone seating and uneven ground; the stage area is easier than the upper rows.",
       "de": "Steile Steinränge und unebener Boden; der Bühnenbereich ist leichter zugänglich als die oberen Reihen.",
       "ru": "Крутые каменные ряды и неровная земля; сцена доступнее, чем верхние ряды.",
-      "tr": "Dik taş basamaklar ve düzensiz zemin; sahne bölümü üst sıralara göre daha kolaydır."
+      "tr": "Dik taş basamaklar ve düzensiz zemin; sahne bölümü üst sıralara göre daha kolaydır.",
+      "pl": "Strome kamienne siedzenia i nierówny teren; okolica sceny jest łatwiejsza niż górne rzędy.",
+      "uk": "Круті кам'яні сидіння й нерівний ґрунт; зона сцени доступніша, ніж верхні ряди.",
+      "ar": "مقاعد حجرية شديدة الانحدار وأرض غير مستوية؛ منطقة الخشبة أسهل من الصفوف العليا.",
+      "nl": "Steile stenen zitplaatsen en ongelijke grond; het toneelgebied is makkelijker dan de bovenste rijen."
     },
     "coords_approx": false,
     "one_cikan": false,
@@ -518,31 +742,51 @@
       "en": "Konyaaltı Beach",
       "de": "Strand Konyaaltı",
       "ru": "Пляж Коньяалты",
-      "tr": "Konyaaltı Plajı"
+      "tr": "Konyaaltı Plajı",
+      "pl": "Plaża Konyaaltı",
+      "uk": "Пляж Коньяалти",
+      "ar": "شاطئ كونيالتي",
+      "nl": "Strand Konyaaltı"
     },
     "summary": {
       "en": "A long pebble beach west of the centre with the Taurus mountains behind it. There are free stretches and organised sections with sunbeds, plus a promenade with cafés. Swimming conditions depend on the weather – follow the flag colours.",
       "de": "Ein langer Kieselstrand westlich des Zentrums mit dem Taurusgebirge im Hintergrund. Es gibt freie Abschnitte und organisierte Bereiche mit Liegen sowie eine Promenade mit Cafés. Die Badebedingungen hängen vom Wetter ab – achten Sie auf die Flaggenfarben.",
       "ru": "Длинный галечный пляж к западу от центра, на фоне гор Тавр. Есть свободные участки и организованные зоны с лежаками, а также набережная с кафе. Условия для купания зависят от погоды – следите за цветом флагов.",
-      "tr": "Merkezin batısında, arkasında Toros Dağları olan uzun çakıl bir plaj. Ücretsiz bölümler ve şezlonglu düzenli bölümler ile kafelerin bulunduğu bir yürüyüş yolu vardır. Yüzme koşulları havaya bağlıdır; bayrak renklerine uyun."
+      "tr": "Merkezin batısında, arkasında Toros Dağları olan uzun çakıl bir plaj. Ücretsiz bölümler ve şezlonglu düzenli bölümler ile kafelerin bulunduğu bir yürüyüş yolu vardır. Yüzme koşulları havaya bağlıdır; bayrak renklerine uyun.",
+      "pl": "Długa kamienista plaża na zachód od centrum, z górami Taurus w tle. Są bezpłatne odcinki i organizowane strefy z leżakami oraz promenada z kawiarniami. Warunki do pływania zależą od pogody – zwracaj uwagę na kolory flag.",
+      "uk": "Довгий галечний пляж на захід від центру з горами Тавр позаду. Є безкоштовні ділянки та організовані зони з лежаками, а також набережна з кафе. Умови для купання залежать від погоди — стежте за кольорами прапорів.",
+      "ar": "شاطئ طويل من الحصى غرب الوسط تقف خلفه جبال طوروس. فيه أجزاء مجانية وأقسام منظمة بمقاعد الاستلقاء، إضافة إلى كورنيش فيه مقاهٍ. تعتمد ظروف السباحة على الطقس – التزم بألوان الأعلام.",
+      "nl": "Een lang kiezelstrand ten westen van het centrum met het Taurusgebergte erachter. Er zijn gratis stukken en georganiseerde delen met ligbedden, plus een promenade met cafés. De zwemomstandigheden hangen van het weer af – let op de kleuren van de vlaggen."
     },
     "ozet": {
       "en": "Long pebble beach with the Taurus mountains behind and a seaside promenade.",
       "de": "Langer Kiesstrand mit Taurusgebirge im Rücken und Uferpromenade.",
       "ru": "Длинный галечный пляж на фоне гор Тавр и набережная.",
-      "tr": "Torosların eteğinde uzun çakıllı plaj ve sahil yürüyüş yolu."
+      "tr": "Torosların eteğinde uzun çakıllı plaj ve sahil yürüyüş yolu.",
+      "pl": "Długa kamienista plaża z górami Taurus w tle i nadmorską promenadą.",
+      "uk": "Довгий галечний пляж із горами Тавр позаду та набережною.",
+      "ar": "شاطئ حصى طويل تقف خلفه جبال طوروس وكورنيش بحري.",
+      "nl": "Lang kiezelstrand met het Taurusgebergte erachter en een boulevard aan zee."
     },
     "best_time": {
       "en": "Mornings in summer; evenings for the promenade and sunset.",
       "de": "Im Sommer vormittags; abends für Promenade und Sonnenuntergang.",
       "ru": "Летом – утром; вечером – для прогулки по набережной и заката.",
-      "tr": "Yazın sabah saatleri; yürüyüş yolu ve gün batımı için akşam."
+      "tr": "Yazın sabah saatleri; yürüyüş yolu ve gün batımı için akşam.",
+      "pl": "Rano latem; wieczorem na promenadę i zachód słońca.",
+      "uk": "Зранку влітку; ввечері — для прогулянки набережною та заходу сонця.",
+      "ar": "في الصباح صيفا؛ وفي المساء للتنزه على الكورنيش ومشاهدة الغروب.",
+      "nl": "'s Zomers in de ochtend; 's avonds voor de promenade en de zonsondergang."
     },
     "getting_there": {
       "en": "West of the old town along the coast road. Taxi, local bus or the heritage tram towards the museum end – check current routes.",
       "de": "Westlich der Altstadt an der Küstenstraße. Taxi, Stadtbus oder historische Straßenbahn zum Museumsende – aktuelle Linien prüfen.",
       "ru": "К западу от старого города вдоль прибрежной дороги. Такси, городской автобус или ретро-трамвай в сторону музея – уточняйте актуальные маршруты.",
-      "tr": "Eski şehrin batısında sahil yolu boyunca. Taksi, şehir otobüsü veya müze yönündeki nostaljik tramvay; güncel hatları kontrol edin."
+      "tr": "Eski şehrin batısında sahil yolu boyunca. Taksi, şehir otobüsü veya müze yönündeki nostaljik tramvay; güncel hatları kontrol edin.",
+      "pl": "Na zachód od starego miasta wzdłuż drogi nadmorskiej. Taksówka, autobus miejski lub zabytkowy tramwaj w kierunku muzeum – sprawdź aktualne trasy.",
+      "uk": "На захід від старого міста вздовж прибережної дороги. Таксі, міський автобус або історичний трамвай у бік музею — уточніть актуальні маршрути.",
+      "ar": "غرب المدينة القديمة على طول الطريق الساحلي. تاكسي أو حافلة محلية أو الترام التراثي باتجاه المتحف – تحقق من المسارات الحالية.",
+      "nl": "Ten westen van de oude stad langs de kustweg. Taxi, stadsbus of de nostalgische tram richting het museum – controleer de actuele routes."
     },
     "entry": {
       "fee": "varies",
@@ -551,7 +795,11 @@
         "en": "Public stretches are free. Sunbed and umbrella areas charge fees that are not confirmed here.",
         "de": "Öffentliche Abschnitte sind kostenlos. Liegen- und Schirmbereiche kosten extra; Preise sind hier nicht bestätigt.",
         "ru": "Общественные участки бесплатны. За лежаки и зонтики берут плату, её размер здесь не подтверждён.",
-        "tr": "Halka açık bölümler ücretsizdir. Şezlong ve şemsiye alanları ücretlidir; ücretler burada doğrulanmadı."
+        "tr": "Halka açık bölümler ücretsizdir. Şezlong ve şemsiye alanları ücretlidir; ücretler burada doğrulanmadı.",
+        "pl": "Odcinki publiczne są bezpłatne. Strefy z leżakami i parasolami są płatne; ceny nie są tu potwierdzone.",
+        "uk": "Громадські ділянки безкоштовні. Зони з лежаками й парасолями платні; ціни тут не підтверджені.",
+        "ar": "الأجزاء العامة مجانية. أما مناطق مقاعد الاستلقاء والمظلات فهي برسوم غير مؤكدة هنا.",
+        "nl": "Openbare stukken zijn gratis. Ligbed- en parasolzones rekenen kosten die hier niet bevestigd zijn."
       },
       "written": "2026-12"
     },
@@ -559,7 +807,11 @@
       "en": "The promenade is largely flat. The shore is pebbles, which is hard to cross with wheels; water shoes help.",
       "de": "Die Promenade ist weitgehend eben. Der Strand besteht aus Kieseln und ist mit Rädern schwer zu queren; Wasserschuhe helfen.",
       "ru": "Набережная в основном ровная. Берег галечный, на колёсах пересечь трудно; пригодятся коралловые тапочки.",
-      "tr": "Yürüyüş yolu büyük oranda düzdür. Kıyı çakıllıdır ve tekerlekle geçmek zordur; deniz ayakkabısı işe yarar."
+      "tr": "Yürüyüş yolu büyük oranda düzdür. Kıyı çakıllıdır ve tekerlekle geçmek zordur; deniz ayakkabısı işe yarar.",
+      "pl": "Promenada jest w większości płaska. Brzeg jest kamienisty, trudny do pokonania na kółkach; pomagają buty do wody.",
+      "uk": "Набережна здебільшого рівна. Берег галечний, на колесах його важко подолати; допоможе взуття для води.",
+      "ar": "الكورنيش مستوٍ في معظمه. الشاطئ حصى يصعب عبوره بالعجلات؛ تفيد أحذية الماء.",
+      "nl": "De promenade is grotendeels vlak. De oever is kiezel, lastig met wielen; waterschoenen helpen."
     },
     "coords_approx": false,
     "one_cikan": false,
@@ -582,31 +834,51 @@
       "en": "Lower Düden Waterfalls",
       "de": "Untere Düden-Wasserfälle",
       "ru": "Нижний водопад Дюден",
-      "tr": "Aşağı Düden Şelalesi"
+      "tr": "Aşağı Düden Şelalesi",
+      "pl": "Dolny wodospad Düden",
+      "uk": "Нижній водоспад Дюден",
+      "ar": "شلالات دودن السفلى",
+      "nl": "Onderste Düden-watervallen"
     },
     "summary": {
       "en": "Here the Düden stream drops over the cliffs straight into the Mediterranean on the Lara side of the city. A park above the cliff has viewpoints; boat trips also pass below the falls.",
       "de": "Hier stürzt der Düden-Bach auf der Lara-Seite der Stadt über die Klippen direkt ins Mittelmeer. Ein Park oberhalb der Klippe bietet Aussichtspunkte; auch Bootsfahrten fahren unterhalb der Fälle vorbei.",
       "ru": "Здесь ручей Дюден падает со скал прямо в Средиземное море, на стороне Лары. В парке над обрывом есть смотровые площадки; прогулочные лодки тоже проходят под водопадом.",
-      "tr": "Düden Çayı burada, şehrin Lara tarafında, falezlerden doğrudan Akdeniz'e dökülür. Falezin üstündeki parkta manzara noktaları vardır; tekne turları da şelalenin altından geçer."
+      "tr": "Düden Çayı burada, şehrin Lara tarafında, falezlerden doğrudan Akdeniz'e dökülür. Falezin üstündeki parkta manzara noktaları vardır; tekne turları da şelalenin altından geçer.",
+      "pl": "Tutaj strumień Düden spada z klifów prosto do Morza Śródziemnego po stronie Lara. W parku nad klifem są punkty widokowe; pod wodospadem przepływają też łodzie wycieczkowe.",
+      "uk": "Тут струмок Дюден спадає зі скель прямо в Середземне море з боку Лари. У парку над скелею є оглядові майданчики; під водоспадом також проходять прогулянкові катери.",
+      "ar": "هنا يسقط جدول دودن من المنحدرات مباشرة في البحر المتوسط من جهة لارا. في الحديقة فوق المنحدر نقاط مشاهدة، كما تمر رحلات القوارب أسفل الشلال.",
+      "nl": "Hier valt de Düden-beek over de kliffen rechtstreeks in de Middellandse Zee, aan de Lara-kant van de stad. Een park boven de klif heeft uitkijkpunten; boottochten varen ook onder de waterval door."
     },
     "ozet": {
       "en": "The Düden stream drops over cliffs straight into the Mediterranean.",
       "de": "Der Düden stürzt von den Klippen direkt ins Mittelmeer.",
       "ru": "Река Дюден падает со скал прямо в Средиземное море.",
-      "tr": "Düden Çayı falezlerden doğrudan Akdeniz'e dökülür."
+      "tr": "Düden Çayı falezlerden doğrudan Akdeniz'e dökülür.",
+      "pl": "Strumień Düden spada z klifów prosto do Morza Śródziemnego.",
+      "uk": "Струмок Дюден спадає зі скель прямо в Середземне море.",
+      "ar": "يسقط جدول دودن من المنحدرات مباشرة في البحر المتوسط.",
+      "nl": "De Düden-beek valt over de kliffen rechtstreeks in de Middellandse Zee."
     },
     "best_time": {
       "en": "Late afternoon, when the light on the cliff is soft; the sea is calmer in the morning.",
       "de": "Später Nachmittag, wenn das Licht an der Klippe weich ist; morgens ist das Meer ruhiger.",
       "ru": "Поздно днём, когда свет на скале мягкий; утром море спокойнее.",
-      "tr": "Falezdeki ışığın yumuşak olduğu geç öğleden sonra; deniz sabahları daha sakindir."
+      "tr": "Falezdeki ışığın yumuşak olduğu geç öğleden sonra; deniz sabahları daha sakindir.",
+      "pl": "Późne popołudnie, gdy światło na klifie jest miękkie; morze jest spokojniejsze rano.",
+      "uk": "Пізній день, коли світло на скелі м'яке; море спокійніше зранку.",
+      "ar": "أواخر العصر حين يكون الضوء على المنحدر ناعما؛ والبحر أهدأ في الصباح.",
+      "nl": "Late middag, als het licht op de klif zacht is; de zee is 's ochtends rustiger."
     },
     "getting_there": {
       "en": "On the Lara coast east of the centre. Taxi or city bus – check the current line.",
       "de": "An der Lara-Küste östlich des Zentrums. Taxi oder Stadtbus – aktuelle Linie prüfen.",
       "ru": "На побережье Лары к востоку от центра. Такси или городской автобус – уточните актуальную линию.",
-      "tr": "Merkezin doğusunda, Lara sahilinde. Taksi veya şehir otobüsü; güncel hattı kontrol edin."
+      "tr": "Merkezin doğusunda, Lara sahilinde. Taksi veya şehir otobüsü; güncel hattı kontrol edin.",
+      "pl": "Na wybrzeżu Lara na wschód od centrum. Taksówka lub autobus miejski – sprawdź aktualną linię.",
+      "uk": "На узбережжі Лара на схід від центру. Таксі або міський автобус — уточніть актуальну лінію.",
+      "ar": "على ساحل لارا شرق الوسط. تاكسي أو حافلة المدينة – تحقق من الخط الحالي.",
+      "nl": "Aan de Lara-kust ten oosten van het centrum. Taxi of stadsbus – controleer de actuele lijn."
     },
     "entry": {
       "fee": "varies",
@@ -616,14 +888,22 @@
         "en": "Park entry and boat trips may cost money – not confirmed here, check on site.",
         "de": "Parkeintritt und Bootsfahrten können kosten – hier nicht bestätigt, vor Ort prüfen.",
         "ru": "Вход в парк и лодочные прогулки могут быть платными – здесь не подтверждено, уточняйте на месте.",
-        "tr": "Park girişi ve tekne turları ücretli olabilir; burada doğrulanmadı, yerinde kontrol edin."
+        "tr": "Park girişi ve tekne turları ücretli olabilir; burada doğrulanmadı, yerinde kontrol edin.",
+        "pl": "Wstęp do parku i rejsy łodzią mogą być płatne – nie jest to tu potwierdzone, sprawdź na miejscu.",
+        "uk": "Вхід до парку та прогулянки на катері можуть бути платними — тут це не підтверджено, перевірте на місці.",
+        "ar": "قد تكون رسوم دخول الحديقة ورحلات القوارب مدفوعة – غير مؤكد هنا، تحقق في الموقع.",
+        "nl": "Toegang tot het park en boottochten kunnen geld kosten – hier niet bevestigd, vraag het ter plaatse."
       }
     },
     "accessibility": {
       "en": "Viewpoints are near the park paths; steps and wet rock near the edge. Keep children close to the railings.",
       "de": "Aussichtspunkte liegen an den Parkwegen; am Rand gibt es Stufen und nassen Fels. Kinder nah an den Geländern halten.",
       "ru": "Смотровые площадки рядом с парковыми дорожками; у края есть ступени и мокрые скалы. Держите детей у ограждений.",
-      "tr": "Manzara noktaları park yollarının yanındadır; kenarda basamaklar ve ıslak kayalar var. Çocukları korkuluklara yakın tutun."
+      "tr": "Manzara noktaları park yollarının yanındadır; kenarda basamaklar ve ıslak kayalar var. Çocukları korkuluklara yakın tutun.",
+      "pl": "Punkty widokowe są blisko ścieżek parkowych; przy krawędzi są schody i mokre skały. Trzymaj dzieci blisko barierek.",
+      "uk": "Оглядові майданчики розташовані біля паркових стежок; біля краю є сходи й мокрі скелі. Тримайте дітей ближче до огорожі.",
+      "ar": "نقاط المشاهدة قرب ممرات الحديقة؛ وعند الحافة درجات وصخور مبللة. أبقِ الأطفال قرب الدرابزين.",
+      "nl": "De uitkijkpunten liggen bij de parkpaden; bij de rand zijn trappen en natte rotsen. Houd kinderen dicht bij de hekken."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -642,31 +922,51 @@
       "en": "Kurşunlu Waterfall Nature Park",
       "de": "Naturpark Kurşunlu-Wasserfall",
       "ru": "Природный парк «Водопад Куршунлу»",
-      "tr": "Kurşunlu Şelalesi Tabiat Parkı"
+      "tr": "Kurşunlu Şelalesi Tabiat Parkı",
+      "pl": "Park Przyrody Wodospadu Kurşunlu",
+      "uk": "Природний парк водоспаду Куршунлу",
+      "ar": "منتزه شلال كورشونلو الطبيعي",
+      "nl": "Natuurpark Kurşunlu-waterval"
     },
     "summary": {
       "en": "A wooded nature park in the Aksu district north-east of Antalya, built around a waterfall and shaded walking paths. A cool, green stop that combines well with Perge.",
       "de": "Ein bewaldeter Naturpark im Bezirk Aksu nordöstlich von Antalya mit Wasserfall und schattigen Wanderwegen. Ein kühler, grüner Halt, der sich gut mit Perge verbinden lässt.",
       "ru": "Лесной природный парк в районе Аксу к северо-востоку от Антальи с водопадом и тенистыми тропами. Прохладная зелёная остановка, которую удобно совместить с Перге.",
-      "tr": "Antalya'nın kuzeydoğusunda, Aksu ilçesinde, şelale ve gölgeli yürüyüş yollarının çevresinde kurulmuş ormanlık bir tabiat parkı. Serin, yeşil bir mola; Perge ile birlikte gezmek kolaydır."
+      "tr": "Antalya'nın kuzeydoğusunda, Aksu ilçesinde, şelale ve gölgeli yürüyüş yollarının çevresinde kurulmuş ormanlık bir tabiat parkı. Serin, yeşil bir mola; Perge ile birlikte gezmek kolaydır.",
+      "pl": "Zalesiony park przyrody w dzielnicy Aksu na północny wschód od Antalyi, wokół wodospadu i zacienionych ścieżek spacerowych. Chłodny, zielony przystanek, który dobrze łączy się z Perge.",
+      "uk": "Залісений природний парк у районі Аксу на північний схід від Анталії навколо водоспаду й тінистих пішохідних стежок. Прохолодна зелена зупинка, яку добре поєднати з Перге.",
+      "ar": "منتزه طبيعي مشجّر في منطقة أكسو شمال شرق أنطاليا، يتمحور حول شلال وممرات مشي مظللة. محطة باردة خضراء تُجمع جيدا مع زيارة برغة.",
+      "nl": "Een bosrijk natuurpark in het district Aksu ten noordoosten van Antalya, rond een waterval en schaduwrijke wandelpaden. Een koele, groene stop die goed te combineren is met Perge."
     },
     "ozet": {
       "en": "Wooded nature park around a waterfall with shaded walking paths.",
       "de": "Waldiger Naturpark um einen Wasserfall mit schattigen Wanderwegen.",
       "ru": "Лесной природный парк с водопадом и тенистыми тропами.",
-      "tr": "Şelale çevresinde ormanlık tabiat parkı ve gölgeli yürüyüş yolları."
+      "tr": "Şelale çevresinde ormanlık tabiat parkı ve gölgeli yürüyüş yolları.",
+      "pl": "Zalesiony park przyrody wokół wodospadu z zacienionymi ścieżkami spacerowymi.",
+      "uk": "Залісений природний парк навколо водоспаду з тінистими пішохідними стежками.",
+      "ar": "منتزه طبيعي مشجّر حول شلال مع ممرات مشي مظللة.",
+      "nl": "Bosrijk natuurpark rond een waterval met schaduwrijke wandelpaden."
     },
     "best_time": {
       "en": "Morning or late afternoon; avoid the middle of hot summer days.",
       "de": "Morgens oder später Nachmittag; die Mitte heißer Sommertage meiden.",
       "ru": "Утром или поздно днём; избегайте середины жаркого летнего дня.",
-      "tr": "Sabah veya geç öğleden sonra; sıcak yaz günlerinin ortasından kaçının."
+      "tr": "Sabah veya geç öğleden sonra; sıcak yaz günlerinin ortasından kaçının.",
+      "pl": "Rano lub późnym popołudniem; unikaj środka upalnych letnich dni.",
+      "uk": "Зранку або пізно вдень; уникайте середини спекотних літніх днів.",
+      "ar": "في الصباح أو أواخر العصر؛ تجنب منتصف أيام الصيف الحارة.",
+      "nl": "'s Ochtends of laat in de middag; vermijd het midden van hete zomerdagen."
     },
     "getting_there": {
       "en": "North-east of the city (Aksu). The exact entrance location is not marked on this app's map – check an up-to-date map; taxi or tour is easiest.",
       "de": "Nordöstlich der Stadt (Aksu). Der genaue Eingang ist in dieser App nicht auf der Karte markiert – aktuelle Karte prüfen; Taxi oder Tour ist am einfachsten.",
       "ru": "К северо-востоку от города (Аксу). Точное расположение входа на карте приложения не отмечено – проверьте актуальную карту; проще всего такси или экскурсия.",
-      "tr": "Şehrin kuzeydoğusunda (Aksu). Tam giriş konumu bu uygulamanın haritasında işaretli değil; güncel bir haritaya bakın. Taksi veya tur en kolayıdır."
+      "tr": "Şehrin kuzeydoğusunda (Aksu). Tam giriş konumu bu uygulamanın haritasında işaretli değil; güncel bir haritaya bakın. Taksi veya tur en kolayıdır.",
+      "pl": "Na północny wschód od miasta (Aksu). Dokładna lokalizacja wejścia nie jest zaznaczona na mapie w tej aplikacji – sprawdź aktualną mapę; najłatwiej taksówką lub wycieczką.",
+      "uk": "На північний схід від міста (Аксу). Точне розташування входу не позначене на мапі цього застосунку — перевірте актуальну мапу; найзручніше таксі чи екскурсією.",
+      "ar": "شمال شرق المدينة (أكسو). موقع المدخل بالضبط غير مُعلَّم على خريطة هذا التطبيق – راجع خريطة محدّثة؛ أسهل وسيلة تاكسي أو جولة.",
+      "nl": "Ten noordoosten van de stad (Aksu). De exacte ingang is niet op de kaart van deze app aangegeven – raadpleeg een actuele kaart; taxi of excursie is het makkelijkst."
     },
     "entry": {
       "fee": "varies",
@@ -676,14 +976,22 @@
         "en": "Entry fee not confirmed here – check on site.",
         "de": "Eintrittspreis hier nicht bestätigt – vor Ort prüfen.",
         "ru": "Стоимость входа здесь не подтверждена – уточняйте на месте.",
-        "tr": "Giriş ücreti burada doğrulanmadı; yerinde kontrol edin."
+        "tr": "Giriş ücreti burada doğrulanmadı; yerinde kontrol edin.",
+        "pl": "Opłata za wstęp nie jest tu potwierdzona – sprawdź na miejscu.",
+        "uk": "Вартість входу тут не підтверджена — перевірте на місці.",
+        "ar": "رسم الدخول غير مؤكد هنا – تحقق في الموقع.",
+        "nl": "De entreeprijs is hier niet bevestigd – vraag het ter plaatse."
       }
     },
     "accessibility": {
       "en": "Natural paths; some stretches can be uneven or wet. Check conditions locally.",
       "de": "Naturwege; manche Abschnitte können uneben oder nass sein. Bedingungen vor Ort prüfen.",
       "ru": "Естественные тропы; на некоторых участках может быть неровно или мокро. Уточните условия на месте.",
-      "tr": "Doğal patikalar; bazı bölümler düzensiz veya ıslak olabilir. Koşulları yerinde kontrol edin."
+      "tr": "Doğal patikalar; bazı bölümler düzensiz veya ıslak olabilir. Koşulları yerinde kontrol edin.",
+      "pl": "Naturalne ścieżki; niektóre odcinki mogą być nierówne lub mokre. Sprawdź warunki na miejscu.",
+      "uk": "Природні стежки; деякі ділянки можуть бути нерівними або мокрими. Уточніть умови на місці.",
+      "ar": "ممرات طبيعية؛ قد تكون بعض الأجزاء غير مستوية أو مبللة. تحقق من الأحوال محليا.",
+      "nl": "Natuurlijke paden; sommige stukken kunnen oneffen of nat zijn. Controleer de omstandigheden ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -705,31 +1013,51 @@
       "en": "Manavgat Waterfall",
       "de": "Manavgat-Wasserfall",
       "ru": "Водопад Манавгат",
-      "tr": "Manavgat Şelalesi"
+      "tr": "Manavgat Şelalesi",
+      "pl": "Wodospad Manavgat",
+      "uk": "Водоспад Манавгат",
+      "ar": "شلال مانافغات",
+      "nl": "Manavgat-waterval"
     },
     "summary": {
       "en": "A wide, low waterfall on the Manavgat River a few kilometres north of Manavgat town, popular as a stop on day trips. Riverside cafés overlook the water; boat trips on the river start in Manavgat town.",
       "de": "Ein breiter, niedriger Wasserfall am Fluss Manavgat, einige Kilometer nördlich der Stadt Manavgat, beliebt als Stopp auf Tagesausflügen. Cafés am Ufer blicken aufs Wasser; Bootsfahrten auf dem Fluss starten in Manavgat.",
       "ru": "Широкий невысокий водопад на реке Манавгат в нескольких километрах к северу от города Манавгат, популярная остановка на однодневных экскурсиях. Кафе на берегу выходят на воду; прогулки на лодках по реке начинаются в Манавгате.",
-      "tr": "Manavgat ilçe merkezinin birkaç kilometre kuzeyinde, Manavgat Irmağı üzerinde geniş ve alçak bir şelale; günübirlik gezilerin sevilen durağıdır. Kıyıdaki kafeler suya bakar; nehir tekne turları Manavgat'tan kalkar."
+      "tr": "Manavgat ilçe merkezinin birkaç kilometre kuzeyinde, Manavgat Irmağı üzerinde geniş ve alçak bir şelale; günübirlik gezilerin sevilen durağıdır. Kıyıdaki kafeler suya bakar; nehir tekne turları Manavgat'tan kalkar.",
+      "pl": "Szeroki, niski wodospad na rzece Manavgat kilka kilometrów na północ od miasta Manavgat, popularny jako przystanek podczas wycieczek jednodniowych. Z kawiarni nad rzeką widać wodę; rejsy po rzece zaczynają się w mieście Manavgat.",
+      "uk": "Широкий низький водоспад на річці Манавгат за кілька кілометрів на північ від міста Манавгат, популярна зупинка денних екскурсій. З прибережних кафе видно воду; прогулянки по річці починаються в місті Манавгат.",
+      "ar": "شلال عريض منخفض على نهر مانافغات على بعد بضعة كيلومترات شمال بلدة مانافغات، يحظى بشعبية كمحطة في الرحلات اليومية. تطل مقاهي ضفة النهر على الماء، وتنطلق رحلات القوارب في النهر من بلدة مانافغات.",
+      "nl": "Een brede, lage waterval op de rivier Manavgat, een paar kilometer ten noorden van de stad Manavgat, populair als stop bij dagtochten. Cafés aan de rivier kijken uit op het water; boottochten op de rivier vertrekken in de stad Manavgat."
     },
     "ozet": {
       "en": "Wide, low waterfall on the Manavgat River with riverside cafés.",
       "de": "Breiter, niedriger Wasserfall am Manavgat mit Cafés am Ufer.",
       "ru": "Широкий невысокий водопад на реке Манавгат с кафе на берегу.",
-      "tr": "Manavgat Nehri üzerinde geniş, alçak şelale; kıyıda kafeler."
+      "tr": "Manavgat Nehri üzerinde geniş, alçak şelale; kıyıda kafeler.",
+      "pl": "Szeroki, niski wodospad na rzece Manavgat z kawiarniami nad brzegiem.",
+      "uk": "Широкий низький водоспад на річці Манавгат з кафе на березі.",
+      "ar": "شلال عريض منخفض على نهر مانافغات مع مقاهٍ على الضفة.",
+      "nl": "Brede, lage waterval op de Manavgat met cafés aan de oever."
     },
     "best_time": {
       "en": "Morning, before tour buses arrive.",
       "de": "Vormittags, bevor die Reisebusse eintreffen.",
       "ru": "Утром, пока не приехали экскурсионные автобусы.",
-      "tr": "Tur otobüsleri gelmeden önce sabah saatleri."
+      "tr": "Tur otobüsleri gelmeden önce sabah saatleri.",
+      "pl": "Rano, zanim przyjadą autokary wycieczkowe.",
+      "uk": "Зранку, до приїзду туристичних автобусів.",
+      "ar": "في الصباح قبل وصول الحافلات السياحية.",
+      "nl": "'s Ochtends, voordat de touringcars arriveren."
     },
     "getting_there": {
       "en": "About 70 km east of Antalya, near Side. Tour, taxi or rental car; buses run to Manavgat town and a local connection may be needed.",
       "de": "Rund 70 km östlich von Antalya, nahe Side. Tour, Taxi oder Mietwagen; Busse fahren nach Manavgat, dort ist ggf. eine Weiterfahrt nötig.",
       "ru": "Около 70 км к востоку от Антальи, рядом с Сиде. Экскурсия, такси или аренда авто; автобусы идут до города Манавгат, дальше может понадобиться местный транспорт.",
-      "tr": "Antalya'nın yaklaşık 70 km doğusunda, Side yakınında. Tur, taksi veya kiralık araç; otobüsler Manavgat'a gider, oradan yerel bağlantı gerekebilir."
+      "tr": "Antalya'nın yaklaşık 70 km doğusunda, Side yakınında. Tur, taksi veya kiralık araç; otobüsler Manavgat'a gider, oradan yerel bağlantı gerekebilir.",
+      "pl": "Około 70 km na wschód od Antalyi, w pobliżu Side. Wycieczka, taksówka lub wynajęty samochód; autobusy jeżdżą do miasta Manavgat i może być potrzebny lokalny dojazd.",
+      "uk": "Близько 70 км на схід від Анталії, поблизу Сіде. Екскурсія, таксі або орендоване авто; автобуси їздять до міста Манавгат, може знадобитися місцевий транспорт.",
+      "ar": "نحو 70 كم شرق أنطاليا قرب سيدة. جولة أو تاكسي أو سيارة مستأجرة؛ تسير الحافلات إلى بلدة مانافغات وقد تلزم وسيلة محلية إضافية.",
+      "nl": "Ongeveer 70 km ten oosten van Antalya, bij Side. Excursie, taxi of huurauto; bussen rijden naar de stad Manavgat en een lokale aansluiting kan nodig zijn."
     },
     "entry": {
       "fee": "varies",
@@ -739,14 +1067,22 @@
         "en": "A small fee may apply at the site – not confirmed here.",
         "de": "Am Ort kann eine kleine Gebühr anfallen – hier nicht bestätigt.",
         "ru": "На месте может взиматься небольшая плата – здесь не подтверждено.",
-        "tr": "Alanda küçük bir ücret alınabilir; burada doğrulanmadı."
+        "tr": "Alanda küçük bir ücret alınabilir; burada doğrulanmadı.",
+        "pl": "Na miejscu może obowiązywać niewielka opłata – nie jest to tu potwierdzone.",
+        "uk": "На місці може стягуватися невелика плата — тут це не підтверджено.",
+        "ar": "قد يُفرض رسم صغير في الموقع – غير مؤكد هنا.",
+        "nl": "Ter plaatse kan een kleine vergoeding gelden – hier niet bevestigd."
       }
     },
     "accessibility": {
       "en": "Viewing areas are near the car park and cafés; some steps and slippery surfaces by the water.",
       "de": "Aussichtsbereiche liegen nahe Parkplatz und Cafés; am Wasser gibt es einige Stufen und rutschige Flächen.",
       "ru": "Смотровые зоны рядом с парковкой и кафе; у воды есть ступени и скользкие поверхности.",
-      "tr": "Seyir alanları otopark ve kafelerin yakınındadır; suyun kenarında bazı basamaklar ve kaygan zeminler var."
+      "tr": "Seyir alanları otopark ve kafelerin yakınındadır; suyun kenarında bazı basamaklar ve kaygan zeminler var.",
+      "pl": "Miejsca widokowe są przy parkingu i kawiarniach; przy wodzie są schody i śliskie powierzchnie.",
+      "uk": "Оглядові зони розташовані біля парковки й кафе; біля води є сходи та слизькі поверхні.",
+      "ar": "مناطق المشاهدة قرب موقف السيارات والمقاهي؛ وبجوار الماء درجات وأسطح زلقة.",
+      "nl": "De uitkijkplekken liggen bij de parkeerplaats en de cafés; bij het water zijn trappen en gladde oppervlakken."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -774,25 +1110,41 @@
       "en": "An ancient Pamphylian port on a small peninsula, with the Temple of Apollo beside the sea, a Roman theatre, agora and a museum, all inside a lively resort town with shops and harbour restaurants.",
       "de": "Ein antiker pamphylischer Hafen auf einer kleinen Halbinsel mit dem Apollontempel am Meer, einem römischen Theater, einer Agora und einem Museum – mitten in einem lebhaften Ferienort mit Läden und Hafenrestaurants.",
       "ru": "Античный памфилийский порт на небольшом полуострове: храм Аполлона у моря, римский театр, агора и музей – всё это внутри оживлённого курортного городка с магазинами и ресторанами в гавани.",
-      "tr": "Küçük bir yarımadada antik bir Pamphylia limanı: denizin yanında Apollon Tapınağı, Roma tiyatrosu, agora ve müze; hepsi dükkânlar ve liman restoranlarıyla canlı bir tatil kasabasının içinde."
+      "tr": "Küçük bir yarımadada antik bir Pamphylia limanı: denizin yanında Apollon Tapınağı, Roma tiyatrosu, agora ve müze; hepsi dükkânlar ve liman restoranlarıyla canlı bir tatil kasabasının içinde.",
+      "pl": "Starożytny port Pamfilii na małym półwyspie ze Świątynią Apolla tuż nad morzem, rzymskim teatrem, agorą i muzeum – wszystko w tętniącym życiem kurorcie ze sklepami i restauracjami w porcie.",
+      "uk": "Стародавній памфілійський порт на невеликому півострові з храмом Аполлона біля моря, римським театром, агорою й музеєм — усе це в жвавому курортному містечку з крамницями та ресторанами в гавані.",
+      "ar": "ميناء بمفيلي قديم على شبه جزيرة صغيرة فيه معبد أبولو بجانب البحر ومسرح روماني وأغورا ومتحف، كله داخل بلدة منتجع نابضة بالحياة فيها متاجر ومطاعم على الميناء.",
+      "nl": "Een oude Pamfylische haven op een klein schiereiland, met de Apollotempel aan zee, een Romeins theater, agora en museum, allemaal in een levendig badplaatsje met winkels en havenrestaurants."
     },
     "ozet": {
       "en": "Ancient port town with the Temple of Apollo by the sea and a lively resort.",
       "de": "Antike Hafenstadt mit Apollontempel am Meer und lebhaftem Urlaubsort.",
       "ru": "Древний портовый город с храмом Аполлона у моря и оживлённым курортом.",
-      "tr": "Deniz kenarında Apollon Tapınağı olan antik liman kenti ve canlı tatil beldesi."
+      "tr": "Deniz kenarında Apollon Tapınağı olan antik liman kenti ve canlı tatil beldesi.",
+      "pl": "Starożytne miasto portowe ze Świątynią Apolla nad morzem i tętniącym życiem kurortem.",
+      "uk": "Стародавнє портове місто з храмом Аполлона біля моря та жвавим курортом.",
+      "ar": "بلدة ميناء قديمة فيها معبد أبولو على البحر ومنتجع نابض بالحياة.",
+      "nl": "Oude havenstad met de Apollotempel aan zee en een levendig vakantieoord."
     },
     "best_time": {
       "en": "Evening for the temple at sunset; ruins are best before midday in summer.",
       "de": "Abends für den Tempel bei Sonnenuntergang; im Sommer sind die Ruinen vor Mittag am besten.",
       "ru": "Вечером – храм на закате; летом руины лучше осматривать до полудня.",
-      "tr": "Gün batımında tapınak için akşam; yazın kalıntılar öğleden önce en iyisi."
+      "tr": "Gün batımında tapınak için akşam; yazın kalıntılar öğleden önce en iyisi.",
+      "pl": "Wieczorem na świątynię o zachodzie słońca; ruiny najlepiej zwiedzać przed południem latem.",
+      "uk": "Ввечері — храм на заході сонця; руїни найкраще оглядати до полудня влітку.",
+      "ar": "في المساء لمشاهدة المعبد عند الغروب؛ وأفضل وقت للآثار قبل الظهر صيفا.",
+      "nl": "'s Avonds voor de tempel bij zonsondergang; de ruïnes zijn 's zomers het best vóór de middag."
     },
     "getting_there": {
       "en": "About 65 km east of Antalya. Intercity buses and minibuses run towards Manavgat/Side – check the current service; or take a tour or taxi.",
       "de": "Rund 65 km östlich von Antalya. Überlandbusse und Minibusse fahren Richtung Manavgat/Side – aktuelle Verbindung prüfen; oder Tour bzw. Taxi.",
       "ru": "Около 65 км к востоку от Антальи. Междугородние автобусы и маршрутки идут в сторону Манавгата и Сиде – уточните актуальное расписание; можно также экскурсия или такси.",
-      "tr": "Antalya'nın yaklaşık 65 km doğusunda. Şehirlerarası otobüsler ve minibüsler Manavgat/Side yönüne gider; güncel seferleri kontrol edin. Tur veya taksi de olur."
+      "tr": "Antalya'nın yaklaşık 65 km doğusunda. Şehirlerarası otobüsler ve minibüsler Manavgat/Side yönüne gider; güncel seferleri kontrol edin. Tur veya taksi de olur.",
+      "pl": "Około 65 km na wschód od Antalyi. Autobusy i minibusy międzymiastowe kursują w kierunku Manavgat/Side – sprawdź aktualne połączenia; lub wycieczka albo taksówka.",
+      "uk": "Близько 65 км на схід від Анталії. Міжміські автобуси й маршрутки ходять у напрямку Манавгата/Сіде — уточніть актуальний розклад; або екскурсія чи таксі.",
+      "ar": "نحو 65 كم شرق أنطاليا. تسير حافلات وميني باصات بين المدن باتجاه مانافغات/سيدة – تحقق من الخدمة الحالية؛ أو خذ جولة أو تاكسي.",
+      "nl": "Ongeveer 65 km ten oosten van Antalya. Intercitybussen en minibussen rijden richting Manavgat/Side – controleer de actuele dienst; of neem een excursie of taxi."
     },
     "entry": {
       "fee": "varies",
@@ -802,14 +1154,22 @@
         "en": "Walking around the town is free. Some ancient sites and the museum charge their own tickets – not confirmed here.",
         "de": "Der Gang durch den Ort ist kostenlos. Einige antike Stätten und das Museum verlangen eigene Eintrittskarten – hier nicht bestätigt.",
         "ru": "Прогулка по городку бесплатна. Некоторые античные объекты и музей имеют отдельные билеты – здесь не подтверждено.",
-        "tr": "Kasabada yürümek ücretsizdir. Bazı antik alanlar ve müze ayrı bilet ister; burada doğrulanmadı."
+        "tr": "Kasabada yürümek ücretsizdir. Bazı antik alanlar ve müze ayrı bilet ister; burada doğrulanmadı.",
+        "pl": "Spacer po mieście jest bezpłatny. Niektóre starożytne stanowiska i muzeum mają własne bilety – nie są tu potwierdzone.",
+        "uk": "Прогулянка містом безкоштовна. Деякі античні пам'ятки й музей мають власні квитки — тут не підтверджені.",
+        "ar": "التجول في البلدة مجاني. بعض المواقع الأثرية والمتحف لها تذاكرها الخاصة – غير مؤكدة هنا.",
+        "nl": "Door de stad wandelen is gratis. Sommige antieke sites en het museum rekenen eigen tickets – hier niet bevestigd."
       }
     },
     "accessibility": {
       "en": "Mostly flat town centre; ruins have uneven stone and sand. The beach is sandy.",
       "de": "Weitgehend flaches Ortszentrum; die Ruinen haben unebenen Stein und Sand. Der Strand ist sandig.",
       "ru": "Центр городка преимущественно ровный; на руинах неровный камень и песок. Пляж песчаный.",
-      "tr": "Kasaba merkezi çoğunlukla düzdür; kalıntılarda düzensiz taş ve kum vardır. Plaj kumludur."
+      "tr": "Kasaba merkezi çoğunlukla düzdür; kalıntılarda düzensiz taş ve kum vardır. Plaj kumludur.",
+      "pl": "Centrum miasta jest w większości płaskie; ruiny mają nierówny kamień i piasek. Plaża jest piaszczysta.",
+      "uk": "Центр міста здебільшого рівний; руїни мають нерівний камінь і пісок. Пляж піщаний.",
+      "ar": "وسط البلدة مستوٍ في معظمه؛ والآثار فيها حجارة غير مستوية ورمل. الشاطئ رملي.",
+      "nl": "Het stadscentrum is grotendeels vlak; de ruïnes hebben ongelijke steen en zand. Het strand is zanderig."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -837,25 +1197,41 @@
       "en": "A mountain city of Pisidia, high in a national park north-west of Antalya. Steep paths lead past the theatre, whose backdrop is the mountains, tombs and ruins scattered in pine forest. It is cooler than the coast but a real hike.",
       "de": "Eine Bergstadt Pisidiens, hoch oben in einem Nationalpark nordwestlich von Antalya. Steile Wege führen am Theater mit Bergkulisse, an Gräbern und Ruinen im Kiefernwald vorbei. Es ist kühler als an der Küste, aber eine echte Wanderung.",
       "ru": "Горный город Писидии высоко в национальном парке к северо-западу от Антальи. Крутые тропы ведут мимо театра на фоне гор, гробниц и руин в сосновом лесу. Прохладнее, чем на побережье, но это настоящий поход.",
-      "tr": "Antalya'nın kuzeybatısında, bir milli parkın yüksek kesiminde Pisidia'nın dağ şehri. Dik patikalar, dağ manzaralı tiyatronun, mezarların ve çam ormanına dağılmış kalıntıların yanından geçer. Kıyıdan serindir ama gerçek bir yürüyüştür."
+      "tr": "Antalya'nın kuzeybatısında, bir milli parkın yüksek kesiminde Pisidia'nın dağ şehri. Dik patikalar, dağ manzaralı tiyatronun, mezarların ve çam ormanına dağılmış kalıntıların yanından geçer. Kıyıdan serindir ama gerçek bir yürüyüştür.",
+      "pl": "Górskie miasto Pizydii wysoko w parku narodowym na północny zachód od Antalyi. Strome ścieżki prowadzą obok teatru, na którego tle widać góry, oraz grobowców i ruin rozsianych w sosnowym lesie. Jest chłodniej niż na wybrzeżu, ale to prawdziwa wędrówka.",
+      "uk": "Гірське місто Пісідії високо в національному парку на північний захід від Анталії. Круті стежки ведуть повз театр на тлі гір, гробниці та руїни, розкидані в сосновому лісі. Тут прохолодніше, ніж на узбережжі, але це справжній похід.",
+      "ar": "مدينة جبلية في بيسيديا تقع عاليا في منتزه وطني شمال غرب أنطاليا. تمر الممرات الشديدة الانحدار بالمسرح الذي تحيط به الجبال، وبمقابر وآثار متناثرة في غابة الصنوبر. أبرد من الساحل لكنها نزهة جبلية حقيقية.",
+      "nl": "Een bergstad in Pisidië, hoog in een nationaal park ten noordwesten van Antalya. Steile paden voeren langs het theater met de bergen als achtergrond, en langs graven en ruïnes verspreid in dennenbos. Het is koeler dan aan de kust, maar wel een echte wandeling."
     },
     "ozet": {
       "en": "Mountain city of Pisidia in a national park, with a theatre set against peaks.",
       "de": "Bergstadt Pisidiens im Nationalpark mit Theater vor Berggipfeln.",
       "ru": "Горный город Писидии в нацпарке, театр на фоне вершин.",
-      "tr": "Milli parkta Pisidya dağ kenti; zirvelere bakan tiyatro."
+      "tr": "Milli parkta Pisidya dağ kenti; zirvelere bakan tiyatro.",
+      "pl": "Górskie miasto Pizydii w parku narodowym z teatrem na tle szczytów.",
+      "uk": "Гірське місто Пісідії в національному парку з театром на тлі вершин.",
+      "ar": "مدينة جبلية في بيسيديا داخل منتزه وطني، فيها مسرح على خلفية القمم.",
+      "nl": "Bergstad in Pisidië in een nationaal park, met een theater tegen de toppen."
     },
     "best_time": {
       "en": "Early morning; allow a full half-day. Wear proper shoes.",
       "de": "Früh am Morgen; einen halben Tag einplanen. Feste Schuhe tragen.",
       "ru": "Рано утром; заложите полдня. Нужна крепкая обувь.",
-      "tr": "Sabah erken; yarım gün ayırın. Sağlam ayakkabı giyin."
+      "tr": "Sabah erken; yarım gün ayırın. Sağlam ayakkabı giyin.",
+      "pl": "Wcześnie rano; zaplanuj pół dnia. Załóż odpowiednie buty.",
+      "uk": "Рано вранці; відведіть на це півдня. Одягніть належне взуття.",
+      "ar": "في الصباح الباكر؛ خصص نصف يوم كامل. ارتدِ حذاء مناسبا.",
+      "nl": "Vroeg in de ochtend; reken een halve dag. Draag goede schoenen."
     },
     "getting_there": {
       "en": "About 30 km north-west of the city. Taxi, tour or rental car; there is no simple public transport – check locally.",
       "de": "Rund 30 km nordwestlich der Stadt. Taxi, Tour oder Mietwagen; einfache öffentliche Verbindungen gibt es nicht – vor Ort prüfen.",
       "ru": "Около 30 км к северо-западу от города. Такси, экскурсия или аренда авто; простого общественного транспорта нет – уточняйте на месте.",
-      "tr": "Şehrin yaklaşık 30 km kuzeybatısında. Taksi, tur veya kiralık araç; basit bir toplu taşıma yoktur, yerinde kontrol edin."
+      "tr": "Şehrin yaklaşık 30 km kuzeybatısında. Taksi, tur veya kiralık araç; basit bir toplu taşıma yoktur, yerinde kontrol edin.",
+      "pl": "Około 30 km na północny zachód od miasta. Taksówka, wycieczka lub wynajęty samochód; nie ma prostej komunikacji publicznej – sprawdź na miejscu.",
+      "uk": "Близько 30 км на північний захід від міста. Таксі, екскурсія або орендоване авто; простого громадського транспорту немає — уточніть на місці.",
+      "ar": "نحو 30 كم شمال غرب المدينة. تاكسي أو جولة أو سيارة مستأجرة؛ لا توجد مواصلات عامة بسيطة – تحقق محليا.",
+      "nl": "Ongeveer 30 km ten noordwesten van de stad. Taxi, excursie of huurauto; er is geen eenvoudig openbaar vervoer – vraag het ter plaatse."
     },
     "entry": {
       "fee": "paid",
@@ -865,14 +1241,22 @@
         "en": "Entry fee required (national park and site). Amount and hours not confirmed here.",
         "de": "Eintritt erforderlich (Nationalpark und Stätte). Höhe und Zeiten hier nicht bestätigt.",
         "ru": "Вход платный (национальный парк и памятник). Размер платы и часы работы здесь не подтверждены.",
-        "tr": "Giriş ücretlidir (milli park ve ören yeri). Tutar ve saatler burada doğrulanmadı."
+        "tr": "Giriş ücretlidir (milli park ve ören yeri). Tutar ve saatler burada doğrulanmadı.",
+        "pl": "Wstęp płatny (park narodowy i stanowisko). Kwota i godziny nie są tu potwierdzone.",
+        "uk": "Потрібен вхідний квиток (національний парк і пам'ятка). Сума й години тут не підтверджені.",
+        "ar": "رسم الدخول مطلوب (المنتزه الوطني والموقع). المبلغ والساعات غير مؤكدين هنا.",
+        "nl": "Entree is verplicht (nationaal park en site). Bedrag en tijden zijn hier niet bevestigd."
       }
     },
     "accessibility": {
       "en": "Steep, rocky and uneven paths with long climbs; not suitable for wheelchairs and hard for limited mobility.",
       "de": "Steile, felsige und unebene Wege mit langen Anstiegen; nicht rollstuhlgeeignet und bei eingeschränkter Mobilität anstrengend.",
       "ru": "Крутые, каменистые и неровные тропы с долгими подъёмами; не подходит для колясок и сложно при ограниченной подвижности.",
-      "tr": "Dik, kayalık ve düzensiz patikalar, uzun yokuşlar; tekerlekli sandalyeye uygun değil, hareket kısıtlılığı olanlara zor."
+      "tr": "Dik, kayalık ve düzensiz patikalar, uzun yokuşlar; tekerlekli sandalyeye uygun değil, hareket kısıtlılığı olanlara zor.",
+      "pl": "Strome, skaliste i nierówne ścieżki z długimi podejściami; nie nadaje się dla wózków i jest trudne dla osób o ograniczonej sprawności.",
+      "uk": "Круті, кам'янисті й нерівні стежки з довгими підйомами; не підходить для інвалідних візків і складне для людей з обмеженою рухливістю.",
+      "ar": "ممرات شديدة الانحدار وصخرية وغير مستوية مع صعود طويل؛ غير مناسبة للكراسي المتحركة وصعبة على ذوي الحركة المحدودة.",
+      "nl": "Steile, rotsachtige en ongelijke paden met lange klimmen; niet geschikt voor rolstoelen en moeilijk bij beperkte mobiliteit."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -900,25 +1284,41 @@
       "en": "A ruined port city on a pine-covered cape with three harbours, a colonnaded street and an aqueduct. Swimming is possible in the bays beside the ruins, which makes it a good history-and-beach day.",
       "de": "Eine Ruinenstadt auf einem kiefernbewachsenen Kap mit drei Häfen, einer Säulenstraße und einem Aquädukt. In den Buchten neben den Ruinen kann man baden – ein guter Geschichts-und-Strand-Tag.",
       "ru": "Руины портового города на покрытом соснами мысе с тремя гаванями, колоннадой и акведуком. В бухтах рядом с руинами можно купаться – хороший день для истории и пляжа.",
-      "tr": "Çam ormanıyla kaplı bir burunda, üç limanlı, sütunlu caddeli ve su kemerli antik bir liman kenti. Kalıntıların yanındaki koylarda yüzülebilir; tarih ve plaj için güzel bir gün."
+      "tr": "Çam ormanıyla kaplı bir burunda, üç limanlı, sütunlu caddeli ve su kemerli antik bir liman kenti. Kalıntıların yanındaki koylarda yüzülebilir; tarih ve plaj için güzel bir gün.",
+      "pl": "Zrujnowane miasto portowe na pokrytym sosnami przylądku z trzema portami, ulicą z kolumnadą i akweduktem. W zatokach obok ruin można pływać, więc to dobry dzień historii i plaży.",
+      "uk": "Зруйноване портове місто на вкритому соснами мисі з трьома гаванями, вулицею з колонадою та акведуком. У затоках біля руїн можна купатися, тож це чудовий день історії й пляжу.",
+      "ar": "مدينة ميناء مهدّمة على رأس مكسوّ بالصنوبر فيها ثلاثة موانئ وشارع ذو أعمدة وقناة مياه. يمكن السباحة في الخلجان المجاورة للآثار، فتصلح ليوم تاريخ وشاطئ.",
+      "nl": "Een verwoeste havenstad op een met dennen begroeide kaap met drie havens, een zuilenstraat en een aquaduct. In de baaien naast de ruïnes kun je zwemmen, dus een goede dag voor geschiedenis en strand."
     },
     "ozet": {
       "en": "Ruined port city on a pine-covered cape with three harbours and bays to swim.",
       "de": "Ruinenstadt auf einem Kiefern-Kap mit drei Häfen und Badebuchten.",
       "ru": "Руины порта на сосновом мысу с тремя гаванями и бухтами для купания.",
-      "tr": "Çam kaplı burunda üç limanlı antik kent; koylarında yüzülebilir."
+      "tr": "Çam kaplı burunda üç limanlı antik kent; koylarında yüzülebilir.",
+      "pl": "Zrujnowane miasto portowe na pokrytym sosnami przylądku z trzema portami i zatokami do pływania.",
+      "uk": "Зруйноване портове місто на вкритому соснами мисі з трьома гаванями та затоками для купання.",
+      "ar": "مدينة ميناء مهدّمة على رأس مكسوّ بالصنوبر فيها ثلاثة موانئ وخلجان للسباحة.",
+      "nl": "Verwoeste havenstad op een dennenkaap met drie havens en baaien om te zwemmen."
     },
     "best_time": {
       "en": "Morning for the ruins, then swim in the afternoon.",
       "de": "Vormittags die Ruinen, nachmittags baden.",
       "ru": "Утром – руины, днём – купание.",
-      "tr": "Sabah kalıntılar, öğleden sonra yüzme."
+      "tr": "Sabah kalıntılar, öğleden sonra yüzme.",
+      "pl": "Rano na ruiny, po południu kąpiel.",
+      "uk": "Зранку — руїни, пополудні — купання.",
+      "ar": "في الصباح للآثار ثم السباحة بعد الظهر.",
+      "nl": "'s Ochtends de ruïnes, 's middags zwemmen."
     },
     "getting_there": {
       "en": "About 55 km south-west of Antalya, near Kemer. Dolmuş/bus towards Kemer then a local connection, or taxi/tour – check current options.",
       "de": "Rund 55 km südwestlich von Antalya, bei Kemer. Dolmuş/Bus Richtung Kemer, dann Weiterfahrt, oder Taxi/Tour – aktuelle Möglichkeiten prüfen.",
       "ru": "Около 55 км к юго-западу от Антальи, рядом с Кемером. Маршрутка/автобус до Кемера, затем местный транспорт, либо такси/экскурсия – уточните актуальные варианты.",
-      "tr": "Antalya'nın yaklaşık 55 km güneybatısında, Kemer yakınında. Kemer yönüne dolmuş/otobüs, sonra yerel bağlantı veya taksi/tur; güncel seçenekleri kontrol edin."
+      "tr": "Antalya'nın yaklaşık 55 km güneybatısında, Kemer yakınında. Kemer yönüne dolmuş/otobüs, sonra yerel bağlantı veya taksi/tur; güncel seçenekleri kontrol edin.",
+      "pl": "Około 55 km na południowy zachód od Antalyi, koło Kemer. Dolmuş/autobus w stronę Kemer i lokalny dojazd lub taksówka/wycieczka – sprawdź aktualne opcje.",
+      "uk": "Близько 55 км на південний захід від Анталії, поблизу Кемера. Маршрутка/автобус у бік Кемера, потім місцевий транспорт, або таксі/екскурсія — уточніть актуальні варіанти.",
+      "ar": "نحو 55 كم جنوب غرب أنطاليا قرب كيمر. ميني باص/حافلة باتجاه كيمر ثم وسيلة محلية، أو تاكسي/جولة – تحقق من الخيارات الحالية.",
+      "nl": "Ongeveer 55 km ten zuidwesten van Antalya, bij Kemer. Dolmuş/bus richting Kemer en dan een lokale aansluiting, of taxi/excursie – controleer de actuele opties."
     },
     "entry": {
       "fee": "paid",
@@ -928,14 +1328,22 @@
         "en": "Ticket required. Amount and hours not confirmed here.",
         "de": "Eintrittskarte erforderlich. Höhe und Zeiten hier nicht bestätigt.",
         "ru": "Нужен билет. Размер платы и часы работы здесь не подтверждены.",
-        "tr": "Bilet gereklidir. Tutar ve saatler burada doğrulanmadı."
+        "tr": "Bilet gereklidir. Tutar ve saatler burada doğrulanmadı.",
+        "pl": "Wymagany bilet. Kwota i godziny nie są tu potwierdzone.",
+        "uk": "Потрібен квиток. Сума й години тут не підтверджені.",
+        "ar": "التذكرة مطلوبة. المبلغ والساعات غير مؤكدين هنا.",
+        "nl": "Ticket vereist. Bedrag en tijden zijn hier niet bevestigd."
       }
     },
     "accessibility": {
       "en": "Forest paths with uneven stone; the bays are reached on foot. Limited step-free access.",
       "de": "Waldwege mit unebenem Stein; die Buchten erreicht man zu Fuß. Wenig stufenfreier Zugang.",
       "ru": "Лесные дорожки с неровным камнем; к бухтам идут пешком. Безбарьерный доступ ограничен.",
-      "tr": "Düzensiz taşlı orman yolları; koylara yürüyerek ulaşılır. Basamaksız erişim sınırlıdır."
+      "tr": "Düzensiz taşlı orman yolları; koylara yürüyerek ulaşılır. Basamaksız erişim sınırlıdır.",
+      "pl": "Leśne ścieżki z nierównym kamieniem; do zatok dochodzi się pieszo. Ograniczony dostęp bez schodów.",
+      "uk": "Лісові стежки з нерівним каменем; до заток доходять пішки. Безбар'єрний доступ обмежений.",
+      "ar": "ممرات غابية بحجارة غير مستوية؛ يُوصل إلى الخلجان سيرا. الوصول بلا درج محدود.",
+      "nl": "Bospaden met ongelijke steen; de baaien bereik je te voet. Beperkte trapvrije toegang."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -957,31 +1365,51 @@
       "en": "Olimpos and Chimaera",
       "de": "Olympos und Chimaira",
       "ru": "Олимпос и Химера",
-      "tr": "Olimpos ve Yanartaş"
+      "tr": "Olimpos ve Yanartaş",
+      "pl": "Olimpos i Chimera",
+      "uk": "Олімпос і Хімера",
+      "ar": "أوليمبوس والكيميرا",
+      "nl": "Olimpos en Chimaera"
     },
     "summary": {
       "en": "Ruins of a Lycian city along a stream in a forested valley that ends at a pebble beach, in a national park. Nearby, natural gas flames burn from the mountain slope at Yanartaş (the legendary Chimaera) – best seen after dark.",
       "de": "Ruinen einer lykischen Stadt entlang eines Bachs in einem bewaldeten Tal, das an einem Kieselstrand endet, in einem Nationalpark. In der Nähe brennen am Berghang bei Yanartaş (der sagenhaften Chimaira) natürliche Gasflammen – am besten nach Einbruch der Dunkelheit zu sehen.",
       "ru": "Руины ликийского города вдоль ручья в лесистой долине, которая заканчивается галечным пляжем, в национальном парке. Неподалёку на склоне горы в Янарташе (легендарная Химера) горят природные газовые огни – лучше смотреть после наступления темноты.",
-      "tr": "Milli park içinde, çakıl bir plajda biten ormanlık bir vadide dere boyunca uzanan Likya kenti kalıntıları. Yakınında Yanartaş'ta (efsanevi Khimaira) dağ yamacından doğal gaz alevleri yanar; karanlıkta izlemek en iyisidir."
+      "tr": "Milli park içinde, çakıl bir plajda biten ormanlık bir vadide dere boyunca uzanan Likya kenti kalıntıları. Yakınında Yanartaş'ta (efsanevi Khimaira) dağ yamacından doğal gaz alevleri yanar; karanlıkta izlemek en iyisidir.",
+      "pl": "Ruiny miasta licyjskiego wzdłuż strumienia w zalesionej dolinie, która kończy się kamienistą plażą, w parku narodowym. W pobliżu, na zboczu góry w Yanartaş (legendarna Chimera), płoną płomienie gazu ziemnego – najlepiej oglądać je po zmroku.",
+      "uk": "Руїни лікійського міста вздовж струмка в залісеній долині, що закінчується галечним пляжем, у національному парку. Поруч, на гірському схилі в Янарташі (легендарна Хімера), горить природний газ — найкраще дивитися після настання темряви.",
+      "ar": "آثار مدينة ليكية على طول جدول في وادٍ مشجّر ينتهي بشاطئ حصى، داخل منتزه وطني. وقريبا منها تشتعل ألسنة الغاز الطبيعي من سفح الجبل في يانارطاش (الكيميرا الأسطورية) – والأفضل مشاهدتها بعد حلول الظلام.",
+      "nl": "Ruïnes van een Lycische stad langs een beek in een beboste vallei die eindigt bij een kiezelstrand, in een nationaal park. Vlakbij branden aardgasvlammen op de berghelling bij Yanartaş (de legendarische Chimaera) – het best te zien na donker."
     },
     "ozet": {
       "en": "Lycian ruins in a forested valley that ends at a pebble beach.",
       "de": "Lykische Ruinen in einem Waldtal, das an einem Kieselstrand endet.",
       "ru": "Ликийские руины в лесной долине, выходящей к галечному пляжу.",
-      "tr": "Çakıl plaja inen ormanlık vadide Likya kalıntıları."
+      "tr": "Çakıl plaja inen ormanlık vadide Likya kalıntıları.",
+      "pl": "Ruiny licyjskie w zalesionej dolinie kończącej się kamienistą plażą.",
+      "uk": "Лікійські руїни в залісеній долині, що закінчується галечним пляжем.",
+      "ar": "آثار ليكية في وادٍ مشجّر ينتهي بشاطئ حصى.",
+      "nl": "Lycische ruïnes in een beboste vallei die eindigt bij een kiezelstrand."
     },
     "best_time": {
       "en": "Ruins in the morning; Chimaera after dusk.",
       "de": "Ruinen am Vormittag; Chimaira nach Einbruch der Dämmerung.",
       "ru": "Руины – утром; Химера – после сумерек.",
-      "tr": "Kalıntılar sabah; Yanartaş akşam karanlığında."
+      "tr": "Kalıntılar sabah; Yanartaş akşam karanlığında.",
+      "pl": "Ruiny rano; Chimera po zmierzchu.",
+      "uk": "Руїни зранку; Хімера — після заходу сонця.",
+      "ar": "الآثار في الصباح؛ والكيميرا بعد الغروب.",
+      "nl": "De ruïnes 's ochtends; de Chimaera na zonsondergang."
     },
     "getting_there": {
       "en": "About 80 km south-west of Antalya. Minibus along the coast road, then a short local ride; or tour/taxi. Check the current services.",
       "de": "Rund 80 km südwestlich von Antalya. Minibus entlang der Küstenstraße, dann kurze Weiterfahrt; oder Tour/Taxi. Aktuelle Verbindungen prüfen.",
       "ru": "Около 80 км к юго-западу от Антальи. Маршрутка по прибрежной дороге, затем короткая поездка на месте; либо экскурсия/такси. Уточните актуальное сообщение.",
-      "tr": "Antalya'nın yaklaşık 80 km güneybatısında. Sahil yolunda minibüs, sonra kısa yerel yolculuk; veya tur/taksi. Güncel seferleri kontrol edin."
+      "tr": "Antalya'nın yaklaşık 80 km güneybatısında. Sahil yolunda minibüs, sonra kısa yerel yolculuk; veya tur/taksi. Güncel seferleri kontrol edin.",
+      "pl": "Około 80 km na południowy zachód od Antalyi. Minibusem drogą nadmorską, potem krótki lokalny przejazd; lub wycieczka/taksówka. Sprawdź aktualne połączenia.",
+      "uk": "Близько 80 км на південний захід від Анталії. Маршруткою вздовж прибережної дороги, потім коротка місцева поїздка; або екскурсія/таксі. Уточніть актуальні маршрути.",
+      "ar": "نحو 80 كم جنوب غرب أنطاليا. ميني باص على الطريق الساحلي ثم رحلة محلية قصيرة؛ أو جولة/تاكسي. تحقق من الخدمات الحالية.",
+      "nl": "Ongeveer 80 km ten zuidwesten van Antalya. Minibus langs de kustweg, dan een korte lokale rit; of excursie/taxi. Controleer de actuele diensten."
     },
     "entry": {
       "fee": "paid",
@@ -991,14 +1419,22 @@
         "en": "An entry ticket is required for the ancient city; the Chimaera site may charge separately. Amounts and hours not confirmed here.",
         "de": "Für die antike Stadt ist eine Eintrittskarte nötig; die Chimaira-Stätte kann gesondert kosten. Beträge und Zeiten hier nicht bestätigt.",
         "ru": "Для древнего города нужен билет; за Химеру может взиматься отдельная плата. Суммы и часы работы здесь не подтверждены.",
-        "tr": "Antik kent için bilet gerekir; Yanartaş ayrıca ücretli olabilir. Tutarlar ve saatler burada doğrulanmadı."
+        "tr": "Antik kent için bilet gerekir; Yanartaş ayrıca ücretli olabilir. Tutarlar ve saatler burada doğrulanmadı.",
+        "pl": "Do starożytnego miasta wymagany jest bilet wstępu; stanowisko Chimery może mieć osobną opłatę. Kwoty i godziny nie są tu potwierdzone.",
+        "uk": "Для античного міста потрібен вхідний квиток; за Хімеру може стягуватися окрема плата. Суми й години тут не підтверджені.",
+        "ar": "تذكرة الدخول مطلوبة للمدينة القديمة؛ وقد يفرض موقع الكيميرا رسما منفصلا. المبالغ والساعات غير مؤكدة هنا.",
+        "nl": "Voor de oude stad is een entreekaartje vereist; bij de Chimaera kan apart worden gerekend. Bedragen en tijden zijn hier niet bevestigd."
       }
     },
     "accessibility": {
       "en": "Forest paths and uneven ruins; the Chimaera walk is a steady uphill climb on a rough path – bring a torch if going after dark.",
       "de": "Waldwege und unebene Ruinen; der Weg zur Chimaira ist ein stetiger Anstieg auf rauem Pfad – bei Dunkelheit Taschenlampe mitnehmen.",
       "ru": "Лесные тропы и неровные руины; к Химере ведёт постоянный подъём по грубой тропе – после темноты берите фонарик.",
-      "tr": "Orman yolları ve düzensiz kalıntılar; Yanartaş yürüyüşü engebeli bir patikada sürekli yokuştur; karanlıkta gidecekseniz el feneri alın."
+      "tr": "Orman yolları ve düzensiz kalıntılar; Yanartaş yürüyüşü engebeli bir patikada sürekli yokuştur; karanlıkta gidecekseniz el feneri alın.",
+      "pl": "Leśne ścieżki i nierówne ruiny; spacer do Chimery to stałe podejście stromą ścieżką – po zmroku zabierz latarkę.",
+      "uk": "Лісові стежки та нерівні руїни; шлях до Хімери — це стабільний підйом грубою стежкою; якщо йдете після темряви, візьміть ліхтарик.",
+      "ar": "ممرات غابية وآثار غير مستوية؛ المشي إلى الكيميرا صعود متواصل على ممر وعر – أحضر مصباحا إن ذهبت بعد الظلام.",
+      "nl": "Bospaden en ongelijke ruïnes; de wandeling naar de Chimaera is een gestage klim over een ruw pad – neem een zaklamp mee als je na donker gaat."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -1020,31 +1456,51 @@
       "en": "Myra and St Nicholas Church (Demre)",
       "de": "Myra und Nikolauskirche (Demre)",
       "ru": "Мира и церковь Св. Николая (Демре)",
-      "tr": "Myra ve Aziz Nikolaos Kilisesi (Demre)"
+      "tr": "Myra ve Aziz Nikolaos Kilisesi (Demre)",
+      "pl": "Myra i Kościół św. Mikołaja (Demre)",
+      "uk": "Міра та церква святого Миколая (Демре)",
+      "ar": "ميرا وكنيسة القديس نيقولاوس (ديمره)",
+      "nl": "Myra en Sint-Nicolaaskerk (Demre)"
     },
     "summary": {
       "en": "Ancient Myra has Lycian tombs cut into a cliff face and a large Roman theatre. In Demre town, the Byzantine church associated with Saint Nicholas, the 4th-century bishop of Myra, can be visited.",
       "de": "Das antike Myra hat in die Felswand gehauene lykische Gräber und ein großes römisches Theater. In der Stadt Demre kann die byzantinische Kirche besichtigt werden, die mit dem heiligen Nikolaus, dem Bischof von Myra im 4. Jahrhundert, verbunden ist.",
       "ru": "В древней Мире – ликийские гробницы, высеченные в скале, и большой римский театр. В городе Демре можно посетить византийскую церковь, связанную со святым Николаем, епископом Миры IV века.",
-      "tr": "Antik Myra'da kaya yüzeyine oyulmuş Likya mezarları ve büyük bir Roma tiyatrosu bulunur. Demre'de, 4. yüzyılda Myra piskoposu olan Aziz Nikolaos ile ilişkilendirilen Bizans kilisesi ziyaret edilebilir."
+      "tr": "Antik Myra'da kaya yüzeyine oyulmuş Likya mezarları ve büyük bir Roma tiyatrosu bulunur. Demre'de, 4. yüzyılda Myra piskoposu olan Aziz Nikolaos ile ilişkilendirilen Bizans kilisesi ziyaret edilebilir.",
+      "pl": "W starożytnej Myrze są licyjskie grobowce wykute w skale i duży rzymski teatr. W miasteczku Demre można zwiedzić bizantyjski kościół związany ze świętym Mikołajem, biskupem Myry z IV wieku.",
+      "uk": "У стародавній Мірі є лікійські гробниці, висічені в скелі, та великий римський театр. У місті Демре можна відвідати візантійську церкву, пов'язану зі святим Миколаєм, єпископом Мір IV століття.",
+      "ar": "في ميرا القديمة مقابر ليكية منحوتة في وجه الجرف ومسرح روماني كبير. وفي بلدة ديمره يمكن زيارة الكنيسة البيزنطية المرتبطة بالقديس نيقولاوس أسقف ميرا في القرن الرابع.",
+      "nl": "In het oude Myra vind je Lycische graven uitgehouwen in een rotswand en een groot Romeins theater. In het stadje Demre kun je de Byzantijnse kerk bezoeken die verbonden is aan Sint-Nicolaas, de bisschop van Myra uit de 4e eeuw."
     },
     "ozet": {
       "en": "Lycian rock tombs, a Roman theatre and the church linked to Saint Nicholas.",
       "de": "Lykische Felsgräber, römisches Theater und Kirche des heiligen Nikolaus.",
       "ru": "Ликийские скальные гробницы, римский театр и церковь св. Николая.",
-      "tr": "Likya kaya mezarları, Roma tiyatrosu ve Aziz Nikolaos'la anılan kilise."
+      "tr": "Likya kaya mezarları, Roma tiyatrosu ve Aziz Nikolaos'la anılan kilise.",
+      "pl": "Licyjskie groby skalne, rzymski teatr i kościół związany ze świętym Mikołajem.",
+      "uk": "Лікійські скельні гробниці, римський театр і церква, пов'язана зі святим Миколаєм.",
+      "ar": "مقابر ليكية منحوتة في الصخر ومسرح روماني والكنيسة المرتبطة بالقديس نيقولاوس.",
+      "nl": "Lycische rotsgraven, een Romeins theater en de kerk verbonden aan Sint-Nicolaas."
     },
     "best_time": {
       "en": "Morning, before the heat and the tour buses.",
       "de": "Vormittags, vor Hitze und Reisebussen.",
       "ru": "Утром, до жары и экскурсионных автобусов.",
-      "tr": "Sıcak ve tur otobüslerinden önce sabah."
+      "tr": "Sıcak ve tur otobüslerinden önce sabah.",
+      "pl": "Rano, przed upałem i autokarami wycieczkowymi.",
+      "uk": "Зранку, до спеки та туристичних автобусів.",
+      "ar": "في الصباح قبل الحر والحافلات السياحية.",
+      "nl": "'s Ochtends, vóór de hitte en de touringcars."
     },
     "getting_there": {
       "en": "About 140 km south-west of Antalya along the coast. Intercity buses run to Demre; or an organised day trip (often combined with Kekova).",
       "de": "Rund 140 km südwestlich von Antalya an der Küste. Überlandbusse fahren nach Demre; oder organisierter Tagesausflug (oft mit Kekova kombiniert).",
       "ru": "Около 140 км к юго-западу от Антальи вдоль побережья. До Демре ходят междугородние автобусы; либо организованная однодневная поездка (часто вместе с Кекова).",
-      "tr": "Antalya'nın sahil boyunca yaklaşık 140 km güneybatısında. Şehirlerarası otobüsler Demre'ye gider; veya Kekova ile birleştirilen günübirlik tur."
+      "tr": "Antalya'nın sahil boyunca yaklaşık 140 km güneybatısında. Şehirlerarası otobüsler Demre'ye gider; veya Kekova ile birleştirilen günübirlik tur.",
+      "pl": "Około 140 km na południowy zachód od Antalyi wzdłuż wybrzeża. Autobusy międzymiastowe kursują do Demre; lub zorganizowana wycieczka jednodniowa (często łączona z Kekovą).",
+      "uk": "Близько 140 км на південний захід від Анталії вздовж узбережжя. Міжміські автобуси їздять до Демре; або організована денна екскурсія (часто разом із Кекова).",
+      "ar": "نحو 140 كم جنوب غرب أنطاليا على طول الساحل. تسير حافلات بين المدن إلى ديمره؛ أو رحلة يومية منظمة (غالبا مع كيكوفا).",
+      "nl": "Ongeveer 140 km ten zuidwesten van Antalya langs de kust. Intercitybussen rijden naar Demre; of een georganiseerde dagtocht (vaak gecombineerd met Kekova)."
     },
     "entry": {
       "fee": "paid",
@@ -1054,14 +1510,22 @@
         "en": "Separate tickets apply to the ancient site and the church. Amounts and hours not confirmed here.",
         "de": "Für die antike Stätte und die Kirche gelten getrennte Eintrittskarten. Beträge und Zeiten hier nicht bestätigt.",
         "ru": "Для античного памятника и церкви – отдельные билеты. Суммы и часы работы здесь не подтверждены.",
-        "tr": "Antik alan ve kilise için ayrı bilet gerekir. Tutarlar ve saatler burada doğrulanmadı."
+        "tr": "Antik alan ve kilise için ayrı bilet gerekir. Tutarlar ve saatler burada doğrulanmadı.",
+        "pl": "Na starożytne stanowisko i do kościoła obowiązują osobne bilety. Kwoty i godziny nie są tu potwierdzone.",
+        "uk": "На античну пам'ятку та до церкви діють окремі квитки. Суми й години тут не підтверджені.",
+        "ar": "تذاكر منفصلة للموقع الأثري وللكنيسة. المبالغ والساعات غير مؤكدة هنا.",
+        "nl": "Voor de antieke site en de kerk gelden aparte tickets. Bedragen en tijden zijn hier niet bevestigd."
       }
     },
     "accessibility": {
       "en": "Theatre and tombs involve steps and uneven ground; the church is easier but check access locally.",
       "de": "Theater und Gräber erfordern Stufen und unebenen Boden; die Kirche ist leichter, Zugang aber vor Ort prüfen.",
       "ru": "Театр и гробницы – со ступенями и неровной землёй; в церковь попасть проще, но доступ уточняйте на месте.",
-      "tr": "Tiyatro ve mezarlar basamaklı ve düzensiz zemindedir; kilise daha kolaydır ama erişimi yerinde kontrol edin."
+      "tr": "Tiyatro ve mezarlar basamaklı ve düzensiz zemindedir; kilise daha kolaydır ama erişimi yerinde kontrol edin.",
+      "pl": "Teatr i grobowce wiążą się ze schodami i nierównym terenem; kościół jest łatwiejszy, ale sprawdź dostęp na miejscu.",
+      "uk": "Театр і гробниці пов'язані зі сходами та нерівним ґрунтом; до церкви доступ легший, але уточніть на місці.",
+      "ar": "المسرح والمقابر فيهما درجات وأرض غير مستوية؛ الكنيسة أسهل لكن تحقق من الوصول محليا.",
+      "nl": "Theater en graven vragen trappen en ongelijke grond; de kerk is makkelijker, maar controleer de toegang ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -1083,31 +1547,51 @@
       "en": "Kekova Boat Trip",
       "de": "Bootsfahrt nach Kekova",
       "ru": "Морская прогулка в Кекова",
-      "tr": "Kekova Tekne Turu"
+      "tr": "Kekova Tekne Turu",
+      "pl": "Rejs do Kekova",
+      "uk": "Прогулянка на катері до Кекови",
+      "ar": "رحلة قارب إلى كيكوفا",
+      "nl": "Boottocht naar Kekova"
     },
     "summary": {
       "en": "Boat trips from the villages around Üçağız visit a coast with the remains of a Lycian city that partly sank into the sea after earthquakes, plus the hill village of Kaleköy (Simena) under its castle. Ruins are best viewed from the boat.",
       "de": "Bootsfahrten ab den Dörfern um Üçağız führen zu einer Küste mit Resten einer lykischen Stadt, die nach Erdbeben teilweise im Meer versunken ist, sowie zum Bergdorf Kaleköy (Simena) unter seiner Burg. Die Ruinen sieht man am besten vom Boot aus.",
       "ru": "Лодочные прогулки из деревень вокруг Учагыза идут вдоль берега с остатками ликийского города, частично ушедшего под воду после землетрясений, и к селению Калекёй (Симена) под замком. Руины лучше всего видны с лодки.",
-      "tr": "Üçağız çevresindeki köylerden kalkan tekne turları, depremlerden sonra kısmen denize gömülen bir Likya kentinin kalıntılarının bulunduğu kıyıya ve kalesinin altındaki Kaleköy (Simena) köyüne gider. Kalıntılar en iyi tekneden görülür."
+      "tr": "Üçağız çevresindeki köylerden kalkan tekne turları, depremlerden sonra kısmen denize gömülen bir Likya kentinin kalıntılarının bulunduğu kıyıya ve kalesinin altındaki Kaleköy (Simena) köyüne gider. Kalıntılar en iyi tekneden görülür.",
+      "pl": "Rejsy łodzią z wiosek wokół Üçağız prowadzą wzdłuż wybrzeża z pozostałościami miasta licyjskiego, które po trzęsieniach ziemi częściowo zatonęło w morzu, a także do wzgórzowej wioski Kaleköy (Simena) pod zamkiem. Ruiny najlepiej oglądać z łodzi.",
+      "uk": "Катери з сіл навколо Учагиза відвідують узбережжя із залишками лікійського міста, яке після землетрусів частково пішло під воду, а також гірське село Калекьой (Сімена) під фортецею. Руїни найкраще оглядати з катера.",
+      "ar": "تزور رحلات القوارب المنطلقة من قرى أوتشاغيز ساحلا فيه بقايا مدينة ليكية غرق جزء منها في البحر بعد الزلازل، إضافة إلى قرية كاليكوي (سيمينا) الجبلية تحت قلعتها. أفضل طريقة لمشاهدة الآثار من القارب.",
+      "nl": "Boottochten vanuit de dorpen rond Üçağız brengen je langs een kust met resten van een Lycische stad die na aardbevingen deels in zee zonk, en naar het heuveldorp Kaleköy (Simena) onder zijn kasteel. De ruïnes zie je het best vanaf de boot."
     },
     "ozet": {
       "en": "Boat trips to a coast with a Lycian city partly sunk into the sea.",
       "de": "Bootsfahrten zu einer Küste mit einer teilweise versunkenen lykischen Stadt.",
       "ru": "Лодочные поездки к берегу с частично затонувшим ликийским городом.",
-      "tr": "Kısmen denize gömülmüş Likya kentinin olduğu kıyıya tekne turları."
+      "tr": "Kısmen denize gömülmüş Likya kentinin olduğu kıyıya tekne turları.",
+      "pl": "Rejsy do wybrzeża z licyjskim miastem częściowo zatopionym w morzu.",
+      "uk": "Катери до узбережжя з лікійським містом, частково затопленим морем.",
+      "ar": "رحلات قوارب إلى ساحل فيه مدينة ليكية غرق جزء منها في البحر.",
+      "nl": "Boottochten naar een kust met een Lycische stad die deels in zee is gezonken."
     },
     "best_time": {
       "en": "Morning departures give calmer water; spring and autumn are cooler.",
       "de": "Morgendliche Abfahrten bieten ruhigeres Wasser; Frühling und Herbst sind kühler.",
       "ru": "Утренние выходы – более спокойная вода; весной и осенью прохладнее.",
-      "tr": "Sabah çıkışlarında deniz daha sakindir; ilkbahar ve sonbahar daha serindir."
+      "tr": "Sabah çıkışlarında deniz daha sakindir; ilkbahar ve sonbahar daha serindir.",
+      "pl": "Poranne wypłynięcia dają spokojniejszą wodę; wiosną i jesienią jest chłodniej.",
+      "uk": "Ранкові відправлення дають спокійнішу воду; навесні й восени прохолодніше.",
+      "ar": "الانطلاق صباحا يعني مياها أهدأ؛ والربيع والخريف أبرد.",
+      "nl": "Ochtendvertrekken geven rustiger water; in lente en herfst is het koeler."
     },
     "getting_there": {
       "en": "About 20 km beyond Demre on the coast; allow a long day from Antalya. Tours, or a local minibus from Demre to Üçağız – check current service.",
       "de": "Rund 20 km hinter Demre an der Küste; ab Antalya einen langen Tag einplanen. Touren oder ein Minibus von Demre nach Üçağız – aktuelle Verbindung prüfen.",
       "ru": "Около 20 км за Демре на побережье; из Антальи нужен целый долгий день. Экскурсии или маршрутка из Демре в Учагыз – уточните актуальное сообщение.",
-      "tr": "Demre'nin yaklaşık 20 km ötesinde kıyıda; Antalya'dan uzun bir gün ayırın. Turlar veya Demre'den Üçağız'a yerel minibüs; güncel seferleri kontrol edin."
+      "tr": "Demre'nin yaklaşık 20 km ötesinde kıyıda; Antalya'dan uzun bir gün ayırın. Turlar veya Demre'den Üçağız'a yerel minibüs; güncel seferleri kontrol edin.",
+      "pl": "Około 20 km za Demre na wybrzeżu; zaplanuj cały dzień z Antalyi. Wycieczki lub lokalny minibus z Demre do Üçağız – sprawdź aktualne połączenia.",
+      "uk": "Близько 20 км за Демре на узбережжі; відведіть цілий день із Анталії. Екскурсії або місцева маршрутка з Демре до Учагиза — уточніть актуальний розклад.",
+      "ar": "نحو 20 كم بعد ديمره على الساحل؛ خصص يوما طويلا من أنطاليا. جولات أو ميني باص محلي من ديمره إلى أوتشاغيز – تحقق من الخدمة الحالية.",
+      "nl": "Ongeveer 20 km voorbij Demre aan de kust; reken een lange dag vanuit Antalya. Excursies, of een lokale minibus van Demre naar Üçağız – controleer de actuele dienst."
     },
     "entry": {
       "fee": "varies",
@@ -1117,14 +1601,22 @@
         "en": "Boat trip prices vary by operator and are not confirmed here; agree the price and duration before boarding. Do not swim over the protected ruins.",
         "de": "Die Preise für Bootsfahrten variieren je nach Anbieter und sind hier nicht bestätigt; Preis und Dauer vor dem Einsteigen vereinbaren. Nicht über den geschützten Ruinen schwimmen.",
         "ru": "Цены на лодочные прогулки зависят от перевозчика и здесь не подтверждены; договоритесь о цене и длительности до посадки. Не плавайте над охраняемыми руинами.",
-        "tr": "Tekne turu fiyatları işletmeye göre değişir ve burada doğrulanmadı; binmeden önce fiyat ve süreyi konuşun. Korunan kalıntıların üzerinde yüzmeyin."
+        "tr": "Tekne turu fiyatları işletmeye göre değişir ve burada doğrulanmadı; binmeden önce fiyat ve süreyi konuşun. Korunan kalıntıların üzerinde yüzmeyin.",
+        "pl": "Ceny rejsów zależą od organizatora i nie są tu potwierdzone; uzgodnij cenę i czas trwania przed wejściem na pokład. Nie pływaj nad chronionymi ruinami.",
+        "uk": "Ціни на катери залежать від оператора й тут не підтверджені; домовтеся про ціну та тривалість до посадки. Не плавайте над охоронюваними руїнами.",
+        "ar": "تختلف أسعار رحلات القوارب حسب المشغّل وهي غير مؤكدة هنا؛ اتفق على السعر والمدة قبل الصعود. لا تسبح فوق الآثار المحمية.",
+        "nl": "Prijzen van boottochten verschillen per aanbieder en zijn hier niet bevestigd; spreek prijs en duur af voordat je aan boord gaat. Zwem niet boven de beschermde ruïnes."
       }
     },
     "accessibility": {
       "en": "Boarding involves gangplanks and uneven quays; the castle at Kaleköy is a steep climb.",
       "de": "Das Einsteigen erfolgt über Laufstege und unebene Kais; die Burg in Kaleköy ist ein steiler Aufstieg.",
       "ru": "Посадка по трапам и неровным причалам; подъём к замку в Калекёе крутой.",
-      "tr": "Binişte iskele ve düzensiz rıhtımlar vardır; Kaleköy'deki kaleye çıkış diktir."
+      "tr": "Binişte iskele ve düzensiz rıhtımlar vardır; Kaleköy'deki kaleye çıkış diktir.",
+      "pl": "Wchodzenie na pokład wiąże się z trapami i nierównymi nabrzeżami; zamek w Kaleköy to strome podejście.",
+      "uk": "Посадка пов'язана з трапами та нерівними причалами; фортеця в Калекьої — це крутий підйом.",
+      "ar": "الصعود إلى القارب يتم عبر ألواح وأرصفة غير مستوية؛ وقلعة كاليكوي صعود شديد.",
+      "nl": "Aan boord gaan gebeurt via loopplanken en ongelijke kades; het kasteel van Kaleköy is een steile klim."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -1146,31 +1638,51 @@
       "en": "Köprülü Canyon",
       "de": "Köprülü-Canyon",
       "ru": "Каньон Кёпрюлю",
-      "tr": "Köprülü Kanyon"
+      "tr": "Köprülü Kanyon",
+      "pl": "Kanion Köprülü",
+      "uk": "Каньйон Кепрюлю",
+      "ar": "وادي كوبرولو",
+      "nl": "Köprülü-canyon"
     },
     "summary": {
       "en": "A deep river canyon in a national park north-east of Antalya, crossed by an old Roman bridge. It is known for white-water rafting in season, riverside restaurants and cooler mountain air.",
       "de": "Eine tiefe Flussschlucht in einem Nationalpark nordöstlich von Antalya, überspannt von einer alten römischen Brücke. Bekannt für Wildwasser-Rafting in der Saison, Restaurants am Fluss und kühlere Bergluft.",
       "ru": "Глубокий речной каньон в национальном парке к северо-востоку от Антальи, через который перекинут старый римский мост. Известен рафтингом в сезон, ресторанами на берегу и более прохладным горным воздухом.",
-      "tr": "Antalya'nın kuzeydoğusunda, bir milli park içinde, eski bir Roma köprüsünün geçtiği derin nehir kanyonu. Sezonda rafting, nehir kenarı restoranları ve daha serin dağ havasıyla bilinir."
+      "tr": "Antalya'nın kuzeydoğusunda, bir milli park içinde, eski bir Roma köprüsünün geçtiği derin nehir kanyonu. Sezonda rafting, nehir kenarı restoranları ve daha serin dağ havasıyla bilinir.",
+      "pl": "Głęboki kanion rzeczny w parku narodowym na północny wschód od Antalyi, z dawnym rzymskim mostem. Znany z raftingu w sezonie, restauracji nad rzeką i chłodniejszego górskiego powietrza.",
+      "uk": "Глибокий річковий каньйон у національному парку на північний схід від Анталії, через який перекинуто старий римський міст. Відомий рафтингом у сезон, ресторанами біля річки та прохолоднішим гірським повітрям.",
+      "ar": "وادٍ نهري عميق في منتزه وطني شمال شرق أنطاليا يعبره جسر روماني قديم. اشتهر بالتجديف في المياه البيضاء في الموسم ومطاعم ضفة النهر وهواء الجبل الأبرد.",
+      "nl": "Een diepe riviercanyon in een nationaal park ten noordoosten van Antalya, overspannen door een oude Romeinse brug. Bekend om wildwaterraften in het seizoen, restaurants aan de rivier en koelere berglucht."
     },
     "ozet": {
       "en": "Deep river canyon with an old Roman bridge, known for rafting.",
       "de": "Tiefe Flussschlucht mit alter römischer Brücke, bekannt für Rafting.",
       "ru": "Глубокий каньон с древним римским мостом, известен рафтингом.",
-      "tr": "Eski Roma köprüsü olan derin kanyon; rafting ile ünlü."
+      "tr": "Eski Roma köprüsü olan derin kanyon; rafting ile ünlü.",
+      "pl": "Głęboki kanion rzeczny ze starym rzymskim mostem, znany z raftingu.",
+      "uk": "Глибокий річковий каньйон зі старим римським мостом, відомий рафтингом.",
+      "ar": "وادٍ نهري عميق فيه جسر روماني قديم، مشهور بالتجديف.",
+      "nl": "Diepe riviercanyon met een oude Romeinse brug, bekend om raften."
     },
     "best_time": {
       "en": "Spring to autumn; rafting depends on the water level and season.",
       "de": "Frühling bis Herbst; Rafting hängt von Wasserstand und Saison ab.",
       "ru": "Весна – осень; рафтинг зависит от уровня воды и сезона.",
-      "tr": "İlkbahardan sonbahara; rafting su seviyesine ve mevsime bağlıdır."
+      "tr": "İlkbahardan sonbahara; rafting su seviyesine ve mevsime bağlıdır.",
+      "pl": "Od wiosny do jesieni; rafting zależy od poziomu wody i pory roku.",
+      "uk": "Від весни до осені; рафтинг залежить від рівня води та сезону.",
+      "ar": "من الربيع إلى الخريف؛ يعتمد التجديف على منسوب المياه والموسم.",
+      "nl": "Van lente tot herfst; raften hangt af van het waterpeil en het seizoen."
     },
     "getting_there": {
       "en": "About 90 km north-east of Antalya. Tours (often with rafting) or a rental car; public transport is limited.",
       "de": "Rund 90 km nordöstlich von Antalya. Touren (oft mit Rafting) oder Mietwagen; öffentlicher Verkehr ist begrenzt.",
       "ru": "Около 90 км к северо-востоку от Антальи. Экскурсии (часто с рафтингом) или аренда авто; общественный транспорт ограничен.",
-      "tr": "Antalya'nın yaklaşık 90 km kuzeydoğusunda. Turlar (çoğunlukla raftingli) veya kiralık araç; toplu taşıma sınırlıdır."
+      "tr": "Antalya'nın yaklaşık 90 km kuzeydoğusunda. Turlar (çoğunlukla raftingli) veya kiralık araç; toplu taşıma sınırlıdır.",
+      "pl": "Około 90 km na północny wschód od Antalyi. Wycieczki (często z raftingiem) lub wynajęty samochód; komunikacja publiczna jest ograniczona.",
+      "uk": "Близько 90 км на північний схід від Анталії. Екскурсії (часто з рафтингом) або орендоване авто; громадський транспорт обмежений.",
+      "ar": "نحو 90 كم شمال شرق أنطاليا. جولات (غالبا مع التجديف) أو سيارة مستأجرة؛ المواصلات العامة محدودة.",
+      "nl": "Ongeveer 90 km ten noordoosten van Antalya. Excursies (vaak met raften) of een huurauto; openbaar vervoer is beperkt."
     },
     "entry": {
       "fee": "varies",
@@ -1180,14 +1692,22 @@
         "en": "National park fees and activity prices are not confirmed here. Choose a rafting operator that provides life jackets, helmets and a guide.",
         "de": "Nationalparkgebühren und Aktivitätspreise sind hier nicht bestätigt. Wählen Sie einen Rafting-Anbieter, der Schwimmwesten, Helme und einen Guide stellt.",
         "ru": "Сборы национального парка и цены на активности здесь не подтверждены. Выбирайте оператора рафтинга, который выдаёт спасжилеты, каски и работает с гидом.",
-        "tr": "Milli park ücretleri ve aktivite fiyatları burada doğrulanmadı. Can yeleği, kask ve rehber sağlayan bir rafting firması seçin."
+        "tr": "Milli park ücretleri ve aktivite fiyatları burada doğrulanmadı. Can yeleği, kask ve rehber sağlayan bir rafting firması seçin.",
+        "pl": "Opłaty za park narodowy i ceny atrakcji nie są tu potwierdzone. Wybierz organizatora raftingu, który zapewnia kamizelki, kaski i przewodnika.",
+        "uk": "Плата за національний парк і ціни на розваги тут не підтверджені. Обирайте оператора рафтингу, який надає рятувальні жилети, шоломи та інструктора.",
+        "ar": "رسوم المنتزه الوطني وأسعار الأنشطة غير مؤكدة هنا. اختر مشغّل تجديف يوفّر سترات النجاة والخوذ ومرشدا.",
+        "nl": "Entree van het nationaal park en activiteitsprijzen zijn hier niet bevestigd. Kies een raftingaanbieder die zwemvesten, helmen en een gids levert."
       }
     },
     "accessibility": {
       "en": "Viewpoints and restaurants are reachable by road; trails and rafting are physically demanding.",
       "de": "Aussichtspunkte und Restaurants sind über die Straße erreichbar; Pfade und Rafting sind körperlich anspruchsvoll.",
       "ru": "К смотровым площадкам и ресторанам ведёт дорога; тропы и рафтинг физически требовательны.",
-      "tr": "Manzara noktalarına ve restoranlara yoldan ulaşılır; patikalar ve rafting fiziksel olarak zorlayıcıdır."
+      "tr": "Manzara noktalarına ve restoranlara yoldan ulaşılır; patikalar ve rafting fiziksel olarak zorlayıcıdır.",
+      "pl": "Punkty widokowe i restauracje są dostępne drogą; szlaki i rafting wymagają dobrej kondycji.",
+      "uk": "До оглядових майданчиків і ресторанів можна дістатися дорогою; стежки та рафтинг фізично вимогливі.",
+      "ar": "يمكن الوصول إلى نقاط المشاهدة والمطاعم بالسيارة؛ أما المسارات والتجديف فيتطلبان جهدا بدنيا.",
+      "nl": "Uitkijkpunten en restaurants zijn per weg bereikbaar; wandelpaden en raften zijn lichamelijk veeleisend."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -1206,31 +1726,51 @@
       "en": "Tünektepe Cable Car",
       "de": "Tünektepe-Seilbahn",
       "ru": "Канатная дорога Тюнектепе",
-      "tr": "Tünektepe Teleferik"
+      "tr": "Tünektepe Teleferik",
+      "pl": "Kolejka linowa Tünektepe",
+      "uk": "Канатна дорога Тюнектепе",
+      "ar": "تلفريك تونكتبه",
+      "nl": "Kabelbaan Tünektepe"
     },
     "summary": {
       "en": "A cable car carries visitors up to a summit viewpoint above Antalya Bay, with views of the coast and the Taurus mountains. A good sunset spot, with a café at the top.",
       "de": "Eine Seilbahn bringt Besucher zu einem Gipfel-Aussichtspunkt über der Bucht von Antalya, mit Blick auf Küste und Taurusgebirge. Ein guter Ort für den Sonnenuntergang, mit einem Café oben.",
       "ru": "Канатная дорога поднимает посетителей на вершину со смотровой площадкой над заливом Анталья, с видом на побережье и горы Тавр. Хорошее место для заката, наверху есть кафе.",
-      "tr": "Teleferik, ziyaretçileri Antalya Körfezi'ne bakan bir zirve seyir noktasına çıkarır; kıyı ve Toros Dağları manzarası sunar. Gün batımı için iyi bir yer; tepede kafe vardır."
+      "tr": "Teleferik, ziyaretçileri Antalya Körfezi'ne bakan bir zirve seyir noktasına çıkarır; kıyı ve Toros Dağları manzarası sunar. Gün batımı için iyi bir yer; tepede kafe vardır.",
+      "pl": "Kolejka linowa wwozi odwiedzających na szczytowy punkt widokowy nad zatoką Antalyi, z widokiem na wybrzeże i góry Taurus. Dobre miejsce na zachód słońca, na górze jest kawiarnia.",
+      "uk": "Канатна дорога підіймає відвідувачів на вершинний оглядовий майданчик над Анталійською затокою з краєвидами на узбережжя та гори Тавр. Чудове місце для заходу сонця, нагорі є кафе.",
+      "ar": "ينقل التلفريك الزوار إلى نقطة مشاهدة على القمة فوق خليج أنطاليا، مع إطلالة على الساحل وجبال طوروس. مكان جيد للغروب وفيه مقهى في الأعلى.",
+      "nl": "Een kabelbaan brengt bezoekers naar een uitkijkpunt op de top boven de Baai van Antalya, met uitzicht op de kust en het Taurusgebergte. Een mooie plek voor de zonsondergang, met een café bovenop."
     },
     "ozet": {
       "en": "Cable car to a summit viewpoint over Antalya Bay, good at sunset.",
       "de": "Seilbahn zu einem Gipfel-Aussichtspunkt über der Bucht von Antalya.",
       "ru": "Канатная дорога на смотровую вершину над заливом Антальи.",
-      "tr": "Antalya Körfezi'ne bakan zirve seyir noktasına teleferik."
+      "tr": "Antalya Körfezi'ne bakan zirve seyir noktasına teleferik.",
+      "pl": "Kolejka linowa na szczytowy punkt widokowy nad zatoką Antalyi, dobry o zachodzie słońca.",
+      "uk": "Канатна дорога на вершинний оглядовий майданчик над Анталійською затокою, чудово на заході сонця.",
+      "ar": "تلفريك إلى نقطة مشاهدة على القمة فوق خليج أنطاليا، جيد عند الغروب.",
+      "nl": "Kabelbaan naar een uitkijkpunt op de top boven de Baai van Antalya, mooi bij zonsondergang."
     },
     "best_time": {
       "en": "Around sunset; clear days give the best views.",
       "de": "Um den Sonnenuntergang; an klaren Tagen ist die Sicht am besten.",
       "ru": "Около заката; в ясные дни вид лучше всего.",
-      "tr": "Gün batımı civarı; açık günlerde manzara en iyisidir."
+      "tr": "Gün batımı civarı; açık günlerde manzara en iyisidir.",
+      "pl": "Około zachodu słońca; w pogodne dni widoki są najlepsze.",
+      "uk": "Близько заходу сонця; у ясні дні краєвиди найкращі.",
+      "ar": "حول وقت الغروب؛ وتكون الإطلالة أفضل في الأيام الصافية.",
+      "nl": "Rond zonsondergang; op heldere dagen is het uitzicht het best."
     },
     "getting_there": {
       "en": "West of the city. The exact base station location is not marked on this app's map – check an up-to-date map; taxi is simplest.",
       "de": "Westlich der Stadt. Die genaue Talstation ist in dieser App nicht auf der Karte markiert – aktuelle Karte prüfen; Taxi ist am einfachsten.",
       "ru": "К западу от города. Точное расположение нижней станции на карте приложения не отмечено – проверьте актуальную карту; проще всего такси.",
-      "tr": "Şehrin batısında. Alt istasyonun tam konumu bu uygulamanın haritasında işaretli değil; güncel bir haritaya bakın. Taksi en kolayıdır."
+      "tr": "Şehrin batısında. Alt istasyonun tam konumu bu uygulamanın haritasında işaretli değil; güncel bir haritaya bakın. Taksi en kolayıdır.",
+      "pl": "Na zachód od miasta. Dokładna lokalizacja stacji dolnej nie jest zaznaczona na mapie w tej aplikacji – sprawdź aktualną mapę; najprościej taksówką.",
+      "uk": "На захід від міста. Точне розташування нижньої станції не позначене на мапі цього застосунку — перевірте актуальну мапу; найпростіше таксі.",
+      "ar": "غرب المدينة. موقع المحطة السفلية بالضبط غير مُعلَّم على خريطة هذا التطبيق – راجع خريطة محدّثة؛ أبسط وسيلة تاكسي.",
+      "nl": "Ten westen van de stad. De exacte locatie van het dalstation staat niet op de kaart van deze app – raadpleeg een actuele kaart; taxi is het eenvoudigst."
     },
     "entry": {
       "fee": "paid",
@@ -1240,14 +1780,22 @@
         "en": "A ticket is required. Price and operating hours (including wind or weather closures) are not confirmed here.",
         "de": "Eine Fahrkarte ist nötig. Preis und Betriebszeiten (auch Wind- oder Wetterstopps) sind hier nicht bestätigt.",
         "ru": "Нужен билет. Цена и часы работы (включая остановки из-за ветра и погоды) здесь не подтверждены.",
-        "tr": "Bilet gereklidir. Fiyat ve çalışma saatleri (rüzgâr veya hava nedeniyle kapanmalar dâhil) burada doğrulanmadı."
+        "tr": "Bilet gereklidir. Fiyat ve çalışma saatleri (rüzgâr veya hava nedeniyle kapanmalar dâhil) burada doğrulanmadı.",
+        "pl": "Wymagany bilet. Cena i godziny działania (w tym zamknięcia z powodu wiatru lub pogody) nie są tu potwierdzone.",
+        "uk": "Потрібен квиток. Ціна й години роботи (зокрема закриття через вітер чи погоду) тут не підтверджені.",
+        "ar": "التذكرة مطلوبة. السعر وساعات التشغيل (بما فيها الإغلاق بسبب الرياح أو الطقس) غير مؤكدة هنا.",
+        "nl": "Een ticket is vereist. Prijs en openingstijden (inclusief sluiting door wind of weer) zijn hier niet bevestigd."
       }
     },
     "accessibility": {
       "en": "Cable car cabins and summit terrace; step-free access is not confirmed – ask the operator.",
       "de": "Seilbahnkabinen und Gipfelterrasse; stufenloser Zugang ist nicht bestätigt – beim Betreiber nachfragen.",
       "ru": "Кабины канатной дороги и верхняя терраса; безбарьерный доступ не подтверждён – уточните у оператора.",
-      "tr": "Teleferik kabinleri ve zirve terası; basamaksız erişim doğrulanmadı, işletmeciye sorun."
+      "tr": "Teleferik kabinleri ve zirve terası; basamaksız erişim doğrulanmadı, işletmeciye sorun.",
+      "pl": "Kabiny kolejki i taras na szczycie; dostęp bez schodów nie jest potwierdzony – zapytaj operatora.",
+      "uk": "Кабіни канатної дороги й тераса на вершині; безбар'єрний доступ не підтверджений — запитайте оператора.",
+      "ar": "مقصورات التلفريك وشرفة القمة؛ لم يُؤكَّد الوصول بلا درج – اسأل المشغّل.",
+      "nl": "Kabines van de kabelbaan en terras op de top; trapvrije toegang is niet bevestigd – vraag het de exploitant."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -1269,31 +1817,51 @@
       "en": "Lara Beach",
       "de": "Strand Lara",
       "ru": "Пляж Лара",
-      "tr": "Lara Plajı"
+      "tr": "Lara Plajı",
+      "pl": "Plaża Lara",
+      "uk": "Пляж Лара",
+      "ar": "شاطئ لارا",
+      "nl": "Strand Lara"
     },
     "summary": {
       "en": "A long, finer-sand beach east of the city, backed by a strip of large resort hotels. Some stretches are public, others belong to hotels; water entry is gradual.",
       "de": "Ein langer Strand mit feinerem Sand östlich der Stadt, dahinter eine Reihe großer Ferienhotels. Manche Abschnitte sind öffentlich, andere gehören zu Hotels; der Einstieg ins Wasser ist flach.",
       "ru": "Длинный пляж с более мелким песком к востоку от города, за ним – ряд больших курортных отелей. Часть участков общественная, часть принадлежит отелям; вход в воду пологий.",
-      "tr": "Şehrin doğusunda, arkasında büyük tatil otellerinin sıralandığı uzun, ince kumlu bir plaj. Bazı bölümler halka açık, bazıları otellere aittir; denize giriş yavaş derinleşir."
+      "tr": "Şehrin doğusunda, arkasında büyük tatil otellerinin sıralandığı uzun, ince kumlu bir plaj. Bazı bölümler halka açık, bazıları otellere aittir; denize giriş yavaş derinleşir.",
+      "pl": "Długa plaża z drobniejszym piaskiem na wschód od miasta, za którą ciągnie się pas dużych hoteli wypoczynkowych. Niektóre odcinki są publiczne, inne należą do hoteli; wejście do wody jest łagodne.",
+      "uk": "Довгий пляж із дрібнішим піском на схід від міста, за яким тягнеться смуга великих курортних готелів. Деякі ділянки громадські, інші належать готелям; заходження у воду пологе.",
+      "ar": "شاطئ طويل برمل أنعم شرق المدينة تقف خلفه سلسلة فنادق منتجعات كبيرة. بعض الأجزاء عامة وبعضها تابع للفنادق؛ والدخول إلى الماء تدريجي.",
+      "nl": "Een lang strand met fijner zand ten oosten van de stad, met een strook grote resorthotels erachter. Sommige stukken zijn openbaar, andere horen bij hotels; het water loopt geleidelijk af."
     },
     "ozet": {
       "en": "Long fine-sand beach east of the city, lined with resort hotels.",
       "de": "Langer Feinsandstrand östlich der Stadt, gesäumt von Resorthotels.",
       "ru": "Длинный пляж с мелким песком к востоку от города, вдоль курортных отелей.",
-      "tr": "Şehrin doğusunda ince kumlu uzun plaj; arkasında tatil otelleri."
+      "tr": "Şehrin doğusunda ince kumlu uzun plaj; arkasında tatil otelleri.",
+      "pl": "Długa plaża z drobnym piaskiem na wschód od miasta, wzdłuż której stoją hotele wypoczynkowe.",
+      "uk": "Довгий дрібнопіщаний пляж на схід від міста, уздовж якого стоять курортні готелі.",
+      "ar": "شاطئ طويل برمل ناعم شرق المدينة تصطف عليه فنادق المنتجعات.",
+      "nl": "Lang fijnzandig strand ten oosten van de stad met resorthotels langs de rand."
     },
     "best_time": {
       "en": "Mornings in summer; the sun is strong from late morning.",
       "de": "Im Sommer vormittags; die Sonne ist ab dem späten Vormittag stark.",
       "ru": "Летом – утром; с позднего утра солнце очень сильное.",
-      "tr": "Yazın sabah; öğleye doğru güneş çok güçlüdür."
+      "tr": "Yazın sabah; öğleye doğru güneş çok güçlüdür.",
+      "pl": "Rano latem; słońce jest silne od późnego przedpołudnia.",
+      "uk": "Зранку влітку; сонце сильне з пізнього ранку.",
+      "ar": "في الصباح صيفا؛ والشمس قوية منذ ما قبل الظهر.",
+      "nl": "'s Zomers in de ochtend; de zon is sterk vanaf de late ochtend."
     },
     "getting_there": {
       "en": "East of the centre. City bus or taxi – check the current line. Allow extra time in traffic.",
       "de": "Östlich des Zentrums. Stadtbus oder Taxi – aktuelle Linie prüfen. Im Verkehr mehr Zeit einplanen.",
       "ru": "К востоку от центра. Городской автобус или такси – уточните актуальную линию. В пробках закладывайте запас времени.",
-      "tr": "Merkezin doğusunda. Şehir otobüsü veya taksi; güncel hattı kontrol edin. Trafikte fazladan süre ayırın."
+      "tr": "Merkezin doğusunda. Şehir otobüsü veya taksi; güncel hattı kontrol edin. Trafikte fazladan süre ayırın.",
+      "pl": "Na wschód od centrum. Autobus miejski lub taksówka – sprawdź aktualną linię. Zaplanuj więcej czasu w korkach.",
+      "uk": "На схід від центру. Міський автобус або таксі — уточніть актуальну лінію. Закладайте додатковий час на затори.",
+      "ar": "شرق الوسط. حافلة المدينة أو تاكسي – تحقق من الخط الحالي. اترك وقتا إضافيا عند الازدحام.",
+      "nl": "Ten oosten van het centrum. Stadsbus of taxi – controleer de actuele lijn. Reken extra tijd bij verkeer."
     },
     "entry": {
       "fee": "varies",
@@ -1303,14 +1871,22 @@
         "en": "Public stretches are free; sunbeds, umbrellas and hotel beaches cost extra or are for guests only – not confirmed here.",
         "de": "Öffentliche Abschnitte sind kostenlos; Liegen, Schirme und Hotelstrände kosten extra oder sind Gästen vorbehalten – hier nicht bestätigt.",
         "ru": "Общественные участки бесплатны; лежаки, зонтики и пляжи отелей – за плату или только для гостей – здесь не подтверждено.",
-        "tr": "Halka açık bölümler ücretsizdir; şezlong, şemsiye ve otel plajları ücretli veya yalnızca konuklara özeldir; burada doğrulanmadı."
+        "tr": "Halka açık bölümler ücretsizdir; şezlong, şemsiye ve otel plajları ücretli veya yalnızca konuklara özeldir; burada doğrulanmadı.",
+        "pl": "Odcinki publiczne są bezpłatne; leżaki, parasole i plaże hotelowe kosztują dodatkowo lub są tylko dla gości – nie jest to tu potwierdzone.",
+        "uk": "Громадські ділянки безкоштовні; лежаки, парасолі та готельні пляжі коштують додатково або лише для гостей — тут не підтверджено.",
+        "ar": "الأجزاء العامة مجانية؛ مقاعد الاستلقاء والمظلات وشواطئ الفنادق برسوم إضافية أو لنزلائها فقط – غير مؤكد هنا.",
+        "nl": "Openbare stukken zijn gratis; ligbedden, parasols en hotelstranden kosten extra of zijn alleen voor gasten – hier niet bevestigd."
       }
     },
     "accessibility": {
       "en": "Sand is easier than pebbles for most visitors; access ramps vary by section – check locally.",
       "de": "Sand ist für die meisten Besucher leichter als Kiesel; Zugangsrampen sind je nach Abschnitt verschieden – vor Ort prüfen.",
       "ru": "Песок для большинства удобнее гальки; пандусы различаются по участкам – уточняйте на месте.",
-      "tr": "Çoğu ziyaretçi için kum, çakıldan kolaydır; erişim rampaları bölüme göre değişir, yerinde kontrol edin."
+      "tr": "Çoğu ziyaretçi için kum, çakıldan kolaydır; erişim rampaları bölüme göre değişir, yerinde kontrol edin.",
+      "pl": "Piasek jest dla większości odwiedzających łatwiejszy niż kamyki; rampy dojściowe różnią się w zależności od odcinka – sprawdź na miejscu.",
+      "uk": "Пісок для більшості відвідувачів зручніший за гальку; пандуси різняться залежно від ділянки — уточніть на місці.",
+      "ar": "الرمل أسهل من الحصى لمعظم الزوار؛ وتختلف المنحدرات المؤدية حسب الجزء – تحقق محليا.",
+      "nl": "Zand is voor de meeste bezoekers makkelijker dan kiezels; toegangshellingen verschillen per stuk – vraag het ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -1338,25 +1914,41 @@
       "en": "A resort town on the coast south-west of Antalya, set between the sea and forested mountains, with a marina, pebble beaches and a cable car up Tahtalı mountain nearby.",
       "de": "Ein Ferienort an der Küste südwestlich von Antalya zwischen Meer und bewaldeten Bergen, mit Yachthafen, Kieselstränden und einer Seilbahn auf den Berg Tahtalı in der Nähe.",
       "ru": "Курортный город на побережье к юго-западу от Антальи между морем и лесистыми горами: марина, галечные пляжи и канатная дорога на гору Тахталы поблизости.",
-      "tr": "Antalya'nın güneybatısında, deniz ile ormanlık dağlar arasında bir sahil tatil kasabası; marina, çakıl plajlar ve yakında Tahtalı Dağı'na çıkan bir teleferik vardır."
+      "tr": "Antalya'nın güneybatısında, deniz ile ormanlık dağlar arasında bir sahil tatil kasabası; marina, çakıl plajlar ve yakında Tahtalı Dağı'na çıkan bir teleferik vardır.",
+      "pl": "Kurort na wybrzeżu na południowy zachód od Antalyi, między morzem a zalesionymi górami, z mariną, kamienistymi plażami i pobliską kolejką linową na górę Tahtalı.",
+      "uk": "Курортне місто на узбережжі на південний захід від Анталії між морем і залісеними горами, з мариною, галечними пляжами та канатною дорогою на гору Тахталли поблизу.",
+      "ar": "بلدة منتجع على الساحل جنوب غرب أنطاليا بين البحر والجبال المشجّرة، فيها مرسى يخوت وشواطئ حصى وتلفريك إلى جبل تاختالي قريبا منها.",
+      "nl": "Een badplaats aan de kust ten zuidwesten van Antalya, tussen de zee en beboste bergen, met een jachthaven, kiezelstranden en in de buurt een kabelbaan naar de berg Tahtalı."
     },
     "ozet": {
       "en": "Resort town between sea and forested mountains, with a marina and a cable car.",
       "de": "Urlaubsort zwischen Meer und Wäldern mit Yachthafen und Seilbahn.",
       "ru": "Курорт между морем и лесистыми горами: марина и канатная дорога.",
-      "tr": "Deniz ile ormanlık dağlar arasında marinalı ve teleferikli tatil kasabası."
+      "tr": "Deniz ile ormanlık dağlar arasında marinalı ve teleferikli tatil kasabası.",
+      "pl": "Kurort między morzem a zalesionymi górami z mariną i kolejką linową.",
+      "uk": "Курортне місто між морем і залісеними горами з мариною та канатною дорогою.",
+      "ar": "بلدة منتجع بين البحر والجبال المشجّرة مع مرسى وتلفريك.",
+      "nl": "Badplaats tussen zee en beboste bergen, met jachthaven en kabelbaan."
     },
     "best_time": {
       "en": "Summer mornings for beaches; evenings for the waterfront.",
       "de": "Sommervormittage für Strände; abends für die Uferpromenade.",
       "ru": "Летом утром – пляжи; вечером – набережная.",
-      "tr": "Yazın sabah plajlar; akşam sahil yürüyüşü."
+      "tr": "Yazın sabah plajlar; akşam sahil yürüyüşü.",
+      "pl": "Letnie poranki na plaże; wieczory na nabrzeże.",
+      "uk": "Літні ранки — для пляжів; вечори — для набережної.",
+      "ar": "صباحات الصيف للشواطئ؛ والمساء لواجهة البحر.",
+      "nl": "Zomerochtenden voor de stranden; avonden voor de waterkant."
     },
     "getting_there": {
       "en": "About 40 km south-west of Antalya. Frequent minibuses and buses run along the coast road – check the current service.",
       "de": "Rund 40 km südwestlich von Antalya. Auf der Küstenstraße fahren häufig Minibusse und Busse – aktuelle Verbindung prüfen.",
       "ru": "Около 40 км к юго-западу от Антальи. По прибрежной дороге часто ходят маршрутки и автобусы – уточните актуальное сообщение.",
-      "tr": "Antalya'nın yaklaşık 40 km güneybatısında. Sahil yolunda sık minibüs ve otobüs seferleri vardır; güncel seferleri kontrol edin."
+      "tr": "Antalya'nın yaklaşık 40 km güneybatısında. Sahil yolunda sık minibüs ve otobüs seferleri vardır; güncel seferleri kontrol edin.",
+      "pl": "Około 40 km na południowy zachód od Antalyi. Częste minibusy i autobusy kursują drogą nadmorską – sprawdź aktualne połączenia.",
+      "uk": "Близько 40 км на південний захід від Анталії. Часті маршрутки й автобуси їздять прибережною дорогою — уточніть актуальний розклад.",
+      "ar": "نحو 40 كم جنوب غرب أنطاليا. تسير ميني باصات وحافلات كثيرة على الطريق الساحلي – تحقق من الخدمة الحالية.",
+      "nl": "Ongeveer 40 km ten zuidwesten van Antalya. Veel minibussen en bussen rijden langs de kustweg – controleer de actuele dienst."
     },
     "entry": {
       "fee": "varies",
@@ -1366,14 +1958,22 @@
         "en": "The town is free to explore; cable car, boat trips and beach clubs charge their own prices – not confirmed here.",
         "de": "Der Ort ist frei zugänglich; Seilbahn, Bootsfahrten und Beach-Clubs haben eigene Preise – hier nicht bestätigt.",
         "ru": "Город можно осматривать бесплатно; канатная дорога, лодочные прогулки и пляжные клубы имеют свои цены – здесь не подтверждено.",
-        "tr": "Kasaba serbestçe gezilir; teleferik, tekne turları ve plaj kulüpleri kendi fiyatlarını uygular; burada doğrulanmadı."
+        "tr": "Kasaba serbestçe gezilir; teleferik, tekne turları ve plaj kulüpleri kendi fiyatlarını uygular; burada doğrulanmadı.",
+        "pl": "Miasto można zwiedzać bezpłatnie; kolejka linowa, rejsy i plażowe kluby mają własne ceny – nie są tu potwierdzone.",
+        "uk": "Містом можна ходити безкоштовно; канатна дорога, катери й пляжні клуби мають власні ціни — тут не підтверджені.",
+        "ar": "استكشاف البلدة مجاني؛ التلفريك ورحلات القوارب والنوادي الشاطئية لها أسعارها – غير مؤكدة هنا.",
+        "nl": "De stad verkennen is gratis; kabelbaan, boottochten en strandclubs rekenen eigen prijzen – hier niet bevestigd."
       }
     },
     "accessibility": {
       "en": "Promenades are largely flat; beaches are pebbly. Check cable car accessibility with the operator.",
       "de": "Die Promenaden sind weitgehend eben; die Strände sind kieselig. Zugänglichkeit der Seilbahn beim Betreiber erfragen.",
       "ru": "Набережные в основном ровные; пляжи галечные. Доступность канатной дороги уточняйте у оператора.",
-      "tr": "Yürüyüş yolları büyük oranda düzdür; plajlar çakıllıdır. Teleferik erişilebilirliğini işletmeciye sorun."
+      "tr": "Yürüyüş yolları büyük oranda düzdür; plajlar çakıllıdır. Teleferik erişilebilirliğini işletmeciye sorun.",
+      "pl": "Promenady są w większości płaskie; plaże są kamieniste. Dostępność kolejki linowej sprawdź u operatora.",
+      "uk": "Набережні здебільшого рівні; пляжі галечні. Доступність канатної дороги уточніть в оператора.",
+      "ar": "الكورنيش مستوٍ في معظمه؛ والشواطئ حصوية. تحقق من إمكانية وصول التلفريك لدى المشغّل.",
+      "nl": "Promenades zijn grotendeels vlak; stranden zijn kiezelig. Vraag de exploitant naar de toegankelijkheid van de kabelbaan."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -1401,25 +2001,41 @@
       "en": "A relaxed harbour town in Lycia with whitewashed houses, small shops and cafés. A rock-cut Lycian tomb stands in the town, Greek island Meis is visible across the water, and the area is known for diving and boat trips.",
       "de": "Ein entspannter Hafenort in Lykien mit weiß getünchten Häusern, kleinen Läden und Cafés. Im Ort steht ein in den Fels gehauenes lykisches Grab, die griechische Insel Meis ist über das Wasser zu sehen, und die Gegend ist für Tauchen und Bootsfahrten bekannt.",
       "ru": "Спокойный портовый городок в Ликии с белёными домами, небольшими магазинами и кафе. В городе стоит высеченная в скале ликийская гробница, через воду виден греческий остров Мейс, а район известен дайвингом и морскими прогулками.",
-      "tr": "Likya'da beyaza boyalı evleri, küçük dükkânları ve kafeleriyle sakin bir liman kasabası. Kasabada kayaya oyulmuş bir Likya mezarı bulunur, denizin karşısında Yunan adası Meis görünür; çevre dalış ve tekne turlarıyla bilinir."
+      "tr": "Likya'da beyaza boyalı evleri, küçük dükkânları ve kafeleriyle sakin bir liman kasabası. Kasabada kayaya oyulmuş bir Likya mezarı bulunur, denizin karşısında Yunan adası Meis görünür; çevre dalış ve tekne turlarıyla bilinir.",
+      "pl": "Spokojne miasto portowe w Licji z pobielonymi domami, małymi sklepami i kawiarniami. W mieście stoi grobowiec licyjski wykuty w skale, po drugiej stronie wody widać grecką wyspę Meis, a okolica słynie z nurkowania i rejsów łodzią.",
+      "uk": "Спокійне портове містечко в Лікії з побіленими будинками, невеликими крамницями та кафе. У місті стоїть лікійська гробниця, висічена в скелі, через воду видно грецький острів Мейс, а околиці славляться дайвінгом і прогулянками на катерах.",
+      "ar": "بلدة ميناء هادئة في ليكيا فيها بيوت مطلية بالجير الأبيض ومتاجر صغيرة ومقاهٍ. تقف في البلدة مقبرة ليكية منحوتة في الصخر، وتُرى جزيرة ميس اليونانية عبر الماء، وتشتهر المنطقة بالغوص ورحلات القوارب.",
+      "nl": "Een ontspannen havenstadje in Lycië met witgekalkte huizen, kleine winkels en cafés. In het stadje staat een in de rots uitgehouwen Lycisch graf, het Griekse eiland Meis is te zien aan de overkant van het water, en de streek staat bekend om duiken en boottochten."
     },
     "ozet": {
       "en": "Relaxed Lycian harbour town with whitewashed houses and a rock-cut tomb.",
       "de": "Entspannter lykischer Hafenort mit weißen Häusern und einem Felsgrab.",
       "ru": "Спокойный ликийский порт с белыми домами и скальной гробницей.",
-      "tr": "Beyaz evleri ve kaya mezarıyla sakin Likya liman kasabası."
+      "tr": "Beyaz evleri ve kaya mezarıyla sakin Likya liman kasabası.",
+      "pl": "Spokojne licyjskie miasto portowe z pobielonymi domami i grobowcem wykutym w skale.",
+      "uk": "Спокійне лікійське портове місто з побіленими будинками та гробницею, висіченою в скелі.",
+      "ar": "بلدة ميناء ليكية هادئة فيها بيوت بيضاء ومقبرة منحوتة في الصخر.",
+      "nl": "Ontspannen Lycisch havenstadje met witgekalkte huizen en een rotsgraf."
     },
     "best_time": {
       "en": "Late spring and early autumn are comfortable; evenings are lovely on the harbour.",
       "de": "Später Frühling und früher Herbst sind angenehm; abends ist der Hafen besonders schön.",
       "ru": "Поздняя весна и ранняя осень комфортны; вечером в гавани особенно хорошо.",
-      "tr": "Geç ilkbahar ve erken sonbahar rahattır; akşamları liman çok güzeldir."
+      "tr": "Geç ilkbahar ve erken sonbahar rahattır; akşamları liman çok güzeldir.",
+      "pl": "Późna wiosna i wczesna jesień są komfortowe; wieczory w porcie są urocze.",
+      "uk": "Пізня весна й рання осінь комфортні; вечори в гавані чудові.",
+      "ar": "أواخر الربيع وأوائل الخريف مريحة؛ والمساء جميل على الميناء.",
+      "nl": "Late lente en vroege herfst zijn aangenaam; de avonden in de haven zijn mooi."
     },
     "getting_there": {
       "en": "About 165 km west of Antalya along a winding coast road. Intercity buses run to Kaş; allow a long journey or stay overnight.",
       "de": "Rund 165 km westlich von Antalya über eine kurvige Küstenstraße. Überlandbusse fahren nach Kaş; lange Fahrt einplanen oder übernachten.",
       "ru": "Около 165 км к западу от Антальи по извилистой прибрежной дороге. До Каша ходят междугородние автобусы; закладывайте долгий путь или останьтесь на ночь.",
-      "tr": "Antalya'nın kıvrımlı sahil yoluyla yaklaşık 165 km batısında. Şehirlerarası otobüsler Kaş'a gider; uzun yolculuğa hazırlıklı olun veya gecelemeyi düşünün."
+      "tr": "Antalya'nın kıvrımlı sahil yoluyla yaklaşık 165 km batısında. Şehirlerarası otobüsler Kaş'a gider; uzun yolculuğa hazırlıklı olun veya gecelemeyi düşünün.",
+      "pl": "Około 165 km na zachód od Antalyi krętą drogą nadmorską. Autobusy międzymiastowe kursują do Kaş; zaplanuj długą podróż lub nocleg.",
+      "uk": "Близько 165 км на захід від Анталії звивистою прибережною дорогою. Міжміські автобуси їздять до Каша; закладайте довгу дорогу або ночівлю.",
+      "ar": "نحو 165 كم غرب أنطاليا على طريق ساحلي متعرج. تسير حافلات بين المدن إلى قاش؛ خطط لرحلة طويلة أو للمبيت.",
+      "nl": "Ongeveer 165 km ten westen van Antalya langs een kronkelige kustweg. Intercitybussen rijden naar Kaş; reken op een lange reis of overnacht."
     },
     "entry": {
       "fee": "free",
@@ -1429,14 +2045,22 @@
         "en": "Exploring the town is free; boat trips, diving and museums have their own prices – not confirmed here.",
         "de": "Der Gang durch den Ort ist kostenlos; Bootsfahrten, Tauchen und Museen haben eigene Preise – hier nicht bestätigt.",
         "ru": "Прогулка по городку бесплатна; лодочные прогулки, дайвинг и музеи имеют свои цены – здесь не подтверждено.",
-        "tr": "Kasabayı gezmek ücretsizdir; tekne turları, dalış ve müzelerin kendi fiyatları vardır; burada doğrulanmadı."
+        "tr": "Kasabayı gezmek ücretsizdir; tekne turları, dalış ve müzelerin kendi fiyatları vardır; burada doğrulanmadı.",
+        "pl": "Zwiedzanie miasta jest bezpłatne; rejsy, nurkowanie i muzea mają własne ceny – nie są tu potwierdzone.",
+        "uk": "Огляд міста безкоштовний; катери, дайвінг і музеї мають власні ціни — тут не підтверджені.",
+        "ar": "استكشاف البلدة مجاني؛ رحلات القوارب والغوص والمتاحف لها أسعارها – غير مؤكدة هنا.",
+        "nl": "De stad verkennen is gratis; boottochten, duiken en musea rekenen eigen prijzen – hier niet bevestigd."
       }
     },
     "accessibility": {
       "en": "Hilly lanes and steps; the harbour area is flatter.",
       "de": "Hügelige Gassen und Stufen; der Hafenbereich ist flacher.",
       "ru": "Холмистые улочки и ступени; в районе гавани ровнее.",
-      "tr": "Tepelik sokaklar ve basamaklar; liman çevresi daha düzdür."
+      "tr": "Tepelik sokaklar ve basamaklar; liman çevresi daha düzdür.",
+      "pl": "Pagórkowate uliczki i schody; okolica portu jest bardziej płaska.",
+      "uk": "Горбисті вулички та сходи; район гавані рівніший.",
+      "ar": "أزقة تلالية ودرجات؛ منطقة الميناء أكثر استواء.",
+      "nl": "Heuvelachtige steegjes en trappen; het havengebied is vlakker."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -1458,31 +2082,51 @@
       "en": "Kaputaş Beach",
       "de": "Strand Kaputaş",
       "ru": "Пляж Капуташ",
-      "tr": "Kaputaş Plajı"
+      "tr": "Kaputaş Plajı",
+      "pl": "Plaża Kaputaş",
+      "uk": "Пляж Капуташ",
+      "ar": "شاطئ كابوتاش",
+      "nl": "Strand Kaputaş"
     },
     "summary": {
       "en": "A small sandy and pebbly cove with turquoise water between steep cliffs, on the coast road between Kalkan and Kaş. The beach lies below the road and is reached by a long staircase.",
       "de": "Eine kleine Bucht mit Sand und Kieseln und türkisfarbenem Wasser zwischen steilen Klippen, an der Küstenstraße zwischen Kalkan und Kaş. Der Strand liegt unterhalb der Straße und ist über eine lange Treppe erreichbar.",
       "ru": "Небольшая песчано-галечная бухта с бирюзовой водой между крутыми скалами, на прибрежной дороге между Калканом и Кашем. Пляж расположен ниже дороги, к нему ведёт длинная лестница.",
-      "tr": "Kalkan ile Kaş arasındaki sahil yolunda, dik kayalıklar arasında turkuaz sulu, kum ve çakıllı küçük bir koy. Plaj yolun altında yer alır ve uzun bir merdivenle inilir."
+      "tr": "Kalkan ile Kaş arasındaki sahil yolunda, dik kayalıklar arasında turkuaz sulu, kum ve çakıllı küçük bir koy. Plaj yolun altında yer alır ve uzun bir merdivenle inilir.",
+      "pl": "Mała piaszczysto-kamienista zatoczka z turkusową wodą między stromymi klifami, przy drodze nadmorskiej między Kalkanem a Kaş. Plaża leży poniżej drogi, a dochodzi się do niej długimi schodami.",
+      "uk": "Невелика піщано-галечна бухта з бірюзовою водою між крутими скелями біля прибережної дороги між Калканом і Кашем. Пляж лежить нижче за дорогу, до нього веде довга сходи.",
+      "ar": "خليج صغير من الرمل والحصى بمياه فيروزية بين منحدرات شديدة، على الطريق الساحلي بين كالكان وقاش. يقع الشاطئ أسفل الطريق ويُوصل إليه بسلّم طويل.",
+      "nl": "Een kleine zand- en kiezelbaai met turkoois water tussen steile kliffen, aan de kustweg tussen Kalkan en Kaş. Het strand ligt onder de weg en je bereikt het via een lange trap."
     },
     "ozet": {
       "en": "Small turquoise cove between steep cliffs on the Kalkan–Kaş coast road.",
       "de": "Kleine türkisfarbene Bucht zwischen Steilklippen an der Küstenstraße Kalkan–Kaş.",
       "ru": "Небольшая бирюзовая бухта между скал у дороги Калкан–Каш.",
-      "tr": "Kalkan–Kaş sahil yolunda dik kayalar arasında turkuaz küçük koy."
+      "tr": "Kalkan–Kaş sahil yolunda dik kayalar arasında turkuaz küçük koy.",
+      "pl": "Mała turkusowa zatoczka między stromymi klifami przy drodze nadmorskiej Kalkan–Kaş.",
+      "uk": "Невелика бірюзова бухта між крутими скелями на прибережній дорозі Калкан–Каш.",
+      "ar": "خليج صغير فيروزي بين منحدرات شديدة على الطريق الساحلي كالكان–قاش.",
+      "nl": "Kleine turquoise baai tussen steile kliffen aan de kustweg Kalkan–Kaş."
     },
     "best_time": {
       "en": "Early morning or late afternoon – it fills up fast in summer.",
       "de": "Früh am Morgen oder später Nachmittag – im Sommer wird es schnell voll.",
       "ru": "Рано утром или поздно днём – летом быстро заполняется.",
-      "tr": "Sabah erken veya geç öğleden sonra; yazın çabuk dolar."
+      "tr": "Sabah erken veya geç öğleden sonra; yazın çabuk dolar.",
+      "pl": "Wcześnie rano lub późnym popołudniem – latem szybko się zapełnia.",
+      "uk": "Рано вранці або пізно вдень — улітку швидко заповнюється.",
+      "ar": "في الصباح الباكر أو أواخر العصر – يمتلئ بسرعة صيفا.",
+      "nl": "Vroeg in de ochtend of laat in de middag – in de zomer loopt het snel vol."
     },
     "getting_there": {
       "en": "On the coast road between Kalkan and Kaş. Intercity minibuses can stop at the roadside – tell the driver in advance; or rent a car or taxi.",
       "de": "An der Küstenstraße zwischen Kalkan und Kaş. Überland-Minibusse können an der Straße halten – sagen Sie es dem Fahrer vorher; oder Mietwagen bzw. Taxi.",
       "ru": "На прибрежной дороге между Калканом и Кашем. Междугородние маршрутки могут остановиться у дороги – предупредите водителя заранее; либо аренда авто или такси.",
-      "tr": "Kalkan ile Kaş arasındaki sahil yolunda. Şehirlerarası minibüsler yol kenarında durabilir; şoföre önceden söyleyin. Kiralık araç veya taksi de olur."
+      "tr": "Kalkan ile Kaş arasındaki sahil yolunda. Şehirlerarası minibüsler yol kenarında durabilir; şoföre önceden söyleyin. Kiralık araç veya taksi de olur.",
+      "pl": "Przy drodze nadmorskiej między Kalkanem a Kaş. Minibusy międzymiastowe mogą zatrzymać się przy drodze – powiedz kierowcy wcześniej; lub wynajęty samochód albo taksówka.",
+      "uk": "На прибережній дорозі між Калканом і Кашем. Міжміські маршрутки можуть зупинитися біля дороги — скажіть водієві заздалегідь; або орендуйте авто чи візьміть таксі.",
+      "ar": "على الطريق الساحلي بين كالكان وقاش. قد تتوقف الميني باصات بين المدن على جانب الطريق – أخبر السائق مسبقا؛ أو استأجر سيارة أو خذ تاكسي.",
+      "nl": "Aan de kustweg tussen Kalkan en Kaş. Intercityminibussen kunnen langs de weg stoppen – zeg het de chauffeur vooraf; of huur een auto of neem een taxi."
     },
     "entry": {
       "fee": "varies",
@@ -1492,14 +2136,22 @@
         "en": "Beach access may be free, with paid sunbeds or parking nearby – not confirmed here.",
         "de": "Der Strandzugang kann kostenlos sein, mit kostenpflichtigen Liegen oder Parkplätzen in der Nähe – hier nicht bestätigt.",
         "ru": "Вход на пляж может быть бесплатным, при этом лежаки или парковка рядом – платные – здесь не подтверждено.",
-        "tr": "Plaja giriş ücretsiz olabilir; yakında ücretli şezlong veya otopark bulunabilir; burada doğrulanmadı."
+        "tr": "Plaja giriş ücretsiz olabilir; yakında ücretli şezlong veya otopark bulunabilir; burada doğrulanmadı.",
+        "pl": "Wstęp na plażę może być bezpłatny, z płatnymi leżakami lub parkingiem w pobliżu – nie jest to tu potwierdzone.",
+        "uk": "Вхід на пляж може бути безкоштовним, із платними лежаками чи парковкою поруч — тут не підтверджено.",
+        "ar": "قد يكون الدخول إلى الشاطئ مجانيا مع مقاعد استلقاء أو مواقف سيارات بمقابل قريبة – غير مؤكد هنا.",
+        "nl": "Toegang tot het strand kan gratis zijn, met betaalde ligbedden of parkeren in de buurt – hier niet bevestigd."
       }
     },
     "accessibility": {
       "en": "Reached by a long steep staircase; not suitable for wheelchairs or people with limited mobility. Climbing back up in the heat is tiring.",
       "de": "Erreichbar über eine lange, steile Treppe; nicht für Rollstühle oder eingeschränkte Mobilität geeignet. Der Rückweg nach oben ist in der Hitze anstrengend.",
       "ru": "Спуск по длинной крутой лестнице; не подходит для колясок и людей с ограниченной подвижностью. Подъём обратно в жару утомителен.",
-      "tr": "Uzun, dik bir merdivenle inilir; tekerlekli sandalye ve hareket kısıtlılığı olanlar için uygun değil. Sıcakta geri çıkmak yorucudur."
+      "tr": "Uzun, dik bir merdivenle inilir; tekerlekli sandalye ve hareket kısıtlılığı olanlar için uygun değil. Sıcakta geri çıkmak yorucudur.",
+      "pl": "Dojście długimi stromymi schodami; nie nadaje się dla wózków inwalidzkich ani osób o ograniczonej sprawności. Wspinaczka z powrotem w upale jest męcząca.",
+      "uk": "До пляжу веде довга крута сходи; не підходить для інвалідних візків і людей з обмеженою рухливістю. Підйом назад у спеку стомлює.",
+      "ar": "يُوصل إليه بسلّم طويل شديد الانحدار؛ غير مناسب للكراسي المتحركة وذوي الحركة المحدودة. الصعود عائدا في الحر مرهق.",
+      "nl": "Je bereikt het via een lange steile trap; niet geschikt voor rolstoelen of mensen met beperkte mobiliteit. Terugklimmen in de hitte is vermoeiend."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,

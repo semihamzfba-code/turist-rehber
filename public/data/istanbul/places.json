@@ -15,31 +15,51 @@
       "en": "Sultanahmet (Old City)",
       "de": "Sultanahmet (Altstadt)",
       "ru": "Султанахмет (Старый город)",
-      "tr": "Sultanahmet (Tarihî Yarımada)"
+      "tr": "Sultanahmet (Tarihî Yarımada)",
+      "pl": "Sułtanahmet (Stare Miasto)",
+      "uk": "Султанахмет (Старе місто)",
+      "ar": "السلطان أحمد (المدينة القديمة)",
+      "nl": "Sultanahmet (oude stad)"
     },
     "summary": {
       "en": "The historic heart of Istanbul on a hill between the Bosphorus and the Golden Horn. Hagia Sophia, the Blue Mosque, Topkapı Palace and the Basilica Cistern are all within walking distance, so it is the natural first day.",
       "de": "Das historische Herz Istanbuls auf einem Hügel zwischen Bosporus und Goldenem Horn. Hagia Sophia, Blaue Moschee, Topkapı-Palast und Basilika-Zisterne liegen in Gehweite – der natürliche Start für den ersten Tag.",
       "ru": "Исторический центр Стамбула на холме между Босфором и Золотым Рогом. Святая София, Голубая мечеть, дворец Топкапы и цистерна Базилика находятся в пешей доступности – естественное начало первого дня.",
-      "tr": "Boğaz ile Haliç arasındaki bir tepede İstanbul'un tarihî kalbi. Ayasofya, Sultanahmet Camii, Topkapı Sarayı ve Yerebatan Sarnıcı yürüme mesafesindedir; ilk gün için en doğal başlangıçtır."
+      "tr": "Boğaz ile Haliç arasındaki bir tepede İstanbul'un tarihî kalbi. Ayasofya, Sultanahmet Camii, Topkapı Sarayı ve Yerebatan Sarnıcı yürüme mesafesindedir; ilk gün için en doğal başlangıçtır.",
+      "pl": "Historyczne serce Stambułu na wzgórzu między Bosforem a Złotym Rogiem. Hagia Sophia, Błękitny Meczet, Pałac Topkapı i Cysterna Bazyliki są w zasięgu spaceru, więc to naturalny pierwszy dzień.",
+      "uk": "Історичне серце Стамбула на пагорбі між Босфором і Золотим Рогом. Свята Софія, Блакитна мечеть, палац Топкапи та Цистерна Базиліка — все в межах пішої досяжності, тож це природний перший день.",
+      "ar": "القلب التاريخي لإسطنبول على تل بين البوسفور والقرن الذهبي. آيا صوفيا والمسجد الأزرق وقصر طوب قابي وصهريج البازيليك كلها على مسافة سير، فهو يوم أول طبيعي.",
+      "nl": "Het historische hart van Istanbul op een heuvel tussen de Bosporus en de Gouden Hoorn. De Hagia Sophia, de Blauwe Moskee, het Topkapı-paleis en de Basilica Cisterne liggen allemaal op loopafstand, dus dit is de natuurlijke eerste dag."
     },
     "ozet": {
       "en": "Historic heart of Istanbul with Hagia Sophia, the Blue Mosque and Topkapı.",
       "de": "Historisches Herz Istanbuls mit Hagia Sophia, Blauer Moschee und Topkapı.",
       "ru": "Исторический центр Стамбула: Айя-София, Голубая мечеть и Топкапы.",
-      "tr": "İstanbul'un tarihî kalbi: Ayasofya, Sultanahmet Camii ve Topkapı."
+      "tr": "İstanbul'un tarihî kalbi: Ayasofya, Sultanahmet Camii ve Topkapı.",
+      "pl": "Historyczne serce Stambułu z Hagią Sophią, Błękitnym Meczetem i Topkapı.",
+      "uk": "Історичне серце Стамбула зі Святою Софією, Блакитною мечеттю та Топкапи.",
+      "ar": "القلب التاريخي لإسطنبول فيه آيا صوفيا والمسجد الأزرق وطوب قابي.",
+      "nl": "Historisch hart van Istanbul met de Hagia Sophia, de Blauwe Moskee en Topkapı."
     },
     "best_time": {
       "en": "Go early; tour groups arrive from mid-morning.",
       "de": "Früh kommen; Reisegruppen treffen ab dem späten Vormittag ein.",
       "ru": "Приходите рано: туристические группы приезжают ближе к полудню.",
-      "tr": "Erken gidin; tur grupları sabahın ilerleyen saatlerinde gelir."
+      "tr": "Erken gidin; tur grupları sabahın ilerleyen saatlerinde gelir.",
+      "pl": "Jedź wcześnie; grupy wycieczkowe przyjeżdżają od połowy przedpołudnia.",
+      "uk": "Їдьте рано; туристичні групи приїздять із середини ранку.",
+      "ar": "اذهب مبكرا؛ تصل المجموعات السياحية من منتصف الصباح.",
+      "nl": "Ga vroeg; touringcargroepen arriveren vanaf halverwege de ochtend."
     },
     "getting_there": {
       "en": "Tram line T1 to the Sultanahmet stop; the tram runs along the old city.",
       "de": "Straßenbahnlinie T1 bis zur Haltestelle Sultanahmet.",
       "ru": "Трамвай T1 до остановки Sultanahmet.",
-      "tr": "T1 tramvayı ile Sultanahmet durağına gidin."
+      "tr": "T1 tramvayı ile Sultanahmet durağına gidin.",
+      "pl": "Linia tramwajowa T1 do przystanku Sultanahmet; tramwaj jedzie wzdłuż starego miasta.",
+      "uk": "Трамвайна лінія T1 до зупинки Султанахмет; трамвай іде вздовж старого міста.",
+      "ar": "خط الترام T1 إلى محطة السلطان أحمد؛ يسير الترام على امتداد المدينة القديمة.",
+      "nl": "Tramlijn T1 naar de halte Sultanahmet; de tram rijdt langs de oude stad."
     },
     "entry": {
       "fee": "free",
@@ -49,14 +69,22 @@
         "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
         "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
         "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
-        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin.",
+        "pl": "Wstęp bezpłatny. Godziny otwarcia i ewentualne dodatkowe opłaty nie są tu potwierdzone – sprawdź na miejscu.",
+        "uk": "Вхід безкоштовний. Години роботи й можливі додаткові збори тут не підтверджені — уточніть на місці.",
+        "ar": "الدخول مجاني. ساعات العمل وأي رسوم إضافية غير مؤكدة هنا – تحقق محليا.",
+        "nl": "Gratis toegang. Openingstijden en eventuele extra kosten zijn hier niet bevestigd – vraag het ter plaatse."
       }
     },
     "accessibility": {
       "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
       "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
       "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
-      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin.",
+      "pl": "Nierówny kamienny bruk, pochyłości i schody są powszechne; załóż solidne buty. Dostęp bez schodów jest ograniczony – sprawdź na miejscu.",
+      "uk": "Нерівна кам'яна бруківка, схили й сходи трапляються часто; взуйте міцне взуття. Безбар'єрний доступ обмежений — уточніть на місці.",
+      "ar": "الرصف الحجري غير المستوي والمنحدرات والدرجات شائعة؛ ارتدِ حذاء متينا. الوصول بلا درج محدود – تحقق محليا.",
+      "nl": "Ongelijke stenen bestrating, hellingen en trappen komen veel voor; draag stevige schoenen. Trapvrije toegang is beperkt – vraag het ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -78,31 +106,51 @@
       "en": "Hagia Sophia",
       "de": "Hagia Sophia (Ayasofya)",
       "ru": "Святая София (Айя-София)",
-      "tr": "Ayasofya"
+      "tr": "Ayasofya",
+      "pl": "Hagia Sophia",
+      "uk": "Свята Софія",
+      "ar": "آيا صوفيا",
+      "nl": "Hagia Sophia"
     },
     "summary": {
       "en": "A sixth-century church that became a mosque and then a museum, and is again a working mosque. The huge dome and the layers of Byzantine and Ottoman decoration are among the most impressive interiors in the world.",
       "de": "Eine Kirche aus dem 6. Jahrhundert, die zur Moschee, dann zum Museum und heute wieder zur aktiven Moschee wurde. Die riesige Kuppel und die Schichten byzantinischer und osmanischer Ausstattung gehören zu den beeindruckendsten Innenräumen der Welt.",
       "ru": "Церковь VI века, ставшая мечетью, затем музеем и снова действующей мечетью. Огромный купол и слои византийского и османского убранства – один из самых впечатляющих интерьеров мира.",
-      "tr": "6. yüzyılda yapılan, camiye, sonra müzeye dönüşen ve bugün yeniden ibadete açık olan bir yapı. Dev kubbe ve Bizans ile Osmanlı süslemelerinin katmanları dünyanın en etkileyici iç mekânlarından biridir."
+      "tr": "6. yüzyılda yapılan, camiye, sonra müzeye dönüşen ve bugün yeniden ibadete açık olan bir yapı. Dev kubbe ve Bizans ile Osmanlı süslemelerinin katmanları dünyanın en etkileyici iç mekânlarından biridir.",
+      "pl": "Kościół z VI wieku, który stał się meczetem, potem muzeum, a dziś znów jest czynnym meczetem. Ogromna kopuła i warstwy bizantyjskiej i osmańskiej dekoracji to jedne z najbardziej imponujących wnętrz na świecie.",
+      "uk": "Церква VI століття, що стала мечеттю, потім музеєм, а нині знову є діючою мечеттю. Величезний купол і нашарування візантійського та османського декору — одні з найвражаючіших інтер'єрів у світі.",
+      "ar": "كنيسة من القرن السادس صارت مسجدا ثم متحفا ثم عادت مسجدا عاملا. القبة الضخمة وطبقات الزخارف البيزنطية والعثمانية من أروع الأبهاء في العالم.",
+      "nl": "Een kerk uit de zesde eeuw die een moskee werd, toen een museum en nu weer een werkende moskee is. De enorme koepel en de lagen Byzantijnse en Ottomaanse decoratie behoren tot de indrukwekkendste interieurs ter wereld."
     },
     "ozet": {
       "en": "Sixth-century Byzantine landmark with a huge dome, now a working mosque.",
       "de": "Byzantinisches Bauwerk des 6. Jh. mit riesiger Kuppel, heute Moschee.",
       "ru": "Византийский храм VI века с огромным куполом, ныне действующая мечеть.",
-      "tr": "Dev kubbeli 6. yüzyıl Bizans eseri; bugün ibadete açık cami."
+      "tr": "Dev kubbeli 6. yüzyıl Bizans eseri; bugün ibadete açık cami.",
+      "pl": "Bizantyjski zabytek z VI wieku z ogromną kopułą, obecnie czynny meczet.",
+      "uk": "Візантійська пам'ятка VI століття з величезним куполом, нині діюча мечеть.",
+      "ar": "معلم بيزنطي من القرن السادس بقبة ضخمة وهو اليوم مسجد عامل.",
+      "nl": "Byzantijns monument uit de zesde eeuw met een enorme koepel, nu een werkende moskee."
     },
     "best_time": {
       "en": "Early morning; avoid prayer times and Friday midday.",
       "de": "Früh am Morgen; Gebetszeiten und Freitagmittag meiden.",
       "ru": "Рано утром; избегайте времени молитв и полудня в пятницу.",
-      "tr": "Sabah erken; ibadet saatlerinden ve cuma öğlesinden kaçının."
+      "tr": "Sabah erken; ibadet saatlerinden ve cuma öğlesinden kaçının.",
+      "pl": "Wcześnie rano; unikaj godzin modlitwy i piątkowego południa.",
+      "uk": "Рано вранці; уникайте часу молитви та п'ятничного полудня.",
+      "ar": "في الصباح الباكر؛ تجنب أوقات الصلاة وظهر الجمعة.",
+      "nl": "Vroeg in de ochtend; vermijd gebedstijden en vrijdagmiddag."
     },
     "getting_there": {
       "en": "Walk from the Sultanahmet tram stop (a few minutes). Rules for visitors and fees have changed in recent years – check the official source.",
       "de": "Zu Fuß von der Haltestelle Sultanahmet (wenige Minuten). Regeln und Gebühren für Besucher haben sich in den letzten Jahren geändert – offizielle Quelle prüfen.",
       "ru": "Пешком от остановки трамвая Sultanahmet (несколько минут). Правила для посетителей и плата в последние годы менялись – проверьте официальный источник.",
-      "tr": "Sultanahmet tramvay durağından yürüyerek birkaç dakika. Ziyaretçi kuralları ve ücretler son yıllarda değişti; resmî kaynağı kontrol edin."
+      "tr": "Sultanahmet tramvay durağından yürüyerek birkaç dakika. Ziyaretçi kuralları ve ücretler son yıllarda değişti; resmî kaynağı kontrol edin.",
+      "pl": "Spacer od przystanku tramwajowego Sultanahmet (kilka minut). Zasady dla zwiedzających i opłaty zmieniały się w ostatnich latach – sprawdź oficjalne źródło.",
+      "uk": "Пішки від трамвайної зупинки Султанахмет (кілька хвилин). Правила для відвідувачів і плата змінювалися останніми роками — перевірте офіційне джерело.",
+      "ar": "سيرا من محطة ترام السلطان أحمد (بضع دقائق). تغيرت قواعد الزوار والرسوم في السنوات الأخيرة – تحقق من المصدر الرسمي.",
+      "nl": "Loop vanaf de tramhalte Sultanahmet (een paar minuten). Regels voor bezoekers en kosten zijn de afgelopen jaren veranderd – controleer de officiële bron."
     },
     "entry": {
       "fee": "varies",
@@ -112,14 +160,22 @@
         "en": "Access and costs depend on what you choose (entry, tours, activities). Nothing is confirmed here – check locally and compare offers.",
         "de": "Zugang und Kosten hängen davon ab, was Sie wählen (Eintritt, Touren, Aktivitäten). Nichts ist hier bestätigt – vor Ort prüfen und Angebote vergleichen.",
         "ru": "Доступ и расходы зависят от выбора (вход, экскурсии, активности). Здесь ничего не подтверждено – уточните на месте и сравните предложения.",
-        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın."
+        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın.",
+        "pl": "Dostęp i koszty zależą od tego, co wybierzesz (wstęp, wycieczki, atrakcje). Nic nie jest tu potwierdzone – sprawdź na miejscu i porównaj oferty.",
+        "uk": "Доступ і вартість залежать від вашого вибору (вхід, екскурсії, активності). Тут нічого не підтверджено — уточніть на місці й порівняйте пропозиції.",
+        "ar": "يعتمد الوصول والتكلفة على ما تختاره (الدخول والجولات والأنشطة). لا شيء مؤكد هنا – تحقق محليا وقارن العروض.",
+        "nl": "Toegang en kosten hangen af van je keuze (entree, excursies, activiteiten). Niets is hier bevestigd – vraag het ter plaatse en vergelijk aanbiedingen."
       }
     },
     "accessibility": {
       "en": "Mosques are usually reachable by a few steps; shoes come off at the entrance. Step-free access varies – ask on site.",
       "de": "Moscheen sind meist über einige Stufen erreichbar; Schuhe werden am Eingang ausgezogen. Stufenloser Zugang ist unterschiedlich – vor Ort fragen.",
       "ru": "К мечетям обычно ведут несколько ступеней; обувь снимают у входа. Доступ без ступеней различается – спросите на месте.",
-      "tr": "Camilere genellikle birkaç basamakla çıkılır; ayakkabılar girişte çıkarılır. Basamaksız erişim değişir; yerinde sorun."
+      "tr": "Camilere genellikle birkaç basamakla çıkılır; ayakkabılar girişte çıkarılır. Basamaksız erişim değişir; yerinde sorun.",
+      "pl": "Do meczetów zwykle prowadzi kilka stopni; buty zdejmuje się przy wejściu. Dostęp bez schodów bywa różny – zapytaj na miejscu.",
+      "uk": "До мечетей зазвичай ведуть кілька сходинок; взуття знімають біля входу. Безбар'єрний доступ різний — уточніть на місці.",
+      "ar": "يُوصل إلى المساجد عادة بدرجات قليلة؛ ويُخلع الحذاء عند المدخل. يختلف الوصول بلا درج – اسأل في الموقع.",
+      "nl": "Moskeeën zijn meestal via een paar treden bereikbaar; schoenen gaan bij de ingang uit. Trapvrije toegang verschilt – vraag het ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -141,31 +197,51 @@
       "en": "Blue Mosque (Sultanahmet Mosque)",
       "de": "Blaue Moschee (Sultanahmet-Moschee)",
       "ru": "Голубая мечеть (мечеть Султанахмет)",
-      "tr": "Sultanahmet Camii (Mavi Cami)"
+      "tr": "Sultanahmet Camii (Mavi Cami)",
+      "pl": "Błękitny Meczet (Meczet Sułtanahmeta)",
+      "uk": "Блакитна мечеть (мечеть Султанахмет)",
+      "ar": "المسجد الأزرق (جامع السلطان أحمد)",
+      "nl": "Blauwe Moskee (Sultanahmet-moskee)"
     },
     "summary": {
       "en": "An early seventeenth-century imperial mosque with six minarets and thousands of blue İznik tiles inside. It is a working mosque, so visitors are welcome outside prayer times and must dress modestly.",
       "de": "Eine kaiserliche Moschee aus dem frühen 17. Jahrhundert mit sechs Minaretten und Tausenden blauer İznik-Fliesen im Inneren. Es ist eine aktive Moschee: Besucher sind außerhalb der Gebetszeiten willkommen und müssen angemessen gekleidet sein.",
       "ru": "Императорская мечеть начала XVII века с шестью минаретами и тысячами голубых изникских изразцов внутри. Мечеть действующая: посетители допускаются вне времени молитв и должны быть скромно одеты.",
-      "tr": "17. yüzyıl başından kalma, altı minareli ve içinde binlerce mavi İznik çinisi bulunan bir selatin camisi. İbadete açıktır; ziyaretçiler ibadet saatleri dışında gelebilir ve mütevazı giyinmelidir."
+      "tr": "17. yüzyıl başından kalma, altı minareli ve içinde binlerce mavi İznik çinisi bulunan bir selatin camisi. İbadete açıktır; ziyaretçiler ibadet saatleri dışında gelebilir ve mütevazı giyinmelidir.",
+      "pl": "Cesarski meczet z początku XVII wieku z sześcioma minaretami i tysiącami niebieskich płytek z Iznik w środku. To czynny meczet, więc zwiedzający są mile widziani poza godzinami modlitwy i muszą skromnie się ubrać.",
+      "uk": "Імператорська мечеть початку XVII століття з шістьма мінаретами й тисячами блакитних ізнікських плиток усередині. Це діюча мечеть, тож відвідувачі вітаються поза часом молитви й мають скромно одягатися.",
+      "ar": "جامع سلطاني من أوائل القرن السابع عشر له ست مآذن وآلاف البلاطات الزرقاء من إزنيق في الداخل. هو مسجد عامل، فالزوار مرحَّب بهم خارج أوقات الصلاة ويجب أن يرتدوا ملابس محتشمة.",
+      "nl": "Een keizerlijke moskee uit het begin van de zeventiende eeuw met zes minaretten en duizenden blauwe İznik-tegels binnen. Het is een werkende moskee, dus bezoekers zijn welkom buiten de gebedstijden en moeten zich bescheiden kleden."
     },
     "ozet": {
       "en": "Imperial mosque with six minarets and thousands of blue İznik tiles.",
       "de": "Kaisermoschee mit sechs Minaretten und tausenden blauen İznik-Fliesen.",
       "ru": "Султанская мечеть с шестью минаретами и тысячами голубых изникских плиток.",
-      "tr": "Altı minareli, binlerce mavi İznik çinili sultan camii."
+      "tr": "Altı minareli, binlerce mavi İznik çinili sultan camii.",
+      "pl": "Cesarski meczet z sześcioma minaretami i tysiącami niebieskich płytek z Iznik.",
+      "uk": "Імператорська мечеть із шістьма мінаретами й тисячами блакитних ізнікських плиток.",
+      "ar": "جامع سلطاني بست مآذن وآلاف البلاطات الزرقاء من إزنيق.",
+      "nl": "Keizerlijke moskee met zes minaretten en duizenden blauwe İznik-tegels."
     },
     "best_time": {
       "en": "Between prayers; the mosque closes to visitors at prayer times.",
       "de": "Zwischen den Gebeten; zu den Gebetszeiten ist sie für Besucher geschlossen.",
       "ru": "Между молитвами: во время молитв мечеть закрыта для посетителей.",
-      "tr": "Namaz aralarında; ibadet saatlerinde ziyarete kapalıdır."
+      "tr": "Namaz aralarında; ibadet saatlerinde ziyarete kapalıdır.",
+      "pl": "Między modlitwami; w czasie modlitw meczet jest zamknięty dla zwiedzających.",
+      "uk": "Між молитвами; під час молитов мечеть закрита для відвідувачів.",
+      "ar": "بين الصلوات؛ يُغلق المسجد أمام الزوار في أوقات الصلاة.",
+      "nl": "Tussen de gebeden door; de moskee is tijdens gebedstijden gesloten voor bezoekers."
     },
     "getting_there": {
       "en": "Next to Sultanahmet tram stop; the visitor entrance is on the park side. Parts may be under restoration – check locally.",
       "de": "Direkt an der Haltestelle Sultanahmet; der Besuchereingang liegt auf der Parkseite. Teile können restauriert werden – vor Ort prüfen.",
       "ru": "Рядом с остановкой Sultanahmet; вход для посетителей со стороны парка. Часть здания может быть на реставрации – уточните на месте.",
-      "tr": "Sultanahmet durağının hemen yanında; ziyaretçi girişi park tarafındadır. Bazı bölümler restorasyonda olabilir; yerinde kontrol edin."
+      "tr": "Sultanahmet durağının hemen yanında; ziyaretçi girişi park tarafındadır. Bazı bölümler restorasyonda olabilir; yerinde kontrol edin.",
+      "pl": "Obok przystanku tramwajowego Sultanahmet; wejście dla zwiedzających jest od strony parku. Części mogą być w renowacji – sprawdź na miejscu.",
+      "uk": "Поруч із трамвайною зупинкою Султанахмет; вхід для відвідувачів — з боку парку. Деякі частини можуть реставруватися — уточніть на місці.",
+      "ar": "بجوار محطة ترام السلطان أحمد؛ مدخل الزوار من جهة الحديقة. قد تكون أجزاء منه قيد الترميم – تحقق محليا.",
+      "nl": "Naast de tramhalte Sultanahmet; de bezoekersingang is aan de parkzijde. Delen kunnen in restauratie zijn – vraag het ter plaatse."
     },
     "entry": {
       "fee": "free",
@@ -175,14 +251,22 @@
         "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
         "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
         "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
-        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin.",
+        "pl": "Wstęp bezpłatny. Godziny otwarcia i ewentualne dodatkowe opłaty nie są tu potwierdzone – sprawdź na miejscu.",
+        "uk": "Вхід безкоштовний. Години роботи й можливі додаткові збори тут не підтверджені — уточніть на місці.",
+        "ar": "الدخول مجاني. ساعات العمل وأي رسوم إضافية غير مؤكدة هنا – تحقق محليا.",
+        "nl": "Gratis toegang. Openingstijden en eventuele extra kosten zijn hier niet bevestigd – vraag het ter plaatse."
       }
     },
     "accessibility": {
       "en": "Mosques are usually reachable by a few steps; shoes come off at the entrance. Step-free access varies – ask on site.",
       "de": "Moscheen sind meist über einige Stufen erreichbar; Schuhe werden am Eingang ausgezogen. Stufenloser Zugang ist unterschiedlich – vor Ort fragen.",
       "ru": "К мечетям обычно ведут несколько ступеней; обувь снимают у входа. Доступ без ступеней различается – спросите на месте.",
-      "tr": "Camilere genellikle birkaç basamakla çıkılır; ayakkabılar girişte çıkarılır. Basamaksız erişim değişir; yerinde sorun."
+      "tr": "Camilere genellikle birkaç basamakla çıkılır; ayakkabılar girişte çıkarılır. Basamaksız erişim değişir; yerinde sorun.",
+      "pl": "Do meczetów zwykle prowadzi kilka stopni; buty zdejmuje się przy wejściu. Dostęp bez schodów bywa różny – zapytaj na miejscu.",
+      "uk": "До мечетей зазвичай ведуть кілька сходинок; взуття знімають біля входу. Безбар'єрний доступ різний — уточніть на місці.",
+      "ar": "يُوصل إلى المساجد عادة بدرجات قليلة؛ ويُخلع الحذاء عند المدخل. يختلف الوصول بلا درج – اسأل في الموقع.",
+      "nl": "Moskeeën zijn meestal via een paar treden bereikbaar; schoenen gaan bij de ingang uit. Trapvrije toegang verschilt – vraag het ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -204,31 +288,51 @@
       "en": "Topkapı Palace",
       "de": "Topkapı-Palast",
       "ru": "Дворец Топкапы",
-      "tr": "Topkapı Sarayı"
+      "tr": "Topkapı Sarayı",
+      "pl": "Pałac Topkapı",
+      "uk": "Палац Топкапи",
+      "ar": "قصر طوب قابي",
+      "nl": "Topkapı-paleis"
     },
     "summary": {
       "en": "The main residence of the Ottoman sultans for about four centuries, built around four courtyards with pavilions, the Harem, treasury rooms and views over the Bosphorus. Allow half a day.",
       "de": "Hauptresidenz der osmanischen Sultane für rund vier Jahrhunderte, gebaut um vier Höfe mit Pavillons, Harem, Schatzkammern und Blick auf den Bosporus. Planen Sie einen halben Tag ein.",
       "ru": "Главная резиденция османских султанов примерно на четыре века: четыре двора, павильоны, гарем, сокровищницы и виды на Босфор. Заложите полдня.",
-      "tr": "Yaklaşık dört yüzyıl Osmanlı padişahlarının ana ikametgâhı; dört avlu çevresinde köşkler, Harem, hazine odaları ve Boğaz manzarası. Yarım gün ayırın."
+      "tr": "Yaklaşık dört yüzyıl Osmanlı padişahlarının ana ikametgâhı; dört avlu çevresinde köşkler, Harem, hazine odaları ve Boğaz manzarası. Yarım gün ayırın.",
+      "pl": "Główna rezydencja osmańskich sułtanów przez około cztery stulecia, zbudowana wokół czterech dziedzińców z pawilonami, Haremem, skarbcami i widokami na Bosfor. Zaplanuj pół dnia.",
+      "uk": "Головна резиденція османських султанів близько чотирьох століть, збудована навколо чотирьох дворів із павільйонами, гаремом, скарбницями та краєвидами на Босфор. Відведіть півдня.",
+      "ar": "المقر الرئيسي للسلاطين العثمانيين نحو أربعة قرون، بُني حول أربع ساحات فيها أجنحة والحريم وغرف الخزينة وإطلالات على البوسفور. خصص نصف يوم.",
+      "nl": "De hoofdresidentie van de Ottomaanse sultans gedurende ongeveer vier eeuwen, gebouwd rond vier binnenplaatsen met paviljoens, de harem, schatkamers en uitzicht op de Bosporus. Reken een halve dag."
     },
     "ozet": {
       "en": "Residence of the Ottoman sultans with courtyards, the Harem and treasury.",
       "de": "Residenz der osmanischen Sultane mit Höfen, Harem und Schatzkammer.",
       "ru": "Резиденция османских султанов: дворы, гарем и сокровищница.",
-      "tr": "Avlular, Harem ve hazine bölümleriyle Osmanlı sultanlarının sarayı."
+      "tr": "Avlular, Harem ve hazine bölümleriyle Osmanlı sultanlarının sarayı.",
+      "pl": "Rezydencja osmańskich sułtanów z dziedzińcami, Haremem i skarbcem.",
+      "uk": "Резиденція османських султанів із дворами, гаремом і скарбницею.",
+      "ar": "مقر السلاطين العثمانيين بساحاته والحريم والخزينة.",
+      "nl": "Residentie van de Ottomaanse sultans met binnenplaatsen, de harem en schatkamer."
     },
     "best_time": {
       "en": "Right at opening, or late afternoon; weekly closing day – check.",
       "de": "Gleich zur Öffnung oder am späten Nachmittag; wöchentlicher Ruhetag – prüfen.",
       "ru": "Сразу к открытию или ближе к вечеру; есть еженедельный выходной – уточните.",
-      "tr": "Açılışta ya da öğleden sonra geç saatlerde; haftalık kapalı gün olabilir, kontrol edin."
+      "tr": "Açılışta ya da öğleden sonra geç saatlerde; haftalık kapalı gün olabilir, kontrol edin.",
+      "pl": "Tuż po otwarciu lub późnym popołudniem; tygodniowy dzień zamknięcia – sprawdź.",
+      "uk": "Одразу після відкриття або пізно вдень; щотижневий вихідний — перевірте.",
+      "ar": "فور الافتتاح أو أواخر العصر؛ يوم الإغلاق الأسبوعي – تحقق.",
+      "nl": "Direct bij opening of laat in de middag; wekelijkse sluitingsdag – controleer."
     },
     "getting_there": {
       "en": "A few minutes' walk uphill from Hagia Sophia. Separate tickets for the Harem may apply – check the official source.",
       "de": "Wenige Gehminuten bergauf von der Hagia Sophia. Für den Harem kann ein eigenes Ticket nötig sein – offizielle Quelle prüfen.",
       "ru": "Несколько минут пешком в гору от Святой Софии. На гарем может требоваться отдельный билет – проверьте официальный источник.",
-      "tr": "Ayasofya'dan yokuş yukarı birkaç dakikalık yürüyüş. Harem için ayrı bilet gerekebilir; resmî kaynağı kontrol edin."
+      "tr": "Ayasofya'dan yokuş yukarı birkaç dakikalık yürüyüş. Harem için ayrı bilet gerekebilir; resmî kaynağı kontrol edin.",
+      "pl": "Kilka minut spacerem pod górę od Hagii Sophii. Na Harem mogą obowiązywać osobne bilety – sprawdź oficjalne źródło.",
+      "uk": "Кілька хвилин пішки вгору від Святої Софії. На гарем можуть діяти окремі квитки — перевірте офіційне джерело.",
+      "ar": "بضع دقائق سيرا صعودا من آيا صوفيا. قد تُطبَّق تذاكر منفصلة للحريم – تحقق من المصدر الرسمي.",
+      "nl": "Een paar minuten lopen bergop vanaf de Hagia Sophia. Voor de harem kunnen aparte tickets gelden – controleer de officiële bron."
     },
     "entry": {
       "fee": "paid",
@@ -238,14 +342,22 @@
         "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
         "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
         "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
-        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin.",
+        "pl": "Wymagany jest bilet. Cena i godziny otwarcia nie są tu potwierdzone – sprawdź oficjalne źródło przed wyjazdem.",
+        "uk": "Потрібен квиток. Ціна й години роботи тут не підтверджені — перевірте офіційне джерело перед поїздкою.",
+        "ar": "التذكرة مطلوبة. السعر وساعات العمل غير مؤكدين هنا – تحقق من المصدر الرسمي قبل الذهاب.",
+        "nl": "Een ticket is vereist. Prijs en openingstijden zijn hier niet bevestigd – controleer de officiële bron voordat je gaat."
       }
     },
     "accessibility": {
       "en": "Mixed surfaces with some steps and slopes. Accessibility varies – check locally before you go.",
       "de": "Gemischte Untergründe mit einigen Stufen und Steigungen. Die Barrierefreiheit ist unterschiedlich – vorher vor Ort prüfen.",
       "ru": "Покрытие разное, есть ступени и подъёмы. Доступность различается – уточните на месте перед поездкой.",
-      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin."
+      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin.",
+      "pl": "Zróżnicowane nawierzchnie z kilkoma schodami i pochyłościami. Dostępność jest różna – sprawdź na miejscu przed wizytą.",
+      "uk": "Змішані покриття з кількома сходами та схилами. Доступність різна — уточніть на місці перед відвідуванням.",
+      "ar": "أسطح متفاوتة فيها بعض الدرجات والمنحدرات. تختلف إمكانية الوصول – تحقق محليا قبل الذهاب.",
+      "nl": "Wisselende ondergronden met enkele trappen en hellingen. Toegankelijkheid verschilt – vraag het ter plaatse voordat je gaat."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -267,31 +379,51 @@
       "en": "Basilica Cistern",
       "de": "Basilika-Zisterne",
       "ru": "Цистерна Базилика",
-      "tr": "Yerebatan Sarnıcı"
+      "tr": "Yerebatan Sarnıcı",
+      "pl": "Cysterna Bazyliki",
+      "uk": "Цистерна Базиліка",
+      "ar": "صهريج البازيليك",
+      "nl": "Basilica Cisterne"
     },
     "summary": {
       "en": "A vast underground Byzantine water reservoir from the sixth century with hundreds of columns, dim lighting and a cool, quiet atmosphere. A good stop in hot or rainy weather.",
       "de": "Ein riesiges unterirdisches byzantinisches Wasserreservoir aus dem 6. Jahrhundert mit Hunderten Säulen, gedämpftem Licht und kühler, ruhiger Atmosphäre. Ein guter Halt bei Hitze oder Regen.",
       "ru": "Огромный подземный византийский резервуар VI века с сотнями колонн, приглушённым светом и прохладной тихой атмосферой. Хорошая остановка в жару или дождь.",
-      "tr": "6. yüzyıldan kalma, yüzlerce sütunlu, loş ışıklı, serin ve sakin devasa bir yeraltı Bizans su deposu. Sıcak ya da yağmurlu havada iyi bir durak."
+      "tr": "6. yüzyıldan kalma, yüzlerce sütunlu, loş ışıklı, serin ve sakin devasa bir yeraltı Bizans su deposu. Sıcak ya da yağmurlu havada iyi bir durak.",
+      "pl": "Ogromny podziemny bizantyjski zbiornik wodny z VI wieku ze stoma kolumnami, przyćmionym światłem i chłodną, cichą atmosferą. Dobry przystanek w upał lub deszcz.",
+      "uk": "Величезний підземний візантійський водосховище VI століття із сотнями колон, тьмяним освітленням і прохолодною тихою атмосферою. Добра зупинка в спеку чи дощ.",
+      "ar": "خزان مياه بيزنطي ضخم تحت الأرض من القرن السادس فيه مئات الأعمدة وإضاءة خافتة وأجواء باردة هادئة. محطة جيدة في الحر أو المطر.",
+      "nl": "Een enorm ondergronds Byzantijns waterreservoir uit de zesde eeuw met honderden zuilen, gedimd licht en een koele, rustige sfeer. Een goede stop bij hitte of regen."
     },
     "ozet": {
       "en": "Vast Byzantine underground reservoir with hundreds of columns.",
       "de": "Riesige unterirdische byzantinische Zisterne mit hunderten Säulen.",
       "ru": "Огромная византийская подземная цистерна с сотнями колонн.",
-      "tr": "Yüzlerce sütunlu devasa yeraltı Bizans sarnıcı."
+      "tr": "Yüzlerce sütunlu devasa yeraltı Bizans sarnıcı.",
+      "pl": "Ogromny bizantyjski podziemny zbiornik ze stoma kolumnami.",
+      "uk": "Величезне візантійське підземне водосховище із сотнями колон.",
+      "ar": "خزان بيزنطي ضخم تحت الأرض فيه مئات الأعمدة.",
+      "nl": "Enorm Byzantijns ondergronds reservoir met honderden zuilen."
     },
     "best_time": {
       "en": "Early or late in the day to avoid queues.",
       "de": "Früh oder spät am Tag, um Schlangen zu vermeiden.",
       "ru": "Рано или поздно днём, чтобы избежать очередей.",
-      "tr": "Kuyruktan kaçınmak için günün erken ya da geç saatleri."
+      "tr": "Kuyruktan kaçınmak için günün erken ya da geç saatleri.",
+      "pl": "Wcześnie lub późno w ciągu dnia, by uniknąć kolejek.",
+      "uk": "Рано чи пізно впродовж дня, щоб уникнути черг.",
+      "ar": "مبكرا أو متأخرا خلال اليوم لتجنب الطوابير.",
+      "nl": "Vroeg of laat op de dag om rijen te vermijden."
     },
     "getting_there": {
       "en": "Two minutes' walk from Hagia Sophia, Sultanahmet.",
       "de": "Zwei Gehminuten von der Hagia Sophia in Sultanahmet.",
       "ru": "Две минуты пешком от Святой Софии, Султанахмет.",
-      "tr": "Sultanahmet'te Ayasofya'dan iki dakikalık yürüyüş."
+      "tr": "Sultanahmet'te Ayasofya'dan iki dakikalık yürüyüş.",
+      "pl": "Dwie minuty spacerem od Hagii Sophii, Sułtanahmet.",
+      "uk": "Дві хвилини пішки від Святої Софії, Султанахмет.",
+      "ar": "دقيقتان سيرا من آيا صوفيا، السلطان أحمد.",
+      "nl": "Twee minuten lopen van de Hagia Sophia, Sultanahmet."
     },
     "entry": {
       "fee": "paid",
@@ -301,14 +433,22 @@
         "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
         "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
         "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
-        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin.",
+        "pl": "Wymagany jest bilet. Cena i godziny otwarcia nie są tu potwierdzone – sprawdź oficjalne źródło przed wyjazdem.",
+        "uk": "Потрібен квиток. Ціна й години роботи тут не підтверджені — перевірте офіційне джерело перед поїздкою.",
+        "ar": "التذكرة مطلوبة. السعر وساعات العمل غير مؤكدين هنا – تحقق من المصدر الرسمي قبل الذهاب.",
+        "nl": "Een ticket is vereist. Prijs en openingstijden zijn hier niet bevestigd – controleer de officiële bron voordat je gaat."
       }
     },
     "accessibility": {
       "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
       "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
       "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
-      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin.",
+      "pl": "Nierówny kamienny bruk, pochyłości i schody są powszechne; załóż solidne buty. Dostęp bez schodów jest ograniczony – sprawdź na miejscu.",
+      "uk": "Нерівна кам'яна бруківка, схили й сходи трапляються часто; взуйте міцне взуття. Безбар'єрний доступ обмежений — уточніть на місці.",
+      "ar": "الرصف الحجري غير المستوي والمنحدرات والدرجات شائعة؛ ارتدِ حذاء متينا. الوصول بلا درج محدود – تحقق محليا.",
+      "nl": "Ongelijke stenen bestrating, hellingen en trappen komen veel voor; draag stevige schoenen. Trapvrije toegang is beperkt – vraag het ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -330,31 +470,51 @@
       "en": "Grand Bazaar",
       "de": "Großer Basar",
       "ru": "Гранд-базар",
-      "tr": "Kapalıçarşı"
+      "tr": "Kapalıçarşı",
+      "pl": "Wielki Bazar",
+      "uk": "Великий базар",
+      "ar": "البازار الكبير",
+      "nl": "Grote Bazaar"
     },
     "summary": {
       "en": "One of the largest covered markets in the world: a maze of vaulted lanes with shops for jewellery, ceramics, leather, textiles and lamps. Expect friendly pressure to buy; browsing is free.",
       "de": "Einer der größten überdachten Märkte der Welt: ein Labyrinth gewölbter Gassen mit Läden für Schmuck, Keramik, Leder, Textilien und Lampen. Freundlicher Verkaufsdruck gehört dazu; Schauen kostet nichts.",
       "ru": "Один из крупнейших крытых рынков мира: лабиринт сводчатых проходов с лавками украшений, керамики, кожи, тканей и ламп. Продавцы настойчиво зовут покупать; смотреть можно бесплатно.",
-      "tr": "Dünyanın en büyük kapalı pazarlarından biri: takı, seramik, deri, tekstil ve lamba dükkânlarıyla dolu kubbeli sokaklar labirenti. Alışveriş için nazik bir ısrar olur; gezmek ücretsizdir."
+      "tr": "Dünyanın en büyük kapalı pazarlarından biri: takı, seramik, deri, tekstil ve lamba dükkânlarıyla dolu kubbeli sokaklar labirenti. Alışveriş için nazik bir ısrar olur; gezmek ücretsizdir.",
+      "pl": "Jeden z największych krytych targów na świecie: labirynt sklepionych uliczek ze sklepami z biżuterią, ceramiką, skórą, tekstyliami i lampami. Spodziewaj się przyjaznej presji na zakup; oglądanie jest bezpłatne.",
+      "uk": "Один із найбільших критих ринків світу: лабіринт склепінчастих вуличок із крамницями прикрас, кераміки, шкіри, текстилю та ламп. Очікуйте дружнього тиску купити; перегляд безкоштовний.",
+      "ar": "من أكبر الأسواق المسقوفة في العالم: متاهة من الأزقة المقببة فيها محال للمجوهرات والخزف والجلود والمنسوجات والمصابيح. توقع إلحاحا ودودا على الشراء؛ والتجول مجاني.",
+      "nl": "Een van de grootste overdekte markten ter wereld: een doolhof van gewelfde steegjes met winkels voor sieraden, keramiek, leer, textiel en lampen. Verwacht vriendelijke koopdruk; rondkijken is gratis."
     },
     "ozet": {
       "en": "Giant covered market, a maze of lanes with jewellery, ceramics and textiles.",
       "de": "Riesiger überdachter Markt, ein Gassenlabyrinth mit Schmuck, Keramik und Textilien.",
       "ru": "Огромный крытый рынок-лабиринт: украшения, керамика, ткани.",
-      "tr": "Takı, seramik ve tekstil satan dükkânlarıyla dev kapalı çarşı."
+      "tr": "Takı, seramik ve tekstil satan dükkânlarıyla dev kapalı çarşı.",
+      "pl": "Gigantyczny kryty targ, labirynt uliczek z biżuterią, ceramiką i tekstyliami.",
+      "uk": "Гігантський критий ринок, лабіринт вуличок із прикрасами, керамікою й текстилем.",
+      "ar": "سوق مسقوف ضخم، متاهة أزقة فيها مجوهرات وخزف ومنسوجات.",
+      "nl": "Reusachtige overdekte markt, een doolhof van steegjes met sieraden, keramiek en textiel."
     },
     "best_time": {
       "en": "Morning, on a weekday; closed on Sundays and public holidays – check.",
       "de": "Vormittags an einem Werktag; sonntags und an Feiertagen geschlossen – prüfen.",
       "ru": "Утром в будний день; по воскресеньям и праздникам закрыт – уточните.",
-      "tr": "Hafta içi sabah; pazar ve resmî tatillerde kapalıdır, kontrol edin."
+      "tr": "Hafta içi sabah; pazar ve resmî tatillerde kapalıdır, kontrol edin.",
+      "pl": "Rano, w dzień powszedni; zamknięty w niedziele i święta państwowe – sprawdź.",
+      "uk": "Зранку, у будній день; зачинений у неділю та державні свята — перевірте.",
+      "ar": "في الصباح في يوم عمل؛ مغلق أيام الأحد والعطل الرسمية – تحقق.",
+      "nl": "'s Ochtends op een werkdag; gesloten op zondagen en feestdagen – controleer."
     },
     "getting_there": {
       "en": "Tram T1 to Beyazıt–Kapalıçarşı, then a short walk to the gates.",
       "de": "Straßenbahn T1 bis Beyazıt–Kapalıçarşı, dann ein kurzer Fußweg zu den Toren.",
       "ru": "Трамвай T1 до остановки Beyazıt–Kapalıçarşı, дальше немного пешком до ворот.",
-      "tr": "T1 tramvayı ile Beyazıt–Kapalıçarşı durağına, oradan kapılara kısa yürüyüş."
+      "tr": "T1 tramvayı ile Beyazıt–Kapalıçarşı durağına, oradan kapılara kısa yürüyüş.",
+      "pl": "Tramwaj T1 do Beyazıt–Kapalıçarşı, potem krótki spacer do bram.",
+      "uk": "Трамвай T1 до Беязит–Капаличарши, потім коротка прогулянка до брам.",
+      "ar": "ترام T1 إلى بيازيد–كاباليتشارشي ثم مشي قصير إلى البوابات.",
+      "nl": "Tram T1 naar Beyazıt–Kapalıçarşı en dan een korte wandeling naar de poorten."
     },
     "entry": {
       "fee": "free",
@@ -364,14 +524,22 @@
         "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
         "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
         "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
-        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin.",
+        "pl": "Wstęp bezpłatny. Godziny otwarcia i ewentualne dodatkowe opłaty nie są tu potwierdzone – sprawdź na miejscu.",
+        "uk": "Вхід безкоштовний. Години роботи й можливі додаткові збори тут не підтверджені — уточніть на місці.",
+        "ar": "الدخول مجاني. ساعات العمل وأي رسوم إضافية غير مؤكدة هنا – تحقق محليا.",
+        "nl": "Gratis toegang. Openingstijden en eventuele extra kosten zijn hier niet bevestigd – vraag het ter plaatse."
       }
     },
     "accessibility": {
       "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
       "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
       "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
-      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin.",
+      "pl": "Nierówny kamienny bruk, pochyłości i schody są powszechne; załóż solidne buty. Dostęp bez schodów jest ograniczony – sprawdź na miejscu.",
+      "uk": "Нерівна кам'яна бруківка, схили й сходи трапляються часто; взуйте міцне взуття. Безбар'єрний доступ обмежений — уточніть на місці.",
+      "ar": "الرصف الحجري غير المستوي والمنحدرات والدرجات شائعة؛ ارتدِ حذاء متينا. الوصول بلا درج محدود – تحقق محليا.",
+      "nl": "Ongelijke stenen bestrating, hellingen en trappen komen veel voor; draag stevige schoenen. Trapvrije toegang is beperkt – vraag het ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -393,31 +561,51 @@
       "en": "Süleymaniye Mosque",
       "de": "Süleymaniye-Moschee",
       "ru": "Мечеть Сулеймание",
-      "tr": "Süleymaniye Camii"
+      "tr": "Süleymaniye Camii",
+      "pl": "Meczet Sulejmana (Süleymaniye)",
+      "uk": "Мечеть Сулеймана (Сулейманіє)",
+      "ar": "جامع السليمانية",
+      "nl": "Süleymaniye-moskee"
     },
     "summary": {
       "en": "The great sixteenth-century mosque by the architect Sinan on one of Istanbul's hills, with a calm courtyard and a terrace overlooking the Golden Horn. Usually less crowded than the Sultanahmet mosques.",
       "de": "Die große Moschee des Architekten Sinan aus dem 16. Jahrhundert auf einem der Hügel Istanbuls, mit ruhigem Hof und einer Terrasse mit Blick auf das Goldene Horn. Meist weniger überlaufen als die Moscheen in Sultanahmet.",
       "ru": "Великая мечеть XVI века архитектора Синана на одном из холмов Стамбула со спокойным двором и террасой с видом на Золотой Рог. Обычно здесь меньше людей, чем у мечетей Султанахмета.",
-      "tr": "Mimar Sinan'ın İstanbul'un tepelerinden birinde yaptığı 16. yüzyıl külliyesi; sakin bir avlusu ve Haliç'e bakan bir terası var. Genellikle Sultanahmet camilerinden daha az kalabalıktır."
+      "tr": "Mimar Sinan'ın İstanbul'un tepelerinden birinde yaptığı 16. yüzyıl külliyesi; sakin bir avlusu ve Haliç'e bakan bir terası var. Genellikle Sultanahmet camilerinden daha az kalabalıktır.",
+      "pl": "Wielki meczet z XVI wieku autorstwa architekta Sinana na jednym ze wzgórz Stambułu, ze spokojnym dziedzińcem i tarasem z widokiem na Złoty Róg. Zwykle mniej tłoczny niż meczety Sułtanahmetu.",
+      "uk": "Велика мечеть XVI століття роботи архітектора Сінана на одному з пагорбів Стамбула зі спокійним двором і терасою з видом на Золотий Ріг. Зазвичай менш людна, ніж мечеті Султанахмета.",
+      "ar": "جامع كبير من القرن السادس عشر للمعماري سنان على أحد تلال إسطنبول، له فناء هادئ وشرفة تطل على القرن الذهبي. عادة أقل ازدحاما من مساجد السلطان أحمد.",
+      "nl": "De grote moskee uit de zestiende eeuw van architect Sinan op een van de heuvels van Istanbul, met een rustige binnenplaats en een terras met uitzicht op de Gouden Hoorn. Meestal minder druk dan de moskeeën van Sultanahmet."
     },
     "ozet": {
       "en": "Sinan's great mosque on a hill, with a terrace over the Golden Horn.",
       "de": "Sinans große Moschee auf einem Hügel mit Terrasse über dem Goldenen Horn.",
       "ru": "Великая мечеть Синана на холме с террасой над Золотым Рогом.",
-      "tr": "Sinan'ın tepedeki büyük camii; Haliç'e bakan teras."
+      "tr": "Sinan'ın tepedeki büyük camii; Haliç'e bakan teras.",
+      "pl": "Wielki meczet Sinana na wzgórzu z tarasem nad Złotym Rogiem.",
+      "uk": "Велика мечеть Сінана на пагорбі з терасою над Золотим Рогом.",
+      "ar": "جامع سنان الكبير على تل مع شرفة تطل على القرن الذهبي.",
+      "nl": "Sinans grote moskee op een heuvel, met een terras boven de Gouden Hoorn."
     },
     "best_time": {
       "en": "Late afternoon for the light over the Golden Horn; avoid prayer times.",
       "de": "Später Nachmittag für das Licht über dem Goldenen Horn; Gebetszeiten meiden.",
       "ru": "Ближе к вечеру ради света над Золотым Рогом; избегайте времени молитв.",
-      "tr": "Haliç üzerindeki ışık için öğleden sonra geç saatler; ibadet saatlerinden kaçının."
+      "tr": "Haliç üzerindeki ışık için öğleden sonra geç saatler; ibadet saatlerinden kaçının.",
+      "pl": "Późne popołudnie dla światła nad Złotym Rogiem; unikaj godzin modlitwy.",
+      "uk": "Пізній день заради світла над Золотим Рогом; уникайте часу молитви.",
+      "ar": "أواخر العصر لضوء القرن الذهبي؛ وتجنب أوقات الصلاة.",
+      "nl": "Late middag voor het licht boven de Gouden Hoorn; vermijd gebedstijden."
     },
     "getting_there": {
       "en": "A 15–20 minute walk from the Grand Bazaar, partly uphill; the tram stop Üniversite or Beyazıt is the nearest.",
       "de": "15–20 Gehminuten vom Großen Basar, teils bergauf; die nächsten Haltestellen sind Üniversite oder Beyazıt.",
       "ru": "15–20 минут пешком от Гранд-базара, частично в гору; ближайшие остановки – Üniversite или Beyazıt.",
-      "tr": "Kapalıçarşı'dan 15–20 dakikalık, kısmen yokuş bir yürüyüş; en yakın durak Üniversite veya Beyazıt."
+      "tr": "Kapalıçarşı'dan 15–20 dakikalık, kısmen yokuş bir yürüyüş; en yakın durak Üniversite veya Beyazıt.",
+      "pl": "15–20 minut spacerem od Wielkiego Bazaru, częściowo pod górę; najbliższy przystanek tramwajowy to Üniversite lub Beyazıt.",
+      "uk": "15–20 хвилин пішки від Великого базару, частково вгору; найближча трамвайна зупинка — Університет або Беязит.",
+      "ar": "مشي من 15 إلى 20 دقيقة من البازار الكبير جزء منه صعودا؛ أقرب محطة ترام هي أونيفرسيتي أو بيازيد.",
+      "nl": "15–20 minuten lopen vanaf de Grote Bazaar, deels bergop; de dichtstbijzijnde tramhalte is Üniversite of Beyazıt."
     },
     "entry": {
       "fee": "free",
@@ -427,14 +615,22 @@
         "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
         "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
         "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
-        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin.",
+        "pl": "Wstęp bezpłatny. Godziny otwarcia i ewentualne dodatkowe opłaty nie są tu potwierdzone – sprawdź na miejscu.",
+        "uk": "Вхід безкоштовний. Години роботи й можливі додаткові збори тут не підтверджені — уточніть на місці.",
+        "ar": "الدخول مجاني. ساعات العمل وأي رسوم إضافية غير مؤكدة هنا – تحقق محليا.",
+        "nl": "Gratis toegang. Openingstijden en eventuele extra kosten zijn hier niet bevestigd – vraag het ter plaatse."
       }
     },
     "accessibility": {
       "en": "Mosques are usually reachable by a few steps; shoes come off at the entrance. Step-free access varies – ask on site.",
       "de": "Moscheen sind meist über einige Stufen erreichbar; Schuhe werden am Eingang ausgezogen. Stufenloser Zugang ist unterschiedlich – vor Ort fragen.",
       "ru": "К мечетям обычно ведут несколько ступеней; обувь снимают у входа. Доступ без ступеней различается – спросите на месте.",
-      "tr": "Camilere genellikle birkaç basamakla çıkılır; ayakkabılar girişte çıkarılır. Basamaksız erişim değişir; yerinde sorun."
+      "tr": "Camilere genellikle birkaç basamakla çıkılır; ayakkabılar girişte çıkarılır. Basamaksız erişim değişir; yerinde sorun.",
+      "pl": "Do meczetów zwykle prowadzi kilka stopni; buty zdejmuje się przy wejściu. Dostęp bez schodów bywa różny – zapytaj na miejscu.",
+      "uk": "До мечетей зазвичай ведуть кілька сходинок; взуття знімають біля входу. Безбар'єрний доступ різний — уточніть на місці.",
+      "ar": "يُوصل إلى المساجد عادة بدرجات قليلة؛ ويُخلع الحذاء عند المدخل. يختلف الوصول بلا درج – اسأل في الموقع.",
+      "nl": "Moskeeën zijn meestal via een paar treden bereikbaar; schoenen gaan bij de ingang uit. Trapvrije toegang verschilt – vraag het ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -456,31 +652,51 @@
       "en": "Galata Tower and Galata district",
       "de": "Galataturm und Viertel Galata",
       "ru": "Галатская башня и район Галата",
-      "tr": "Galata Kulesi ve Galata semti"
+      "tr": "Galata Kulesi ve Galata semti",
+      "pl": "Wieża Galata i dzielnica Galata",
+      "uk": "Галатська вежа й район Галата",
+      "ar": "برج غلاطة وحي غلاطة",
+      "nl": "Galatatoren en de wijk Galata"
     },
     "summary": {
       "en": "A medieval stone tower with a viewing gallery above the old Genoese quarter. The surrounding streets have cafés, small shops and street music, and lead down towards the Golden Horn.",
       "de": "Ein mittelalterlicher Steinturm mit Aussichtsgalerie über dem alten genuesischen Viertel. Die Straßen ringsum haben Cafés, kleine Läden und Straßenmusik und führen hinunter zum Goldenen Horn.",
       "ru": "Средневековая каменная башня со смотровой галереей над бывшим генуэзским кварталом. На окрестных улицах кафе, небольшие лавки, уличная музыка; они спускаются к Золотому Рогу.",
-      "tr": "Eski Ceneviz mahallesinin üzerinde, seyir galerisi olan ortaçağ taş kulesi. Çevresindeki sokaklarda kafeler, küçük dükkânlar ve sokak müziği var; sokaklar Haliç'e iner."
+      "tr": "Eski Ceneviz mahallesinin üzerinde, seyir galerisi olan ortaçağ taş kulesi. Çevresindeki sokaklarda kafeler, küçük dükkânlar ve sokak müziği var; sokaklar Haliç'e iner.",
+      "pl": "Średniowieczna kamienna wieża z galerią widokową nad dawną genueńską dzielnicą. Okoliczne ulice mają kawiarnie, małe sklepy i muzykę uliczną i prowadzą w dół ku Złotemu Rogowi.",
+      "uk": "Середньовічна кам'яна вежа з оглядовою галереєю над старим генуезьким кварталом. На навколишніх вулицях є кафе, невеликі крамниці та вулична музика, і вони спускаються до Золотого Рогу.",
+      "ar": "برج حجري من العصور الوسطى فيه شرفة مشاهدة فوق الحي الجنوي القديم. تحتوي الشوارع المحيطة على مقاهٍ ومتاجر صغيرة وموسيقى شارع وتنحدر نحو القرن الذهبي.",
+      "nl": "Een middeleeuwse stenen toren met een uitkijkgalerij boven de oude Genuese wijk. De omliggende straten hebben cafés, kleine winkels en straatmuziek en lopen af richting de Gouden Hoorn."
     },
     "ozet": {
       "en": "Medieval stone tower with a viewing gallery above the old Genoese quarter.",
       "de": "Mittelalterlicher Steinturm mit Aussichtsgalerie über dem alten genuesischen Viertel.",
       "ru": "Средневековая каменная башня со смотровой галереей в бывшем генуэзском квартале.",
-      "tr": "Eski Ceneviz mahallesinin üstünde seyir galerili ortaçağ taş kulesi."
+      "tr": "Eski Ceneviz mahallesinin üstünde seyir galerili ortaçağ taş kulesi.",
+      "pl": "Średniowieczna kamienna wieża z galerią widokową nad dawną genueńską dzielnicą.",
+      "uk": "Середньовічна кам'яна вежа з оглядовою галереєю над старим генуезьким кварталом.",
+      "ar": "برج حجري من العصور الوسطى فيه شرفة مشاهدة فوق الحي الجنوي القديم.",
+      "nl": "Middeleeuwse stenen toren met een uitkijkgalerij boven de oude Genuese wijk."
     },
     "best_time": {
       "en": "Late afternoon to sunset; expect queues at the tower around dusk.",
       "de": "Später Nachmittag bis Sonnenuntergang; um die Dämmerung ist mit Schlangen am Turm zu rechnen.",
       "ru": "Ближе к вечеру и на закате; около заката у башни бывают очереди.",
-      "tr": "Öğleden sonra geç saatlerden gün batımına kadar; alacakaranlıkta kulede kuyruk olabilir."
+      "tr": "Öğleden sonra geç saatlerden gün batımına kadar; alacakaranlıkta kulede kuyruk olabilir.",
+      "pl": "Późne popołudnie do zachodu słońca; spodziewaj się kolejek do wieży o zmierzchu.",
+      "uk": "Пізній день до заходу сонця; очікуйте черги до вежі в сутінках.",
+      "ar": "من أواخر العصر حتى الغروب؛ توقع طوابير عند البرج وقت الغسق.",
+      "nl": "Late middag tot zonsondergang; verwacht rijen bij de toren rond schemering."
     },
     "getting_there": {
       "en": "Metro M2 to Şişhane, then a short, steep walk; or the historic Tünel funicular from Karaköy.",
       "de": "Metro M2 bis Şişhane, dann ein kurzer, steiler Fußweg; oder die historische Tünel-Standseilbahn von Karaköy.",
       "ru": "Метро M2 до Şişhane, затем короткий крутой подъём пешком; или исторический фуникулёр Tünel от Karaköy.",
-      "tr": "M2 metrosu ile Şişhane'ye, oradan kısa ve dik bir yürüyüş; ya da Karaköy'den tarihî Tünel."
+      "tr": "M2 metrosu ile Şişhane'ye, oradan kısa ve dik bir yürüyüş; ya da Karaköy'den tarihî Tünel.",
+      "pl": "Metro M2 do Şişhane, potem krótki, stromy spacer; lub zabytkowa kolejka linowa Tünel z Karaköy.",
+      "uk": "Метро M2 до Шишхане, потім коротка крута прогулянка; або історичний фунікулер Тюнель із Каракьой.",
+      "ar": "مترو M2 إلى شيشهانة ثم مشي قصير شديد الانحدار؛ أو قطار تونيل المائل التاريخي من كاراكوي.",
+      "nl": "Metro M2 naar Şişhane en dan een korte, steile wandeling; of de historische Tünel-kabelspoorbaan vanaf Karaköy."
     },
     "entry": {
       "fee": "paid",
@@ -490,14 +706,22 @@
         "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
         "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
         "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
-        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin.",
+        "pl": "Wymagany jest bilet. Cena i godziny otwarcia nie są tu potwierdzone – sprawdź oficjalne źródło przed wyjazdem.",
+        "uk": "Потрібен квиток. Ціна й години роботи тут не підтверджені — перевірте офіційне джерело перед поїздкою.",
+        "ar": "التذكرة مطلوبة. السعر وساعات العمل غير مؤكدين هنا – تحقق من المصدر الرسمي قبل الذهاب.",
+        "nl": "Een ticket is vereist. Prijs en openingstijden zijn hier niet bevestigd – controleer de officiële bron voordat je gaat."
       }
     },
     "accessibility": {
       "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
       "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
       "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
-      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin.",
+      "pl": "Nierówny kamienny bruk, pochyłości i schody są powszechne; załóż solidne buty. Dostęp bez schodów jest ograniczony – sprawdź na miejscu.",
+      "uk": "Нерівна кам'яна бруківка, схили й сходи трапляються часто; взуйте міцне взуття. Безбар'єрний доступ обмежений — уточніть на місці.",
+      "ar": "الرصف الحجري غير المستوي والمنحدرات والدرجات شائعة؛ ارتدِ حذاء متينا. الوصول بلا درج محدود – تحقق محليا.",
+      "nl": "Ongelijke stenen bestrating, hellingen en trappen komen veel voor; draag stevige schoenen. Trapvrije toegang is beperkt – vraag het ter plaatse."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -519,31 +743,51 @@
       "en": "Bosphorus ferry or cruise",
       "de": "Bosporus-Fähre oder -Rundfahrt",
       "ru": "Паром или круиз по Босфору",
-      "tr": "Boğaz vapuru veya gezisi"
+      "tr": "Boğaz vapuru veya gezisi",
+      "pl": "Prom lub rejs po Bosforze",
+      "uk": "Пором або прогулянка Босфором",
+      "ar": "عبّارة أو رحلة في البوسفور",
+      "nl": "Veerboot of cruise over de Bosporus"
     },
     "summary": {
       "en": "Seeing the city from the water is a highlight: palaces, wooden mansions, fortresses and the two bridges. You can take a short tourist cruise or ride the regular public ferries, which are slower, cheaper and used by locals.",
       "de": "Die Stadt vom Wasser aus zu sehen, ist ein Höhepunkt: Paläste, hölzerne Villen, Festungen und die beiden Brücken. Sie können eine kurze Touristenfahrt machen oder die regulären öffentlichen Fähren nehmen – langsamer, günstiger und von Einheimischen genutzt.",
       "ru": "Увидеть город с воды – один из главных моментов: дворцы, деревянные особняки, крепости и два моста. Можно взять короткий туристический круиз или обычные городские паромы: они медленнее, дешевле и ими пользуются местные.",
-      "tr": "Şehri sudan görmek öne çıkan bir deneyimdir: saraylar, ahşap yalılar, kaleler ve iki köprü. Kısa bir turist gezisine çıkabilir ya da yerel halkın kullandığı, daha yavaş ve daha ucuz şehir hatları vapurlarına binebilirsiniz."
+      "tr": "Şehri sudan görmek öne çıkan bir deneyimdir: saraylar, ahşap yalılar, kaleler ve iki köprü. Kısa bir turist gezisine çıkabilir ya da yerel halkın kullandığı, daha yavaş ve daha ucuz şehir hatları vapurlarına binebilirsiniz.",
+      "pl": "Zobaczenie miasta z wody to jedna z atrakcji: pałace, drewniane rezydencje, twierdze i dwa mosty. Możesz wybrać krótki rejs turystyczny albo regularne promy miejskie, które są wolniejsze, tańsze i używane przez miejscowych.",
+      "uk": "Побачити місто з води — одна з родзинок: палаци, дерев'яні особняки, фортеці й два мости. Можна обрати коротку туристичну прогулянку або регулярні міські пороми, які повільніші, дешевші й ними користуються місцеві.",
+      "ar": "رؤية المدينة من الماء من أبرز التجارب: قصور وقصور خشبية وقلاع والجسران. يمكنك أخذ رحلة سياحية قصيرة أو ركوب العبّارات العامة المنتظمة وهي أبطأ وأرخص ويستخدمها السكان المحليون.",
+      "nl": "De stad vanaf het water zien is een hoogtepunt: paleizen, houten villa's, vestingen en de twee bruggen. Je kunt een korte toeristische rondvaart nemen of de gewone openbare veerboten gebruiken, die langzamer, goedkoper en door locals gebruikt zijn."
     },
     "ozet": {
       "en": "See palaces, wooden mansions and the bridges from the water.",
       "de": "Paläste, Holzvillen und Brücken vom Wasser aus sehen.",
       "ru": "Дворцы, деревянные особняки и мосты Босфора с воды.",
-      "tr": "Saraylar, yalılar ve köprüleri sudan görmek."
+      "tr": "Saraylar, yalılar ve köprüleri sudan görmek.",
+      "pl": "Zobacz pałace, drewniane rezydencje i mosty z wody.",
+      "uk": "Побачте палаци, дерев'яні особняки та мости з води.",
+      "ar": "شاهد القصور والقصور الخشبية والجسور من الماء.",
+      "nl": "Zie paleizen, houten villa's en de bruggen vanaf het water."
     },
     "best_time": {
       "en": "Daytime in clear weather; the evening light is beautiful but it gets cool on deck.",
       "de": "Tagsüber bei klarem Wetter; das Abendlicht ist schön, an Deck wird es aber kühl.",
       "ru": "Днём в ясную погоду; вечерний свет красив, но на палубе прохладно.",
-      "tr": "Açık havada gündüz; akşam ışığı güzeldir ama güvertede serinler."
+      "tr": "Açık havada gündüz; akşam ışığı güzeldir ama güvertede serinler.",
+      "pl": "W dzień przy bezchmurnej pogodzie; wieczorne światło jest piękne, ale na pokładzie robi się chłodno.",
+      "uk": "Удень за ясної погоди; вечірнє світло чудове, але на палубі стає прохолодно.",
+      "ar": "نهارا في طقس صاف؛ ضوء المساء جميل لكن الجو يبرد على السطح.",
+      "nl": "Overdag bij helder weer; het avondlicht is prachtig maar op het dek wordt het koel."
     },
     "getting_there": {
       "en": "Piers at Eminönü and Karaköy are close to the tram T1. Schedules and ticket types change – check locally.",
       "de": "Die Anleger Eminönü und Karaköy liegen nahe der Straßenbahn T1. Fahrpläne und Tickets ändern sich – vor Ort prüfen.",
       "ru": "Причалы Eminönü и Karaköy рядом с трамваем T1. Расписание и билеты меняются – уточните на месте.",
-      "tr": "Eminönü ve Karaköy iskeleleri T1 tramvayına yakındır. Seferler ve bilet türleri değişir; yerinde kontrol edin."
+      "tr": "Eminönü ve Karaköy iskeleleri T1 tramvayına yakındır. Seferler ve bilet türleri değişir; yerinde kontrol edin.",
+      "pl": "Przystanie w Eminönü i Karaköy są blisko tramwaju T1. Rozkłady i rodzaje biletów się zmieniają – sprawdź na miejscu.",
+      "uk": "Пристані в Еміньоню та Каракьої близько до трамвая T1. Розклади й типи квитків змінюються — уточніть на місці.",
+      "ar": "أرصفة إمينونو وكاراكوي قريبة من ترام T1. تتغير الجداول وأنواع التذاكر – تحقق محليا.",
+      "nl": "De steigers bij Eminönü en Karaköy liggen dicht bij tram T1. Dienstregelingen en tickettypen veranderen – vraag het ter plaatse."
     },
     "entry": {
       "fee": "varies",
@@ -553,14 +797,22 @@
         "en": "Access and costs depend on what you choose (entry, tours, activities). Nothing is confirmed here – check locally and compare offers.",
         "de": "Zugang und Kosten hängen davon ab, was Sie wählen (Eintritt, Touren, Aktivitäten). Nichts ist hier bestätigt – vor Ort prüfen und Angebote vergleichen.",
         "ru": "Доступ и расходы зависят от выбора (вход, экскурсии, активности). Здесь ничего не подтверждено – уточните на месте и сравните предложения.",
-        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın."
+        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın.",
+        "pl": "Dostęp i koszty zależą od tego, co wybierzesz (wstęp, wycieczki, atrakcje). Nic nie jest tu potwierdzone – sprawdź na miejscu i porównaj oferty.",
+        "uk": "Доступ і вартість залежать від вашого вибору (вхід, екскурсії, активності). Тут нічого не підтверджено — уточніть на місці й порівняйте пропозиції.",
+        "ar": "يعتمد الوصول والتكلفة على ما تختاره (الدخول والجولات والأنشطة). لا شيء مؤكد هنا – تحقق محليا وقارن العروض.",
+        "nl": "Toegang en kosten hangen af van je keuze (entree, excursies, activiteiten). Niets is hier bevestigd – vraag het ter plaatse en vergelijk aanbiedingen."
       }
     },
     "accessibility": {
       "en": "Mixed surfaces with some steps and slopes. Accessibility varies – check locally before you go.",
       "de": "Gemischte Untergründe mit einigen Stufen und Steigungen. Die Barrierefreiheit ist unterschiedlich – vorher vor Ort prüfen.",
       "ru": "Покрытие разное, есть ступени и подъёмы. Доступность различается – уточните на месте перед поездкой.",
-      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin."
+      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin.",
+      "pl": "Zróżnicowane nawierzchnie z kilkoma schodami i pochyłościami. Dostępność jest różna – sprawdź na miejscu przed wizytą.",
+      "uk": "Змішані покриття з кількома сходами та схилами. Доступність різна — уточніть на місці перед відвідуванням.",
+      "ar": "أسطح متفاوتة فيها بعض الدرجات والمنحدرات. تختلف إمكانية الوصول – تحقق محليا قبل الذهاب.",
+      "nl": "Wisselende ondergronden met enkele trappen en hellingen. Toegankelijkheid verschilt – vraag het ter plaatse voordat je gaat."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -582,31 +834,51 @@
       "en": "Dolmabahçe Palace",
       "de": "Dolmabahçe-Palast",
       "ru": "Дворец Долмабахче",
-      "tr": "Dolmabahçe Sarayı"
+      "tr": "Dolmabahçe Sarayı",
+      "pl": "Pałac Dolmabahçe",
+      "uk": "Палац Долмабахче",
+      "ar": "قصر دولمة بهتشة",
+      "nl": "Dolmabahçe-paleis"
     },
     "summary": {
       "en": "A nineteenth-century palace on the European shore of the Bosphorus with ornate halls, chandeliers and gardens. Visits are usually in guided groups through set sections.",
       "de": "Ein Palast des 19. Jahrhunderts am europäischen Bosporusufer mit prunkvollen Sälen, Kronleuchtern und Gärten. Besichtigungen finden meist in geführten Gruppen durch festgelegte Bereiche statt.",
       "ru": "Дворец XIX века на европейском берегу Босфора с пышными залами, люстрами и садами. Осмотр обычно проходит в составе групп по заданным разделам.",
-      "tr": "Boğaz'ın Avrupa yakasında 19. yüzyıldan kalma; gösterişli salonları, avizeleri ve bahçeleriyle bir saray. Ziyaretler çoğunlukla belirli bölümlerde rehberli gruplarla yapılır."
+      "tr": "Boğaz'ın Avrupa yakasında 19. yüzyıldan kalma; gösterişli salonları, avizeleri ve bahçeleriyle bir saray. Ziyaretler çoğunlukla belirli bölümlerde rehberli gruplarla yapılır.",
+      "pl": "XIX-wieczny pałac na europejskim brzegu Bosforu z bogato zdobionymi salami, żyrandolami i ogrodami. Zwiedzanie zwykle odbywa się w grupach z przewodnikiem po wyznaczonych częściach.",
+      "uk": "Палац XIX століття на європейському березі Босфору з розкішними залами, люстрами й садами. Відвідування зазвичай відбувається групами з гідом за визначеними секціями.",
+      "ar": "قصر من القرن التاسع عشر على الضفة الأوروبية للبوسفور فيه قاعات مزخرفة وثريات وحدائق. تكون الزيارة عادة ضمن مجموعات بمرشد عبر أقسام محددة.",
+      "nl": "Een negentiende-eeuws paleis aan de Europese oever van de Bosporus met rijk versierde zalen, kroonluchters en tuinen. Bezoeken gaan meestal in begeleide groepen door vaste delen."
     },
     "ozet": {
       "en": "Ornate nineteenth-century palace on the Bosphorus, visited in guided groups.",
       "de": "Prunkvoller Palast des 19. Jh. am Bosporus, Besuch mit Führung.",
       "ru": "Роскошный дворец XIX века на Босфоре, осмотр с гидом.",
-      "tr": "Boğaz kıyısında 19. yüzyıldan gösterişli saray; rehberli gezilir."
+      "tr": "Boğaz kıyısında 19. yüzyıldan gösterişli saray; rehberli gezilir.",
+      "pl": "Bogato zdobiony XIX-wieczny pałac nad Bosforem, zwiedzany w grupach z przewodnikiem.",
+      "uk": "Розкішний палац XIX століття на Босфорі, відвідування групами з гідом.",
+      "ar": "قصر مزخرف من القرن التاسع عشر على البوسفور يُزار ضمن مجموعات بمرشد.",
+      "nl": "Rijk versierd negentiende-eeuws paleis aan de Bosporus, bezocht in begeleide groepen."
     },
     "best_time": {
       "en": "Weekday morning; check the weekly closing days.",
       "de": "Werktags vormittags; wöchentliche Ruhetage prüfen.",
       "ru": "Утро в будний день; проверьте еженедельные выходные.",
-      "tr": "Hafta içi sabah; haftalık kapalı günleri kontrol edin."
+      "tr": "Hafta içi sabah; haftalık kapalı günleri kontrol edin.",
+      "pl": "Poranek w dzień powszedni; sprawdź tygodniowe dni zamknięcia.",
+      "uk": "Ранок у будній день; перевірте щотижневі вихідні.",
+      "ar": "صباح يوم عمل؛ تحقق من أيام الإغلاق الأسبوعية.",
+      "nl": "Doordeweekse ochtend; controleer de wekelijkse sluitingsdagen."
     },
     "getting_there": {
       "en": "Tram T1 to Kabataş, then a short walk along the water.",
       "de": "Straßenbahn T1 bis Kabataş, dann ein kurzer Spaziergang am Wasser entlang.",
       "ru": "Трамвай T1 до Kabataş, затем немного пешком вдоль воды.",
-      "tr": "T1 tramvayı ile Kabataş'a, oradan sahil boyunca kısa yürüyüş."
+      "tr": "T1 tramvayı ile Kabataş'a, oradan sahil boyunca kısa yürüyüş.",
+      "pl": "Tramwaj T1 do Kabataş, potem krótki spacer wzdłuż wody.",
+      "uk": "Трамвай T1 до Кабаташа, потім коротка прогулянка вздовж води.",
+      "ar": "ترام T1 إلى كاباتاش ثم مشي قصير على طول الماء.",
+      "nl": "Tram T1 naar Kabataş en dan een korte wandeling langs het water."
     },
     "entry": {
       "fee": "paid",
@@ -616,14 +888,22 @@
         "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
         "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
         "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
-        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin.",
+        "pl": "Wymagany jest bilet. Cena i godziny otwarcia nie są tu potwierdzone – sprawdź oficjalne źródło przed wyjazdem.",
+        "uk": "Потрібен квиток. Ціна й години роботи тут не підтверджені — перевірте офіційне джерело перед поїздкою.",
+        "ar": "التذكرة مطلوبة. السعر وساعات العمل غير مؤكدين هنا – تحقق من المصدر الرسمي قبل الذهاب.",
+        "nl": "Een ticket is vereist. Prijs en openingstijden zijn hier niet bevestigd – controleer de officiële bron voordat je gaat."
       }
     },
     "accessibility": {
       "en": "Museums usually offer step-free access to the main areas, but older buildings can have steps or closed sections – check with the venue.",
       "de": "Museen bieten meist stufenlosen Zugang zu den Hauptbereichen, ältere Gebäude haben aber oft Stufen oder gesperrte Bereiche – beim Haus nachfragen.",
       "ru": "В музеях обычно есть доступ без ступеней к основным залам, но в старых зданиях бывают ступени и закрытые участки – уточните у музея.",
-      "tr": "Müzelerde ana bölümlere genellikle basamaksız erişim vardır; eski yapılarda basamak veya kapalı bölüm olabilir. Müzeye danışın."
+      "tr": "Müzelerde ana bölümlere genellikle basamaksız erişim vardır; eski yapılarda basamak veya kapalı bölüm olabilir. Müzeye danışın.",
+      "pl": "Muzea zwykle zapewniają dostęp bez schodów do głównych części, ale starsze budynki mogą mieć schody lub zamknięte sekcje – sprawdź w obiekcie.",
+      "uk": "Музеї зазвичай забезпечують безбар'єрний доступ до основних зон, але старіші будівлі можуть мати сходи чи закриті секції — уточніть у закладі.",
+      "ar": "توفر المتاحف عادة وصولا بلا درج إلى المناطق الرئيسية، لكن المباني الأقدم قد تحتوي على درج أو أقسام مغلقة – تحقق من الجهة.",
+      "nl": "Musea bieden meestal trapvrije toegang tot de hoofdgebieden, maar oudere gebouwen kunnen trappen of gesloten delen hebben – vraag het de locatie."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -645,31 +925,51 @@
       "en": "Kadıköy and Moda (Asian side)",
       "de": "Kadıköy und Moda (asiatische Seite)",
       "ru": "Кадыкёй и Мода (азиатская сторона)",
-      "tr": "Kadıköy ve Moda (Anadolu Yakası)"
+      "tr": "Kadıköy ve Moda (Anadolu Yakası)",
+      "pl": "Kadıköy i Moda (strona azjatycka)",
+      "uk": "Кадикьой і Мода (азійська сторона)",
+      "ar": "كاديكوي وموده (الجانب الآسيوي)",
+      "nl": "Kadıköy en Moda (Aziatische kant)"
     },
     "summary": {
       "en": "A lively, local-feeling district on the Asian shore: a covered food market, fish restaurants, cafés and bookshops, and a seaside walk in Moda. A relaxed contrast to the old city.",
       "de": "Ein lebendiger, einheimisch geprägter Stadtteil am asiatischen Ufer: überdachter Lebensmittelmarkt, Fischrestaurants, Cafés, Buchläden und ein Küstenspaziergang in Moda. Ein entspannter Kontrast zur Altstadt.",
       "ru": "Оживлённый район азиатского берега с местным колоритом: крытый продуктовый рынок, рыбные рестораны, кафе, книжные лавки и прогулка вдоль моря в Моде. Спокойный контраст со Старым городом.",
-      "tr": "Anadolu yakasında canlı, yerel havası olan bir semt: kapalı yiyecek pazarı, balık restoranları, kafeler, kitapçılar ve Moda'da deniz kıyısı yürüyüşü. Eski şehre rahat bir tezat."
+      "tr": "Anadolu yakasında canlı, yerel havası olan bir semt: kapalı yiyecek pazarı, balık restoranları, kafeler, kitapçılar ve Moda'da deniz kıyısı yürüyüşü. Eski şehre rahat bir tezat.",
+      "pl": "Tętniąca życiem dzielnica o lokalnym charakterze na azjatyckim brzegu: kryty targ spożywczy, restauracje rybne, kawiarnie i księgarnie oraz spacer nad morzem w Moda. Spokojny kontrast do starego miasta.",
+      "uk": "Жвавий район із місцевою атмосферою на азійському березі: критий продуктовий ринок, рибні ресторани, кафе й книгарні та прогулянка берегом моря в Моді. Неспішний контраст до старого міста.",
+      "ar": "حي نابض بالحياة بأجواء محلية على الضفة الآسيوية: سوق طعام مسقوف ومطاعم أسماك ومقاهٍ ومكتبات وكورنيش على البحر في موده. تباين مريح مع المدينة القديمة.",
+      "nl": "Een levendige wijk met lokale sfeer aan de Aziatische oever: een overdekte voedselmarkt, visrestaurants, cafés en boekwinkels, en een wandeling langs zee in Moda. Een ontspannen contrast met de oude stad."
     },
     "ozet": {
       "en": "Lively Asian-shore district with a food market, fish restaurants and cafés.",
       "de": "Lebendiges Viertel am asiatischen Ufer mit Markt, Fischlokalen und Cafés.",
       "ru": "Оживлённый район на азиатском берегу: рынок, рыбные рестораны, кафе.",
-      "tr": "Anadolu yakasında canlı semt: yemek çarşısı, balık lokantaları, kafeler."
+      "tr": "Anadolu yakasında canlı semt: yemek çarşısı, balık lokantaları, kafeler.",
+      "pl": "Tętniąca życiem dzielnica na brzegu azjatyckim z targiem spożywczym, restauracjami rybnymi i kawiarniami.",
+      "uk": "Жвавий район на азійському березі з продуктовим ринком, рибними ресторанами й кафе.",
+      "ar": "حي نابض بالحياة على الضفة الآسيوية فيه سوق طعام ومطاعم أسماك ومقاهٍ.",
+      "nl": "Levendige wijk aan de Aziatische oever met een voedselmarkt, visrestaurants en cafés."
     },
     "best_time": {
       "en": "Late morning to evening; the market is busiest at midday and on weekends.",
       "de": "Spätvormittag bis Abend; der Markt ist mittags und am Wochenende am vollsten.",
       "ru": "С позднего утра до вечера; рынок многолюднее всего в полдень и по выходным.",
-      "tr": "Öğleye yakın akşama kadar; pazar öğlen ve hafta sonları en kalabalıktır."
+      "tr": "Öğleye yakın akşama kadar; pazar öğlen ve hafta sonları en kalabalıktır.",
+      "pl": "Późne przedpołudnie do wieczora; targ jest najbardziej tłoczny w południe i w weekendy.",
+      "uk": "Пізній ранок до вечора; ринок найлюдніший опівдні та у вихідні.",
+      "ar": "من أواخر الصباح حتى المساء؛ يكون السوق في ذروة ازدحامه وقت الظهيرة وفي عطلات نهاية الأسبوع.",
+      "nl": "Late ochtend tot avond; de markt is het drukst rond het middaguur en in het weekend."
     },
     "getting_there": {
       "en": "Public ferry from Eminönü, Karaköy or Beşiktaş to Kadıköy, or the Marmaray rail line. Check current routes.",
       "de": "Öffentliche Fähre ab Eminönü, Karaköy oder Beşiktaş nach Kadıköy oder die Marmaray-Bahn. Aktuelle Linien prüfen.",
       "ru": "Городской паром из Eminönü, Karaköy или Beşiktaş в Kadıköy либо поезд Marmaray. Проверьте актуальные маршруты.",
-      "tr": "Eminönü, Karaköy veya Beşiktaş'tan Kadıköy'e şehir hatları vapuru ya da Marmaray. Güncel hatları kontrol edin."
+      "tr": "Eminönü, Karaköy veya Beşiktaş'tan Kadıköy'e şehir hatları vapuru ya da Marmaray. Güncel hatları kontrol edin.",
+      "pl": "Prom miejski z Eminönü, Karaköy lub Beşiktaş do Kadıköy albo linia kolejowa Marmaray. Sprawdź aktualne trasy.",
+      "uk": "Міський пором з Еміньоню, Каракьої чи Бешикташа до Кадикьою або залізнична лінія Мармарай. Перевірте актуальні маршрути.",
+      "ar": "عبّارة عامة من إمينونو أو كاراكوي أو بشكتاش إلى كاديكوي أو خط قطار مرمرة. تحقق من المسارات الحالية.",
+      "nl": "Openbare veerboot van Eminönü, Karaköy of Beşiktaş naar Kadıköy, of de Marmaray-spoorlijn. Controleer de actuele routes."
     },
     "entry": {
       "fee": "free",
@@ -679,14 +979,22 @@
         "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
         "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
         "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
-        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin.",
+        "pl": "Wstęp bezpłatny. Godziny otwarcia i ewentualne dodatkowe opłaty nie są tu potwierdzone – sprawdź na miejscu.",
+        "uk": "Вхід безкоштовний. Години роботи й можливі додаткові збори тут не підтверджені — уточніть на місці.",
+        "ar": "الدخول مجاني. ساعات العمل وأي رسوم إضافية غير مؤكدة هنا – تحقق محليا.",
+        "nl": "Gratis toegang. Openingstijden en eventuele extra kosten zijn hier niet bevestigd – vraag het ter plaatse."
       }
     },
     "accessibility": {
       "en": "Mostly flat, paved and easy to walk. Check locally for step-free routes and facilities.",
       "de": "Überwiegend flach, befestigt und leicht begehbar. Stufenlose Wege und Einrichtungen vor Ort prüfen.",
       "ru": "В основном ровная, мощёная и удобная для прогулок местность. Пути без ступеней и удобства уточните на месте.",
-      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin."
+      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin.",
+      "pl": "W większości płasko, utwardzone i łatwe do przejścia. Trasy bez schodów i udogodnienia sprawdź na miejscu.",
+      "uk": "Здебільшого рівно, з твердим покриттям, легко ходити. Безбар'єрні маршрути й зручності уточнюйте на місці.",
+      "ar": "مستوٍ في معظمه ومرصوف وسهل المشي. تحقق محليا من المسارات والمرافق بلا درج.",
+      "nl": "Grotendeels vlak, verhard en gemakkelijk te belopen. Vraag ter plaatse naar trapvrije routes en voorzieningen."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,

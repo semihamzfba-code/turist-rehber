@@ -7,13 +7,21 @@
       "en": "Restaurants and cafés",
       "de": "Restaurants und Cafés",
       "ru": "Рестораны и кафе",
-      "tr": "Restoranlar ve kafeler"
+      "tr": "Restoranlar ve kafeler",
+      "pl": "Restauracje i kawiarnie",
+      "uk": "Ресторани й кафе",
+      "ar": "المطاعم والمقاهي",
+      "nl": "Restaurants en cafés"
     },
     "body": {
       "en": "Tipping is appreciated, not compulsory. A common habit is to leave roughly 5–10% for good table service, in cash. First check the bill: some places add a service charge (“servis ücreti”) already – then an extra tip is optional. For a coffee or tea, rounding up is enough.",
       "de": "Trinkgeld wird geschätzt, ist aber keine Pflicht. Üblich sind etwa 5–10 % für guten Service am Tisch, in bar. Prüfen Sie zuerst die Rechnung: Manche Lokale berechnen bereits eine Servicegebühr („servis ücreti“) – dann ist zusätzliches Trinkgeld freiwillig. Bei Kaffee oder Tee genügt Aufrunden.",
       "ru": "Чаевые приветствуются, но не обязательны. Обычно оставляют около 5–10 % за хорошее обслуживание за столиком, наличными. Сначала проверьте счёт: в некоторых местах сервисный сбор («servis ücreti») уже включён – тогда дополнительные чаевые по желанию. За кофе или чай достаточно округлить сумму.",
-      "tr": "Bahşiş takdir edilir ama zorunlu değildir. İyi masa servisi için nakit olarak kabaca %5–10 bırakmak yaygındır. Önce hesaba bakın: bazı yerler zaten servis ücreti ekler; o durumda ek bahşiş isteğe bağlıdır. Kahve veya çayda hesabı yukarı yuvarlamak yeterlidir."
+      "tr": "Bahşiş takdir edilir ama zorunlu değildir. İyi masa servisi için nakit olarak kabaca %5–10 bırakmak yaygındır. Önce hesaba bakın: bazı yerler zaten servis ücreti ekler; o durumda ek bahşiş isteğe bağlıdır. Kahve veya çayda hesabı yukarı yuvarlamak yeterlidir.",
+      "pl": "Napiwek jest mile widziany, ale nie obowiązkowy. Częstym zwyczajem jest zostawienie około 5–10% za dobrą obsługę przy stoliku, gotówką. Najpierw sprawdź rachunek: niektóre miejsca doliczają już opłatę za obsługę („servis ücreti”) – wtedy dodatkowy napiwek jest opcjonalny. Przy kawie lub herbacie wystarczy zaokrąglić w górę.",
+      "uk": "Чайові вітаються, але не обов'язкові. Звичайна практика — залишити близько 5–10% за добре обслуговування за столиком готівкою. Спершу перевірте рахунок: деякі заклади вже додають плату за обслуговування («servis ücreti») — тоді додаткові чайові за бажанням. За каву чи чай достатньо округлити суму вгору.",
+      "ar": "البقشيش مُرحَّب به لكنه غير إلزامي. من العادة ترك نحو 5–10% لخدمة الطاولة الجيدة نقدا. تحقق أولا من الفاتورة: بعض الأماكن تضيف رسم خدمة («servis ücreti») فيصبح البقشيش الإضافي اختياريا. للقهوة أو الشاي يكفي تقريب المبلغ للأعلى.",
+      "nl": "Fooi wordt gewaardeerd, maar is niet verplicht. Gebruikelijk is ongeveer 5–10% voor goede bediening, contant. Controleer eerst de rekening: sommige zaken rekenen al servicekosten (“servis ücreti”) – dan is extra fooi optioneel. Bij koffie of thee is afronden naar boven genoeg."
     }
   },
   {
@@ -24,13 +32,21 @@
       "en": "Taxis",
       "de": "Taxis",
       "ru": "Такси",
-      "tr": "Taksi"
+      "tr": "Taksi",
+      "pl": "Taksówki",
+      "uk": "Таксі",
+      "ar": "سيارات الأجرة",
+      "nl": "Taxi's"
     },
     "body": {
       "en": "Rounding the fare up to the next convenient amount is usual. Pay the metered fare plus any official extras; do not feel pushed to add more.",
       "de": "Üblich ist, den Fahrpreis auf einen glatten Betrag aufzurunden. Zahlen Sie den Taxameterpreis plus offizielle Zuschläge; lassen Sie sich nicht zu mehr drängen.",
       "ru": "Обычно сумму поездки округляют до удобной. Платите по счётчику плюс официальные надбавки; не поддавайтесь давлению добавлять больше.",
-      "tr": "Ücreti uygun bir tutara yuvarlamak olağandır. Taksimetre ücretini ve resmî ekleri ödeyin; daha fazlasını vermeye zorlanmayın."
+      "tr": "Ücreti uygun bir tutara yuvarlamak olağandır. Taksimetre ücretini ve resmî ekleri ödeyin; daha fazlasını vermeye zorlanmayın.",
+      "pl": "Zaokrąglenie kwoty do najbliższej wygodnej wartości jest zwyczajem. Zapłać kwotę z taksometru plus ewentualne oficjalne dopłaty; nie czuj się zmuszony dodawać więcej.",
+      "uk": "Звичайно округлюють суму до найближчої зручної. Платіть за лічильником плюс офіційні доплати; не відчувайте тиску додавати більше.",
+      "ar": "من المعتاد تقريب الأجرة إلى أقرب مبلغ مناسب. ادفع الأجرة على العداد مع أي إضافات رسمية؛ ولا تشعر بأنك مضطر لدفع المزيد.",
+      "nl": "De rit naar boven afronden op het eerstvolgende handige bedrag is gebruikelijk. Betaal het meterbedrag plus eventuele officiële toeslagen; je hoeft je niet gedwongen te voelen meer te geven."
     }
   },
   {
@@ -41,13 +57,21 @@
       "en": "Hotels and porters",
       "de": "Hotels und Gepäckträger",
       "ru": "Отели и носильщики",
-      "tr": "Oteller ve hamallar"
+      "tr": "Oteller ve hamallar",
+      "pl": "Hotele i bagażowi",
+      "uk": "Готелі та портьє",
+      "ar": "الفنادق وعمال الحقائب",
+      "nl": "Hotels en kruiers"
     },
     "body": {
       "en": "A small tip for porters and for housekeeping at the end of a stay is customary but optional. Leave it in cash, in lira if you can.",
       "de": "Ein kleines Trinkgeld für Gepäckträger und das Zimmerpersonal am Ende des Aufenthalts ist üblich, aber freiwillig. Geben Sie es bar, möglichst in Lira.",
       "ru": "Небольшие чаевые носильщикам и горничным в конце пребывания приняты, но не обязательны. Оставляйте наличными, по возможности в лирах.",
-      "tr": "Konaklamanın sonunda hamallara ve oda hizmetine küçük bir bahşiş bırakmak gelenekseldir ama isteğe bağlıdır. Nakit, mümkünse lira olarak bırakın."
+      "tr": "Konaklamanın sonunda hamallara ve oda hizmetine küçük bir bahşiş bırakmak gelenekseldir ama isteğe bağlıdır. Nakit, mümkünse lira olarak bırakın.",
+      "pl": "Niewielki napiwek dla bagażowych i personelu sprzątającego na koniec pobytu jest zwyczajem, ale nieobowiązkowy. Zostaw go gotówką, najlepiej w lirach.",
+      "uk": "Невеликі чайові портьє й покоївкам наприкінці перебування — звичай, але не обов'язок. Залишайте готівкою, бажано в лірах.",
+      "ar": "بقشيش صغير لعمال الحقائب ولخدمة الغرف في نهاية الإقامة معتاد لكنه اختياري. اتركه نقدا وبالليرة إن أمكن.",
+      "nl": "Een kleine fooi voor kruiers en het schoonmaakpersoneel aan het einde van je verblijf is gebruikelijk maar optioneel. Laat hem contant achter, bij voorkeur in lira."
     }
   },
   {
@@ -58,13 +82,21 @@
       "en": "Hammam, spa and tour guides",
       "de": "Hamam, Spa und Reiseleiter",
       "ru": "Хамам, спа и гиды",
-      "tr": "Hamam, spa ve rehberler"
+      "tr": "Hamam, spa ve rehberler",
+      "pl": "Hammam, spa i przewodnicy",
+      "uk": "Хамам, спа та гіди",
+      "ar": "الحمّام والسبا والمرشدون",
+      "nl": "Hammam, spa en gidsen"
     },
     "body": {
       "en": "Attendants in a hammam or spa often expect a tip for their service; tour guides and drivers on day trips are commonly tipped if you were happy. There is no fixed rule – decide by the quality of service.",
       "de": "Mitarbeiter im Hamam oder Spa erwarten oft ein Trinkgeld; Reiseleiter und Fahrer bei Tagesausflügen bekommen üblicherweise eins, wenn Sie zufrieden waren. Es gibt keine feste Regel – entscheiden Sie nach der Qualität des Service.",
       "ru": "Сотрудники хамама или спа часто ждут чаевых; гидам и водителям на однодневных экскурсиях обычно дают чаевые, если вы остались довольны. Жёсткого правила нет – решайте по качеству обслуживания.",
-      "tr": "Hamam veya spa çalışanları çoğu zaman bahşiş bekler; günübirlik gezilerde rehber ve şoföre memnun kaldıysanız bahşiş verilir. Sabit bir kural yoktur; hizmetin kalitesine göre karar verin."
+      "tr": "Hamam veya spa çalışanları çoğu zaman bahşiş bekler; günübirlik gezilerde rehber ve şoföre memnun kaldıysanız bahşiş verilir. Sabit bir kural yoktur; hizmetin kalitesine göre karar verin.",
+      "pl": "Obsługa w hammamie lub spa często oczekuje napiwku za swoją usługę; przewodnikom i kierowcom na wycieczkach jednodniowych zwykle daje się napiwek, jeśli jesteś zadowolony. Nie ma stałej zasady – decyduj według jakości obsługi.",
+      "uk": "Працівники хамаму чи спа часто очікують чайових за послугу; гідам і водіям на денних екскурсіях зазвичай дають чайові, якщо ви задоволені. Твердого правила немає — вирішуйте за якістю обслуговування.",
+      "ar": "يتوقع العاملون في الحمّام أو السبا غالبا بقشيشا مقابل خدمتهم؛ ويُمنح المرشدون والسائقون في الرحلات اليومية عادة بقشيشا إن كنت راضيا. لا توجد قاعدة ثابتة – قرّر بحسب جودة الخدمة.",
+      "nl": "Medewerkers in een hammam of spa verwachten vaak fooi voor hun dienst; gidsen en chauffeurs op dagtochten krijgen gewoonlijk fooi als je tevreden was. Er is geen vaste regel – beslis naar de kwaliteit van de service."
     }
   }
 ]

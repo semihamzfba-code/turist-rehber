@@ -8,13 +8,21 @@
       "en": "Aegean wild greens (otlar)",
       "de": "Wilde Gemüse der Ägäis (Otlar)",
       "ru": "Эгейская дикая зелень (отлар)",
-      "tr": "Ege otları"
+      "tr": "Ege otları",
+      "pl": "Dzikie zioła egejskie (otlar)",
+      "uk": "Егейська дика зелень (otlar)",
+      "ar": "الأعشاب البرية الإيجية (otlar)",
+      "nl": "Egeïsche wilde groenten (otlar)"
     },
     "description": {
       "en": "Cooked or boiled wild greens dressed with olive oil and lemon, a staple of Aegean cooking. Served warm or cold as a starter; ask which greens are in season.",
       "de": "Gekochte oder gedünstete Wildkräuter mit Olivenöl und Zitrone, ein Grundnahrungsmittel der ägäischen Küche. Warm oder kalt als Vorspeise; fragen Sie, welche Kräuter gerade Saison haben.",
       "ru": "Отварная или тушёная дикая зелень с оливковым маслом и лимоном – основа эгейской кухни. Подаётся тёплой или холодной как закуска; спросите, какая зелень сейчас в сезоне.",
-      "tr": "Zeytinyağı ve limonla tatlandırılmış haşlanmış ya da pişmiş yabani otlar; Ege mutfağının temelidir. Meze olarak sıcak ya da soğuk servis edilir; mevsimindeki otları sorun."
+      "tr": "Zeytinyağı ve limonla tatlandırılmış haşlanmış ya da pişmiş yabani otlar; Ege mutfağının temelidir. Meze olarak sıcak ya da soğuk servis edilir; mevsimindeki otları sorun.",
+      "pl": "Gotowane lub blanszowane dzikie zioła polane oliwą i cytryną, podstawa kuchni egejskiej. Podawane na ciepło lub na zimno jako przystawka; zapytaj, które zioła są w sezonie.",
+      "uk": "Варена або бланшована дика зелень із оливковою олією та лимоном — основа егейської кухні. Подається теплою чи холодною як закуска; запитайте, яка зелень у сезоні.",
+      "ar": "أعشاب برية مطبوخة أو مسلوقة تُتبَّل بزيت الزيتون والليمون، من أساسيات المطبخ الإيجي. تُقدَّم دافئة أو باردة كمقبلات؛ اسأل عن الأعشاب المتوفرة في الموسم.",
+      "nl": "Gekookte of gestoomde wilde groenten met olijfolie en citroen, een basis van de Egeïsche keuken. Warm of koud geserveerd als voorgerecht; vraag welke groenten in het seizoen zijn."
     }
   },
   {
@@ -28,13 +36,21 @@
       "en": "Grilled sea fish",
       "de": "Gegrillter Meeresfisch",
       "ru": "Рыба на гриле",
-      "tr": "Izgara deniz balığı"
+      "tr": "Izgara deniz balığı",
+      "pl": "Grillowane ryby morskie",
+      "uk": "Смажена морська риба",
+      "ar": "السمك البحري المشوي",
+      "nl": "Gegrilde zeevis"
     },
     "description": {
       "en": "Sea bass, sea bream and other local fish are grilled and often sold by weight. Ask the price per kilogram and the final weight before ordering, and check the fish looks fresh.",
       "de": "Wolfsbarsch, Dorade und andere lokale Fische werden gegrillt und oft nach Gewicht verkauft. Fragen Sie vor dem Bestellen nach Kilopreis und Endgewicht und achten Sie auf frisches Aussehen.",
       "ru": "Сибас, дорада и другая местная рыба жарится на гриле и часто продаётся на вес. Перед заказом спросите цену за килограмм и итоговый вес и убедитесь, что рыба выглядит свежей.",
-      "tr": "Levrek, çipura ve diğer yerel balıklar ızgarada pişirilir ve çoğu kez kiloyla satılır. Sipariş vermeden önce kilo fiyatını ve nihai ağırlığı sorun, balığın taze göründüğünden emin olun."
+      "tr": "Levrek, çipura ve diğer yerel balıklar ızgarada pişirilir ve çoğu kez kiloyla satılır. Sipariş vermeden önce kilo fiyatını ve nihai ağırlığı sorun, balığın taze göründüğünden emin olun.",
+      "pl": "Labraks, dorada i inne lokalne ryby są grillowane i często sprzedawane na wagę. Zapytaj o cenę za kilogram i ostateczną wagę przed zamówieniem oraz sprawdź, czy ryba wygląda na świeżą.",
+      "uk": "Сібас, дорада й інша місцева риба смажаться на грилі й часто продаються на вагу. Запитайте ціну за кілограм і остаточну вагу перед замовленням та перевірте, чи риба виглядає свіжою.",
+      "ar": "يُشوى القاروص والدنيس وأسماك محلية أخرى وغالبا تُباع بالوزن. اسأل عن سعر الكيلو والوزن النهائي قبل الطلب وتحقق من أن السمكة تبدو طازجة.",
+      "nl": "Zeebaars, zeebrasem en andere lokale vis worden gegrild en vaak op gewicht verkocht. Vraag vóór het bestellen naar de prijs per kilo en het uiteindelijke gewicht, en controleer of de vis er vers uitziet."
     }
   },
   {
@@ -46,13 +62,21 @@
       "en": "Stuffed mussels (midye dolma)",
       "de": "Gefüllte Muscheln (Midye dolma)",
       "ru": "Фаршированные мидии (мидье долма)",
-      "tr": "Midye dolma"
+      "tr": "Midye dolma",
+      "pl": "Faszerowane małże (midye dolma)",
+      "uk": "Фаршировані мідії (midye dolma)",
+      "ar": "بلح البحر المحشي (midye dolma)",
+      "nl": "Gevulde mosselen (midye dolma)"
     },
     "description": {
       "en": "Mussels filled with spiced rice, served with lemon, sold in restaurants and from street vendors. Eat only from busy, clean stands and only fresh ones, as shellfish can cause stomach upsets.",
       "de": "Muscheln mit gewürztem Reis gefüllt, mit Zitrone serviert, in Restaurants und bei Straßenhändlern erhältlich. Nur an belebten, sauberen Ständen und nur frische essen, da Schalentiere Magenprobleme verursachen können.",
       "ru": "Мидии с пряным рисом, подаются с лимоном; продаются в ресторанах и у уличных торговцев. Ешьте только в людных чистых местах и только свежие: моллюски могут вызвать расстройство желудка.",
-      "tr": "Baharatlı pilavla doldurulmuş, limonla servis edilen midyeler; restoranlarda ve seyyar satıcılarda satılır. Yalnızca kalabalık ve temiz yerlerde, taze olanları yiyin; deniz ürünleri mide rahatsızlığına yol açabilir."
+      "tr": "Baharatlı pilavla doldurulmuş, limonla servis edilen midyeler; restoranlarda ve seyyar satıcılarda satılır. Yalnızca kalabalık ve temiz yerlerde, taze olanları yiyin; deniz ürünleri mide rahatsızlığına yol açabilir.",
+      "pl": "Małże nadziewane przyprawionym ryżem, podawane z cytryną, sprzedawane w restauracjach i przez ulicznych sprzedawców. Jedz tylko ze zatłoczonych, czystych stoisk i tylko świeże, bo skorupiaki mogą powodować dolegliwości żołądkowe.",
+      "uk": "Мідії, фаршировані приправленим рисом, подаються з лимоном, продаються в ресторанах і вуличними торговцями. Їжте лише з людних, чистих кіосків і лише свіжі, бо молюски можуть викликати розлад шлунка.",
+      "ar": "بلح بحر محشو بأرز متبّل يُقدَّم مع الليمون ويُباع في المطاعم ولدى الباعة المتجولين. تناوله فقط من أكشاك مزدحمة ونظيفة وفقط الطازج، فالمحار قد يسبب اضطرابا في المعدة.",
+      "nl": "Mosselen gevuld met gekruide rijst, geserveerd met citroen, verkocht in restaurants en door straatverkopers. Eet alleen bij drukke, schone kraampjes en alleen verse, want schelpdieren kunnen maagklachten veroorzaken."
     }
   },
   {
@@ -64,13 +88,21 @@
       "en": "Bodrum mandarins",
       "de": "Bodrum-Mandarinen",
       "ru": "Мандарины Бодрума",
-      "tr": "Bodrum mandalinası"
+      "tr": "Bodrum mandalinası",
+      "pl": "Mandarynki z Bodrum",
+      "uk": "Мандарини з Бодрума",
+      "ar": "يوسفي بودروم",
+      "nl": "Bodrum-mandarijnen"
     },
     "description": {
       "en": "The peninsula is known for its small, sweet mandarins, sold fresh in autumn and winter. A simple, local snack and an easy souvenir to taste on the spot.",
       "de": "Die Halbinsel ist für ihre kleinen, süßen Mandarinen bekannt, die im Herbst und Winter frisch verkauft werden. Ein einfacher lokaler Snack, den man am besten gleich vor Ort probiert.",
       "ru": "Полуостров известен мелкими сладкими мандаринами, их свежими продают осенью и зимой. Простая местная закуска, которую лучше попробовать на месте.",
-      "tr": "Yarımada, sonbahar ve kışın taze satılan küçük, tatlı mandalinalarıyla bilinir. Basit, yerel bir atıştırmalık; yerinde tatmak en iyisidir."
+      "tr": "Yarımada, sonbahar ve kışın taze satılan küçük, tatlı mandalinalarıyla bilinir. Basit, yerel bir atıştırmalık; yerinde tatmak en iyisidir.",
+      "pl": "Półwysep słynie z małych, słodkich mandarynek, sprzedawanych świeżych jesienią i zimą. Prosta, lokalna przekąska i łatwa pamiątka do skosztowania na miejscu.",
+      "uk": "Півострів славиться дрібними солодкими мандаринами, які продають свіжими восени та взимку. Проста місцева закуска й легкий сувенір, який можна скуштувати на місці.",
+      "ar": "اشتهر شبه الجزيرة باليوسفي الصغير الحلو الذي يُباع طازجا في الخريف والشتاء. وجبة خفيفة محلية بسيطة وتذكار يسهل تذوقه في الحال.",
+      "nl": "Het schiereiland staat bekend om zijn kleine, zoete mandarijnen, die in herfst en winter vers worden verkocht. Een eenvoudige, lokale snack en een makkelijk souvenir om ter plekke te proeven."
     }
   },
   {
@@ -85,13 +117,21 @@
       "en": "Meze plate",
       "de": "Meze-Teller",
       "ru": "Тарелка мезе",
-      "tr": "Meze tabağı"
+      "tr": "Meze tabağı",
+      "pl": "Talerz meze",
+      "uk": "Тарілка мезе",
+      "ar": "طبق مزة",
+      "nl": "Mezeschotel"
     },
     "description": {
       "en": "A selection of small cold dishes such as eggplant, yoghurt with garlic, white cheese and olive-oil vegetables. Many are vegetarian; ask which dishes contain nuts, sesame or dairy.",
       "de": "Eine Auswahl kleiner kalter Gerichte wie Auberginen, Joghurt mit Knoblauch, Weißkäse und Gemüse in Olivenöl. Viele sind vegetarisch; fragen Sie, welche Gerichte Nüsse, Sesam oder Milchprodukte enthalten.",
       "ru": "Набор небольших холодных блюд: баклажаны, йогурт с чесноком, белый сыр, овощи в оливковом масле. Многие вегетарианские; спросите, в каких есть орехи, кунжут или молочные продукты.",
-      "tr": "Patlıcan, sarımsaklı yoğurt, beyaz peynir ve zeytinyağlı sebzeler gibi küçük soğuk yemeklerden oluşan bir seçki. Çoğu vejetaryendir; hangilerinde kuruyemiş, susam veya süt ürünü olduğunu sorun."
+      "tr": "Patlıcan, sarımsaklı yoğurt, beyaz peynir ve zeytinyağlı sebzeler gibi küçük soğuk yemeklerden oluşan bir seçki. Çoğu vejetaryendir; hangilerinde kuruyemiş, susam veya süt ürünü olduğunu sorun.",
+      "pl": "Zestaw małych zimnych dań, takich jak bakłażan, jogurt z czosnkiem, biały ser i warzywa na oliwie. Wiele jest wegetariańskich; zapytaj, które dania zawierają orzechy, sezam lub nabiał.",
+      "uk": "Добірка невеликих холодних страв: баклажани, йогурт із часником, білий сир і овочі в оливковій олії. Багато з них вегетаріанські; запитайте, які страви містять горіхи, кунжут чи молочне.",
+      "ar": "تشكيلة من الأطباق الباردة الصغيرة مثل الباذنجان واللبن بالثوم والجبن الأبيض والخضار بزيت الزيتون. كثير منها نباتي؛ اسأل أي الأطباق يحتوي على مكسرات أو سمسم أو ألبان.",
+      "nl": "Een selectie kleine koude gerechtjes zoals aubergine, yoghurt met knoflook, witte kaas en groenten in olijfolie. Veel zijn vegetarisch; vraag welke gerechten noten, sesam of zuivel bevatten."
     }
   }
 ]

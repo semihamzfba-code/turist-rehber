@@ -3,7 +3,11 @@
     "en": "Typical ranges from general climate knowledge, not forecasts or official statistics. Check the forecast before you travel.",
     "de": "Typische Spannen aus allgemeinem Klimawissen, keine Vorhersage und keine amtliche Statistik. Prüfen Sie vor der Reise die Wettervorhersage.",
     "ru": "Типичные диапазоны по общим климатическим сведениям, а не прогноз и не официальная статистика. Перед поездкой посмотрите прогноз погоды.",
-    "tr": "Genel iklim bilgisine dayanan tipik aralıklardır; tahmin veya resmî istatistik değildir. Yolculuktan önce hava tahminine bakın."
+    "tr": "Genel iklim bilgisine dayanan tipik aralıklardır; tahmin veya resmî istatistik değildir. Yolculuktan önce hava tahminine bakın.",
+    "pl": "Typowe zakresy wynikają z ogólnej wiedzy o klimacie, a nie z prognoz ani oficjalnych statystyk. Przed podróżą sprawdź prognozę pogody.",
+    "uk": "Типові діапазони — із загальних знань про клімат, а не прогнози чи офіційна статистика. Перед поїздкою перевірте прогноз погоди.",
+    "ar": "النطاقات المعتادة مستمدة من معرفة عامة بالمناخ وليست توقعات أو إحصاءات رسمية. تحقق من توقعات الطقس قبل السفر.",
+    "nl": "Typische bereiken komen uit algemene klimaatkennis, niet uit voorspellingen of officiële statistieken. Controleer de weersverwachting voordat je reist."
   },
   "profiles": {
     "winter": {
@@ -11,19 +15,31 @@
         "en": "Winter",
         "de": "Winter",
         "ru": "Зима",
-        "tr": "Kış"
+        "tr": "Kış",
+        "pl": "Zima",
+        "uk": "Зима",
+        "ar": "الشتاء",
+        "nl": "Winter"
       },
       "expect": {
         "en": "Mild and rainy; Ephesus is quiet and cool, good for sightseeing. Beaches and Çeşme resorts are closed. Bring a rain jacket.",
         "de": "Mild und regnerisch; Ephesos ist ruhig und kühl, gut zum Besichtigen. Strände und Urlaubsorte in Çeşme sind geschlossen. Regenjacke mitnehmen.",
         "ru": "Мягко и дождливо; Эфес тихий и прохладный, хорош для осмотра. Пляжи и курорты Чешме закрыты. Возьмите дождевик.",
-        "tr": "Ilık ve yağışlı; Efes sakin ve serindir, gezmek için iyi. Plajlar ve Çeşme'deki tatil beldeleri kapalıdır. Yağmurluk alın."
+        "tr": "Ilık ve yağışlı; Efes sakin ve serindir, gezmek için iyi. Plajlar ve Çeşme'deki tatil beldeleri kapalıdır. Yağmurluk alın.",
+        "pl": "Łagodnie i deszczowo; Efez jest spokojny i chłodny, dobry do zwiedzania. Plaże i kurorty Çeşme są zamknięte. Zabierz kurtkę przeciwdeszczową.",
+        "uk": "М'яко й дощово; Ефес тихий і прохолодний, добре для оглядин. Пляжі та курорти Чешме зачинені. Візьміть дощовик.",
+        "ar": "معتدل وماطر؛ أفسس هادئة وباردة وجيدة للتجوال. الشواطئ ومنتجعات تشيشمه مغلقة. أحضر سترة واقية من المطر.",
+        "nl": "Zacht en regenachtig; Efeze is rustig en koel, goed om te bezichtigen. Stranden en resorts in Çeşme zijn gesloten. Neem een regenjas mee."
       },
       "wear": {
         "en": "A rain jacket, layers and sturdy shoes.",
         "de": "Eine Regenjacke, Schichten und feste Schuhe.",
         "ru": "Дождевик, многослойная одежда и прочная обувь.",
-        "tr": "Yağmurluk, katmanlı giyim ve sağlam ayakkabı."
+        "tr": "Yağmurluk, katmanlı giyim ve sağlam ayakkabı.",
+        "pl": "Kurtka przeciwdeszczowa, warstwy i solidne buty.",
+        "uk": "Дощовик, багатошарове вбрання та міцне взуття.",
+        "ar": "سترة مطر وطبقات ملابس وحذاء متين.",
+        "nl": "Een regenjas, laagjes kleding en stevige schoenen."
       }
     },
     "spring": {
@@ -31,19 +47,31 @@
         "en": "Spring",
         "de": "Frühling",
         "ru": "Весна",
-        "tr": "İlkbahar"
+        "tr": "İlkbahar",
+        "pl": "Wiosna",
+        "uk": "Весна",
+        "ar": "الربيع",
+        "nl": "Lente"
       },
       "expect": {
         "en": "The best time for sightseeing: mild, green and not yet crowded. The ruins can be busy at weekends. The sea is still cool.",
         "de": "Die beste Zeit zum Besichtigen: mild, grün und noch nicht überfüllt. Die Ruinen können am Wochenende voll sein. Das Meer ist noch kühl.",
         "ru": "Лучшее время для осмотра: мягко, зелено, ещё не людно. Руины могут быть заполнены по выходным. Море ещё прохладное.",
-        "tr": "Gezi için en iyi zaman: ılıman, yeşil ve henüz kalabalık değil. Hafta sonları kalıntılar yoğun olabilir. Deniz hâlâ serindir."
+        "tr": "Gezi için en iyi zaman: ılıman, yeşil ve henüz kalabalık değil. Hafta sonları kalıntılar yoğun olabilir. Deniz hâlâ serindir.",
+        "pl": "Najlepszy czas na zwiedzanie: łagodnie, zielono i jeszcze niezbyt tłoczno. Ruiny bywają zatłoczone w weekendy. Morze jest jeszcze chłodne.",
+        "uk": "Найкращий час для оглядин: м'яко, зелено й ще не людно. Руїни можуть бути переповнені у вихідні. Море ще прохолодне.",
+        "ar": "أفضل وقت للتجوال: معتدل وأخضر ولم يزدحم بعد. قد تكتظ الآثار في عطلات نهاية الأسبوع. البحر لا يزال بارداً.",
+        "nl": "De beste tijd voor bezienswaardigheden: zacht, groen en nog niet druk. De ruïnes kunnen in het weekend druk zijn. De zee is nog koel."
       },
       "wear": {
         "en": "Layers, a light jacket and walking shoes.",
         "de": "Schichten, eine leichte Jacke und Wanderschuhe.",
         "ru": "Многослойная одежда, лёгкая куртка и обувь для ходьбы.",
-        "tr": "Katmanlı giyim, hafif ceket ve yürüyüş ayakkabısı."
+        "tr": "Katmanlı giyim, hafif ceket ve yürüyüş ayakkabısı.",
+        "pl": "Warstwy, lekka kurtka i buty do chodzenia.",
+        "uk": "Багатошарове вбрання, легка куртка та взуття для ходьби.",
+        "ar": "طبقات ملابس وسترة خفيفة وحذاء مشي.",
+        "nl": "Laagjes, een lichte jas en wandelschoenen."
       }
     },
     "summer": {
@@ -51,19 +79,31 @@
         "en": "Summer",
         "de": "Sommer",
         "ru": "Лето",
-        "tr": "Yaz"
+        "tr": "Yaz",
+        "pl": "Lato",
+        "uk": "Літо",
+        "ar": "الصيف",
+        "nl": "Zomer"
       },
       "expect": {
         "en": "Hot and dry; Ephesus is very exposed. Visit at opening time and keep the beach for the afternoon at Çeşme. İzmir city is hot and humid in the middle of the day.",
         "de": "Heiß und trocken; Ephesos ist sehr schattenlos. Besuchen Sie es zur Öffnung und heben Sie sich den Strand in Çeşme für den Nachmittag auf. İzmir ist mittags heiß und schwül.",
         "ru": "Жарко и сухо; Эфес очень открыт солнцу. Приходите к открытию, а пляж в Чешме оставьте на вторую половину дня. В Измире в середине дня жарко и душно.",
-        "tr": "Sıcak ve kuru; Efes çok açıktır. Açılışta gelin, plajı Çeşme'de öğleden sonraya bırakın. İzmir şehri gün ortasında sıcak ve bunaltıcıdır."
+        "tr": "Sıcak ve kuru; Efes çok açıktır. Açılışta gelin, plajı Çeşme'de öğleden sonraya bırakın. İzmir şehri gün ortasında sıcak ve bunaltıcıdır.",
+        "pl": "Gorąco i sucho; Efez jest bardzo odsłonięty. Zwiedzaj o otwarciu, a plażę zostaw na popołudnie w Çeşme. W İzmirze w środku dnia jest gorąco i parno.",
+        "uk": "Спекотно й сухо; Ефес дуже відкритий сонцю. Відвідуйте на відкритті, а пляж залиште на другу половину дня в Чешме. В Ізмірі вдень спекотно й волого.",
+        "ar": "حار وجاف؛ أفسس مكشوفة جداً. زرها عند الافتتاح واترك الشاطئ لفترة ما بعد الظهر في تشيشمه. مدينة إزمير حارة ورطبة في منتصف النهار.",
+        "nl": "Heet en droog; Efeze ligt erg open. Bezoek het bij opening en bewaar het strand voor de middag in Çeşme. De stad İzmir is midden op de dag heet en vochtig."
       },
       "wear": {
         "en": "Light clothes, hat, sunscreen, water and swimwear.",
         "de": "Leichte Kleidung, Hut, Sonnencreme, Wasser und Badebekleidung.",
         "ru": "Лёгкая одежда, шляпа, солнцезащитный крем, вода и купальник.",
-        "tr": "Hafif giysiler, şapka, güneş kremi, su ve mayo."
+        "tr": "Hafif giysiler, şapka, güneş kremi, su ve mayo.",
+        "pl": "Lekkie ubrania, kapelusz, krem z filtrem, woda i strój kąpielowy.",
+        "uk": "Легкий одяг, капелюх, сонцезахисний крем, вода та купальник.",
+        "ar": "ملابس خفيفة وقبعة وواقي شمس وماء وملابس سباحة.",
+        "nl": "Lichte kleding, hoed, zonnebrandcrème, water en zwemkleding."
       }
     },
     "autumn": {
@@ -71,19 +111,31 @@
         "en": "Autumn",
         "de": "Herbst",
         "ru": "Осень",
-        "tr": "Sonbahar"
+        "tr": "Sonbahar",
+        "pl": "Jesień",
+        "uk": "Осінь",
+        "ar": "الخريف",
+        "nl": "Herfst"
       },
       "expect": {
         "en": "The heat eases and the sea stays warm into October. A very good time for the ruins and the coast; rain returns from November.",
         "de": "Die Hitze lässt nach und das Meer bleibt bis Oktober warm. Eine sehr gute Zeit für Ruinen und Küste; ab November kehrt der Regen zurück.",
         "ru": "Жара спадает, а море остаётся тёплым до октября. Очень хорошее время для руин и побережья; с ноября возвращаются дожди.",
-        "tr": "Sıcak hafifler, deniz Ekim'e kadar ılık kalır. Kalıntılar ve kıyı için çok iyi bir zaman; Kasım'dan itibaren yağmur geri döner."
+        "tr": "Sıcak hafifler, deniz Ekim'e kadar ılık kalır. Kalıntılar ve kıyı için çok iyi bir zaman; Kasım'dan itibaren yağmur geri döner.",
+        "pl": "Upał słabnie, a morze pozostaje ciepłe do października. Bardzo dobry czas na ruiny i wybrzeże; od listopada wraca deszcz.",
+        "uk": "Спека спадає, а море залишається теплим до жовтня. Дуже добрий час для руїн і узбережжя; з листопада повертаються дощі.",
+        "ar": "يخفّ الحر ويبقى البحر دافئاً حتى أكتوبر. وقت ممتاز للآثار والساحل؛ يعود المطر من نوفمبر.",
+        "nl": "De hitte neemt af en de zee blijft tot oktober warm. Een heel goede tijd voor de ruïnes en de kust; vanaf november keert de regen terug."
       },
       "wear": {
         "en": "Light layers, a rain jacket from November and swimwear in early autumn.",
         "de": "Leichte Schichten, ab November eine Regenjacke und Badebekleidung im Frühherbst.",
         "ru": "Лёгкая многослойная одежда, с ноября дождевик и купальник в начале осени.",
-        "tr": "Hafif katmanlar, Kasım'dan itibaren yağmurluk ve erken sonbaharda mayo."
+        "tr": "Hafif katmanlar, Kasım'dan itibaren yağmurluk ve erken sonbaharda mayo.",
+        "pl": "Lekkie warstwy, kurtka przeciwdeszczowa od listopada i strój kąpielowy na początku jesieni.",
+        "uk": "Легкі шари, дощовик з листопада та купальник на початку осені.",
+        "ar": "طبقات خفيفة وسترة مطر من نوفمبر وملابس سباحة في بداية الخريف.",
+        "nl": "Lichte laagjes, een regenjas vanaf november en zwemkleding in het vroege najaar."
       }
     }
   },

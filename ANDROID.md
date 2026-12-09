@@ -2,7 +2,7 @@
 
 Uygulama, web sürümünü (PWA) Capacitor ile sarmalayan bir Android projesidir (`android/`). İmzalı `.aab` dosyası **GitHub Actions** ile üretilir; **anahtar dosyası ve şifreler asla depoya girmez**, yalnızca GitHub Secrets'ta durur.
 
-> **Önemli – yer tutucu:** Paket adı şimdilik `com.YERTUTUCU.turistrehber`. Google Play'e **ilk yüklemeden önce** gerçek bir paket adına çevirin (ör. `com.sizinadiniz.antalyarehber`); yüklemeden sonra paket adı değiştirilemez. Değiştirilecek yerler: `capacitor.config.json` (`appId`), `android/app/build.gradle` (`namespace`, `applicationId`), `android/app/src/main/res/values/strings.xml` ve `MainActivity.java` klasörü/paket satırı. (İsterseniz bana yeni adı yazın, ben yaparım.)
+> **Paket adı:** `com.semihamzfba.turistrehber` (kesinleşti). Google Play'e ilk yüklemeden sonra paket adı değiştirilemez. Kullanıldığı yerler: `capacitor.config.json` (`appId`), `android/app/build.gradle` (`namespace`, `applicationId`), `strings.xml`, `MainActivity.java` (paket satırı ve klasör), iOS `project.pbxproj`, `ios-release.yml`.
 
 ## 1) Telefondan imza anahtarı (keystore) üretme — bir kez
 

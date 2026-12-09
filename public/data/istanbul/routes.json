@@ -6,25 +6,41 @@
       "en": "One day",
       "de": "Ein Tag",
       "ru": "Один день",
-      "tr": "Bir gün"
+      "tr": "Bir gün",
+      "pl": "Jeden dzień",
+      "uk": "Один день",
+      "ar": "يوم واحد",
+      "nl": "Eén dag"
     },
     "title": {
       "en": "Old City in One Day",
       "de": "Altstadt an einem Tag",
       "ru": "Старый город за один день",
-      "tr": "Tek Günde Tarihî Yarımada"
+      "tr": "Tek Günde Tarihî Yarımada",
+      "pl": "Stare Miasto w jeden dzień",
+      "uk": "Старе місто за один день",
+      "ar": "المدينة القديمة في يوم واحد",
+      "nl": "Oude stad in één dag"
     },
     "summary": {
       "en": "The classic first day: the major sights of Sultanahmet on foot, with a bazaar stop in the afternoon. Pace yourself; two or three main interiors are plenty.",
       "de": "Der klassische erste Tag: die wichtigsten Sehenswürdigkeiten von Sultanahmet zu Fuß, nachmittags ein Halt im Basar. Teilen Sie Ihre Kräfte ein; zwei oder drei große Innenräume genügen.",
       "ru": "Классический первый день: главные достопримечательности Султанахмета пешком и остановка на базаре во второй половине дня. Не торопитесь: двух-трёх главных интерьеров вполне достаточно.",
-      "tr": "Klasik ilk gün: Sultanahmet'in önemli yerleri yürüyerek, öğleden sonra çarşıda mola. Acele etmeyin; iki üç ana iç mekân yeter."
+      "tr": "Klasik ilk gün: Sultanahmet'in önemli yerleri yürüyerek, öğleden sonra çarşıda mola. Acele etmeyin; iki üç ana iç mekân yeter.",
+      "pl": "Klasyczny pierwszy dzień: główne atrakcje Sułtanahmetu pieszo, z postojem na bazarze po południu. Nie spiesz się; dwa lub trzy główne wnętrza w zupełności wystarczą.",
+      "uk": "Класичний перший день: головні пам'ятки Султанахмета пішки із зупинкою на базарі пополудні. Не поспішайте; двох-трьох головних інтер'єрів цілком достатньо.",
+      "ar": "اليوم الأول التقليدي: أبرز معالم السلطان أحمد سيرا مع توقف في البازار بعد الظهر. لا تستعجل؛ يكفي اثنان أو ثلاثة من الأبهاء الرئيسية.",
+      "nl": "De klassieke eerste dag: de belangrijkste bezienswaardigheden van Sultanahmet te voet, met een bazaarstop in de middag. Neem de tijd; twee of drie grote interieurs zijn ruim voldoende."
     },
     "tips": {
       "en": "Wear comfortable shoes and carry a scarf for mosques. Opening days differ – check before you go.",
       "de": "Tragen Sie bequeme Schuhe und nehmen Sie ein Tuch für Moscheen mit. Öffnungstage unterscheiden sich – vorher prüfen.",
       "ru": "Наденьте удобную обувь и возьмите платок для мечетей. Дни работы разные – проверьте заранее.",
-      "tr": "Rahat ayakkabı giyin, camiler için bir eşarp alın. Açık günler farklıdır; gitmeden önce kontrol edin."
+      "tr": "Rahat ayakkabı giyin, camiler için bir eşarp alın. Açık günler farklıdır; gitmeden önce kontrol edin.",
+      "pl": "Załóż wygodne buty i zabierz chustę do meczetów. Dni otwarcia się różnią – sprawdź przed wyjściem.",
+      "uk": "Взуйте зручне взуття й візьміть хустку для мечетей. Дні роботи різняться — перевірте перед виходом.",
+      "ar": "ارتدِ حذاء مريحا واحمل وشاحا للمساجد. تختلف أيام الافتتاح – تحقق قبل الذهاب.",
+      "nl": "Draag comfortabele schoenen en neem een sjaal mee voor moskeeën. Openingsdagen verschillen – controleer voordat je gaat."
     },
     "stops": [
       {
@@ -33,7 +49,11 @@
           "en": "Start early, between prayers, before the crowds.",
           "de": "Früh beginnen, zwischen den Gebeten, vor dem Andrang.",
           "ru": "Начните рано, между молитвами, до толп.",
-          "tr": "Erken başlayın, namaz aralarında, kalabalıktan önce."
+          "tr": "Erken başlayın, namaz aralarında, kalabalıktan önce.",
+          "pl": "Zacznij wcześnie, między modlitwami, przed tłumami.",
+          "uk": "Почніть рано, між молитвами, до натовпів.",
+          "ar": "ابدأ مبكرا بين الصلوات قبل الزحام.",
+          "nl": "Begin vroeg, tussen de gebeden, vóór de drukte."
         }
       },
       {
@@ -42,7 +62,11 @@
           "en": "The great dome next door; check the visitor rules first.",
           "de": "Die große Kuppel nebenan; vorher die Besucherregeln prüfen.",
           "ru": "Огромный купол рядом; сначала проверьте правила для посетителей.",
-          "tr": "Yan taraftaki büyük kubbe; önce ziyaretçi kurallarına bakın."
+          "tr": "Yan taraftaki büyük kubbe; önce ziyaretçi kurallarına bakın.",
+          "pl": "Wielka kopuła obok; najpierw sprawdź zasady dla zwiedzających.",
+          "uk": "Великий купол поруч; спершу перевірте правила для відвідувачів.",
+          "ar": "القبة الكبيرة بجوارها؛ تحقق من قواعد الزوار أولا.",
+          "nl": "De grote koepel ernaast; controleer eerst de regels voor bezoekers."
         }
       },
       {
@@ -51,7 +75,11 @@
           "en": "A cool underground break from the heat.",
           "de": "Eine kühle unterirdische Pause von der Hitze.",
           "ru": "Прохладная подземная передышка от жары.",
-          "tr": "Sıcaktan serin bir yeraltı molası."
+          "tr": "Sıcaktan serin bir yeraltı molası.",
+          "pl": "Chłodna podziemna przerwa od upału.",
+          "uk": "Прохолодна підземна перерва від спеки.",
+          "ar": "استراحة باردة تحت الأرض من الحر.",
+          "nl": "Een koele ondergrondse pauze van de hitte."
         }
       },
       {
@@ -60,7 +88,11 @@
           "en": "Palace courtyards and Bosphorus views; allow time.",
           "de": "Palasthöfe und Bosporus-Blicke; Zeit einplanen.",
           "ru": "Дворцовые дворы и виды на Босфор; заложите время.",
-          "tr": "Saray avluları ve Boğaz manzarası; zaman ayırın."
+          "tr": "Saray avluları ve Boğaz manzarası; zaman ayırın.",
+          "pl": "Dziedzińce pałacu i widoki na Bosfor; zaplanuj czas.",
+          "uk": "Палацові двори та краєвиди на Босфор; залиште час.",
+          "ar": "ساحات القصر وإطلالات على البوسفور؛ خصص وقتا.",
+          "nl": "Paleisbinnenplaatsen en uitzicht op de Bosporus; reken tijd."
         }
       },
       {
@@ -69,7 +101,11 @@
           "en": "Browse in the late afternoon; no need to buy.",
           "de": "Am späten Nachmittag stöbern; Kaufen ist kein Muss.",
           "ru": "Погуляйте во второй половине дня; покупать необязательно.",
-          "tr": "Öğleden sonra geç saatte gezin; almak zorunda değilsiniz."
+          "tr": "Öğleden sonra geç saatte gezin; almak zorunda değilsiniz.",
+          "pl": "Przeglądaj późnym popołudniem; nie trzeba nic kupować.",
+          "uk": "Походіть пізно вдень; купувати необов'язково.",
+          "ar": "تجوّل في أواخر العصر؛ لا حاجة للشراء.",
+          "nl": "Slenter laat in de middag rond; je hoeft niets te kopen."
         }
       }
     ]
@@ -81,25 +117,41 @@
       "en": "3 days",
       "de": "3 Tage",
       "ru": "3 дня",
-      "tr": "3 gün"
+      "tr": "3 gün",
+      "pl": "3 dni",
+      "uk": "3 дні",
+      "ar": "3 أيام",
+      "nl": "3 dagen"
     },
     "title": {
       "en": "Istanbul in Three Days",
       "de": "Istanbul in drei Tagen",
       "ru": "Стамбул за три дня",
-      "tr": "Üç Günde İstanbul"
+      "tr": "Üç Günde İstanbul",
+      "pl": "Stambuł w trzy dni",
+      "uk": "Стамбул за три дні",
+      "ar": "إسطنبول في ثلاثة أيام",
+      "nl": "Istanbul in drie dagen"
     },
     "summary": {
       "en": "Day one in the Old City, day two across the Golden Horn and along the Bosphorus, day three for the hills, markets and the Asian side.",
       "de": "Tag eins in der Altstadt, Tag zwei über dem Goldenen Horn und am Bosporus entlang, Tag drei für Hügel, Märkte und die asiatische Seite.",
       "ru": "День первый – Старый город, второй – по ту сторону Золотого Рога и вдоль Босфора, третий – холмы, рынки и азиатская сторона.",
-      "tr": "Birinci gün Tarihî Yarımada, ikinci gün Haliç'in karşı yakası ve Boğaz boyu, üçüncü gün tepeler, çarşılar ve Anadolu yakası."
+      "tr": "Birinci gün Tarihî Yarımada, ikinci gün Haliç'in karşı yakası ve Boğaz boyu, üçüncü gün tepeler, çarşılar ve Anadolu yakası.",
+      "pl": "Dzień pierwszy na Starym Mieście, drugi po drugiej stronie Złotego Rogu i wzdłuż Bosforu, trzeci na wzgórza, targi i stronę azjatycką.",
+      "uk": "День перший — у Старому місті, другий — за Золотим Рогом і вздовж Босфору, третій — пагорби, ринки та азійська сторона.",
+      "ar": "اليوم الأول في المدينة القديمة والثاني عبر القرن الذهبي وعلى طول البوسفور والثالث للتلال والأسواق والجانب الآسيوي.",
+      "nl": "Dag één in de oude stad, dag twee aan de overkant van de Gouden Hoorn en langs de Bosporus, dag drie voor de heuvels, markten en de Aziatische kant."
     },
     "tips": {
       "en": "Distances are larger than they look and hills are steep; use the tram, metro and ferries.",
       "de": "Die Entfernungen sind größer, als sie aussehen, und die Hügel steil; nutzen Sie Straßenbahn, Metro und Fähren.",
       "ru": "Расстояния больше, чем кажется, а холмы крутые: пользуйтесь трамваем, метро и паромами.",
-      "tr": "Mesafeler göründüğünden uzun, tepeler diktir; tramvay, metro ve vapur kullanın."
+      "tr": "Mesafeler göründüğünden uzun, tepeler diktir; tramvay, metro ve vapur kullanın.",
+      "pl": "Odległości są większe, niż się wydaje, a wzgórza strome; korzystaj z tramwaju, metra i promów.",
+      "uk": "Відстані більші, ніж здається, а пагорби круті; користуйтеся трамваєм, метро й паромами.",
+      "ar": "المسافات أكبر مما تبدو والتلال شديدة الانحدار؛ استخدم الترام والمترو والعبّارات.",
+      "nl": "Afstanden zijn groter dan ze lijken en heuvels zijn steil; gebruik de tram, metro en veerboten."
     },
     "stops": [
       {
@@ -108,7 +160,11 @@
           "en": "Begin with the dome, then the Blue Mosque if time allows.",
           "de": "Beginnen Sie mit der Kuppel, danach die Blaue Moschee, wenn die Zeit reicht.",
           "ru": "Начните с купола, затем Голубая мечеть, если хватит времени.",
-          "tr": "Kubbeyle başlayın, zaman kalırsa Sultanahmet Camii."
+          "tr": "Kubbeyle başlayın, zaman kalırsa Sultanahmet Camii.",
+          "pl": "Zacznij od kopuły, potem Błękitny Meczet, jeśli starczy czasu.",
+          "uk": "Почніть із купола, потім Блакитна мечеть, якщо вистачить часу.",
+          "ar": "ابدأ بالقبة ثم المسجد الأزرق إن سمح الوقت.",
+          "nl": "Begin met de koepel en daarna de Blauwe Moskee als er tijd is."
         },
         "day": 1
       },
@@ -118,7 +174,11 @@
           "en": "Spend the afternoon in the palace.",
           "de": "Den Nachmittag im Palast verbringen.",
           "ru": "Проведите вторую половину дня во дворце.",
-          "tr": "Öğleden sonrayı sarayda geçirin."
+          "tr": "Öğleden sonrayı sarayda geçirin.",
+          "pl": "Spędź popołudnie w pałacu.",
+          "uk": "Проведіть другу половину дня в палаці.",
+          "ar": "اقضِ فترة بعد الظهر في القصر.",
+          "nl": "Breng de middag door in het paleis."
         },
         "day": 1
       },
@@ -128,7 +188,11 @@
           "en": "Cross to Galata and go up for the sunset view.",
           "de": "Nach Galata übersetzen und zum Sonnenuntergang hinaufsteigen.",
           "ru": "Перейдите в Галату и поднимитесь на башню к закату.",
-          "tr": "Galata'ya geçin, gün batımı için kuleye çıkın."
+          "tr": "Galata'ya geçin, gün batımı için kuleye çıkın.",
+          "pl": "Przejdź do Galaty i wejdź na górę, by zobaczyć zachód słońca.",
+          "uk": "Перейдіть до Галати й підніміться вгору, щоб побачити захід сонця.",
+          "ar": "اعبر إلى غلاطة واصعد لمشاهدة الغروب.",
+          "nl": "Steek over naar Galata en ga omhoog voor de zonsondergang."
         },
         "day": 2
       },
@@ -138,7 +202,11 @@
           "en": "Take a ferry up the Bosphorus.",
           "de": "Mit der Fähre den Bosporus hinauffahren.",
           "ru": "Прокатитесь на пароме по Босфору.",
-          "tr": "Vapurla Boğaz'da bir tur yapın."
+          "tr": "Vapurla Boğaz'da bir tur yapın.",
+          "pl": "Popłyń promem w górę Bosforu.",
+          "uk": "Попливіть паромом угору Босфором.",
+          "ar": "استقل عبّارة صعودا في البوسفور.",
+          "nl": "Neem een veerboot de Bosporus op."
         },
         "day": 2
       },
@@ -148,7 +216,11 @@
           "en": "A palace visit on the European shore.",
           "de": "Ein Palastbesuch am europäischen Ufer.",
           "ru": "Посещение дворца на европейском берегу.",
-          "tr": "Avrupa yakasında bir saray ziyareti."
+          "tr": "Avrupa yakasında bir saray ziyareti.",
+          "pl": "Wizyta w pałacu na europejskim brzegu.",
+          "uk": "Відвідини палацу на європейському березі.",
+          "ar": "زيارة قصر على الضفة الأوروبية.",
+          "nl": "Een paleisbezoek aan de Europese oever."
         },
         "day": 2
       },
@@ -158,7 +230,11 @@
           "en": "Quiet courtyard and views over the Golden Horn.",
           "de": "Ruhiger Hof und Blick auf das Goldene Horn.",
           "ru": "Тихий двор и виды на Золотой Рог.",
-          "tr": "Sakin avlu ve Haliç manzarası."
+          "tr": "Sakin avlu ve Haliç manzarası.",
+          "pl": "Spokojny dziedziniec i widoki na Złoty Róg.",
+          "uk": "Тихий двір і краєвиди на Золотий Ріг.",
+          "ar": "فناء هادئ وإطلالات على القرن الذهبي.",
+          "nl": "Rustige binnenplaats en uitzicht op de Gouden Hoorn."
         },
         "day": 3
       },
@@ -168,7 +244,11 @@
           "en": "Browse the bazaar on a weekday morning.",
           "de": "Den Basar an einem Werktagvormittag erkunden.",
           "ru": "Побродите по базару утром в будний день.",
-          "tr": "Hafta içi sabah çarşıyı gezin."
+          "tr": "Hafta içi sabah çarşıyı gezin.",
+          "pl": "Przeglądaj bazar w poranek dnia powszedniego.",
+          "uk": "Походіть базаром у ранок буднього дня.",
+          "ar": "تجوّل في البازار صباح يوم عمل.",
+          "nl": "Slenter door de bazaar op een doordeweekse ochtend."
         },
         "day": 3
       },
@@ -178,7 +258,11 @@
           "en": "End with the Asian side: market, fish and a seaside walk.",
           "de": "Zum Schluss die asiatische Seite: Markt, Fisch und ein Spaziergang am Meer.",
           "ru": "Завершите азиатской стороной: рынок, рыба и прогулка у моря.",
-          "tr": "Anadolu yakasıyla bitirin: pazar, balık ve deniz kenarında yürüyüş."
+          "tr": "Anadolu yakasıyla bitirin: pazar, balık ve deniz kenarında yürüyüş.",
+          "pl": "Zakończ stroną azjatycką: targ, ryba i spacer nad morzem.",
+          "uk": "Завершіть азійською стороною: ринок, риба й прогулянка берегом моря.",
+          "ar": "اختم بالجانب الآسيوي: سوق وسمك ومشي على البحر.",
+          "nl": "Sluit af met de Aziatische kant: markt, vis en een wandeling langs zee."
         },
         "day": 3
       }
@@ -191,25 +275,41 @@
       "en": "1–2 days",
       "de": "1–2 Tage",
       "ru": "1–2 дня",
-      "tr": "1–2 gün"
+      "tr": "1–2 gün",
+      "pl": "1–2 dni",
+      "uk": "1–2 дні",
+      "ar": "يوم إلى يومين",
+      "nl": "1–2 dagen"
     },
     "title": {
       "en": "Low-Cost Istanbul",
       "de": "Istanbul günstig",
       "ru": "Стамбул недорого",
-      "tr": "Ekonomik İstanbul"
+      "tr": "Ekonomik İstanbul",
+      "pl": "Tani Stambuł",
+      "uk": "Недорогий Стамбул",
+      "ar": "إسطنبول بتكلفة منخفضة",
+      "nl": "Goedkoop Istanbul"
     },
     "summary": {
       "en": "Mostly free or cheap highlights: working mosques, the bazaar, a public ferry instead of a private cruise, and a market lunch on the Asian side.",
       "de": "Überwiegend kostenlose oder günstige Höhepunkte: aktive Moscheen, der Basar, eine öffentliche Fähre statt einer privaten Rundfahrt und ein Marktmittagessen auf der asiatischen Seite.",
       "ru": "Преимущественно бесплатные или недорогие места: действующие мечети, базар, городской паром вместо частного круиза и обед на рынке на азиатской стороне.",
-      "tr": "Çoğunlukla ücretsiz ya da ucuz yerler: ibadete açık camiler, çarşı, özel gezi yerine şehir hatları vapuru ve Anadolu yakasında pazar yemeği."
+      "tr": "Çoğunlukla ücretsiz ya da ucuz yerler: ibadete açık camiler, çarşı, özel gezi yerine şehir hatları vapuru ve Anadolu yakasında pazar yemeği.",
+      "pl": "Głównie bezpłatne lub tanie atrakcje: czynne meczety, bazar, miejski prom zamiast prywatnego rejsu i obiad na targu po stronie azjatyckiej.",
+      "uk": "Здебільшого безкоштовні чи дешеві родзинки: діючі мечеті, базар, міський пором замість приватної прогулянки й обід на ринку на азійській стороні.",
+      "ar": "معالم مجانية أو رخيصة في معظمها: مساجد عاملة وبازار وعبّارة عامة بدل الرحلة الخاصة وغداء في السوق على الجانب الآسيوي.",
+      "nl": "Voornamelijk gratis of goedkope hoogtepunten: werkende moskeeën, de bazaar, een openbare veerboot in plaats van een privécruise en een marktlunch aan de Aziatische kant."
     },
     "tips": {
       "en": "Prices and access change; verify fees locally. Carry small notes and compare before you pay.",
       "de": "Preise und Zugang ändern sich; Gebühren vor Ort prüfen. Kleine Scheine mitnehmen und vor dem Bezahlen vergleichen.",
       "ru": "Цены и доступ меняются; уточняйте плату на месте. Возьмите мелкие купюры и сравнивайте цены.",
-      "tr": "Fiyatlar ve erişim değişir; ücretleri yerinde kontrol edin. Bozuk para taşıyın, ödemeden önce karşılaştırın."
+      "tr": "Fiyatlar ve erişim değişir; ücretleri yerinde kontrol edin. Bozuk para taşıyın, ödemeden önce karşılaştırın.",
+      "pl": "Ceny i dostęp się zmieniają; sprawdź opłaty na miejscu. Miej drobne banknoty i porównuj, zanim zapłacisz.",
+      "uk": "Ціни й доступ змінюються; перевіряйте плату на місці. Майте дрібні купюри й порівнюйте, перш ніж платити.",
+      "ar": "تتغير الأسعار والوصول؛ تحقق من الرسوم محليا. احمل أوراقا نقدية صغيرة وقارن قبل الدفع.",
+      "nl": "Prijzen en toegang veranderen; controleer kosten ter plaatse. Houd klein geld bij de hand en vergelijk voordat je betaalt."
     },
     "stops": [
       {
@@ -218,7 +318,11 @@
           "en": "Free to enter outside prayer times.",
           "de": "Außerhalb der Gebetszeiten kostenlos.",
           "ru": "Вход бесплатный вне времени молитв.",
-          "tr": "İbadet saatleri dışında ücretsiz."
+          "tr": "İbadet saatleri dışında ücretsiz.",
+          "pl": "Wstęp bezpłatny poza godzinami modlitwy.",
+          "uk": "Вхід безкоштовний поза часом молитви.",
+          "ar": "الدخول مجاني خارج أوقات الصلاة.",
+          "nl": "Gratis toegang buiten de gebedstijden."
         }
       },
       {
@@ -227,7 +331,11 @@
           "en": "Another free, calm mosque with a terrace view.",
           "de": "Eine weitere kostenlose, ruhige Moschee mit Terrassenblick.",
           "ru": "Ещё одна бесплатная спокойная мечеть с видом с террасы.",
-          "tr": "Terasından manzarası olan, ücretsiz ve sakin bir cami daha."
+          "tr": "Terasından manzarası olan, ücretsiz ve sakin bir cami daha.",
+          "pl": "Kolejny bezpłatny, spokojny meczet z widokiem z tarasu.",
+          "uk": "Ще одна безкоштовна тиха мечеть із краєвидом із тераси.",
+          "ar": "مسجد آخر مجاني وهادئ مع منظر من الشرفة.",
+          "nl": "Nog een gratis, rustige moskee met uitzicht vanaf het terras."
         }
       },
       {
@@ -236,7 +344,11 @@
           "en": "Window-shop; entry is free.",
           "de": "Schaufensterbummel; der Eintritt ist frei.",
           "ru": "Смотреть витрины; вход свободный.",
-          "tr": "Vitrinlere bakın; giriş ücretsiz."
+          "tr": "Vitrinlere bakın; giriş ücretsiz.",
+          "pl": "Oglądaj wystawy; wstęp bezpłatny.",
+          "uk": "Розгляньте вітрини; вхід вільний.",
+          "ar": "تفرّج على الواجهات؛ الدخول مجاني.",
+          "nl": "Kijk rond naar de etalages; de toegang is gratis."
         }
       },
       {
@@ -245,7 +357,11 @@
           "en": "Ride a regular public ferry for a cheap Bosphorus view.",
           "de": "Mit einer regulären öffentlichen Fähre günstig den Bosporus sehen.",
           "ru": "Прокатитесь на обычном городском пароме – недорогой вид на Босфор.",
-          "tr": "Ucuz bir Boğaz manzarası için şehir hatları vapuruna binin."
+          "tr": "Ucuz bir Boğaz manzarası için şehir hatları vapuruna binin.",
+          "pl": "Popłyń regularnym promem miejskim, by tanio zobaczyć Bosfor.",
+          "uk": "Скористайтеся звичайним міським паромом, щоб недорого побачити Босфор.",
+          "ar": "استقل عبّارة عامة منتظمة لمنظر رخيص للبوسفور.",
+          "nl": "Neem een gewone openbare veerboot voor een goedkoop uitzicht op de Bosporus."
         }
       },
       {
@@ -254,7 +370,11 @@
           "en": "Eat at the market area and walk along Moda.",
           "de": "Im Marktviertel essen und durch Moda spazieren.",
           "ru": "Пообедайте у рынка и прогуляйтесь по Моде.",
-          "tr": "Pazar çevresinde yemek yiyin, Moda'da yürüyün."
+          "tr": "Pazar çevresinde yemek yiyin, Moda'da yürüyün.",
+          "pl": "Jedz w rejonie targu i spaceruj po Moda.",
+          "uk": "Їжте в районі ринку й прогуляйтеся Модою.",
+          "ar": "تناول الطعام في منطقة السوق وتمشَّ في موده.",
+          "nl": "Eet in de marktbuurt en wandel door Moda."
         }
       }
     ]

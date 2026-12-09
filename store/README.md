@@ -1,6 +1,6 @@
 # Google Play mağaza dosyaları
 
-Her dil (`en`, `de`, `ru`, `tr`) için:
+Her dil için (`en`, `de`, `ru`, `tr`, `pl`, `uk`, `ar`, `nl`) metin dosyaları; ekran görüntüsü ve öne çıkan grafik yalnızca `en`, `de`, `ru`, `tr` için var (yeni dillerde Play varsayılan dilin görsellerini kullanır):
 
 | Dosya | Play alanı | Sınır |
 |---|---|---|

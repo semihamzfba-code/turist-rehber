@@ -6,13 +6,21 @@
       "en": "Airports",
       "de": "Flughäfen",
       "ru": "Аэропорты",
-      "tr": "Havalimanları"
+      "tr": "Havalimanları",
+      "pl": "Lotniska",
+      "uk": "Аеропорти",
+      "ar": "المطارات",
+      "nl": "Luchthavens"
     },
     "body": {
       "en": "Two airports serve the region: Nevşehir Kapadokya (NAV) is closest, and Kayseri Erkilet (ASR) is further away. Airport shuttles and transfers to Göreme and Ürgüp are common; many hotels arrange them. Check current services, times and prices.",
       "de": "Zwei Flughäfen bedienen die Region: Nevşehir Kapadokya (NAV) liegt am nächsten, Kayseri Erkilet (ASR) ist weiter entfernt. Flughafenshuttles und Transfers nach Göreme und Ürgüp sind üblich; viele Hotels organisieren sie. Aktuelle Verbindungen, Zeiten und Preise prüfen.",
       "ru": "Регион обслуживают два аэропорта: Невшехир Каппадокия (NAV) ближе всего, Кайсери Эркилет (ASR) дальше. Шаттлы и трансферы в Гёреме и Ургюп обычны; многие отели их организуют. Проверьте актуальные рейсы, время и цены.",
-      "tr": "Bölgeye iki havalimanı hizmet verir: Nevşehir Kapadokya (NAV) en yakınıdır, Kayseri Erkilet (ASR) daha uzaktadır. Göreme ve Ürgüp'e havalimanı servisleri ve transferler yaygındır; birçok otel ayarlar. Güncel seferleri, saatleri ve fiyatları kontrol edin."
+      "tr": "Bölgeye iki havalimanı hizmet verir: Nevşehir Kapadokya (NAV) en yakınıdır, Kayseri Erkilet (ASR) daha uzaktadır. Göreme ve Ürgüp'e havalimanı servisleri ve transferler yaygındır; birçok otel ayarlar. Güncel seferleri, saatleri ve fiyatları kontrol edin.",
+      "pl": "Region obsługują dwa lotniska: najbliżej leży Nevşehir Kapadokya (NAV), a Kayseri Erkilet (ASR) jest dalej. Autobusy lotniskowe i transfery do Göreme i Ürgüp są powszechne; wiele hoteli je organizuje. Sprawdź aktualne połączenia, godziny i ceny.",
+      "uk": "Регіон обслуговують два аеропорти: найближчий — Невшехір Каппадокія (NAV), а Кайсері Еркілет (ASR) — далі. Аеропортні шатли й трансфери до Гьореме та Юргюпа поширені; багато готелів їх організовують. Перевіряйте актуальні рейси, час і ціни.",
+      "ar": "يخدم المنطقة مطاران: الأقرب نوشهير كابادوكيا (NAV)، وقيصري إركيليت (ASR) أبعد. الحافلات المكوكية ووسائل النقل إلى غوريمه وأورغوب شائعة، وتنظمها فنادق كثيرة. تحقق من الخدمات والأوقات والأسعار الحالية.",
+      "nl": "Twee luchthavens bedienen de regio: Nevşehir Kapadokya (NAV) ligt het dichtstbij en Kayseri Erkilet (ASR) verder weg. Luchthavenshuttles en transfers naar Göreme en Ürgüp zijn gebruikelijk; veel hotels regelen ze. Controleer actuele diensten, tijden en prijzen."
     },
     "verify": true
   },
@@ -23,13 +31,21 @@
       "en": "Intercity buses",
       "de": "Fernbusse",
       "ru": "Междугородние автобусы",
-      "tr": "Şehirlerarası otobüsler"
+      "tr": "Şehirlerarası otobüsler",
+      "pl": "Autobusy międzymiastowe",
+      "uk": "Міжміські автобуси",
+      "ar": "الحافلات بين المدن",
+      "nl": "Intercitybussen"
     },
     "body": {
       "en": "Long-distance buses connect Nevşehir, Göreme and Ürgüp with Istanbul, Ankara, Antalya and other cities. Overnight services are common. Book ahead in busy seasons, and check where the bus actually stops in town.",
       "de": "Fernbusse verbinden Nevşehir, Göreme und Ürgüp mit Istanbul, Ankara, Antalya und anderen Städten. Nachtverbindungen sind üblich. In der Hochsaison vorab buchen und prüfen, wo der Bus im Ort tatsächlich hält.",
       "ru": "Междугородние автобусы связывают Невшехир, Гёреме и Ургюп со Стамбулом, Анкарой, Анталией и другими городами. Распространены ночные рейсы. В высокий сезон бронируйте заранее и уточняйте, где автобус действительно останавливается в городе.",
-      "tr": "Şehirlerarası otobüsler Nevşehir, Göreme ve Ürgüp'ü İstanbul, Ankara, Antalya ve diğer şehirlerle bağlar. Gece seferleri yaygındır. Yoğun sezonda önceden ayırtın, otobüsün kasabada gerçekte nerede durduğunu kontrol edin."
+      "tr": "Şehirlerarası otobüsler Nevşehir, Göreme ve Ürgüp'ü İstanbul, Ankara, Antalya ve diğer şehirlerle bağlar. Gece seferleri yaygındır. Yoğun sezonda önceden ayırtın, otobüsün kasabada gerçekte nerede durduğunu kontrol edin.",
+      "pl": "Autobusy dalekobieżne łączą Nevşehir, Göreme i Ürgüp ze Stambułem, Ankarą, Antalyą i innymi miastami. Powszechne są kursy nocne. Rezerwuj z wyprzedzeniem w sezonie i sprawdź, gdzie autobus faktycznie zatrzymuje się w mieście.",
+      "uk": "Далекобійні автобуси сполучають Невшехір, Гьореме й Юргюп зі Стамбулом, Анкарою, Анталією та іншими містами. Поширені нічні рейси. Бронюйте заздалегідь у сезон і перевірте, де автобус реально зупиняється в місті.",
+      "ar": "تربط الحافلات بعيدة المدى نوشهير وغوريمه وأورغوب بإسطنبول وأنقرة وأنطاليا ومدن أخرى. الرحلات الليلية شائعة. احجز مسبقا في المواسم المزدحمة وتحقق من أين تتوقف الحافلة فعليا في البلدة.",
+      "nl": "Langeafstandsbussen verbinden Nevşehir, Göreme en Ürgüp met Istanbul, Ankara, Antalya en andere steden. Nachtdiensten zijn gebruikelijk. Boek vooruit in drukke seizoenen en controleer waar de bus in de stad daadwerkelijk stopt."
     },
     "verify": true
   },
@@ -40,13 +56,21 @@
       "en": "Getting around the region",
       "de": "Fortbewegung in der Region",
       "ru": "Передвижение по региону",
-      "tr": "Bölgede ulaşım"
+      "tr": "Bölgede ulaşım",
+      "pl": "Poruszanie się po regionie",
+      "uk": "Пересування регіоном",
+      "ar": "التنقل في المنطقة",
+      "nl": "Je verplaatsen in de regio"
     },
     "body": {
       "en": "Local minibuses link the towns but are infrequent, so plan around them. Taxis, hotel shuttles, guided day tours, bicycles, scooters and rental cars are the usual ways to reach viewpoints and valleys. Agree prices before you start and keep the hotel's number handy.",
       "de": "Minibusse verbinden die Orte, fahren aber selten, planen Sie also darum herum. Taxis, Hotelshuttles, geführte Tagestouren, Fahrräder, Roller und Mietwagen sind die üblichen Wege zu Aussichtspunkten und Tälern. Vereinbaren Sie Preise vor der Fahrt und halten Sie die Nummer des Hotels bereit.",
       "ru": "Маршрутки соединяют города, но ходят редко, поэтому планируйте с их учётом. Обычные способы добраться до смотровых площадок и долин – такси, шаттлы отелей, однодневные туры с гидом, велосипеды, скутеры и арендованные автомобили. Договаривайтесь о цене заранее и держите под рукой номер отеля.",
-      "tr": "Minibüsler kasabaları birbirine bağlar ama seyrektir; planınızı buna göre yapın. Manzara noktalarına ve vadilere gitmek için olağan yollar taksi, otel servisi, rehberli günübirlik turlar, bisiklet, scooter ve kiralık araçtır. Fiyatı baştan konuşun, otelin numarasını yanınızda tutun."
+      "tr": "Minibüsler kasabaları birbirine bağlar ama seyrektir; planınızı buna göre yapın. Manzara noktalarına ve vadilere gitmek için olağan yollar taksi, otel servisi, rehberli günübirlik turlar, bisiklet, scooter ve kiralık araçtır. Fiyatı baştan konuşun, otelin numarasını yanınızda tutun.",
+      "pl": "Lokalne minibusy łączą miasta, ale kursują rzadko, więc planuj wokół nich. Taksówki, busy hotelowe, wycieczki jednodniowe z przewodnikiem, rowery, skutery i wynajęte samochody to zwykłe sposoby dotarcia do punktów widokowych i dolin. Uzgadniaj ceny przed rozpoczęciem i miej pod ręką numer hotelu.",
+      "uk": "Місцеві маршрутки сполучають містечка, але ходять рідко, тож плануйте з їхнім розкладом. Таксі, готельні шатли, денні екскурсії з гідом, велосипеди, скутери й орендовані авто — звичайні способи дістатися до оглядових майданчиків і долин. Домовляйтеся про ціни заздалегідь і тримайте під рукою номер готелю.",
+      "ar": "تربط ميني باصات محلية البلدات لكنها قليلة التردد، فخطط وفقها. التاكسي والحافلات المكوكية للفنادق والجولات اليومية مع مرشد والدراجات والدراجات النارية الصغيرة والسيارات المستأجرة هي الوسائل المعتادة للوصول إلى نقاط المشاهدة والوديان. اتفق على الأسعار قبل البدء واحتفظ برقم الفندق في متناولك.",
+      "nl": "Lokale minibussen verbinden de plaatsen maar rijden weinig, dus plan eromheen. Taxi's, hotelshuttles, begeleide dagtochten, fietsen, scooters en huurauto's zijn de gebruikelijke manieren om uitkijkpunten en valleien te bereiken. Spreek prijzen vooraf af en houd het nummer van je hotel bij de hand."
     },
     "verify": true
   }

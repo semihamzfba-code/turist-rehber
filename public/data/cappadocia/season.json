@@ -3,7 +3,11 @@
     "en": "Typical ranges from general climate knowledge, not forecasts or official statistics. Check the forecast before you travel.",
     "de": "Typische Spannen aus allgemeinem Klimawissen, keine Vorhersage und keine amtliche Statistik. Prüfen Sie vor der Reise die Wettervorhersage.",
     "ru": "Типичные диапазоны по общим климатическим сведениям, а не прогноз и не официальная статистика. Перед поездкой посмотрите прогноз погоды.",
-    "tr": "Genel iklim bilgisine dayanan tipik aralıklardır; tahmin veya resmî istatistik değildir. Yolculuktan önce hava tahminine bakın."
+    "tr": "Genel iklim bilgisine dayanan tipik aralıklardır; tahmin veya resmî istatistik değildir. Yolculuktan önce hava tahminine bakın.",
+    "pl": "Typowe zakresy wynikają z ogólnej wiedzy o klimacie, a nie z prognoz ani oficjalnych statystyk. Przed podróżą sprawdź prognozę pogody.",
+    "uk": "Типові діапазони — із загальних знань про клімат, а не прогнози чи офіційна статистика. Перед поїздкою перевірте прогноз погоди.",
+    "ar": "النطاقات المعتادة مستمدة من معرفة عامة بالمناخ وليست توقعات أو إحصاءات رسمية. تحقق من توقعات الطقس قبل السفر.",
+    "nl": "Typische bereiken komen uit algemene klimaatkennis, niet uit voorspellingen of officiële statistieken. Controleer de weersverwachting voordat je reist."
   },
   "profiles": {
     "winter": {
@@ -11,19 +15,31 @@
         "en": "Winter",
         "de": "Winter",
         "ru": "Зима",
-        "tr": "Kış"
+        "tr": "Kış",
+        "pl": "Zima",
+        "uk": "Зима",
+        "ar": "الشتاء",
+        "nl": "Winter"
       },
       "expect": {
         "en": "Cold and often snowy; the fairy chimneys look beautiful under snow. Many hotels stay open and visitors are few. Roads and trails can be icy; balloon flights are often cancelled.",
         "de": "Kalt und oft schneereich; unter Schnee sehen die Feenkamine wunderschön aus. Viele Hotels bleiben geöffnet, Besucher sind wenige. Straßen und Wege können vereist sein; Ballonfahrten fallen häufig aus.",
         "ru": "Холодно, нередко со снегом; «камины фей» красивы под снегом. Многие отели работают, туристов мало. Дороги и тропы могут быть обледенелыми; полёты на шарах часто отменяют.",
-        "tr": "Soğuk ve çoğunlukla karlı; peribacaları karın altında çok güzeldir. Birçok otel açıktır, ziyaretçi azdır. Yollar ve patikalar buzlu olabilir; balon uçuşları sık iptal edilir."
+        "tr": "Soğuk ve çoğunlukla karlı; peribacaları karın altında çok güzeldir. Birçok otel açıktır, ziyaretçi azdır. Yollar ve patikalar buzlu olabilir; balon uçuşları sık iptal edilir.",
+        "pl": "Zimno i często śnieżnie; kominy wróżek pięknie wyglądają pod śniegiem. Wiele hoteli pozostaje otwartych, a odwiedzających jest niewielu. Drogi i szlaki mogą być oblodzone; loty balonem są często odwoływane.",
+        "uk": "Холодно й часто сніжно; димарі фей чудово виглядають під снігом. Багато готелів відчинені, а відвідувачів мало. Дороги й стежки можуть бути обледенілими; польоти на кулях часто скасовують.",
+        "ar": "بارد وكثيرا ما يتساقط الثلج؛ تبدو مداخن الجنيات جميلة تحت الثلج. تبقى فنادق كثيرة مفتوحة والزوار قليلون. قد تكون الطرق والمسارات جليدية؛ وتُلغى رحلات المناطيد غالبا.",
+        "nl": "Koud en vaak besneeuwd; de sprookjesschoorstenen zien er prachtig uit onder de sneeuw. Veel hotels blijven open en er zijn weinig bezoekers. Wegen en paden kunnen glad zijn; ballonvaarten worden vaak geannuleerd."
       },
       "wear": {
         "en": "Warm coat, hat, gloves and boots with good grip.",
         "de": "Warmer Mantel, Mütze, Handschuhe und Stiefel mit gutem Profil.",
         "ru": "Тёплая куртка, шапка, перчатки и ботинки с хорошим протектором.",
-        "tr": "Kalın mont, bere, eldiven ve iyi tutuşlu botlar."
+        "tr": "Kalın mont, bere, eldiven ve iyi tutuşlu botlar.",
+        "pl": "Ciepły płaszcz, czapka, rękawiczki i buty z dobrą przyczepnością.",
+        "uk": "Тепле пальто, шапка, рукавиці й черевики з добрим зчепленням.",
+        "ar": "معطف دافئ وقبعة وقفازات وحذاء بقبضة جيدة.",
+        "nl": "Een warme jas, muts, handschoenen en laarzen met goede grip."
       }
     },
     "spring": {
@@ -31,19 +47,31 @@
         "en": "Spring",
         "de": "Frühling",
         "ru": "Весна",
-        "tr": "İlkbahar"
+        "tr": "İlkbahar",
+        "pl": "Wiosna",
+        "uk": "Весна",
+        "ar": "الربيع",
+        "nl": "Lente"
       },
       "expect": {
         "en": "Mild days, cool nights and some rain; valleys turn green and flowers bloom. Popular and increasingly busy from April.",
         "de": "Milde Tage, kühle Nächte und etwas Regen; die Täler werden grün, Blumen blühen. Beliebt und ab April zunehmend voll.",
         "ru": "Мягкие дни, прохладные ночи и немного дождей; долины зеленеют, цветут цветы. Популярное время, с апреля людно.",
-        "tr": "Ilık günler, serin geceler ve biraz yağmur; vadiler yeşerir, çiçekler açar. Popüler ve Nisan'dan itibaren giderek kalabalık."
+        "tr": "Ilık günler, serin geceler ve biraz yağmur; vadiler yeşerir, çiçekler açar. Popüler ve Nisan'dan itibaren giderek kalabalık.",
+        "pl": "Łagodne dni, chłodne noce i trochę deszczu; doliny zielenieją, a kwiaty kwitną. Popularnie i coraz tłoczniej od kwietnia.",
+        "uk": "М'які дні, прохолодні ночі й трохи дощу; долини зеленіють, цвітуть квіти. Популярно й дедалі людніше з квітня.",
+        "ar": "أيام معتدلة وليالٍ باردة وبعض المطر؛ تخضرّ الوديان وتتفتح الأزهار. رائج ويزداد ازدحاما منذ أبريل.",
+        "nl": "Milde dagen, koele nachten en wat regen; de valleien worden groen en bloemen bloeien. Populair en vanaf april steeds drukker."
       },
       "wear": {
         "en": "Layers, a light waterproof jacket and walking shoes.",
         "de": "Schichten, eine leichte wasserdichte Jacke und Wanderschuhe.",
         "ru": "Многослойная одежда, лёгкая непромокаемая куртка и обувь для ходьбы.",
-        "tr": "Katmanlı giyim, hafif su geçirmez ceket ve yürüyüş ayakkabısı."
+        "tr": "Katmanlı giyim, hafif su geçirmez ceket ve yürüyüş ayakkabısı.",
+        "pl": "Warstwy, lekka kurtka przeciwdeszczowa i buty do chodzenia.",
+        "uk": "Шари одягу, легка водонепроникна куртка й взуття для ходьби.",
+        "ar": "طبقات وسترة خفيفة مقاومة للماء وحذاء مشي.",
+        "nl": "Lagen, een lichte regenjas en wandelschoenen."
       }
     },
     "summer": {
@@ -51,19 +79,31 @@
         "en": "Summer",
         "de": "Sommer",
         "ru": "Лето",
-        "tr": "Yaz"
+        "tr": "Yaz",
+        "pl": "Lato",
+        "uk": "Літо",
+        "ar": "الصيف",
+        "nl": "Zomer"
       },
       "expect": {
         "en": "Hot and dry by day, pleasantly cool at dawn and night. Busy season; do outdoor walking in the early morning or evening and take plenty of water.",
         "de": "Tagsüber heiß und trocken, morgens und nachts angenehm kühl. Hochsaison; Wanderungen im Freien am frühen Morgen oder Abend und reichlich Wasser mitnehmen.",
         "ru": "Днём жарко и сухо, на рассвете и ночью приятно прохладно. Высокий сезон; гуляйте на природе рано утром или вечером и берите много воды.",
-        "tr": "Gündüz sıcak ve kuru, şafakta ve geceleyin ferah. Yoğun sezon; açık hava yürüyüşlerini sabah erken veya akşam yapın, bol su alın."
+        "tr": "Gündüz sıcak ve kuru, şafakta ve geceleyin ferah. Yoğun sezon; açık hava yürüyüşlerini sabah erken veya akşam yapın, bol su alın.",
+        "pl": "W dzień gorąco i sucho, o świcie i w nocy przyjemnie chłodno. Sezon wysoki; spacery rób wcześnie rano lub wieczorem i zabierz dużo wody.",
+        "uk": "Удень спекотно й сухо, на світанку й уночі приємно прохолодно. Високий сезон; гуляйте рано вранці чи ввечері й беріть багато води.",
+        "ar": "حار وجاف نهارا وبارد لطيف عند الفجر وفي الليل. موسم ذروة؛ تمشَّ في الصباح الباكر أو المساء وأحضر ماء كثيرا.",
+        "nl": "Overdag heet en droog, bij zonsopgang en 's nachts aangenaam koel. Hoogseizoen; wandel vroeg in de ochtend of 's avonds en neem veel water mee."
       },
       "wear": {
         "en": "Light clothes, a hat, sunscreen and a warm layer for dawn balloon flights.",
         "de": "Leichte Kleidung, Hut, Sonnencreme und eine warme Schicht für Ballonfahrten im Morgengrauen.",
         "ru": "Лёгкая одежда, шляпа, солнцезащитный крем и тёплая вещь для рассветных полётов на шарах.",
-        "tr": "Hafif giysiler, şapka, güneş kremi ve şafak balon uçuşları için sıcak bir kat."
+        "tr": "Hafif giysiler, şapka, güneş kremi ve şafak balon uçuşları için sıcak bir kat.",
+        "pl": "Lekkie ubrania, kapelusz, krem z filtrem i ciepła warstwa na świt i loty balonem.",
+        "uk": "Легкий одяг, капелюх, сонцезахисний крем і тепла кофта для світанку та польотів на кулі.",
+        "ar": "ملابس خفيفة وقبعة وكريم واقٍ من الشمس وطبقة دافئة للفجر ولرحلات المناطيد.",
+        "nl": "Lichte kleding, een hoed, zonnecrème en een warme laag voor de ochtendschemering en ballonvaarten."
       }
     },
     "autumn": {
@@ -71,19 +111,31 @@
         "en": "Autumn",
         "de": "Herbst",
         "ru": "Осень",
-        "tr": "Sonbahar"
+        "tr": "Sonbahar",
+        "pl": "Jesień",
+        "uk": "Осінь",
+        "ar": "الخريف",
+        "nl": "Herfst"
       },
       "expect": {
         "en": "Warm, clear days and cool evenings in September and October, then colder and wetter in November. Very good light for photos and walking.",
         "de": "Warme, klare Tage und kühle Abende im September und Oktober, danach im November kälter und nasser. Sehr gutes Licht zum Fotografieren und Wandern.",
         "ru": "Тёплые ясные дни и прохладные вечера в сентябре и октябре, в ноябре холоднее и влажнее. Очень хороший свет для фото и прогулок.",
-        "tr": "Eylül ve Ekim'de sıcak, berrak günler ve serin akşamlar; Kasım'da daha soğuk ve yağışlı. Fotoğraf ve yürüyüş için çok iyi ışık."
+        "tr": "Eylül ve Ekim'de sıcak, berrak günler ve serin akşamlar; Kasım'da daha soğuk ve yağışlı. Fotoğraf ve yürüyüş için çok iyi ışık.",
+        "pl": "Ciepłe, pogodne dni i chłodne wieczory we wrześniu i październiku, potem chłodniej i bardziej deszczowo w listopadzie. Bardzo dobre światło do zdjęć i spacerów.",
+        "uk": "Теплі ясні дні й прохолодні вечори у вересні та жовтні, потім холодніше й вологіше в листопаді. Дуже гарне світло для фото та прогулянок.",
+        "ar": "أيام دافئة صافية وأمسيات باردة في سبتمبر وأكتوبر ثم أبرد وأكثر مطرا في نوفمبر. ضوء رائع للتصوير والمشي.",
+        "nl": "Warme, heldere dagen en koele avonden in september en oktober, daarna kouder en natter in november. Zeer goed licht voor foto's en wandelen."
       },
       "wear": {
         "en": "Layers and a warm jacket for mornings and evenings.",
         "de": "Schichten und eine warme Jacke für Morgen und Abend.",
         "ru": "Многослойная одежда и тёплая куртка для утра и вечера.",
-        "tr": "Sabah ve akşamlar için katmanlı giyim ve sıcak bir ceket."
+        "tr": "Sabah ve akşamlar için katmanlı giyim ve sıcak bir ceket.",
+        "pl": "Warstwy i ciepła kurtka na poranki i wieczory.",
+        "uk": "Шари одягу й тепла куртка на ранки та вечори.",
+        "ar": "طبقات وسترة دافئة للصباح والمساء.",
+        "nl": "Lagen en een warme jas voor ochtenden en avonden."
       }
     }
   },

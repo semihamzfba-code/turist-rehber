@@ -6,25 +6,41 @@
       "en": "One day",
       "de": "Ein Tag",
       "ru": "Один день",
-      "tr": "Bir gün"
+      "tr": "Bir gün",
+      "pl": "Jeden dzień",
+      "uk": "Один день",
+      "ar": "يوم واحد",
+      "nl": "Eén dag"
     },
     "title": {
       "en": "Göreme in One Day",
       "de": "Göreme an einem Tag",
       "ru": "Гёреме за один день",
-      "tr": "Bir Günde Göreme"
+      "tr": "Bir Günde Göreme",
+      "pl": "Göreme w jeden dzień",
+      "uk": "Гьореме за один день",
+      "ar": "غوريمه في يوم واحد",
+      "nl": "Göreme in één dag"
     },
     "summary": {
       "en": "A compact day around Göreme: dawn viewpoint, rock churches in the morning, a castle view in the afternoon and a valley sunset.",
       "de": "Ein kompakter Tag rund um Göreme: Aussichtspunkt im Morgengrauen, Felsenkirchen am Vormittag, Burgblick am Nachmittag und Talsonnenuntergang.",
       "ru": "Компактный день вокруг Гёреме: рассветная смотровая площадка, скальные церкви утром, вид с крепости днём и закат в долине.",
-      "tr": "Göreme çevresinde derli toplu bir gün: şafak manzarası, sabah kaya kiliseleri, öğleden sonra kale manzarası ve vadide gün batımı."
+      "tr": "Göreme çevresinde derli toplu bir gün: şafak manzarası, sabah kaya kiliseleri, öğleden sonra kale manzarası ve vadide gün batımı.",
+      "pl": "Zwarty dzień wokół Göreme: punkt widokowy o świcie, kościoły skalne rano, widok z zamku po południu i zachód słońca w dolinie.",
+      "uk": "Компактний день навколо Гьореме: оглядовий майданчик на світанку, скельні церкви зранку, краєвид із замку пополудні та захід сонця в долині.",
+      "ar": "يوم مضغوط حول غوريمه: نقطة مشاهدة عند الفجر وكنائس صخرية صباحا ومنظر من القلعة بعد الظهر وغروب في الوادي.",
+      "nl": "Een compacte dag rond Göreme: uitkijkpunt bij zonsopgang, rotskerken in de ochtend, uitzicht vanaf een kasteel in de middag en een zonsondergang in de vallei."
     },
     "tips": {
       "en": "Cappadocia is spread out; a rental car, tour or taxis save time. Sturdy shoes help.",
       "de": "Kappadokien ist weitläufig; ein Mietwagen, eine Tour oder Taxis sparen Zeit. Festes Schuhwerk hilft.",
       "ru": "Каппадокия растянута; арендованная машина, тур или такси экономят время. Пригодится прочная обувь.",
-      "tr": "Kapadokya geniş bir alana yayılır; kiralık araç, tur veya taksi zaman kazandırır. Sağlam ayakkabı yardımcı olur."
+      "tr": "Kapadokya geniş bir alana yayılır; kiralık araç, tur veya taksi zaman kazandırır. Sağlam ayakkabı yardımcı olur.",
+      "pl": "Kapadocja jest rozległa; wynajęty samochód, wycieczka lub taksówki oszczędzają czas. Pomagają solidne buty.",
+      "uk": "Каппадокія розкидана на великій території; орендоване авто, екскурсія чи таксі економлять час. Допоможуть міцні черевики.",
+      "ar": "كابادوكيا واسعة الانتشار؛ توفّر السيارة المستأجرة أو الجولة أو التاكسي الوقت. تفيد الأحذية المتينة.",
+      "nl": "Cappadocië is uitgestrekt; een huurauto, excursie of taxi's besparen tijd. Stevige schoenen helpen."
     },
     "stops": [
       {
@@ -33,7 +49,11 @@
           "en": "Watch the sky at dawn, then breakfast in town.",
           "de": "Beim Morgengrauen den Himmel beobachten, danach Frühstück im Ort.",
           "ru": "Понаблюдайте за небом на рассвете, затем завтрак в городе.",
-          "tr": "Şafakta gökyüzünü izleyin, sonra kasabada kahvaltı."
+          "tr": "Şafakta gökyüzünü izleyin, sonra kasabada kahvaltı.",
+          "pl": "Obserwuj niebo o świcie, potem śniadanie w mieście.",
+          "uk": "Дивіться на небо на світанку, потім снідайте в містечку.",
+          "ar": "راقب السماء عند الفجر ثم تناول الفطور في البلدة.",
+          "nl": "Kijk bij zonsopgang naar de lucht en ontbijt daarna in het dorp."
         }
       },
       {
@@ -42,7 +62,11 @@
           "en": "Rock churches before the groups arrive.",
           "de": "Felsenkirchen, bevor die Gruppen kommen.",
           "ru": "Скальные церкви до приезда групп.",
-          "tr": "Gruplar gelmeden kaya kiliseleri."
+          "tr": "Gruplar gelmeden kaya kiliseleri.",
+          "pl": "Kościoły skalne, zanim przyjadą grupy.",
+          "uk": "Скельні церкви до приїзду груп.",
+          "ar": "الكنائس الصخرية قبل وصول المجموعات.",
+          "nl": "Rotskerken voordat de groepen arriveren."
         }
       },
       {
@@ -51,7 +75,11 @@
           "en": "Climb for wide views in the afternoon.",
           "de": "Am Nachmittag für weite Ausblicke hinaufsteigen.",
           "ru": "Поднимитесь во второй половине дня ради широких видов.",
-          "tr": "Öğleden sonra geniş manzara için tırmanın."
+          "tr": "Öğleden sonra geniş manzara için tırmanın.",
+          "pl": "Wejdź na górę dla szerokich widoków po południu.",
+          "uk": "Піднімайтеся по широкі краєвиди пополудні.",
+          "ar": "اصعد لمشاهدة مناظر واسعة بعد الظهر.",
+          "nl": "Klim 's middags omhoog voor wijde uitzichten."
         }
       },
       {
@@ -60,7 +88,11 @@
           "en": "A short walk at sunset; take water.",
           "de": "Ein kurzer Spaziergang zum Sonnenuntergang; Wasser mitnehmen.",
           "ru": "Короткая прогулка на закате; возьмите воду.",
-          "tr": "Gün batımında kısa bir yürüyüş; su alın."
+          "tr": "Gün batımında kısa bir yürüyüş; su alın.",
+          "pl": "Krótki spacer o zachodzie słońca; zabierz wodę.",
+          "uk": "Коротка прогулянка на заході сонця; візьміть воду.",
+          "ar": "مشي قصير عند الغروب؛ أحضر ماء.",
+          "nl": "Een korte wandeling bij zonsondergang; neem water mee."
         }
       }
     ]
@@ -72,25 +104,41 @@
       "en": "3 days",
       "de": "3 Tage",
       "ru": "3 дня",
-      "tr": "3 gün"
+      "tr": "3 gün",
+      "pl": "3 dni",
+      "uk": "3 дні",
+      "ar": "3 أيام",
+      "nl": "3 dagen"
     },
     "title": {
       "en": "Cappadocia in Three Days",
       "de": "Kappadokien in drei Tagen",
       "ru": "Каппадокия за три дня",
-      "tr": "Üç Günde Kapadokya"
+      "tr": "Üç Günde Kapadokya",
+      "pl": "Kapadocja w trzy dni",
+      "uk": "Каппадокія за три дні",
+      "ar": "كابادوكيا في ثلاثة أيام",
+      "nl": "Cappadocië in drie dagen"
     },
     "summary": {
       "en": "Day one around Göreme, day two for the underground city and the Ihlara Valley in the south, day three for Zelve, Avanos and a valley hike.",
       "de": "Tag eins rund um Göreme, Tag zwei für die unterirdische Stadt und das Ihlara-Tal im Süden, Tag drei für Zelve, Avanos und eine Talwanderung.",
       "ru": "День первый вокруг Гёреме, второй – подземный город и долина Ихлара на юге, третий – Зельве, Аванос и прогулка по долине.",
-      "tr": "Birinci gün Göreme çevresi, ikinci gün güneyde yeraltı şehri ve Ihlara Vadisi, üçüncü gün Zelve, Avanos ve bir vadi yürüyüşü."
+      "tr": "Birinci gün Göreme çevresi, ikinci gün güneyde yeraltı şehri ve Ihlara Vadisi, üçüncü gün Zelve, Avanos ve bir vadi yürüyüşü.",
+      "pl": "Dzień pierwszy wokół Göreme, drugi na podziemne miasto i Dolinę Ihlara na południu, trzeci na Zelve, Avanos i wędrówkę po dolinie.",
+      "uk": "День перший — навколо Гьореме, другий — підземне місто й долина Іхлара на півдні, третій — Зельве, Аванос і піший похід долиною.",
+      "ar": "اليوم الأول حول غوريمه، والثاني للمدينة تحت الأرض ووادي إهلارا في الجنوب، والثالث لزلفه وأفانوس ومسار مشي في الوادي.",
+      "nl": "Dag één rond Göreme, dag twee voor de ondergrondse stad en de Ihlara-vallei in het zuiden, dag drie voor Zelve, Avanos en een valleiwandeling."
     },
     "tips": {
       "en": "Keep a spare morning for a balloon flight in case of cancellation. Day two is long; leave early.",
       "de": "Halten Sie einen freien Vormittag für eine Ballonfahrt bereit, falls sie abgesagt wird. Tag zwei ist lang; starten Sie früh.",
       "ru": "Оставьте свободное утро для полёта на шаре на случай отмены. Второй день длинный; выезжайте рано.",
-      "tr": "İptal olursa diye balon uçuşu için boş bir sabah bırakın. İkinci gün uzundur; erken çıkın."
+      "tr": "İptal olursa diye balon uçuşu için boş bir sabah bırakın. İkinci gün uzundur; erken çıkın.",
+      "pl": "Zostaw zapasowy poranek na lot balonem na wypadek odwołania. Dzień drugi jest długi; wyjedź wcześnie.",
+      "uk": "Залиште запасний ранок для польоту на кулі на випадок скасування. День другий довгий; виїжджайте рано.",
+      "ar": "احتفظ بصباح احتياطي لرحلة المنطاد تحسبا للإلغاء. اليوم الثاني طويل؛ انطلق مبكرا.",
+      "nl": "Houd een reserveochtend vrij voor een ballonvaart voor het geval van annulering. Dag twee is lang; vertrek vroeg."
     },
     "stops": [
       {
@@ -99,7 +147,11 @@
           "en": "Dawn flight if the weather allows.",
           "de": "Frühflug, wenn das Wetter es erlaubt.",
           "ru": "Рассветный полёт, если позволит погода.",
-          "tr": "Hava uygunsa şafak uçuşu."
+          "tr": "Hava uygunsa şafak uçuşu.",
+          "pl": "Lot o świcie, jeśli pozwala pogoda.",
+          "uk": "Політ на світанку, якщо дозволить погода.",
+          "ar": "رحلة الفجر إذا سمح الطقس.",
+          "nl": "Vlucht bij zonsopgang als het weer het toelaat."
         },
         "day": 1
       },
@@ -109,7 +161,11 @@
           "en": "Rock churches after breakfast.",
           "de": "Felsenkirchen nach dem Frühstück.",
           "ru": "Скальные церкви после завтрака.",
-          "tr": "Kahvaltıdan sonra kaya kiliseleri."
+          "tr": "Kahvaltıdan sonra kaya kiliseleri.",
+          "pl": "Kościoły skalne po śniadaniu.",
+          "uk": "Скельні церкви після сніданку.",
+          "ar": "الكنائس الصخرية بعد الفطور.",
+          "nl": "Rotskerken na het ontbijt."
         },
         "day": 1
       },
@@ -119,7 +175,11 @@
           "en": "Afternoon views from the rock.",
           "de": "Nachmittagsblick vom Felsen.",
           "ru": "Виды со скалы днём.",
-          "tr": "Öğleden sonra kayadan manzara."
+          "tr": "Öğleden sonra kayadan manzara.",
+          "pl": "Popołudniowe widoki ze skały.",
+          "uk": "Післяобідні краєвиди зі скелі.",
+          "ar": "مناظر بعد الظهر من الصخرة.",
+          "nl": "Uitzichten vanaf de rots in de middag."
         },
         "day": 1
       },
@@ -129,7 +189,11 @@
           "en": "Go underground early.",
           "de": "Früh in den Untergrund.",
           "ru": "Спуститесь под землю пораньше.",
-          "tr": "Yeraltına erken inin."
+          "tr": "Yeraltına erken inin.",
+          "pl": "Zejdź pod ziemię wcześnie.",
+          "uk": "Спускайтеся під землю рано.",
+          "ar": "انزل تحت الأرض مبكرا.",
+          "nl": "Ga vroeg ondergronds."
         },
         "day": 2
       },
@@ -139,7 +203,11 @@
           "en": "Walk part of the canyon in the shade.",
           "de": "Einen Teil der Schlucht im Schatten wandern.",
           "ru": "Пройдите часть каньона в тени.",
-          "tr": "Kanyonun bir bölümünü gölgede yürüyün."
+          "tr": "Kanyonun bir bölümünü gölgede yürüyün.",
+          "pl": "Przejdź część kanionu w cieniu.",
+          "uk": "Пройдіть частину каньйону в тіні.",
+          "ar": "امشِ جزءا من الوادي في الظل.",
+          "nl": "Loop een deel van de canyon in de schaduw."
         },
         "day": 2
       },
@@ -149,7 +217,11 @@
           "en": "Cave village in three valleys.",
           "de": "Höhlendorf in drei Tälern.",
           "ru": "Пещерная деревня в трёх долинах.",
-          "tr": "Üç vadide mağara köyü."
+          "tr": "Üç vadide mağara köyü.",
+          "pl": "Wioska jaskiniowa w trzech dolinach.",
+          "uk": "Печерне село у трьох долинах.",
+          "ar": "قرية كهفية في ثلاثة وديان.",
+          "nl": "Grotdorp in drie valleien."
         },
         "day": 3
       },
@@ -159,7 +231,11 @@
           "en": "Fairy chimneys on the way.",
           "de": "Feenkamine am Weg.",
           "ru": "«Камины фей» по дороге.",
-          "tr": "Yol üzerinde peribacaları."
+          "tr": "Yol üzerinde peribacaları.",
+          "pl": "Kominy wróżek po drodze.",
+          "uk": "Димарі фей по дорозі.",
+          "ar": "مداخن الجنيات في الطريق.",
+          "nl": "Sprookjesschoorstenen onderweg."
         },
         "day": 3
       },
@@ -169,7 +245,11 @@
           "en": "Pottery workshops by the river.",
           "de": "Töpferwerkstätten am Fluss.",
           "ru": "Гончарные мастерские у реки.",
-          "tr": "Nehir kıyısında çömlek atölyeleri."
+          "tr": "Nehir kıyısında çömlek atölyeleri.",
+          "pl": "Warsztaty ceramiczne nad rzeką.",
+          "uk": "Гончарні майстерні біля річки.",
+          "ar": "ورش الفخار على النهر.",
+          "nl": "Aardewerkwerkplaatsen aan de rivier."
         },
         "day": 3
       }
@@ -182,25 +262,41 @@
       "en": "Half day",
       "de": "Halber Tag",
       "ru": "Полдня",
-      "tr": "Yarım gün"
+      "tr": "Yarım gün",
+      "pl": "Pół dnia",
+      "uk": "Півдня",
+      "ar": "نصف يوم",
+      "nl": "Halve dag"
     },
     "title": {
       "en": "Valley Walks",
       "de": "Talwanderungen",
       "ru": "Прогулки по долинам",
-      "tr": "Vadi Yürüyüşleri"
+      "tr": "Vadi Yürüyüşleri",
+      "pl": "Spacery po dolinach",
+      "uk": "Прогулянки долинами",
+      "ar": "جولات المشي في الوديان",
+      "nl": "Valleiwandelingen"
     },
     "summary": {
       "en": "A nature-focused half day on foot through the valleys near Göreme, ending with the sunset light on the rock.",
       "de": "Ein naturnaher halber Tag zu Fuß durch die Täler bei Göreme, der mit dem Abendlicht auf dem Fels endet.",
       "ru": "Полдня на природе пешком по долинам близ Гёреме с финалом в закатном свете на скалах.",
-      "tr": "Göreme yakınındaki vadilerde yürüyerek doğa odaklı yarım gün; kayalardaki gün batımı ışığıyla biter."
+      "tr": "Göreme yakınındaki vadilerde yürüyerek doğa odaklı yarım gün; kayalardaki gün batımı ışığıyla biter.",
+      "pl": "Pół dnia na łonie natury, pieszo przez doliny w pobliżu Göreme, zakończone światłem zachodu słońca na skale.",
+      "uk": "Півдня на природі пішки долинами поблизу Гьореме із завершенням у світлі заходу сонця на скелях.",
+      "ar": "نصف يوم في الطبيعة سيرا في الوديان قرب غوريمه وينتهي بضوء الغروب على الصخر.",
+      "nl": "Een halve dag in de natuur te voet door de valleien bij Göreme, afgesloten met het licht van de zonsondergang op de rots."
     },
     "tips": {
       "en": "Carry water, sun protection and a map or offline track. Trails can be steep and slippery after rain.",
       "de": "Wasser, Sonnenschutz und eine Karte oder einen Offline-Track mitnehmen. Wege können steil und nach Regen rutschig sein.",
       "ru": "Возьмите воду, защиту от солнца и карту или офлайн-трек. После дождя тропы могут быть крутыми и скользкими.",
-      "tr": "Su, güneş koruması ve harita ya da çevrimdışı iz alın. Yağmurdan sonra yollar dik ve kaygan olabilir."
+      "tr": "Su, güneş koruması ve harita ya da çevrimdışı iz alın. Yağmurdan sonra yollar dik ve kaygan olabilir.",
+      "pl": "Zabierz wodę, ochronę przeciwsłoneczną i mapę lub ślad offline. Szlaki mogą być strome i śliskie po deszczu.",
+      "uk": "Візьміть воду, сонцезахист і мапу чи офлайн-трек. Стежки можуть бути крутими й слизькими після дощу.",
+      "ar": "احمل ماء وواقيا من الشمس وخريطة أو مسارا دون اتصال. قد تكون المسارات شديدة الانحدار وزلقة بعد المطر.",
+      "nl": "Neem water, zonbescherming en een kaart of offline track mee. Paden kunnen steil en glad zijn na regen."
     },
     "stops": [
       {
@@ -209,7 +305,11 @@
           "en": "Walk the trail through rose-coloured rock.",
           "de": "Den Weg durch rosafarbenes Gestein gehen.",
           "ru": "Пройдите по тропе среди розовых скал.",
-          "tr": "Pembe kayalar arasında yürüyün."
+          "tr": "Pembe kayalar arasında yürüyün.",
+          "pl": "Przejdź szlakiem przez różową skałę.",
+          "uk": "Пройдіть стежкою крізь рожеву скелю.",
+          "ar": "امشِ في المسار عبر الصخر الوردي.",
+          "nl": "Loop het pad door het rozekleurige gesteente."
         }
       },
       {
@@ -218,7 +318,11 @@
           "en": "Fairy chimneys and hermit rooms.",
           "de": "Feenkamine und Eremitenzellen.",
           "ru": "«Камины фей» и кельи отшельников.",
-          "tr": "Peribacaları ve keşiş odaları."
+          "tr": "Peribacaları ve keşiş odaları.",
+          "pl": "Kominy wróżek i pustelnie.",
+          "uk": "Димарі фей і келії відлюдників.",
+          "ar": "مداخن الجنيات وغرف النساك.",
+          "nl": "Sprookjesschoorstenen en kluizenaarskamers."
         }
       },
       {
@@ -227,7 +331,11 @@
           "en": "Finish with tea and a sunset view.",
           "de": "Zum Abschluss Tee und Sonnenuntergangsblick.",
           "ru": "Завершите чаем и видом на закат.",
-          "tr": "Çay ve gün batımı manzarasıyla bitirin."
+          "tr": "Çay ve gün batımı manzarasıyla bitirin.",
+          "pl": "Zakończ herbatą i widokiem na zachód słońca.",
+          "uk": "Завершіть чаєм і краєвидом на захід сонця.",
+          "ar": "اختم بشاي ومنظر الغروب.",
+          "nl": "Sluit af met thee en uitzicht op de zonsondergang."
         }
       }
     ]

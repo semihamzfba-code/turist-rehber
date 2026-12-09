@@ -6,13 +6,21 @@
       "en": "Visiting a mosque",
       "de": "Eine Moschee besuchen",
       "ru": "Посещение мечети",
-      "tr": "Camiyi ziyaret"
+      "tr": "Camiyi ziyaret",
+      "pl": "Wizyta w meczecie",
+      "uk": "Відвідування мечеті",
+      "ar": "زيارة مسجد",
+      "nl": "Een moskee bezoeken"
     },
     "body": {
       "en": "Visitors are welcome outside prayer times. Cover shoulders and knees; women usually cover their hair with a scarf, which is often lent at the entrance. Take off your shoes before stepping on the carpet (shoe racks are provided) and carry them in a bag or leave them on the rack. Speak quietly, switch your phone to silent, and do not walk in front of people who are praying. Ask before photographing worshippers. On Fridays around midday the main prayer draws crowds – visit another time.",
       "de": "Besucher sind außerhalb der Gebetszeiten willkommen. Schultern und Knie bedecken; Frauen bedecken meist das Haar mit einem Tuch, das am Eingang oft geliehen wird. Schuhe ausziehen, bevor man den Teppich betritt (Schuhregale sind vorhanden); man kann sie in einer Tasche tragen oder im Regal lassen. Leise sprechen, Handy stummschalten und nicht vor betenden Menschen entlanggehen. Vor dem Fotografieren von Betenden fragen. Freitags gegen Mittag zieht das Hauptgebet viele Menschen an – besuchen Sie die Moschee zu einer anderen Zeit.",
       "ru": "Посетителей рады видеть вне времени молитвы. Закройте плечи и колени; женщины обычно покрывают волосы платком, который часто выдают у входа. Снимайте обувь перед тем, как ступить на ковёр (есть полки для обуви): её можно нести в сумке или оставить на полке. Говорите тихо, переведите телефон в беззвучный режим и не проходите перед молящимися. Спрашивайте разрешения, прежде чем фотографировать молящихся. В пятницу около полудня проходит главная молитва и бывает многолюдно – приходите в другое время.",
-      "tr": "Ziyaretçiler namaz vakitleri dışında memnuniyetle karşılanır. Omuz ve dizleri örtün; kadınlar genellikle saçlarını eşarpla örter, eşarp çoğu zaman girişte ödünç verilir. Halıya basmadan önce ayakkabıları çıkarın (ayakkabılık vardır); çantada taşıyabilir veya rafta bırakabilirsiniz. Sessiz konuşun, telefonu sessize alın ve namaz kılanların önünden geçmeyin. İbadet edenleri fotoğraflamadan önce izin isteyin. Cuma günleri öğle civarında ana namaz kalabalık olur; başka bir zaman ziyaret edin."
+      "tr": "Ziyaretçiler namaz vakitleri dışında memnuniyetle karşılanır. Omuz ve dizleri örtün; kadınlar genellikle saçlarını eşarpla örter, eşarp çoğu zaman girişte ödünç verilir. Halıya basmadan önce ayakkabıları çıkarın (ayakkabılık vardır); çantada taşıyabilir veya rafta bırakabilirsiniz. Sessiz konuşun, telefonu sessize alın ve namaz kılanların önünden geçmeyin. İbadet edenleri fotoğraflamadan önce izin isteyin. Cuma günleri öğle civarında ana namaz kalabalık olur; başka bir zaman ziyaret edin.",
+      "pl": "Odwiedzający są mile widziani poza godzinami modlitwy. Zakryj ramiona i kolana; kobiety zwykle zakrywają włosy chustą, którą często pożycza się przy wejściu. Zdejmij buty, zanim wejdziesz na dywan (są stojaki na buty), i noś je w torbie lub zostaw na stojaku. Mów cicho, wyciszy telefon i nie przechodź przed modlącymi się. Przed fotografowaniem wiernych zapytaj o zgodę. W piątki około południa główna modlitwa przyciąga tłumy – przyjdź kiedy indziej.",
+      "uk": "Відвідувачі вітаються поза часом молитви. Прикрийте плечі та коліна; жінки зазвичай покривають волосся хусткою, яку часто дають при вході. Зніміть взуття перед тим, як ступити на килим (є полиці для взуття), і тримайте його в сумці або залиште на полиці. Говоріть тихо, вимкніть звук телефона й не проходьте перед тими, хто молиться. Питайте дозволу, перш ніж фотографувати вірян. У п'ятницю близько полудня головна молитва збирає натовпи — приходьте в інший час.",
+      "ar": "الزوار مرحَّب بهم خارج أوقات الصلاة. غطِّ الكتفين والركبتين؛ وتغطي النساء شعرهن عادة بوشاح يُعار غالبا عند المدخل. اخلع حذاءك قبل أن تطأ السجادة (توجد رفوف للأحذية) واحمله في كيس أو اتركه على الرف. تحدث بهدوء وضع هاتفك على الصامت ولا تمرّ أمام المصلين. اسأل قبل تصوير المصلين. يوم الجمعة نحو الظهر تجذب الصلاة الرئيسية حشودا – زر في وقت آخر.",
+      "nl": "Bezoekers zijn welkom buiten de gebedstijden. Bedek schouders en knieën; vrouwen bedekken meestal hun haar met een sjaal, die vaak bij de ingang wordt uitgeleend. Doe je schoenen uit voordat je het tapijt betreedt (er zijn schoenenrekken) en draag ze in een tas of laat ze op het rek staan. Praat zacht, zet je telefoon op stil en loop niet voor biddende mensen langs. Vraag toestemming voordat je gelovigen fotografeert. Op vrijdag rond het middaguur trekt het hoofdgebed drukte – bezoek op een ander moment."
     }
   },
   {
@@ -22,13 +30,21 @@
       "en": "Ramadan and holidays",
       "de": "Ramadan und Feiertage",
       "ru": "Рамадан и праздники",
-      "tr": "Ramazan ve bayramlar"
+      "tr": "Ramazan ve bayramlar",
+      "pl": "Ramadan i święta",
+      "uk": "Рамадан і свята",
+      "ar": "رمضان والأعياد",
+      "nl": "Ramadan en feestdagen"
     },
     "body": {
       "en": "During Ramadan many Muslims fast from dawn to sunset. Tourist areas stay open, but out of courtesy avoid eating, drinking or smoking openly in conservative neighbourhoods or near mosques in the daytime. After sunset the fast-breaking meal (iftar) is a festive time, and restaurants can be full. Opening hours may change. The holidays at the end of Ramadan and the Feast of Sacrifice are public holidays: transport and hotels get crowded and some shops close. Their dates move about 10–11 days earlier each year – check them before you book.",
       "de": "Während des Ramadan fasten viele Muslime von der Morgendämmerung bis zum Sonnenuntergang. Touristengebiete bleiben geöffnet, aber aus Höflichkeit sollten Sie tagsüber in konservativen Vierteln oder in der Nähe von Moscheen nicht offen essen, trinken oder rauchen. Nach Sonnenuntergang ist das Fastenbrechen (Iftar) eine festliche Zeit, die Restaurants können voll sein. Öffnungszeiten können sich ändern. Die Feiertage am Ende des Ramadan und das Opferfest sind gesetzliche Feiertage: Verkehr und Hotels sind überfüllt, manche Geschäfte schließen. Die Termine verschieben sich jedes Jahr um etwa 10–11 Tage nach vorn – prüfen Sie sie vor der Buchung.",
       "ru": "В Рамадан многие мусульмане постятся от рассвета до заката. В туристических зонах всё работает, но из уважения не ешьте, не пейте и не курите открыто днём в консервативных кварталах и около мечетей. После заката трапеза разговения (ифтар) – праздничное время, рестораны могут быть полны. Часы работы могут меняться. Праздники в конце Рамадана и Курбан-байрам – государственные выходные: транспорт и отели переполнены, часть магазинов закрыта. Даты сдвигаются примерно на 10–11 дней раньше каждый год – проверяйте их до бронирования.",
-      "tr": "Ramazan'da birçok Müslüman tan yerinden gün batımına kadar oruç tutar. Turistik bölgeler açık kalır; yine de nezaketen gündüz muhafazakâr mahallelerde veya camilerin yakınında açıkça yemek, içmek ya da sigara içmekten kaçının. Gün batımından sonra iftar şenlikli bir zamandır ve restoranlar dolu olabilir. Çalışma saatleri değişebilir. Ramazan Bayramı ve Kurban Bayramı resmî tatildir: ulaşım ve oteller kalabalıklaşır, bazı dükkânlar kapanır. Tarihleri her yıl yaklaşık 10–11 gün öne kayar; rezervasyondan önce kontrol edin."
+      "tr": "Ramazan'da birçok Müslüman tan yerinden gün batımına kadar oruç tutar. Turistik bölgeler açık kalır; yine de nezaketen gündüz muhafazakâr mahallelerde veya camilerin yakınında açıkça yemek, içmek ya da sigara içmekten kaçının. Gün batımından sonra iftar şenlikli bir zamandır ve restoranlar dolu olabilir. Çalışma saatleri değişebilir. Ramazan Bayramı ve Kurban Bayramı resmî tatildir: ulaşım ve oteller kalabalıklaşır, bazı dükkânlar kapanır. Tarihleri her yıl yaklaşık 10–11 gün öne kayar; rezervasyondan önce kontrol edin.",
+      "pl": "Podczas Ramadanu wielu muzułmanów pości od świtu do zachodu słońca. Obszary turystyczne pozostają otwarte, ale z grzeczności unikaj jedzenia, picia i palenia na widoku w konserwatywnych dzielnicach lub w pobliżu meczetów w ciągu dnia. Po zachodzie słońca posiłek przerywający post (iftar) to czas świętowania, a restauracje mogą być pełne. Godziny otwarcia mogą się zmieniać. Święta na koniec Ramadanu i Święto Ofiarowania są dniami wolnymi: transport i hotele się zapełniają, a część sklepów jest zamknięta. Ich daty przesuwają się co roku o około 10–11 dni wcześniej – sprawdź je przed rezerwacją.",
+      "uk": "Під час Рамадану багато мусульман постять від світанку до заходу сонця. Туристичні зони працюють, але з поваги уникайте відкрито їсти, пити чи курити вдень у консервативних кварталах або поблизу мечетей. Після заходу сонця трапеза розговіння (іфтар) — святковий час, ресторани можуть бути заповнені. Години роботи можуть змінюватися. Свята наприкінці Рамадану та Курбан-байрам — державні вихідні: транспорт і готелі переповнені, частина крамниць зачинена. Їхні дати зсуваються приблизно на 10–11 днів раніше щороку — перевіряйте перед бронюванням.",
+      "ar": "خلال رمضان يصوم كثير من المسلمين من الفجر إلى الغروب. تبقى المناطق السياحية مفتوحة، لكن احتراما تجنب الأكل والشرب والتدخين علنا في الأحياء المحافظة أو قرب المساجد نهارا. بعد الغروب تكون وجبة الإفطار وقتا احتفاليا وقد تمتلئ المطاعم. قد تتغير ساعات العمل. عطلة عيد الفطر وعيد الأضحى رسميتان: تزدحم المواصلات والفنادق وتُغلق بعض المتاجر. تتقدم تواريخها نحو 10–11 يوما كل عام – تحقق منها قبل الحجز.",
+      "nl": "Tijdens de ramadan vasten veel moslims van zonsopgang tot zonsondergang. Toeristengebieden blijven open, maar uit beleefdheid vermijd je overdag openlijk eten, drinken of roken in conservatieve wijken of bij moskeeën. Na zonsondergang is de maaltijd om het vasten te verbreken (iftar) een feestelijk moment en kunnen restaurants vol zijn. Openingstijden kunnen veranderen. De feesten aan het einde van de ramadan en het Offerfeest zijn officiële feestdagen: vervoer en hotels raken druk en sommige winkels sluiten. Hun data schuiven elk jaar ongeveer 10–11 dagen naar voren – controleer ze voordat je boekt."
     }
   },
   {
@@ -38,13 +54,21 @@
       "en": "Greetings",
       "de": "Begrüßung",
       "ru": "Приветствие",
-      "tr": "Selamlaşma"
+      "tr": "Selamlaşma",
+      "pl": "Powitania",
+      "uk": "Привітання",
+      "ar": "التحية",
+      "nl": "Begroetingen"
     },
     "body": {
       "en": "“Merhaba” (hello) works at any time of day. A handshake is common between men; with women, wait to see whether a hand is offered, and a smile and a nod is always fine. Friends greet with a kiss on each cheek. When someone says “Hoş geldiniz” (welcome), reply “Hoş bulduk”. “Teşekkür ederim” (thank you) and “Lütfen” (please) are always appreciated. Use a polite “-siniz” form with older people.",
       "de": "„Merhaba“ (Hallo) passt zu jeder Tageszeit. Ein Händedruck ist unter Männern üblich; bei Frauen warten Sie ab, ob eine Hand gereicht wird – ein Lächeln und Nicken geht immer. Freunde begrüßen sich mit einem Kuss auf jede Wange. Sagt jemand „Hoş geldiniz“ (Willkommen), antworten Sie „Hoş bulduk“. „Teşekkür ederim“ (Danke) und „Lütfen“ (Bitte) kommen immer gut an. Bei älteren Menschen nutzen Sie die höfliche „-siniz“-Form.",
       "ru": "«Merhaba» (здравствуйте) подходит в любое время суток. Рукопожатие обычно между мужчинами; с женщинами подождите, протянут ли они руку – улыбка и кивок всегда уместны. Друзья здороваются поцелуем в каждую щёку. Если вам говорят «Hoş geldiniz» (добро пожаловать), отвечайте «Hoş bulduk». «Teşekkür ederim» (спасибо) и «Lütfen» (пожалуйста) всегда ценятся. С пожилыми людьми используйте вежливую форму на «-siniz».",
-      "tr": "“Merhaba” günün her saatinde kullanılır. Erkekler arasında el sıkışmak yaygındır; kadınlarla elin uzatılıp uzatılmayacağına bakın, gülümseyip baş selamı her zaman uygundur. Dostlar her iki yanağından öpüşerek selamlaşır. Biri “Hoş geldiniz” derse “Hoş bulduk” diye karşılık verin. “Teşekkür ederim” ve “Lütfen” her zaman takdir edilir. Yaşlılarla nazik “-siniz” biçimini kullanın."
+      "tr": "“Merhaba” günün her saatinde kullanılır. Erkekler arasında el sıkışmak yaygındır; kadınlarla elin uzatılıp uzatılmayacağına bakın, gülümseyip baş selamı her zaman uygundur. Dostlar her iki yanağından öpüşerek selamlaşır. Biri “Hoş geldiniz” derse “Hoş bulduk” diye karşılık verin. “Teşekkür ederim” ve “Lütfen” her zaman takdir edilir. Yaşlılarla nazik “-siniz” biçimini kullanın.",
+      "pl": "„Merhaba” (cześć) pasuje o każdej porze dnia. Uścisk dłoni jest powszechny między mężczyznami; w przypadku kobiet poczekaj, czy poda rękę – uśmiech i skinienie głową zawsze wystarczą. Przyjaciele witają się całusem w oba policzki. Gdy ktoś mówi „Hoş geldiniz” (witamy), odpowiedz „Hoş bulduk”. „Teşekkür ederim” (dziękuję) i „Lütfen” (proszę) są zawsze mile widziane. Wobec starszych osób używaj grzecznej formy „-siniz”.",
+      "uk": "«Merhaba» (привіт) доречне в будь-яку пору дня. Рукостискання поширене між чоловіками; із жінками почекайте, чи подадуть руку — усмішка й кивок завжди доречні. Друзі вітаються поцілунком у кожну щоку. Коли хтось каже «Hoş geldiniz» (ласкаво просимо), відповідайте «Hoş bulduk». «Teşekkür ederim» (дякую) і «Lütfen» (будь ласка) завжди цінуються. До старших людей звертайтеся ввічливою формою «-siniz».",
+      "ar": "كلمة «Merhaba» (مرحبا) تصلح في أي وقت من اليوم. المصافحة شائعة بين الرجال؛ ومع النساء انتظر لترى إن كانت اليد ستُمَدّ، والابتسامة وإيماءة الرأس مقبولتان دائما. يحيّي الأصدقاء بعضهم بقبلة على كل خد. وعندما يقول أحدهم «Hoş geldiniz» (أهلا بكم) ردّ «Hoş bulduk». «Teşekkür ederim» (شكرا) و«Lütfen» (من فضلك) تُقدَّران دائما. استخدم صيغة «-siniz» المهذبة مع كبار السن.",
+      "nl": "“Merhaba” (hallo) werkt op elk moment van de dag. Een handdruk is gebruikelijk tussen mannen; bij vrouwen wacht je af of er een hand wordt aangeboden – een glimlach en een knik zijn altijd goed. Vrienden begroeten elkaar met een kus op elke wang. Als iemand “Hoş geldiniz” (welkom) zegt, antwoord je “Hoş bulduk”. “Teşekkür ederim” (dank u) en “Lütfen” (alstublieft) worden altijd gewaardeerd. Gebruik de beleefde “-siniz”-vorm bij oudere mensen."
     }
   },
   {
@@ -54,13 +78,21 @@
       "en": "Hospitality and tea",
       "de": "Gastfreundschaft und Tee",
       "ru": "Гостеприимство и чай",
-      "tr": "Misafirperverlik ve çay"
+      "tr": "Misafirperverlik ve çay",
+      "pl": "Gościnność i herbata",
+      "uk": "Гостинність і чай",
+      "ar": "الضيافة والشاي",
+      "nl": "Gastvrijheid en thee"
     },
     "body": {
       "en": "Being offered tea in a shop is a courtesy, not an obligation to buy – you may accept or politely decline with a hand on your heart. If invited into a home, take off your shoes at the door and bring a small gift such as sweets. Accepting a second glass of tea is normal.",
       "de": "Wird Ihnen in einem Geschäft Tee angeboten, ist das eine Höflichkeit und keine Kaufverpflichtung – Sie können annehmen oder höflich mit der Hand auf dem Herzen ablehnen. Bei einer Einladung nach Hause ziehen Sie an der Tür die Schuhe aus und bringen ein kleines Geschenk wie Süßigkeiten mit. Ein zweites Glas Tee anzunehmen ist normal.",
       "ru": "Если в магазине предлагают чай, это любезность, а не обязательство покупать – можно принять или вежливо отказаться, приложив руку к сердцу. При приглашении в дом снимайте обувь у двери и приносите небольшой подарок, например сладости. Принять второй стакан чая – нормально.",
-      "tr": "Dükkânda çay ikram edilmesi bir nezakettir, satın alma zorunluluğu değildir; kabul edebilir veya elinizi kalbinize koyarak nazikçe reddedebilirsiniz. Eve davet edilirseniz kapıda ayakkabılarınızı çıkarın ve tatlı gibi küçük bir hediye götürün. İkinci bardak çayı kabul etmek olağandır."
+      "tr": "Dükkânda çay ikram edilmesi bir nezakettir, satın alma zorunluluğu değildir; kabul edebilir veya elinizi kalbinize koyarak nazikçe reddedebilirsiniz. Eve davet edilirseniz kapıda ayakkabılarınızı çıkarın ve tatlı gibi küçük bir hediye götürün. İkinci bardak çayı kabul etmek olağandır.",
+      "pl": "Poczęstunek herbatą w sklepie to uprzejmość, a nie obowiązek zakupu – możesz przyjąć lub grzecznie odmówić z ręką na sercu. Jeśli ktoś zaprosi Cię do domu, zdejmij buty przy drzwiach i przynieś mały upominek, np. słodycze. Przyjęcie drugiej szklanki herbaty jest normalne.",
+      "uk": "Якщо вам пропонують чай у крамниці, це ввічливість, а не зобов'язання купувати — можна погодитися або чемно відмовитися, приклавши руку до серця. Якщо запросили додому, зніміть взуття біля дверей і принесіть невеликий подарунок, наприклад солодощі. Друга склянка чаю — це нормально.",
+      "ar": "عرض الشاي عليك في متجر مجاملة لا التزام بالشراء – يمكنك القبول أو الاعتذار بلطف مع وضع اليد على القلب. إن دُعيت إلى بيت فاخلع حذاءك عند الباب وأحضر هدية صغيرة مثل الحلوى. قبول كأس ثانية من الشاي أمر طبيعي.",
+      "nl": "Als je in een winkel thee krijgt aangeboden, is dat een beleefdheid en geen verplichting om te kopen – je mag accepteren of vriendelijk weigeren met een hand op je hart. Word je thuis uitgenodigd, doe dan bij de deur je schoenen uit en breng een klein cadeau mee, zoals zoetigheid. Een tweede glas thee aannemen is normaal."
     }
   },
   {
@@ -70,13 +102,21 @@
       "en": "Bargaining",
       "de": "Handeln",
       "ru": "Торг",
-      "tr": "Pazarlık"
+      "tr": "Pazarlık",
+      "pl": "Targowanie się",
+      "uk": "Торг",
+      "ar": "المساومة",
+      "nl": "Onderhandelen"
     },
     "body": {
       "en": "Bargaining is normal in bazaars and at some souvenir stalls, but not in supermarkets, restaurants or shops with fixed price tags. Stay friendly, decide what you want to pay before you start, and walk away politely if you do not agree – never haggle for something you do not intend to buy.",
       "de": "Handeln ist auf Basaren und an manchen Souvenirständen üblich, aber nicht in Supermärkten, Restaurants oder Geschäften mit festen Preisschildern. Bleiben Sie freundlich, überlegen Sie vorher, was Sie zahlen wollen, und gehen Sie höflich weiter, wenn Sie sich nicht einigen – feilschen Sie nie um etwas, das Sie nicht kaufen wollen.",
       "ru": "Торг уместен на базарах и у некоторых сувенирных лавок, но не в супермаркетах, ресторанах и магазинах с фиксированными ценниками. Оставайтесь дружелюбными, заранее решите, сколько готовы заплатить, и вежливо уходите, если не договорились; не торгуйтесь за то, что не собираетесь покупать.",
-      "tr": "Pazarlık çarşılarda ve bazı hediyelik eşya tezgâhlarında olağandır; süpermarketlerde, restoranlarda ve sabit fiyat etiketli dükkânlarda değil. Güler yüzlü kalın, başlamadan önce ne ödemek istediğinize karar verin; anlaşamazsanız nazikçe uzaklaşın. Almayı düşünmediğiniz şey için pazarlık etmeyin."
+      "tr": "Pazarlık çarşılarda ve bazı hediyelik eşya tezgâhlarında olağandır; süpermarketlerde, restoranlarda ve sabit fiyat etiketli dükkânlarda değil. Güler yüzlü kalın, başlamadan önce ne ödemek istediğinize karar verin; anlaşamazsanız nazikçe uzaklaşın. Almayı düşünmediğiniz şey için pazarlık etmeyin.",
+      "pl": "Targowanie jest normalne na bazarach i przy niektórych straganach z pamiątkami, ale nie w supermarketach, restauracjach ani sklepach ze stałymi cenami. Pozostań uprzejmy, ustal przed rozpoczęciem, ile chcesz zapłacić, i grzecznie odejdź, jeśli się nie zgadzasz – nigdy nie targuj się o coś, czego nie zamierzasz kupić.",
+      "uk": "Торг доречний на базарах і біля деяких кіосків із сувенірами, але не в супермаркетах, ресторанах чи крамницях із фіксованими цінниками. Залишайтеся доброзичливими, до початку визначте, скільки готові заплатити, і чемно йдіть, якщо не домовилися — ніколи не торгуйтеся за те, що не збираєтеся купувати.",
+      "ar": "المساومة أمر طبيعي في الأسواق وعند بعض أكشاك التذكارات، لكن ليس في المتاجر الكبرى أو المطاعم أو المحال ذات الأسعار الثابتة. حافظ على ودّك وحدد ما تريد دفعه قبل البدء وانصرف بلباقة إن لم تتفقا – ولا تساوم أبدا على شيء لا تنوي شراءه.",
+      "nl": "Onderhandelen is normaal op bazaars en bij sommige souvenirkraampjes, maar niet in supermarkten, restaurants of winkels met vaste prijskaartjes. Blijf vriendelijk, bepaal vooraf wat je wilt betalen en loop beleefd weg als je er niet uitkomt – onderhandel nooit over iets wat je niet van plan bent te kopen."
     }
   },
   {
@@ -86,13 +126,21 @@
       "en": "Photography",
       "de": "Fotografieren",
       "ru": "Фотосъёмка",
-      "tr": "Fotoğraf çekme"
+      "tr": "Fotoğraf çekme",
+      "pl": "Fotografowanie",
+      "uk": "Фотографування",
+      "ar": "التصوير",
+      "nl": "Fotograferen"
     },
     "body": {
       "en": "Always ask before photographing people, especially women, children and worshippers. Respect signs that forbid photos in museums, mosques and around official buildings.",
       "de": "Fragen Sie immer, bevor Sie Menschen fotografieren, besonders Frauen, Kinder und Betende. Beachten Sie Schilder, die das Fotografieren in Museen, Moscheen und bei öffentlichen Gebäuden verbieten.",
       "ru": "Всегда спрашивайте разрешения, прежде чем снимать людей, особенно женщин, детей и молящихся. Соблюдайте таблички, запрещающие съёмку в музеях, мечетях и около официальных зданий.",
-      "tr": "İnsanları, özellikle kadınları, çocukları ve ibadet edenleri fotoğraflamadan önce mutlaka izin isteyin. Müzelerde, camilerde ve resmî binaların çevresinde fotoğraf yasağı levhalarına uyun."
+      "tr": "İnsanları, özellikle kadınları, çocukları ve ibadet edenleri fotoğraflamadan önce mutlaka izin isteyin. Müzelerde, camilerde ve resmî binaların çevresinde fotoğraf yasağı levhalarına uyun.",
+      "pl": "Zawsze pytaj, zanim zrobisz zdjęcie ludziom, zwłaszcza kobietom, dzieciom i wiernym. Przestrzegaj znaków zakazujących fotografowania w muzeach, meczetach i wokół budynków urzędowych.",
+      "uk": "Завжди питайте дозволу, перш ніж фотографувати людей, особливо жінок, дітей і вірян. Дотримуйтеся знаків, що забороняють фото в музеях, мечетях і біля офіційних будівель.",
+      "ar": "اسأل دائما قبل تصوير الناس، خاصة النساء والأطفال والمصلين. احترم اللافتات التي تمنع التصوير في المتاحف والمساجد وحول المباني الرسمية.",
+      "nl": "Vraag altijd toestemming voordat je mensen fotografeert, vooral vrouwen, kinderen en gelovigen. Respecteer borden die foto's verbieden in musea, moskeeën en rond overheidsgebouwen."
     }
   },
   {
@@ -102,13 +150,21 @@
       "en": "Respect and the law",
       "de": "Respekt und Gesetz",
       "ru": "Уважение и закон",
-      "tr": "Saygı ve yasa"
+      "tr": "Saygı ve yasa",
+      "pl": "Szacunek i prawo",
+      "uk": "Повага й закон",
+      "ar": "الاحترام والقانون",
+      "nl": "Respect en de wet"
     },
     "body": {
       "en": "Do not insult Atatürk, the Turkish flag or the state – this is taken very seriously and can be a criminal offence. Public displays of affection are best kept modest. Alcohol is sold in licensed places, but being drunk and loud in public is frowned upon. Drug laws are strict; do not take any risk.",
       "de": "Beleidigen Sie weder Atatürk noch die türkische Flagge oder den Staat – das wird sehr ernst genommen und kann strafbar sein. Zärtlichkeiten in der Öffentlichkeit hält man besser dezent. Alkohol wird in lizenzierten Lokalen verkauft, aber betrunken und laut in der Öffentlichkeit zu sein, wird missbilligt. Die Drogengesetze sind streng; gehen Sie kein Risiko ein.",
       "ru": "Не оскорбляйте Ататюрка, турецкий флаг и государство – к этому относятся очень серьёзно, это может быть уголовным преступлением. Проявления нежности на людях лучше сдерживать. Алкоголь продаётся в лицензированных заведениях, но пьяное и шумное поведение на публике осуждается. Законы о наркотиках строгие – не рискуйте.",
-      "tr": "Atatürk'e, Türk bayrağına veya devlete hakaret etmeyin; bu çok ciddiye alınır ve suç olabilir. Kamu içinde sevgi gösterilerini ölçülü tutmak iyidir. Alkol ruhsatlı yerlerde satılır, ancak halka açık yerde sarhoş ve gürültülü olmak hoş karşılanmaz. Uyuşturucu yasaları serttir; risk almayın."
+      "tr": "Atatürk'e, Türk bayrağına veya devlete hakaret etmeyin; bu çok ciddiye alınır ve suç olabilir. Kamu içinde sevgi gösterilerini ölçülü tutmak iyidir. Alkol ruhsatlı yerlerde satılır, ancak halka açık yerde sarhoş ve gürültülü olmak hoş karşılanmaz. Uyuşturucu yasaları serttir; risk almayın.",
+      "pl": "Nie obrażaj Atatürka, tureckiej flagi ani państwa – traktuje się to bardzo poważnie i może być przestępstwem. Publiczne okazywanie uczuć najlepiej ograniczać do skromnych gestów. Alkohol sprzedaje się w licencjonowanych miejscach, ale bycie pijanym i głośnym publicznie jest źle widziane. Przepisy narkotykowe są surowe; nie ryzykuj.",
+      "uk": "Не ображайте Ататюрка, турецький прапор чи державу — до цього ставляться дуже серйозно, це може бути злочином. Публічні вияви ніжності краще стримувати. Алкоголь продають у ліцензованих закладах, але п'яна й гучна поведінка на людях не схвалюється. Закони щодо наркотиків суворі; не ризикуйте.",
+      "ar": "لا تُهِن أتاتورك أو العلم التركي أو الدولة – يُؤخذ ذلك بجدية بالغة وقد يُعدّ جريمة. الأفضل أن تكون مظاهر المودة في العلن متواضعة. يُباع الكحول في أماكن مرخّصة، لكن السُّكر والصخب في الأماكن العامة مستهجن. قوانين المخدرات صارمة؛ لا تخاطر.",
+      "nl": "Beledig Atatürk, de Turkse vlag of de staat niet – dit wordt zeer serieus genomen en kan een strafbaar feit zijn. Houd publieke affectie bij voorkeur bescheiden. Alcohol wordt verkocht in vergunde zaken, maar dronken en luidruchtig zijn in het openbaar wordt afgekeurd. De drugswetten zijn streng; neem geen enkel risico."
     }
   },
   {
@@ -118,13 +174,21 @@
       "en": "Dress in a big city",
       "de": "Kleidung in der Großstadt",
       "ru": "Одежда в большом городе",
-      "tr": "Büyük şehirde giyim"
+      "tr": "Büyük şehirde giyim",
+      "pl": "Ubiór w dużym mieście",
+      "uk": "Одяг у великому місті",
+      "ar": "اللباس في مدينة كبيرة",
+      "nl": "Kleding in een grote stad"
     },
     "body": {
       "en": "Istanbul is large and mixed: smart-casual clothes are fine almost everywhere. For mosques cover shoulders and knees (women also cover their hair) and carry a light scarf. Beachwear belongs at the beach or pool.",
       "de": "Istanbul ist groß und gemischt: Smart-casual passt fast überall. In Moscheen Schultern und Knie bedecken (Frauen auch das Haar) und ein leichtes Tuch mitführen. Badebekleidung gehört an den Strand oder Pool.",
       "ru": "Стамбул большой и разный: повседневная аккуратная одежда подходит почти везде. В мечетях закрывайте плечи и колени (женщинам – ещё и волосы) и носите лёгкий платок. Пляжная одежда – для пляжа или бассейна.",
-      "tr": "İstanbul büyük ve karma bir şehirdir: rahat ve düzgün giysiler hemen her yerde uygundur. Camilerde omuz ve dizleri örtün (kadınlar saçlarını da), hafif bir eşarp taşıyın. Plaj kıyafeti plaj ve havuz içindir."
+      "tr": "İstanbul büyük ve karma bir şehirdir: rahat ve düzgün giysiler hemen her yerde uygundur. Camilerde omuz ve dizleri örtün (kadınlar saçlarını da), hafif bir eşarp taşıyın. Plaj kıyafeti plaj ve havuz içindir.",
+      "pl": "Stambuł jest duży i zróżnicowany: ubiór elegancko-swobodny sprawdza się prawie wszędzie. Do meczetów zakrywaj ramiona i kolana (kobiety także włosy) i noś lekką chustę. Strój plażowy jest na plażę lub basen.",
+      "uk": "Стамбул великий і різноманітний: смарт-кежуал підходить майже скрізь. До мечетей прикривайте плечі й коліна (жінки також волосся) і майте легку хустку. Пляжний одяг — для пляжу чи басейну.",
+      "ar": "إسطنبول كبيرة ومتنوعة: الملابس الأنيقة غير الرسمية تناسب تقريبا كل مكان. للمساجد غطِّ الكتفين والركبتين (وتغطي النساء الشعر أيضا) واحمل وشاحا خفيفا. ملابس الشاطئ للشاطئ أو المسبح.",
+      "nl": "Istanbul is groot en gemengd: smart-casual kleding is vrijwel overal prima. Voor moskeeën bedek je schouders en knieën (vrouwen ook hun haar) en neem je een lichte sjaal mee. Strandkleding hoort bij het strand of zwembad."
     },
     "verify": false
   },
@@ -135,13 +199,21 @@
       "en": "Prayer times in popular mosques",
       "de": "Gebetszeiten in beliebten Moscheen",
       "ru": "Время молитв в популярных мечетях",
-      "tr": "Popüler camilerde namaz vakitleri"
+      "tr": "Popüler camilerde namaz vakitleri",
+      "pl": "Godziny modlitwy w popularnych meczetach",
+      "uk": "Час молитви в популярних мечетях",
+      "ar": "أوقات الصلاة في المساجد الشهيرة",
+      "nl": "Gebedstijden in populaire moskeeën"
     },
     "body": {
       "en": "Famous mosques close to sightseeing at the five daily prayers, and Friday midday is especially busy. Check the prayer times for the day, plan around them and queue patiently when the doors reopen.",
       "de": "Berühmte Moscheen sind zu den fünf täglichen Gebeten für Besichtigungen geschlossen, und der Freitagmittag ist besonders voll. Prüfen Sie die Gebetszeiten des Tages, planen Sie darum herum und stellen Sie sich geduldig an, wenn die Türen wieder öffnen.",
       "ru": "Знаменитые мечети закрываются для осмотра на время пяти ежедневных молитв, а в полдень пятницы особенно многолюдно. Проверьте время молитв на день, планируйте с учётом этого и спокойно ждите открытия дверей.",
-      "tr": "Ünlü camiler günlük beş vakit namazda gezilere kapanır; cuma öğle vakti özellikle kalabalıktır. O günün namaz vakitlerine bakın, planınızı buna göre yapın, kapılar açılınca sabırla sıraya girin."
+      "tr": "Ünlü camiler günlük beş vakit namazda gezilere kapanır; cuma öğle vakti özellikle kalabalıktır. O günün namaz vakitlerine bakın, planınızı buna göre yapın, kapılar açılınca sabırla sıraya girin.",
+      "pl": "Słynne meczety zamykają się dla zwiedzających podczas pięciu codziennych modlitw, a piątkowe południe jest szczególnie tłoczne. Sprawdź godziny modlitwy na dany dzień, zaplanuj wokół nich i cierpliwie stój w kolejce, gdy drzwi się otwierają.",
+      "uk": "Відомі мечеті закриваються для оглядин під час п'яти щоденних молитов, а п'ятничний полудень особливо людний. Перевірте час молитов на день, плануйте з огляду на них і терпляче стійте в черзі, коли двері відчиняються.",
+      "ar": "تُغلق المساجد الشهيرة أمام الزوار أثناء الصلوات الخمس اليومية، ويكون ظهر الجمعة مزدحما بشكل خاص. تحقق من أوقات الصلاة لليوم وخطط وفقها وانتظر بصبر في الطابور عند إعادة فتح الأبواب.",
+      "nl": "Beroemde moskeeën sluiten voor bezoekers tijdens de vijf dagelijkse gebeden en vrijdagmiddag is het bijzonder druk. Controleer de gebedstijden van de dag, plan eromheen en sta geduldig in de rij wanneer de deuren heropenen."
     },
     "verify": true
   }

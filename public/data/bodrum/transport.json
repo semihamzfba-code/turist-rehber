@@ -6,13 +6,21 @@
       "en": "Airport and sea arrivals",
       "de": "Flughafen und Anreise per Schiff",
       "ru": "Аэропорт и прибытие морем",
-      "tr": "Havalimanı ve deniz yoluyla varış"
+      "tr": "Havalimanı ve deniz yoluyla varış",
+      "pl": "Przyjazd samolotem i drogą morską",
+      "uk": "Прибуття літаком і морем",
+      "ar": "الوصول جوا وبحرا",
+      "nl": "Aankomst per vliegtuig en over zee"
     },
     "body": {
       "en": "Milas–Bodrum Airport (BJV) is roughly 35 km from the town, with shuttle buses, taxis and hotel transfers. Dalaman Airport is a longer drive. In season there are ferries to nearby Greek islands such as Kos; carry your passport and check the entry rules for your nationality and the current timetable.",
       "de": "Der Flughafen Milas–Bodrum (BJV) liegt rund 35 km von der Stadt entfernt, mit Shuttlebussen, Taxis und Hotelabholung. Zum Flughafen Dalaman ist es eine längere Fahrt. In der Saison fahren Fähren zu nahen griechischen Inseln wie Kos; nehmen Sie Ihren Pass mit und prüfen Sie die Einreisebestimmungen für Ihre Staatsangehörigkeit und den aktuellen Fahrplan.",
       "ru": "Аэропорт Милас–Бодрум (BJV) находится примерно в 35 км от города; ходят шаттлы, такси и трансферы отелей. До аэропорта Даламан дорога дольше. В сезон есть паромы на ближайшие греческие острова, например Кос; возьмите паспорт и проверьте правила въезда для вашего гражданства и актуальное расписание.",
-      "tr": "Milas–Bodrum Havalimanı (BJV) kasabaya yaklaşık 35 km uzaklıktadır; servis otobüsleri, taksiler ve otel transferleri vardır. Dalaman Havalimanı için yol daha uzundur. Sezonda Kos gibi yakın Yunan adalarına feribotlar vardır; pasaportunuzu yanınıza alın, uyruğunuza göre giriş kurallarını ve güncel seferleri kontrol edin."
+      "tr": "Milas–Bodrum Havalimanı (BJV) kasabaya yaklaşık 35 km uzaklıktadır; servis otobüsleri, taksiler ve otel transferleri vardır. Dalaman Havalimanı için yol daha uzundur. Sezonda Kos gibi yakın Yunan adalarına feribotlar vardır; pasaportunuzu yanınıza alın, uyruğunuza göre giriş kurallarını ve güncel seferleri kontrol edin.",
+      "pl": "Lotnisko Milas–Bodrum (BJV) leży około 35 km od miasta, z autobusami lotniskowymi, taksówkami i transferami hotelowymi. Lotnisko Dalaman jest dalej. W sezonie kursują promy do pobliskich greckich wysp, takich jak Kos; weź paszport i sprawdź zasady wjazdu dla swojego obywatelstwa oraz aktualny rozkład.",
+      "uk": "Аеропорт Мілас–Бодрум (BJV) розташований приблизно за 35 км від міста, ходять аеропортні автобуси, є таксі й трансфери від готелів. До аеропорту Даламан їхати довше. У сезон ходять пороми на сусідні грецькі острови, як-от Кос; майте паспорт і перевірте правила в'їзду для вашого громадянства та актуальний розклад.",
+      "ar": "يبعد مطار ميلاس–بودروم (BJV) نحو 35 كم عن البلدة، وتخدمه حافلات المطار وسيارات الأجرة ونقل الفنادق. مطار دالامان أبعد بالسيارة. في الموسم تسير عبّارات إلى جزر يونانية قريبة مثل كوس؛ احمل جواز سفرك وتحقق من قواعد الدخول لجنسيتك ومن الجدول الحالي.",
+      "nl": "Luchthaven Milas–Bodrum (BJV) ligt ongeveer 35 km van de stad, met shuttlebussen, taxi's en hoteltransfers. Luchthaven Dalaman is een langere rit. In het seizoen varen er veerboten naar nabijgelegen Griekse eilanden zoals Kos; neem je paspoort mee en controleer de inreisregels voor jouw nationaliteit en de actuele dienstregeling."
     },
     "verify": true
   },
@@ -23,13 +31,21 @@
       "en": "Dolmuş minibuses",
       "de": "Dolmuş-Minibusse",
       "ru": "Долмуши",
-      "tr": "Dolmuşlar"
+      "tr": "Dolmuşlar",
+      "pl": "Minibusy dolmuş",
+      "uk": "Маршрутки-дольмуші",
+      "ar": "ميني باصات الدولموش",
+      "nl": "Dolmuş-minibussen"
     },
     "body": {
       "en": "Dolmuşes run from Bodrum bus station to most peninsula towns and beaches. They are cheaper than taxis and flexible; say where you want to stop. Service is frequent in summer and thin in winter, so check the last return.",
       "de": "Dolmuşe fahren vom Busbahnhof Bodrum zu den meisten Orten und Stränden der Halbinsel. Sie sind günstiger als Taxis und flexibel; sagen Sie, wo Sie aussteigen möchten. Im Sommer fahren sie häufig, im Winter selten – prüfen Sie die letzte Rückfahrt.",
       "ru": "Долмуши идут от автостанции Бодрума в большинство городков и на пляжи полуострова. Они дешевле такси и гибкие; скажите, где хотите выйти. Летом ходят часто, зимой редко – уточните последний обратный рейс.",
-      "tr": "Dolmuşlar Bodrum otogarından yarımadadaki çoğu kasabaya ve plaja gider. Taksiden ucuzdur ve esnektir; nerede ineceğinizi söyleyin. Yazın sık, kışın seyrek çalışır; son dönüş saatini kontrol edin."
+      "tr": "Dolmuşlar Bodrum otogarından yarımadadaki çoğu kasabaya ve plaja gider. Taksiden ucuzdur ve esnektir; nerede ineceğinizi söyleyin. Yazın sık, kışın seyrek çalışır; son dönüş saatini kontrol edin.",
+      "pl": "Dolmuşe kursują z dworca autobusowego w Bodrum do większości miejscowości i plaż na półwyspie. Są tańsze niż taksówki i elastyczne; powiedz, gdzie chcesz wysiąść. Latem kursują często, zimą rzadko, więc sprawdź ostatni kurs powrotny.",
+      "uk": "Дольмуші ходять від автовокзалу Бодрума до більшості містечок і пляжів півострова. Вони дешевші за таксі й гнучкі; скажіть, де хочете вийти. Улітку ходять часто, взимку рідко, тож перевірте останній рейс назад.",
+      "ar": "تسير الدولموش من محطة حافلات بودروم إلى معظم بلدات شبه الجزيرة وشواطئها. وهي أرخص من التاكسي ومرنة؛ أخبر السائق أين تريد النزول. الخدمة متكررة صيفا وقليلة شتاء، فتحقق من آخر رحلة عودة.",
+      "nl": "Dolmuşes rijden vanaf het busstation van Bodrum naar de meeste plaatsen en stranden op het schiereiland. Ze zijn goedkoper dan taxi's en flexibel; zeg waar je wilt uitstappen. In de zomer rijden ze vaak, in de winter weinig, dus controleer de laatste terugrit."
     },
     "verify": true
   },
@@ -40,13 +56,21 @@
       "en": "Taxis",
       "de": "Taxis",
       "ru": "Такси",
-      "tr": "Taksiler"
+      "tr": "Taksiler",
+      "pl": "Taksówki",
+      "uk": "Таксі",
+      "ar": "سيارات الأجرة",
+      "nl": "Taxi's"
     },
     "body": {
       "en": "Taxis use a meter; insist on it, especially late at night and from the nightlife area. Fares to the airport are often quoted separately – agree before you go. Have your hotel's name and address written down.",
       "de": "Taxis nutzen ein Taxameter; bestehen Sie darauf, besonders spätabends und im Ausgehviertel. Fahrten zum Flughafen werden oft separat angeboten – vorher vereinbaren. Halten Sie Name und Adresse Ihres Hotels schriftlich bereit.",
       "ru": "В такси работает счётчик; требуйте его, особенно поздно ночью и в районе ночной жизни. Поездки в аэропорт часто оговариваются отдельно – договоритесь заранее. Запишите название и адрес отеля.",
-      "tr": "Taksilerde taksimetre vardır; özellikle gece geç saatte ve eğlence bölgesinde ısrar edin. Havalimanı ücreti çoğu kez ayrıca söylenir; gitmeden önce anlaşın. Otelinizin adını ve adresini yazılı olarak yanınızda bulundurun."
+      "tr": "Taksilerde taksimetre vardır; özellikle gece geç saatte ve eğlence bölgesinde ısrar edin. Havalimanı ücreti çoğu kez ayrıca söylenir; gitmeden önce anlaşın. Otelinizin adını ve adresini yazılı olarak yanınızda bulundurun.",
+      "pl": "Taksówki mają taksometr; nalegaj na jego użycie, zwłaszcza późno w nocy i z rejonu życia nocnego. Opłaty za dojazd na lotnisko często podaje się osobno – uzgodnij przed jazdą. Miej zapisaną nazwę i adres hotelu.",
+      "uk": "Таксі користуються лічильником; наполягайте на ньому, особливо пізно вночі й із району нічного життя. Вартість поїздки до аеропорту часто називають окремо — домовтеся до поїздки. Майте записані назву й адресу готелю.",
+      "ar": "تستخدم سيارات الأجرة العداد؛ أصرّ عليه خاصة في وقت متأخر من الليل ومن منطقة الحياة الليلية. غالبا تُحدَّد أجرة المطار على حدة – اتفق قبل الانطلاق. احتفظ باسم فندقك وعنوانه مكتوبين.",
+      "nl": "Taxi's gebruiken een meter; sta erop, vooral 's avonds laat en vanuit het uitgaansgebied. Tarieven naar de luchthaven worden vaak apart genoemd – spreek af voordat je vertrekt. Zorg dat de naam en het adres van je hotel zijn opgeschreven."
     },
     "verify": true
   }

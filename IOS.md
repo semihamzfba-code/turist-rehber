@@ -3,7 +3,7 @@
 Durum: Capacitor iOS projesi hazır (`ios/`). **Apple Developer hesabı olmadan** yapılabilen her şey tamam; hesap gerektiren adımlar en altta.
 
 ## Şu an çalışan (hesap gerekmez)
-- `ios/` Xcode projesi (Swift Package Manager; CocoaPods gerekmez). Paket kimliği şimdilik `com.YERTUTUCU.turistrehber` (yer tutucu, Android ile aynı; yayından önce değiştirin: `capacitor.config.json` `appId` ve `ios/App/App.xcodeproj/project.pbxproj` içindeki `PRODUCT_BUNDLE_IDENTIFIER`).
+- `ios/` Xcode projesi (Swift Package Manager; CocoaPods gerekmez). Paket kimliği şimdilik `com.semihamzfba.turistrehber` (Android ile aynı; değiştirmek gerekirse: `capacitor.config.json` `appId` ve `ios/App/App.xcodeproj/project.pbxproj` içindeki `PRODUCT_BUNDLE_IDENTIFIER`).
 - İkon ve açılış ekranı: `assets/` kaynaklarından üretildi (`npx capacitor-assets generate --ios`).
 - Konum izni açıklaması (`Info.plist`): yalnızca isteğe bağlı "Yakınımdakiler" için.
 - **`.github/workflows/ios.yml`**: `ios/**` değişen her PR'da (ve elle) macOS üzerinde uygulamayı **imzasız simülatör derlemesiyle** denetler. Apple hesabı/secret gerektirmez. (Özel depoda macOS dakikaları daha pahalı sayılır; tetikleyici yalnızca ilgili dosyalara bağlı.)
