@@ -44,7 +44,7 @@ export async function mount(box, id, { lang, t }) {
   const enc = encodeURIComponent(id);
   const [mine, comments] = await Promise.all([
     isSignedIn() ? rest(`degerlendirmeler?select=puan,yorum,onayli&yer_id=eq.${enc}&user_id=eq.${userId()}`) : null,
-    rest(`degerlendirmeler?select=puan,yorum,created_at&yer_id=eq.${enc}&onayli=eq.true&yorum=not.is.null&order=created_at.desc&limit=20`),
+    rest(`yorumlar?select=puan,yorum,created_at&yer_id=eq.${enc}&order=created_at.desc&limit=20`),
   ]);
   if (!box.isConnected) return;
   const r = s[id];

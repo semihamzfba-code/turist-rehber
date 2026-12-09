@@ -27,7 +27,7 @@ async function page(ctx, { supa }) {
     if (!supa) return r.abort();
     if (u.includes('/rest/v1/isletmeler')) return r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(BIZ) });
     if (u.includes('/rpc/yer_puanlari')) return r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify([{ yer_id: 'kaleici', ortalama: 4.5, adet: 5 }]) });
-    if (u.includes('/rest/v1/degerlendirmeler')) return r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify([{ puan: 5, yorum: 'Sehr schön hier', created_at: '2026-12-01T10:00:00Z' }]) });
+    if (u.includes('/rest/v1/degerlendirmeler') || u.includes('/rest/v1/yorumlar')) return r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify([{ puan: 5, yorum: 'Sehr schön hier', created_at: '2026-12-01T10:00:00Z' }]) });
     if (u.includes('/rest/v1/tiklamalar')) return r.fulfill({ status: 201, body: '' });
     return r.fulfill({ status: 404, contentType: 'application/json', body: '{}' });
   });
@@ -75,6 +75,16 @@ const ctx = await browser.newContext({ viewport: { width: 360, height: 740 }, lo
   ok(await p.locator('.note').count() >= 1, 'offline: saved-list notice missing');
   ok(errs.length === 0, 'console errors with Supabase down: ' + errs.join(' | '));
   await p.close();
+}
+{
+  // signed in but NOT an admin: no panel, no admin data requests
+  const c2 = await browser.newContext({ viewport: { width: 360, height: 740 }, locale: 'tr' });
+  await c2.addInitScript(() => localStorage.setItem('sb.session.v1', JSON.stringify({ access_token: 'x.y.z', refresh_token: 'r', expires_at: 4102444800, user: { id: 'u1', email: 'biri@example.com' } })));
+  const p = await c2.newPage(); const reqs = [];
+  await p.route('**/*.supabase.co/**', (r) => { const u = r.request().url(); reqs.push(u); if (u.includes('/rpc/ben_admin')) return r.fulfill({ status: 200, contentType: 'application/json', body: 'false' }); return r.fulfill({ status: 200, contentType: 'application/json', body: '[]' }); });
+  for (const h of ['admin', 'admin/stats', 'admin/reviews', 'admin/edit/new']) { await p.goto(base + '#/' + h); await p.waitForTimeout(600); const txt = await p.locator('main').innerText(); ok(/yönetici listesinde değil/.test(txt), `non-admin ${h}: should see the denied message`); ok(!/\+ Yeni ekle|İstatistik|Kaydet/.test(txt), `non-admin ${h}: admin UI leaked`); }
+  ok(!reqs.some((u) => /istatistik|genel_ozet|adminler|degerlendirmeler\?select=id|uye_indirimleri\?select=id,kod/.test(u)), 'non-admin: admin data was requested');
+  await c2.close();
 }
 await browser.close(); server.close();
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
