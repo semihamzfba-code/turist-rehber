@@ -75,5 +75,33 @@
   "license": "CC BY 2.0",
   "author": "Sharon Hahn Darlin",
   "title": "File:Antalya, Turkey March 2022 - Düden Park - Lower Düden Waterfalls.jpg"
+ },
+ "places/kursunlu": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Kursunlu_Waterfall_Nature_Park_in_city_of_Antalya.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Leyla kılınç",
+  "title": "File:Kursunlu Waterfall Nature Park in city of Antalya.jpg"
+ },
+ "places/manavgat-waterfall": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Manavgat_Waterfall_6.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Tevfik Teker",
+  "title": "File:Manavgat Waterfall 6.jpg"
+ },
+ "places/side": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:2023-01-14_TUI_Magic_Life_Jacaranda_Hotel,_Side_8.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Maksym Kozlenko",
+  "title": "File:2023-01-14 TUI Magic Life Jacaranda Hotel, Side 8.jpg"
+ },
+ "places/termessos": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Termessos_-_Theatre_-_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Ingo Mehling",
+  "title": "File:Termessos - Theatre - 2.jpg"
  }
 }
