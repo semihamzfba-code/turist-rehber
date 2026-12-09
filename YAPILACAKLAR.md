@@ -77,3 +77,30 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] Kırık link, eksik görsel, eksik çeviri taraması
 - [x] DOGRULANACAK.md güncelle, son durumu ILERLEME.md'ye yaz
 - [x] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
+
+## FAZ 10 – Düzeltme ve tasarım (telefonda ekran kaydıyla yapılan testten)
+Her madde 360px genişlikte ve 4 dilde kontrol edilir.
+
+### Kritik
+- [x] 1. Chrome otomatik çevirisi uygulamayı bozuyor: `<html lang>` seçili dile göre değişsin; `<meta name="google" content="notranslate">` ve kök elemanda `translate="no"`
+- [x] 2. İlk açılışta dil telefonun diline göre seçilsin (tr/en/de/ru, yoksa en); dil menüsünde diller kendi adıyla ve bayrakla (English, Deutsch, Русский, Türkçe)
+- [ ] 3. Kart özetleri noktadan kesiliyor: her yere ayrı `ozet` alanı (tek cümle, en çok 110 karakter, 4 dil, tüm şehirler); metin noktadan bölünmesin; check-data doğrulasın
+- [ ] 4. Ana sayfa alt yazıları ("Yerler – 24 yıl", "Harita – Harita"): anlamlı alt yazılar; tüm alt yazılar 4 dilde kontrol edilsin
+- [ ] 5. Uygulama adı "Türkiye Cep Rehberi", tek bir config dosyasından değişebilsin: başlık, manifest, ikon, sekme başlığı, mağaza metinleri
+- [ ] 6. Sayfa geçişinde beyaz ekran yerine iskelet (skeleton) yükleme
+- [ ] 7. Döviz çevirici: sonuç giriş alanının üstünde ve büyük; yazarken anında hesap; klavye açıkken görünür; hızlı tutar butonları 10, 50, 100, 500
+
+### Tasarım
+- [ ] 8. Fotoğraflar (yer, şehir, yemek, rota): Pixabay API (`PIXABAY_API_KEY` ortam değişkeni) veya Wikimedia Commons serbest lisanslı; depoya indir, WebP'ye çevir, küçült; kaynaklar `KAYNAKLAR.md`'de; Google fotoğrafı yok
+- [ ] 9. Ana sayfa: şehir fotoğraflı büyük üst alan + arama kutusu; "Hızlı erişim" ızgarası (Acil, Döviz, Sözlük, Yakınımda, Hava, Ulaşım); yatay kayan bölümler (Öne çıkan yerler, Bugün ne yapsam, Mutlaka dene: yemekler, Hazır rotalar)
+- [ ] 10. Yer kartları: fotoğraf, başlık, tek satır özet, etiketler, mesafe (konum izni varsa)
+- [ ] 11. Yer detayı: fotoğraf galerisi; "Google Haritalar'da yol tarifi" (koordinatla açılan bağlantı), Kaydet, Paylaş; ikonlu bilgi kutucukları (süre, en iyi zaman, giriş, ulaşım)
+- [ ] 12. Cep sözlüğü: seçili dilde cümle, büyük Türkçe karşılığı, okunuşu, 🔊 sesli okuma (tr-TR), "Göster" (tam ekran büyük Türkçe yazı); diğer diller tek satıra sıkıştırılmaz
+- [ ] 13. Hava: "Ne zaman gidilir" sayfasında bugünün hava durumu (Open-Meteo, anahtarsız); internet yoksa yalnızca aylık tablo
+- [ ] 14. Yeni kolaylıklar
+  - [ ] 14a. "Bugün açık mı / en iyi saat" etiketi (veri varsa; yoksa gösterilmez)
+  - [ ] 14b. Taksi ücret tahmini (yaklaşık, resmî tarifeye bağlantı, tarihli)
+  - [ ] 14c. Yazı büyütme ve karanlık mod ayarı "Daha fazla" içinde görünür
+  - [ ] 14d. Paylaşılabilir rota bağlantısı
+- [ ] 15. Tutarlı tasarım: tek renk paleti, tek yazı tipi ailesi, kartlarda aynı köşe yuvarlaklığı ve gölge, emoji yerine tek ikon seti (Lucide)
+- [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki

@@ -1,9 +1,9 @@
 # İLERLEME
 
 - **Tarih:** 2026-12-09
-- **Son biten madde:** Faz 9 ölçümleri tamam – Lighthouse (mobil, yerel): ana ekranlar performans 98–100, erişilebilirlik 100, en iyi uygulamalar 100, SEO 100; harita ekranı performans 87–91, erişilebilirlik 96. Kırık link/görsel/PWA taraması (1596 ekran, 4 dil × 7 şehir) ve çeviri taraması temiz
-- **Şu an yapılan:** Hiçbiri – Faz 1–9 tamam
-- **Sıradaki adım:** Tüm fazlar bitti; "BENDEN BEKLENEN" maddeleri (hesaplar, anahtarlar, gerçek bilgiler) sizde
+- **Son biten madde:** Faz 10 – 2: ilk açılışta telefon dili, dil menüsünde bayraklı yerel adlar (test eklendi)
+- **Şu an yapılan:** Faz 10 (düzeltme ve tasarım) maddeleri sırayla
+- **Sıradaki adım:** Faz 10'daki ilk işaretlenmemiş madde (YAPILACAKLAR.md)
 - **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (canlı; son birleşen: Faz 9, PR #9)
 
 ## Faz özeti

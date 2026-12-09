@@ -233,6 +233,19 @@ for (const lang of LANGS) {
   if (shots) await page.screenshot({ path: path.join(shots, `${lang}-dark-xlarge.png`) });
   await ctx.close();
 }
+// First launch: the language follows the phone (tr/en/de/ru, else English); Chrome auto-translate is switched off
+for (const [locale, want] of [['tr-TR', 'tr'], ['de-AT', 'de'], ['ru-RU', 'ru'], ['en-GB', 'en'], ['fr-FR', 'en']]) {
+  const c = await browser.newContext({ viewport: { width: 360, height: 740 }, locale, serviceWorkers: 'block' });
+  const pg = await c.newPage();
+  await pg.goto(base);
+  await pg.waitForSelector('main h1');
+  const st = await pg.evaluate(() => ({ lang: document.documentElement.lang, sel: document.getElementById('lang-select').value, tr: document.documentElement.getAttribute('translate'), meta: document.querySelector('meta[name="google"]')?.content, opts: [...document.querySelectorAll('#lang-select option')].map((o) => o.textContent.replace(/^\S+\s/, '')).join(',') }));
+  if (st.lang !== want || st.sel !== want) problems.push(`first launch ${locale}: expected ${want}, got lang=${st.lang} select=${st.sel}`);
+  if (st.tr !== 'no' || st.meta !== 'notranslate') problems.push(`first launch ${locale}: auto-translate is not switched off`);
+  if (st.opts !== 'English,Deutsch,Русский,Türkçe') problems.push(`language menu names: ${st.opts}`);
+  checked++;
+  await c.close();
+}
 await browser.close();
 server.close();
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }

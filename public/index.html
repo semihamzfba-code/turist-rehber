@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" translate="no" class="notranslate">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Antalya Guide</title>
   <meta name="description" content="Offline-capable pocket guide to Antalya in English, German, Russian and Turkish.">
+  <meta name="google" content="notranslate">
   <meta name="theme-color" content="#0b6e8a">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
@@ -21,6 +22,14 @@
         d.dataset.theme = th;
         d.dataset.themeResolved = th === 'auto' ? (dark ? 'dark' : 'light') : th;
         d.dataset.text = ['large', 'xlarge'].indexOf(p.size) >= 0 ? p.size : 'normal';
+        // Document language before first paint: saved choice, else the phone's language (tr/en/de/ru), else English.
+        var L = ['en', 'de', 'ru', 'tr'], lg = localStorage.getItem('lang');
+        if (L.indexOf(lg) < 0) {
+          lg = 'en';
+          var nl = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+          for (var i = 0; i < nl.length; i++) { var c = String(nl[i]).slice(0, 2).toLowerCase(); if (L.indexOf(c) >= 0) { lg = c; break; } }
+        }
+        d.lang = lg;
       } catch (e) {}
     })();
   </script>
@@ -34,10 +43,10 @@
     <label class="lang">
       <span class="sr" data-i18n="common.language">Language</span>
       <select id="lang-select" aria-label="Language">
-        <option value="en">English</option>
-        <option value="de">Deutsch</option>
-        <option value="ru">Русский</option>
-        <option value="tr">Türkçe</option>
+        <option value="en">🇬🇧 English</option>
+        <option value="de">🇩🇪 Deutsch</option>
+        <option value="ru">🇷🇺 Русский</option>
+        <option value="tr">🇹🇷 Türkçe</option>
       </select>
     </label>
   </header>
