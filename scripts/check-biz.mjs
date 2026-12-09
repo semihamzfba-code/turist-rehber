@@ -26,8 +26,11 @@ async function page(ctx, { supa }) {
     const u = r.request().url();
     if (!supa) return r.abort();
     if (u.includes('/rest/v1/isletmeler')) return r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(BIZ) });
-    if (u.includes('/rpc/yer_puanlari')) return r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify([{ yer_id: 'kaleici', ortalama: 4.5, adet: 5 }]) });
-    if (u.includes('/rest/v1/degerlendirmeler') || u.includes('/rest/v1/yorumlar')) return r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify([{ puan: 5, yorum: 'Sehr schön hier', created_at: '2026-12-01T10:00:00Z' }]) });
+    if (u.includes('/rpc/yer_puan_ozeti')) return r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify([
+      { yer_id: 'kaleici', adet: 23, genel: 4.6, manzara: 4.8, deger: null, temizlik: 4.1, ulasim: 4.4, sakin: null },
+      { yer_id: 'perge', adet: 7, genel: 3.9, manzara: 4.0, deger: 3.2, temizlik: 3.9, ulasim: 3.0, sakin: 4.5 },
+      { yer_id: 'aspendos', adet: 2, genel: null, manzara: null, deger: null, temizlik: null, ulasim: null, sakin: null }]) });
+    if (u.includes('/rest/v1/puanlar')) return r.request().method() === 'POST' ? r.fulfill({ status: 201, body: '' }) : r.fulfill({ status: 200, contentType: 'application/json', body: '[]' });
     if (u.includes('/rest/v1/tiklamalar')) return r.fulfill({ status: 201, body: '' });
     return r.fulfill({ status: 404, contentType: 'application/json', body: '{}' });
   });
@@ -52,9 +55,16 @@ const ctx = await browser.newContext({ viewport: { width: 360, height: 740 }, lo
   ok(href.startsWith('https://wa.me/905000000000?text='), 'reservation: wa.me link'); ok(decodeURIComponent(href).indexOf('Merhaba') < decodeURIComponent(href).indexOf('Guten Tag'), 'reservation: Turkish first');
   ok(/Anmelden|Rabattcode/.test(await p.textContent('#disc-box')), 'discount: sign-in prompt when logged out');
   await p.goto(base + '#/place/kaleici'); await p.waitForSelector('#rev .rev', { timeout: 5000 }).catch(() => ok(false, 'reviews: section missing'));
-  ok(/4,5/.test(await p.locator('#rev').innerText()), 'reviews: average shown'); ok(/Sehr schön hier/.test(await p.locator('#rev').innerText()), 'reviews: approved comment shown');
+  { const txt = await p.locator('#rev').innerText();
+    ok(/4,6/.test(txt) && /23/.test(txt), 'ratings: overall average + count shown'); ok(/4,8/.test(txt) && /4,1/.test(txt), 'ratings: per-heading averages shown');
+    ok(!/Preis/.test(txt), 'ratings: no price/value heading for a free place'); ok(await p.locator('.rev-bar').count() === 3, 'ratings: only headings with >=5 ratings get a bar'); }
   ok(await p.locator('#rev-f').count() === 0 && await p.locator('#rev a[href="#/account"]').count() === 1, 'reviews: sign-in prompt when logged out');
   await p.goto(base + '#/places'); await p.waitForSelector('[data-rate="kaleici"]:not([hidden])', { timeout: 5000 }).catch(() => ok(false, 'reviews: card badge missing'));
+  await p.goto(base + '#/place/perge'); await p.waitForSelector('#rev .rev');
+  ok(/Preis/.test(await p.locator('#rev').innerText()) && await p.locator('.rev-bar').count() === 5, 'ratings: paid place shows all five bars');
+  await p.goto(base + '#/places'); await p.waitForSelector('[data-sort="sakin"]');
+  await p.click('[data-sort="sakin"]'); await p.waitForTimeout(200);
+  ok(await p.locator('.plist .pcard').count() === 1 && /perge/.test(await p.locator('.plist .pcard').first().getAttribute('href')), 'places: calmest filter lists only places with >=5 ratings for it');
   await p.goto(base + '#/tours'); await p.waitForSelector('.pcard.biz');
   await p.goto(base + '#/admin'); await p.waitForSelector('h1');
   ok(/giriş yapın/i.test(await p.textContent('main')), 'admin: gate when signed out');
@@ -83,8 +93,31 @@ const ctx = await browser.newContext({ viewport: { width: 360, height: 740 }, lo
   const p = await c2.newPage(); const reqs = [];
   await p.route('**/*.supabase.co/**', (r) => { const u = r.request().url(); reqs.push(u); if (u.includes('/rpc/ben_admin')) return r.fulfill({ status: 200, contentType: 'application/json', body: 'false' }); return r.fulfill({ status: 200, contentType: 'application/json', body: '[]' }); });
   for (const h of ['admin', 'admin/stats', 'admin/reviews', 'admin/edit/new']) { await p.goto(base + '#/' + h); await p.waitForTimeout(600); const txt = await p.locator('main').innerText(); ok(/yönetici listesinde değil/.test(txt), `non-admin ${h}: should see the denied message`); ok(!/\+ Yeni ekle|İstatistik|Kaydet/.test(txt), `non-admin ${h}: admin UI leaked`); }
-  ok(!reqs.some((u) => /istatistik|genel_ozet|adminler|degerlendirmeler\?select=id|uye_indirimleri\?select=id,kod/.test(u)), 'non-admin: admin data was requested');
+  ok(!reqs.some((u) => /istatistik|genel_ozet|admin_puanlar|adminler|uye_indirimleri\?select=id,kod/.test(u)), 'non-admin: admin data was requested');
   await c2.close();
+}
+{
+  // signed-in member: one-screen form, single Submit, at least one heading required, free place has no value row
+  const c3 = await browser.newContext({ viewport: { width: 360, height: 740 }, locale: process.env.BIZ_LANG || 'en' });
+  await c3.addInitScript(() => localStorage.setItem('sb.session.v1', JSON.stringify({ access_token: 'x.y.z', refresh_token: 'r', expires_at: 4102444800, user: { id: 'u1', email: 'biri@example.com' } })));
+  const p = await c3.newPage(); let posted = null; const bad = [];
+  p.on('pageerror', (e) => bad.push(e.message));
+  await p.route('**/*.supabase.co/**', (r) => { const u = r.request().url(); const m = r.request().method();
+    if (u.includes('/rpc/yer_puan_ozeti')) return r.fulfill({ status: 200, contentType: 'application/json', body: '[]' });
+    if (u.includes('/rest/v1/puanlar') && m === 'POST') { posted = r.request().postDataJSON(); return r.fulfill({ status: 201, body: '' }); }
+    return r.fulfill({ status: 200, contentType: 'application/json', body: '[]' }); });
+  await p.goto(base + '#/place/kaleici'); await p.waitForSelector('#rev-f');
+  ok(await p.locator('#rev-f .rev-row').count() === 4, 'rate form: free place shows 4 headings (no price/value)');
+  await p.click('#rev-f button[type=submit]'); ok(/at least one/i.test(await p.textContent('#rev-m')), 'rate form: needs at least one heading');
+  await p.click('.star-btn[data-c="manzara"][data-v="5"]'); await p.click('.star-btn[data-c="sakin"][data-v="3"]');
+  await p.click('#rev-f button[type=submit]'); await p.waitForTimeout(300);
+  ok(posted && posted.yer_id === 'kaleici' && posted.manzara === 5 && posted.sakin === 3 && posted.temizlik === null && !('yorum' in posted), 'rate form: payload ' + JSON.stringify(posted));
+  ok(/Thank you/.test(await p.textContent('#rev-m')), 'rate form: thanks message');
+  ok(await p.locator('#rev textarea').count() === 0, 'rate form: no text comment field');
+  await p.goto(base + '#/place/perge'); await p.waitForSelector('#rev-f'); ok(await p.locator('#rev-f .rev-row').count() === 5, 'rate form: paid place shows 5 headings');
+  const w = await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth); ok(w <= 0, 'rate form: horizontal overflow ' + w);
+  ok(bad.length === 0, 'rate form errors: ' + bad.join('|'));
+  await c3.close();
 }
 await browser.close(); server.close();
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }

@@ -137,3 +137,11 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 8. [ ] Önerilen restoran/tur boşken "işletmenizi ekleyin" çağrısı (iletişim sayfasına)
 9. [ ] Admin: "Ekle" formunda yalnızca zorunlu alanlar açık, ayrıntılar katlanır (şu an ~9 adım: giriş → Ekle → tür → ad → şehir → açıklama → iletişim → fotoğraf → Kaydet)
 10. [ ] Çevrimdışı olunca üstte küçük "çevrimdışı" şeridi
+
+## FAZ 14 – Çok başlıklı puan sistemi
+- [x] `supabase/guncelleme-002.sql` (puanlar, RLS, hız sınırı, özet/admin fonksiyonları)
+- [x] Yer sayfası: genel ortalama + başlık çubukları; tek ekran puan formu
+- [x] Yer listesi sıralama: En güzel manzara / fiyat-değer / temiz / sakin (≥5 puan)
+- [x] Admin → Puanlar (ortalama, sayı, onaylı sıfırlama)
+- [x] 4 dil, 360px, testler (`test:biz`), gizlilik metni, README
+- [x] Faz sonu: PR, main'e birleştirme

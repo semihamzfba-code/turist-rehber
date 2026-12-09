@@ -26,7 +26,7 @@ export async function render(el, route, ctx) {
   return list(el, ctx);
 }
 
-const nav = (active) => `<div class="chips admin-nav"><a class="chip" href="#/admin" aria-pressed="${active === 'list'}">İşletmeler</a><a class="chip" href="#/admin/stats" aria-pressed="${active === 'stats'}">İstatistik</a><a class="chip" href="#/admin/reviews" aria-pressed="${active === 'reviews'}">Yorumlar</a><a class="chip" href="#/admin/edit/new">+ Yeni ekle</a></div>`;
+const nav = (active) => `<div class="chips admin-nav"><a class="chip" href="#/admin" aria-pressed="${active === 'list'}">İşletmeler</a><a class="chip" href="#/admin/stats" aria-pressed="${active === 'stats'}">İstatistik</a><a class="chip" href="#/admin/reviews" aria-pressed="${active === 'reviews'}">Puanlar</a><a class="chip" href="#/admin/edit/new">+ Yeni ekle</a></div>`;
 
 async function list(el, { stale }) {
   const [rows, cities] = await Promise.all([rest('isletmeler?select=*&order=tur.asc,sehir.asc,sira.asc,ad.asc'), loadCities()]);
@@ -174,17 +174,21 @@ async function edit(el, id, { stale }) {
 }
 
 async function reviews(el, { stale }) {
-  const rows = await rest('degerlendirmeler?select=id,yer_id,puan,yorum,dil,created_at&onayli=eq.false&yorum=not.is.null&order=created_at.asc');
+  const rows = await rpc('admin_puanlar');
   if (stale()) return;
-  if (rows === null) { el.innerHTML = `<h1>Yönetim</h1>${nav('reviews')}<p class="note">Yorumlar alınamadı (supabase/geri_bildirim.sql çalıştırıldı mı?).</p>`; return; }
-  el.innerHTML = `<h1>Yönetim</h1>${nav('reviews')}<h2>Onay bekleyen yorumlar (${rows.length})</h2>
-    ${rows.length ? rows.map((r) => `<article class="card adm" data-id="${r.id}"><p><b>${'★'.repeat(r.puan)}${'☆'.repeat(5 - r.puan)}</b> · <a href="#/place/${esc(r.yer_id)}">${esc(r.yer_id)}</a> · ${esc(r.dil || '')}</p><p class="multi">${esc(r.yorum)}</p>
-      <div class="row-actions"><button type="button" class="chip" data-a="ok">Onayla (yayınla)</button><button type="button" class="chip" data-a="no">Yorumu sil (puan kalır)</button></div></article>`).join('') : '<p class="empty">Bekleyen yorum yok.</p>'}`;
-  el.querySelectorAll('[data-a]').forEach((b) => b.addEventListener('click', async () => {
-    const card = b.closest('.adm');
-    const body = b.dataset.a === 'ok' ? { onayli: true } : { yorum: null };
-    const r = await rest(`degerlendirmeler?id=eq.${card.dataset.id}`, { method: 'PATCH', body, prefer: 'return=minimal' });
-    if (r === null) { alert('Kaydedilemedi.'); return; }
+  if (rows === null) { el.innerHTML = `<h1>Yönetim</h1>${nav('reviews')}<p class="note">Puanlar alınamadı (supabase/guncelleme-002.sql çalıştırıldı mı?).</p>`; return; }
+  const H = [['manzara', 'Manzara'], ['deger', 'Fiyat/değer'], ['temizlik', 'Temizlik'], ['ulasim', 'Ulaşım'], ['sakin', 'Sakinlik']];
+  const f = (v) => (v === null ? '–' : Number(v).toFixed(1).replace('.', ','));
+  el.innerHTML = `<h1>Yönetim</h1>${nav('reviews')}<h2>Yer puanları (${rows.length} yer)</h2>
+    <p class="foot">Ortalamalar ve puan sayıları. Uygulamada bir başlık en az 5 puan olunca görünür. Şüpheli durumda bir yerin puanlarını sıfırlayabilirsiniz (geri alınamaz).</p>
+    ${rows.length ? rows.map((r) => `<article class="card adm" data-id="${esc(r.yer_id)}"><p><b>★ ${f(r.genel)}</b> · <a href="#/place/${esc(r.yer_id)}">${esc(r.yer_id)}</a> · ${r.adet} kişi</p>
+      <p class="foot">${H.map(([k, n]) => `${n}: ${f(r[k])} (${r[k + '_n']})`).join(' · ')}</p>
+      <div class="row-actions"><button type="button" class="chip" data-a="reset">Puanları sıfırla</button></div></article>`).join('') : '<p class="empty">Henüz puan yok.</p>'}`;
+  el.querySelectorAll('[data-a="reset"]').forEach((b) => b.addEventListener('click', async () => {
+    const card = b.closest('.adm'); const id = card.dataset.id;
+    if (!confirm(`"${id}" için TÜM puanlar silinsin mi? Bu işlem geri alınamaz.`)) return;
+    const r = await rpc('puanlari_sifirla', { p_yer_id: id });
+    if (r === null) { alert('Sıfırlanamadı.'); return; }
     card.remove();
   }));
 }

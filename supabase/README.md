@@ -41,11 +41,12 @@ Yönetim paneli (`#/admin`) → **+ Yeni ekle**: alanları doldurun, telefondan 
 Panel → **İstatistik**: işletme başına son 30 gün görüntülenme, WhatsApp, arama, yol tarifi ve bilgi tıklamaları (anonim), üye sayısı ve indirim kodu kullanımı. Her işletmede **Aylık rapor özetini kopyala** düğmesi, işletmeye WhatsApp'tan gönderebileceğiniz metni panoya alır. Sayılar tıklamadır; gerçek rezervasyon/satış değildir.
 İndirim kodu doğrulama: işletmeye gelen müşteri "TCR-XXXXXX" kodunu gösterir; panelde **Kod doğrulama** kutusuna yazıp işaretleyin (aynı kod tekrar kullanılamaz).
 
-## 7) Yer değerlendirmeleri (yıldız + yorum)
-- Daha önce `kurulum.sql` çalıştırdıysanız yalnızca **`supabase/geri_bildirim.sql`** dosyasını SQL Editor'da çalıştırın (tekrar çalıştırmak güvenli). Yeni kurulumlarda `kurulum.sql` bunu zaten içerir.
-- Üyeler her yere 1–5 yıldız verir (kişi başı yer başına bir kez, sonradan değiştirebilir); yorum isteğe bağlıdır (en çok 500 karakter). Ortalama en az 3 oy olunca yer kartlarında ve detayda görünür.
-- **Yorumlar siz onaylayana kadar yayınlanmaz.** Panel → **Yorumlar**: *Onayla (yayınla)* ya da *Yorumu sil (puan kalır)*. Yayınlanan yorumlar isimsiz görünür.
-- Anlaşmalı restoran/turlarda puan veya yorum yoktur (yalnızca yerlerde).
+## 7) Yer puanları (çok başlıklı yıldız, metin yorum yok)
+- Çalıştırılacak dosya: **`supabase/guncelleme-002.sql`** (tekrar çalıştırmak güvenli; veri silmez). Yeni kurulumlarda `kurulum.sql` bunu zaten içerir.
+- Üyeler her gezi yerine tek form doldurur (sonradan değiştirebilir): Manzara, Fiyat/değer (ücretsiz giriş olan yerlerde sorulmaz), Temizlik, Ulaşım, Sakinlik (5 = çok sakin). En az 1 başlık yeterli. Anlaşmalı restoran/turlarda puan yoktur.
+- Genel ortalama ve her başlığın ortalaması, **en az 5 puan** toplanınca görünür. Yer listesinde "En güzel manzara / En iyi fiyat-değer / En temiz / En sakin" sıralaması yalnızca o başlıkta ≥5 puanı olan yerleri gösterir.
+- Panel → **Puanlar**: her yer için başlık bazında ortalama ve puan sayısı; şüpheli durumda **Puanları sıfırla** (onay sorar, geri alınamaz).
+- Aynı yerde 10 saniye içinde ikinci değişiklik ve dakikada 20'den fazla yeni yer puanı engellenir.
 
 ## 8) Güvenlik güncellemesi (`guncelleme-001.sql`) – telefondan nasıl çalıştırılır
 Veri **silmez**; tekrar çalıştırmak güvenlidir. Sıra: önce (henüz çalıştırmadıysanız) `geri_bildirim.sql`, sonra `guncelleme-001.sql`.

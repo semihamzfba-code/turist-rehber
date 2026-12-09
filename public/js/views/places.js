@@ -2,7 +2,7 @@ import { esc, loc, formatDuration, osmLink } from '../util.js';
 import { icon } from '../lib/icons.js';
 import { photo, placeImg, placeCard, skeleton } from '../lib/ui.js';
 import { fillDistances } from '../lib/where.js';
-import { fillRatings, mount as mountReviews } from '../lib/reviews.js';
+import { fillRatings, loadSummary, mount as mountReviews } from '../lib/reviews.js';
 import { defaultCity, loadCityFile, loadAllPlaces, setCity } from '../data.js';
 import { isFav, inRoute, toggleFav, toggleRoute } from '../lib/store.js';
 import { isSponsored, sortSponsored, partnerUrl } from '../lib/sponsor.js';
@@ -30,19 +30,28 @@ export async function render(el, route, ctx) {
   return list(el, places, ctx);
 }
 
-function list(el, places, { lang, t }) {
+const SORTS = ['manzara', 'deger', 'temizlik', 'sakin'];
+
+async function list(el, places, { lang, t }) {
   let cat = 'all';
+  let sort = '';
+  const sum = await loadSummary();
   const draw = () => {
-    const shown = sortSponsored(places.filter((p) => cat === 'all' || p.category === cat));
+    let shown = sortSponsored(places.filter((p) => cat === 'all' || p.category === cat));
+    // Rating sort: only places with at least 5 ratings for that heading, best first
+    if (sort && sum) shown = shown.filter((p) => sum[p.id]?.[sort] != null).sort((a, b) => sum[b.id][sort] - sum[a.id][sort] || sum[b.id].n - sum[a.id].n);
     el.innerHTML = `
       <h1>${esc(t('places.title'))}</h1>
       <div class="chips" role="group" aria-label="${esc(t('common.categories'))}">
         ${['all', ...CATS].map((c) => `<button type="button" class="chip" data-cat="${c}" aria-pressed="${c === cat}">${esc(c === 'all' ? t('common.all') : t('category.' + c))}</button>`).join('')}
       </div>
+      ${sum ? `<div class="chips" role="group" aria-label="${esc(t('places.sort'))}">${SORTS.map((c) => `<button type="button" class="chip" data-sort="${c}" aria-pressed="${c === sort}">${esc(t('places.best.' + c))}</button>`).join('')}</div>` : ''}
+      ${sort && !shown.length ? `<p class="note">${esc(t('places.sort_none'))}</p>` : ''}
       <div class="plist">${shown.map((p) => placeCard(p, lang, t, { level: 2 })).join('')}</div>`;
     fillDistances(el, lang, t);
     fillRatings(el, lang);
-    el.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => { cat = b.dataset.cat; draw(); el.querySelector(`.chip[data-cat="${cat}"]`).focus(); }));
+    el.querySelectorAll('[data-cat]').forEach((b) => b.addEventListener('click', () => { cat = b.dataset.cat; draw(); el.querySelector(`.chip[data-cat="${cat}"]`).focus(); }));
+    el.querySelectorAll('[data-sort]').forEach((b) => b.addEventListener('click', () => { const v = b.dataset.sort; sort = sort === v ? '' : v; draw(); el.querySelector(`.chip[data-sort="${v}"]`).focus(); }));
   };
   draw();
 }
@@ -81,7 +90,7 @@ function detail(el, places, id, { lang, t }) {
       <a class="btn secondary" href="${osmLink(p.coords)}" target="_blank" rel="noopener">${icon('external-link')}${esc(t('common.open_osm'))}</a>` : ''}
     </div>`;
 
-  mountReviews(el.querySelector('#rev'), p.id, { lang, t });
+  mountReviews(el.querySelector("#rev"), p, { lang, t });
   const fav = el.querySelector('#fav-btn');
   const rt = el.querySelector('#route-btn');
   const refresh = () => {
