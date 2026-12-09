@@ -34,7 +34,7 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
     const dir = city.id;
     loc(`${dir}: city name`, city.name);
     const [[s, w], [n, e]] = city.bounds;
-    for (const f of ['places', 'routes', 'food', 'phrases', 'practical', 'season', 'culture', 'safety']) {
+    for (const f of ['places', 'routes', 'food', 'phrases', 'practical', 'season', 'culture', 'safety', 'tipping', 'fairprice', 'emergency', 'transport']) {
       if (!existsSync(path.join(dataDir, dir, `${f}.json`))) err(`${dir}/${f}.json missing`);
     }
     if (errors.length) continue;
@@ -98,7 +98,7 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
     }
 
     checkCards(dir, 'culture', read, loc, unique, err);
-    checkCards(dir, 'safety', read, loc, unique, err);
+    for (const n of ['safety', 'tipping', 'fairprice', 'emergency', 'transport']) checkCards(dir, n, read, loc, unique, err);
 
     const season = read(`${dir}/season.json`);
     loc(`${dir}/season.disclaimer`, season.disclaimer);
@@ -128,6 +128,11 @@ function checkCards(dir, name, read, loc, unique, err) {
   for (const c of cards) {
     loc(`${dir}/${name}/${c.id}.title`, c.title); loc(`${dir}/${name}/${c.id}.body`, c.body);
     if (!c.icon) err(`${dir}/${name}/${c.id}: missing icon`);
+    if ('verify' in c && typeof c.verify !== 'boolean') err(`${dir}/${name}/${c.id}: verify must be boolean`);
+    for (const l of c.links || []) {
+      loc(`${dir}/${name}/${c.id}.link`, l.label);
+      if (!/^https:\/\/[a-z0-9.-]+\.[a-z]{2,}(\/\S*)?$/i.test(l.url || '')) err(`${dir}/${name}/${c.id}: link must be an https URL`);
+    }
   }
 }
 

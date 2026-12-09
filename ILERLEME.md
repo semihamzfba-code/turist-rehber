@@ -1,9 +1,9 @@
 # İLERLEME
 
 - **Tarih:** 2026-12-09
-- **Son biten madde:** Faz 2 – mevsim rehberi, kültür ve görgü, güvenlik
-- **Şu an yapılan:** Faz 2 – Antalya içeriğini derinleştir
-- **Sıradaki adım:** Faz 2 sonu: build + test, PR, main'e birleştirme; ardından Faz 3 (döviz çevirici)
+- **Son biten madde:** Faz 3 – döviz çevirici, bahşiş/makul fiyat, acil durum, ulaşım, nöbetçi eczane (hepsi kodlandı, test edildi)
+- **Şu an yapılan:** Faz 3 sonu: PR ve birleştirme
+- **Sıradaki adım:** Faz 4 – arama, favoriler, Yakınımdakiler, çevrimdışı harita (PMTiles), karanlık mod
 - **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (canlı, HTTP 200 doğrulandı)
 
 ## Faz 1 özeti

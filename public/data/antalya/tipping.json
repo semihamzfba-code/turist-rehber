@@ -1,0 +1,70 @@
+[
+  {
+    "id": "restaurants",
+    "icon": "🍽️",
+    "verify": true,
+    "title": {
+      "en": "Restaurants and cafés",
+      "de": "Restaurants und Cafés",
+      "ru": "Рестораны и кафе",
+      "tr": "Restoranlar ve kafeler"
+    },
+    "body": {
+      "en": "Tipping is appreciated, not compulsory. A common habit is to leave roughly 5–10% for good table service, in cash. First check the bill: some places add a service charge (“servis ücreti”) already – then an extra tip is optional. For a coffee or tea, rounding up is enough.",
+      "de": "Trinkgeld wird geschätzt, ist aber keine Pflicht. Üblich sind etwa 5–10 % für guten Service am Tisch, in bar. Prüfen Sie zuerst die Rechnung: Manche Lokale berechnen bereits eine Servicegebühr („servis ücreti“) – dann ist zusätzliches Trinkgeld freiwillig. Bei Kaffee oder Tee genügt Aufrunden.",
+      "ru": "Чаевые приветствуются, но не обязательны. Обычно оставляют около 5–10 % за хорошее обслуживание за столиком, наличными. Сначала проверьте счёт: в некоторых местах сервисный сбор («servis ücreti») уже включён – тогда дополнительные чаевые по желанию. За кофе или чай достаточно округлить сумму.",
+      "tr": "Bahşiş takdir edilir ama zorunlu değildir. İyi masa servisi için nakit olarak kabaca %5–10 bırakmak yaygındır. Önce hesaba bakın: bazı yerler zaten servis ücreti ekler; o durumda ek bahşiş isteğe bağlıdır. Kahve veya çayda hesabı yukarı yuvarlamak yeterlidir."
+    }
+  },
+  {
+    "id": "taxis",
+    "icon": "🚕",
+    "verify": true,
+    "title": {
+      "en": "Taxis",
+      "de": "Taxis",
+      "ru": "Такси",
+      "tr": "Taksi"
+    },
+    "body": {
+      "en": "Rounding the fare up to the next convenient amount is usual. Pay the metered fare plus any official extras; do not feel pushed to add more.",
+      "de": "Üblich ist, den Fahrpreis auf einen glatten Betrag aufzurunden. Zahlen Sie den Taxameterpreis plus offizielle Zuschläge; lassen Sie sich nicht zu mehr drängen.",
+      "ru": "Обычно сумму поездки округляют до удобной. Платите по счётчику плюс официальные надбавки; не поддавайтесь давлению добавлять больше.",
+      "tr": "Ücreti uygun bir tutara yuvarlamak olağandır. Taksimetre ücretini ve resmî ekleri ödeyin; daha fazlasını vermeye zorlanmayın."
+    }
+  },
+  {
+    "id": "hotels",
+    "icon": "🧳",
+    "verify": true,
+    "title": {
+      "en": "Hotels and porters",
+      "de": "Hotels und Gepäckträger",
+      "ru": "Отели и носильщики",
+      "tr": "Oteller ve hamallar"
+    },
+    "body": {
+      "en": "A small tip for porters and for housekeeping at the end of a stay is customary but optional. Leave it in cash, in lira if you can.",
+      "de": "Ein kleines Trinkgeld für Gepäckträger und das Zimmerpersonal am Ende des Aufenthalts ist üblich, aber freiwillig. Geben Sie es bar, möglichst in Lira.",
+      "ru": "Небольшие чаевые носильщикам и горничным в конце пребывания приняты, но не обязательны. Оставляйте наличными, по возможности в лирах.",
+      "tr": "Konaklamanın sonunda hamallara ve oda hizmetine küçük bir bahşiş bırakmak gelenekseldir ama isteğe bağlıdır. Nakit, mümkünse lira olarak bırakın."
+    }
+  },
+  {
+    "id": "spa",
+    "icon": "🧖",
+    "verify": true,
+    "title": {
+      "en": "Hammam, spa and tour guides",
+      "de": "Hamam, Spa und Reiseleiter",
+      "ru": "Хамам, спа и гиды",
+      "tr": "Hamam, spa ve rehberler"
+    },
+    "body": {
+      "en": "Attendants in a hammam or spa often expect a tip for their service; tour guides and drivers on day trips are commonly tipped if you were happy. There is no fixed rule – decide by the quality of service.",
+      "de": "Mitarbeiter im Hamam oder Spa erwarten oft ein Trinkgeld; Reiseleiter und Fahrer bei Tagesausflügen bekommen üblicherweise eins, wenn Sie zufrieden waren. Es gibt keine feste Regel – entscheiden Sie nach der Qualität des Service.",
+      "ru": "Сотрудники хамама или спа часто ждут чаевых; гидам и водителям на однодневных экскурсиях обычно дают чаевые, если вы остались довольны. Жёсткого правила нет – решайте по качеству обслуживания.",
+      "tr": "Hamam veya spa çalışanları çoğu zaman bahşiş bekler; günübirlik gezilerde rehber ve şoföre memnun kaldıysanız bahşiş verilir. Sabit bir kural yoktur; hizmetin kalitesine göre karar verin."
+    }
+  }
+]

@@ -1,0 +1,109 @@
+[
+  {
+    "id": "airport",
+    "icon": "✈️",
+    "verify": true,
+    "title": {
+      "en": "Airport to the city",
+      "de": "Vom Flughafen in die Stadt",
+      "ru": "Из аэропорта в город",
+      "tr": "Havalimanından şehre"
+    },
+    "body": {
+      "en": "Antalya Airport (AYT) is east of the centre. Common options: city bus lines (for example 600 towards the main bus station and 800 towards the Lara and Konyaaltı beach areas – check the current lines), an airport shuttle bus, a taxi from the rank outside arrivals, or a pre-booked hotel or transfer-company pickup. Journey times depend on traffic. Fares and timetables change, so check them on the official pages before you travel.",
+      "de": "Der Flughafen Antalya (AYT) liegt östlich des Zentrums. Gängige Optionen: Stadtbuslinien (z. B. 600 zum Hauptbusbahnhof und 800 zu den Strandbereichen Lara und Konyaaltı – aktuelle Linien prüfen), ein Flughafenshuttle, ein Taxi vom Stand vor der Ankunftshalle oder eine vorab gebuchte Abholung durch Hotel oder Transferunternehmen. Die Fahrzeit hängt vom Verkehr ab. Preise und Fahrpläne ändern sich – prüfen Sie sie vor der Reise auf den offiziellen Seiten.",
+      "ru": "Аэропорт Антальи (AYT) находится к востоку от центра. Популярные варианты: городские автобусы (например, 600 до главного автовокзала и 800 до районов пляжей Лара и Коньяалты – уточните актуальные линии), аэропортовый шаттл, такси со стоянки у зала прилёта или заранее заказанный трансфер от отеля или трансферной компании. Время в пути зависит от пробок. Тарифы и расписания меняются – проверяйте их на официальных страницах перед поездкой.",
+      "tr": "Antalya Havalimanı (AYT) merkezin doğusundadır. Yaygın seçenekler: şehir otobüs hatları (örneğin ana otogara giden 600 ve Lara ile Konyaaltı plaj bölgelerine giden 800; güncel hatları kontrol edin), havalimanı servisi, geliş salonu önündeki duraktan taksi veya otel ya da transfer firmasıyla önceden ayarlanmış karşılama. Süre trafiğe bağlıdır. Ücret ve tarifeler değişir; yolculuktan önce resmî sayfalardan kontrol edin."
+    },
+    "links": [
+      {
+        "label": {
+          "en": "Airport: buses and mass transport (official)",
+          "de": "Flughafen: Busse und Nahverkehr (offiziell)",
+          "ru": "Аэропорт: автобусы и общественный транспорт (официально)",
+          "tr": "Havalimanı: otobüs ve toplu taşıma (resmî)"
+        },
+        "url": "https://www.antalya-airport.aero/passengers-visitors/transportation/buses-and-mass-transport"
+      }
+    ]
+  },
+  {
+    "id": "antalyakart",
+    "icon": "💳",
+    "verify": true,
+    "title": {
+      "en": "AntalyaKart",
+      "de": "AntalyaKart",
+      "ru": "AntalyaKart",
+      "tr": "AntalyaKart"
+    },
+    "body": {
+      "en": "AntalyaKart is the rechargeable travel card for city buses and trams. Paying with the card is usually cheaper than a single ticket, and it can be shared by several people on one journey in some systems – check the rules. Cards can be topped up at kiosks and through the official app. Whether contactless bank cards are accepted on a given line changes – check the official site.",
+      "de": "AntalyaKart ist die aufladbare Fahrkarte für Stadtbusse und Straßenbahnen. Das Bezahlen mit der Karte ist meist günstiger als ein Einzelfahrschein; in manchen Systemen können mehrere Personen sie auf einer Fahrt gemeinsam nutzen – Regeln prüfen. Karten lassen sich an Kiosken und über die offizielle App aufladen. Ob kontaktlose Bankkarten auf einer Linie akzeptiert werden, ändert sich – prüfen Sie die offizielle Seite.",
+      "ru": "AntalyaKart – многоразовая карта проезда в городских автобусах и трамваях. Оплата картой обычно дешевле разового билета; в некоторых системах одной картой могут платить несколько человек за одну поездку – проверьте правила. Карту можно пополнить в киосках и через официальное приложение. Принимаются ли бесконтактные банковские карты на конкретной линии, меняется – смотрите официальный сайт.",
+      "tr": "AntalyaKart, şehir otobüsleri ve tramvaylar için dolum yapılabilen ulaşım kartıdır. Kartla ödeme genellikle tek biletten ucuzdur; bazı sistemlerde bir yolculukta birkaç kişi aynı kartı kullanabilir; kuralları kontrol edin. Kart bayilerde ve resmî uygulamadan yüklenebilir. Temassız banka kartlarının belirli bir hatta kabul edilip edilmediği değişir; resmî siteye bakın."
+    },
+    "links": [
+      {
+        "label": {
+          "en": "AntalyaKart (official)",
+          "de": "AntalyaKart (offiziell)",
+          "ru": "AntalyaKart (официальный сайт)",
+          "tr": "AntalyaKart (resmî)"
+        },
+        "url": "https://www.antalyakart.com.tr"
+      }
+    ]
+  },
+  {
+    "id": "tram",
+    "icon": "🚋",
+    "verify": true,
+    "title": {
+      "en": "Tram lines",
+      "de": "Straßenbahnlinien",
+      "ru": "Трамвайные линии",
+      "tr": "Tramvay hatları"
+    },
+    "body": {
+      "en": "Antalya has a modern tram line and a heritage (nostalgic) tram that runs between the museum area and the old town side of the city. Line names, routes and stops are updated from time to time – the AntalyaKart app and the stop maps show the current network. Buy or load your card before boarding.",
+      "de": "Antalya hat eine moderne Straßenbahnlinie und eine historische (nostalgische) Straßenbahn, die zwischen dem Museumsviertel und der Altstadtseite verkehrt. Liniennamen, Strecken und Haltestellen werden von Zeit zu Zeit aktualisiert – die AntalyaKart-App und die Haltestellenpläne zeigen das aktuelle Netz. Kaufen oder laden Sie Ihre Karte vor dem Einsteigen.",
+      "ru": "В Анталье есть современная трамвайная линия и ретро-трамвай, который ходит между районом музея и стороной старого города. Названия линий, маршруты и остановки время от времени обновляются – актуальную сеть показывают приложение AntalyaKart и схемы на остановках. Купите или пополните карту до посадки.",
+      "tr": "Antalya'da modern bir tramvay hattı ile müze çevresi ile eski şehir yakası arasında işleyen nostaljik bir tramvay vardır. Hat adları, güzergâhlar ve duraklar zaman zaman güncellenir; güncel ağı AntalyaKart uygulaması ve durak haritaları gösterir. Binmeden önce kartınızı alın veya yükleyin."
+    }
+  },
+  {
+    "id": "dolmus",
+    "icon": "🚐",
+    "verify": false,
+    "title": {
+      "en": "Using a dolmuş",
+      "de": "Dolmuş benutzen",
+      "ru": "Как пользоваться долмушем",
+      "tr": "Dolmuş kullanımı"
+    },
+    "body": {
+      "en": "A dolmuş is a shared minibus on a fixed route. The destination is shown on a sign in the windscreen. Wave to stop one on the roadside, get in, and pass the fare forward to the driver (you may need small notes). Tell the driver where to stop with “İnecek var” (someone is getting off) or “Müsait bir yerde” (at a convenient place). Ask the driver or other passengers before boarding if you are unsure of the route.",
+      "de": "Ein Dolmuş ist ein Sammel-Minibus auf fester Strecke. Das Ziel steht auf einem Schild an der Windschutzscheibe. Winken Sie am Straßenrand, um einen anzuhalten, steigen Sie ein und reichen Sie das Fahrgeld nach vorn zum Fahrer (Sie brauchen eventuell Kleingeld). Sagen Sie dem Fahrer mit „İnecek var“ (jemand steigt aus) oder „Müsait bir yerde“ (an einer passenden Stelle), wo er halten soll. Fragen Sie vor dem Einsteigen Fahrer oder Mitreisende, wenn Sie sich bei der Strecke unsicher sind.",
+      "ru": "Долмуш – маршрутка с фиксированным маршрутом. Пункт назначения указан на табличке на лобовом стекле. Остановите машину взмахом руки у дороги, садитесь и передайте плату вперёд водителю (могут понадобиться мелкие купюры). Скажите водителю, где остановиться, фразой «İnecek var» (кто-то выходит) или «Müsait bir yerde» (в удобном месте). Если не уверены в маршруте, спросите водителя или пассажиров до посадки.",
+      "tr": "Dolmuş, sabit güzergâhta çalışan paylaşımlı minibüstür. Gidiş yeri ön camdaki tabelada yazar. Yol kenarında el sallayarak durdurun, binin ve ücreti öne, şoföre doğru iletin (bozuk para gerekebilir). Nerede ineceğinizi şoföre “İnecek var” veya “Müsait bir yerde” diyerek söyleyin. Güzergâhtan emin değilseniz binmeden önce şoföre veya yolculara sorun."
+    }
+  },
+  {
+    "id": "taxi-apps",
+    "icon": "📱",
+    "verify": true,
+    "title": {
+      "en": "Taxi apps and taxis",
+      "de": "Taxi-Apps und Taxis",
+      "ru": "Приложения для такси и такси",
+      "tr": "Taksi uygulamaları ve taksiler"
+    },
+    "body": {
+      "en": "Taxi-hailing apps used in Turkish cities, such as BiTaksi, can show the fare estimate and the driver in advance; check in your app store whether an app works in Antalya and in your language. Ordinary taxis wait at ranks; ask for the meter (“Taksimetre, lütfen”). Hotels and restaurants will also call a taxi for you.",
+      "de": "Taxi-Apps, die in türkischen Städten genutzt werden, z. B. BiTaksi, können den Preis und den Fahrer vorab anzeigen; prüfen Sie im App-Store, ob eine App in Antalya und in Ihrer Sprache funktioniert. Normale Taxis warten an Taxiständen; bitten Sie um das Taxameter („Taksimetre, lütfen“). Hotels und Restaurants rufen Ihnen ebenfalls ein Taxi.",
+      "ru": "Приложения для вызова такси, которыми пользуются в турецких городах, например BiTaksi, могут заранее показать цену и водителя; проверьте в магазине приложений, работает ли приложение в Анталье и на вашем языке. Обычные такси ждут на стоянках; попросите включить счётчик («Taksimetre, lütfen»). Отели и рестораны тоже вызовут вам такси.",
+      "tr": "BiTaksi gibi Türk şehirlerinde kullanılan taksi çağırma uygulamaları ücret tahminini ve şoförü önceden gösterebilir; bir uygulamanın Antalya'da ve kendi dilinizde çalışıp çalışmadığını uygulama mağazasından kontrol edin. Normal taksiler duraklarda bekler; taksimetre isteyin (“Taksimetre, lütfen”). Oteller ve restoranlar da sizin için taksi çağırır."
+    }
+  }
+]

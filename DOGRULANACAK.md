@@ -54,6 +54,20 @@ Biçim: `- [ ] [alan] bilgi — neden belirsiz — nasıl doğrulanır`. Doğrul
 - [ ] [taksi] "Taksimetre, lütfen" kalıbı ve ücret kuralları belediye tarifesiyle teyit edilmeli
 - [ ] [orman yangını / yasaklar] Yerel orman yasakları ve uyarı kanalları resmî kaynaktan eklenebilir
 
+## Faz 3 – pratik araçlar
+- [ ] [döviz kuru servisi] open.er-api.com (ücretsiz katman, anahtarsız) kullanılıyor; kullanım şartları (atıf bağlantısı uygulamada var) ve süreklilik teyit edilmeli. Cihaz bu siteye doğrudan istek atar (IP adresi görünür) — gizlilik politikasına (Faz 5) yazılacak
+- [ ] [bahşiş oranları] Restoran %5–10, taksi yuvarlama, otel/hamam/rehber bahşişi genel görgü bilgisi; resmî kural değil
+- [ ] [makul fiyat] Sayısal fiyat aralığı YAZILMADI (enflasyon nedeniyle güncel resmî/doğrulanmış veri yok); yalnızca kontrol yöntemleri var. İstenirse doğrulanmış güncel fiyatlarla `fairprice.json` genişletilebilir
+- [ ] [acil durum] 112 doğru; turizm polisi birimlerinin yeri/telefonu YAZILMADI; "hastane" aramaları `geo:` ve OSM aramasıyla yapılıyor, hastane adı/adres yazılmadı
+- [ ] [konsolosluk] Hiçbir ülkenin konsolosluk/büyükelçilik bilgisi yazılmadı (ülkeye göre değişir ve güncellenir) — kullanıcıya kendi dışişleri sayfasına bakması söyleniyor. İstenirse DE/RU/TR/UK vb. için resmî sayfalardan eklenebilir
+- [ ] [kayıp eşya] Adımlar genel tavsiye; belediye ulaşım şirketi / havalimanı kayıp eşya birimi iletişimi YAZILMADI
+- [ ] [havalimanı ulaşımı] 600 (otogar) ve 800 (Lara/Konyaaltı) otobüs hatları web kaynaklarına göre; kaynaklar fiyat/saat konusunda çelişkili olduğundan fiyat ve saat YAZILMADI. Tramvayın havalimanına gidip gitmediği teyit edilmedi (metinde belirtilmedi)
+- [ ] [AntalyaKart] "Kartla ödeme tek biletten ucuz", "bazı sistemlerde birden çok kişi kullanabilir", "temassız banka kartı" bilgileri genel; resmî siteyle teyit edilmeli
+- [ ] [tramvay hatları] Modern hat + nostaljik tramvay tarifi genel; hat adları/güzergâh YAZILMADI
+- [ ] [taksi uygulaması] BiTaksi'nin Antalya'da çalıştığı teyit edilmedi; metin "uygulama mağazasından kontrol edin" diyor
+- [ ] [nöbetçi eczane] Resmî kaynak olarak https://www.antalyaeo.org.tr/nobetci-eczaneler bağlantısı veriliyor (site erişilebilir ve "Antalya Eczacı Odası" başlıklı; sayfa içeriği/URL yapısı teyit edilmeli)
+- [ ] [dolmuş] "İnecek var / Müsait bir yerde" kalıpları yaygın kullanım; yerel alışkanlığa göre doğrulanmalı
+
 ## Pratik bilgi
 - [ ] [musluk suyu] "Şişe/filtre su önerilir" ifadesi genel tavsiyedir; resmî kaynakla doğrulanmalı
 - [ ] [vize/giriş] Kurallar uyruğa göre değişir; resmî e-vize sitesine yönlendirme linki eklenecek
