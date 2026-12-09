@@ -79,3 +79,9 @@ Biçim: `- [ ] [alan] bilgi — neden belirsiz — nasıl doğrulanır`. Doğrul
 
 ## Sözlük
 - [ ] [okunuşlar] EN/DE/RU okunuş yazımları el yazımı yaklaşımdır; anadili Türkçe olan biri tarafından gözden geçirilmeli
+
+## Faz 4 – harita ve görünüm
+- [ ] [harita dosyası] `antalya.pmtiles` 20261208 Protomaps yapısından alındı; OSM verisi zamanla eskir — yenilemek için `tools/extract_pmtiles.py` yeniden çalıştırılmalı. Ekranda "Harita verisi © OpenStreetMap katkıda bulunanlar" yazıyor
+- [ ] [Range desteği] Harita dosyası HTTP Range istekleriyle okunuyor; GitHub Pages bunu destekliyor (canlıda teyit edilecek). Desteklenmeyen bir barındırıcıda "Haritayı çevrimdışı kaydet" ile bütün dosya indirilir
+- [ ] [harita etiketleri] Etiketler tarayıcı yazı tipiyle çizilir (internetten yazı tipi indirilmez); Kiril/Latin dışı etiketlerin düşük sistem yazı tiplerinde görünümü gerçek cihazda denenmeli
+- [ ] [ekran okuyucu] Otomatik denetim (isim/etiket/h1/dil) geçiyor; TalkBack/VoiceOver ile gerçek cihaz denemesi yapılmadı

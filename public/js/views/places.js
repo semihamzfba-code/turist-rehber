@@ -1,5 +1,6 @@
 import { esc, loc, formatDuration, osmLink } from '../util.js';
 import { defaultCity, loadCityFile } from '../data.js';
+import { isFav, inRoute, toggleFav, toggleRoute } from '../lib/store.js';
 
 const CATS = ['history', 'nature', 'beach', 'museum', 'neighborhood', 'town', 'activity'];
 
@@ -49,8 +50,23 @@ function detail(el, places, id, { lang, t }) {
       <dt>${esc(t('common.accessibility'))} ${approx}</dt><dd>${esc(loc(p.accessibility, lang))}</dd>
     </dl>
     <p class="note">${esc(t('common.approx'))}${p.coords && p.coords_approx ? ' ' + esc(t('common.coords_approx')) + '.' : ''}</p>
+    <div class="actions">
+      <button type="button" class="btn secondary" id="fav-btn" aria-pressed="${isFav(p.id)}">${esc(t(isFav(p.id) ? 'place.saved' : 'place.save'))}${isFav(p.id) ? ' ★' : ' ☆'}</button>
+      <button type="button" class="btn secondary" id="route-btn" aria-pressed="${inRoute(p.id)}">${esc(t(inRoute(p.id) ? 'place.in_route' : 'place.add_route'))}${inRoute(p.id) ? ' ✓' : ''}</button>
+    </div>
     ${p.coords ? `<div class="actions">
       <a class="btn" href="#/map?place=${esc(p.id)}">${esc(t('common.show_on_map'))}</a>
       <a class="btn secondary" href="${osmLink(p.coords)}" target="_blank" rel="noopener">${esc(t('common.open_osm'))}</a>
     </div>` : ''}`;
+
+  const fav = el.querySelector('#fav-btn');
+  const rt = el.querySelector('#route-btn');
+  const refresh = () => {
+    fav.setAttribute('aria-pressed', String(isFav(p.id)));
+    fav.textContent = t(isFav(p.id) ? 'place.saved' : 'place.save') + (isFav(p.id) ? ' ★' : ' ☆');
+    rt.setAttribute('aria-pressed', String(inRoute(p.id)));
+    rt.textContent = t(inRoute(p.id) ? 'place.in_route' : 'place.add_route') + (inRoute(p.id) ? ' ✓' : '');
+  };
+  fav.addEventListener('click', () => { toggleFav(p.id); refresh(); });
+  rt.addEventListener('click', () => { toggleRoute(p.id); refresh(); });
 }

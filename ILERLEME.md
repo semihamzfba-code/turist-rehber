@@ -1,18 +1,19 @@
 # İLERLEME
 
 - **Tarih:** 2026-12-09
-- **Son biten madde:** Faz 3 – döviz çevirici, bahşiş/makul fiyat, acil durum, ulaşım, nöbetçi eczane (hepsi kodlandı, test edildi)
-- **Şu an yapılan:** Faz 3 sonu: PR ve birleştirme
-- **Sıradaki adım:** Faz 4 – arama, favoriler, Yakınımdakiler, çevrimdışı harita (PMTiles), karanlık mod
-- **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (canlı, HTTP 200 doğrulandı)
+- **Son biten madde:** Faz 4 – çevrimdışı PMTiles haritası (24 MB, z0–z14), karanlık mod, büyük yazı, ekran okuyucu denetimi
+- **Şu an yapılan:** Faz 4 sonu – build + test, PR, birleştirme
+- **Sıradaki adım:** Faz 5 – ticari altyapı
+- **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (canlı; son birleşen: Faz 3, PR #3)
 
-## Faz 1 özeti
-Depo boştu (yalnızca README); uygulama sıfırdan kuruldu: statik PWA (derleme gerektirmez), hash yönlendirici, 4 dilli arayüz, Leaflet haritası (kendi kopyamız `public/vendor`), 9 mekan, 2 rota, 10 yemek, 23 cümlelik cep sözlüğü, 9 pratik bilgi kartı, çok şehirli veri yapısı (`public/data/<şehir>/`), service worker ile internetsiz çalışma.
-Testler: `npm test` (çeviri tamlığı, veri doğrulama, birim, derleme), `scripts/check-mobile.mjs` (360px), `scripts/check-offline.mjs`.
+## Faz özeti
+- Faz 1 (PR #1): temel uygulama. Faz 2 (PR #2): 24 mekan, 9 rota, mevsim/kültür/güvenlik. Faz 3 (PR #3): döviz, bahşiş, acil durum, ulaşım, eczane.
+- Faz 4: arama, favori/Benim rotam, konum izni olmadan çalışan "Yakınımdakiler"; kendi barındırdığımız Antalya PMTiles haritası (internetsizde Cache Storage'dan okunur, lisans/atıf `LISANSLAR.md` ve uygulamada); karanlık mod, 3 yazı boyutu, ekran okuyucu denetimi (`#/settings`).
 
 ## BENDEN BEKLENEN
-- `DOGRULANACAK.md` içindeki maddeler (özellikle giriş ücretleri, saatler, tramvay güzergâhı) resmî kaynaklardan doğrulanmalı; ben uydurmadım, uygulamada "yerinde kontrol edin" olarak görünüyor.
+- `DOGRULANACAK.md` içindeki maddeler resmî kaynaklardan doğrulanmalı (giriş ücretleri, saatler, ulaşım hat numaraları, konsolosluk bilgisi). Hiçbir fiyat/saat/telefon uydurulmadı.
+- İstenirse "bu fiyat makul mü" için sayısal TRY aralıkları: güncel ve doğrulanmış veriyle siz verirseniz `fairprice.json`'a eklerim.
 
 ## Bilinen sorunlar
-- Harita karoları OpenStreetMap sunucusundan canlı yüklenir; internetsizken yalnızca işaretler ve liste görünür. Kalıcı çözüm Faz 4'te (kendi barındırdığımız PMTiles).
-- Mekan fotoğrafı yok (telifsiz/kendi görsellerimiz olmadığı için); Faz 9'da "eksik görsel" taramasında ele alınacak.
+- Mekan fotoğrafı yok (telifsiz/kendi görsellerimiz olmadığı için); Faz 9 taramasında ele alınacak.
+- Kurşunlu Şelalesi ve Tünektepe için koordinat bilinmediğinden haritada işaretli değil.

@@ -40,6 +40,8 @@ export function t(key, vars = {}) {
 export function applyStatic(root = document) {
   root.querySelectorAll('[data-i18n]').forEach((el) => { el.textContent = t(el.dataset.i18n); });
   root.querySelectorAll('[data-i18n-aria]').forEach((el) => { el.setAttribute('aria-label', t(el.dataset.i18nAria)); });
+  const sl = document.getElementById('search-link');
+  if (sl) sl.setAttribute('aria-label', t('nav.search'));
   document.title = t('app.name');
   const meta = document.querySelector('meta[name="description"]');
   if (meta) meta.content = t('app.tagline');

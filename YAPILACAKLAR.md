@@ -30,14 +30,14 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] Acil durum ekranı: 112, turizm polisi, en yakın hastaneye yol tarifi, kayıp eşya; konsolosluk bilgisi DOGRULANACAK.md'ye
 - [x] Ulaşım: havalimanından şehre seçenekler, AntalyaKart, tramvay hatları, dolmuş kullanımı, taksi uygulamaları
 - [x] Nöbetçi eczane: resmi kaynağa link
-- [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
+- [x] Faz sonu: build + test, PR #3, main'e birleştirme, yayın linki
 
 ## FAZ 4 – Kullanıcı özellikleri
-- [ ] Arama (yer, yemek, cümle)
-- [ ] Favoriler ve "Benim rotam" (cihazda saklanır)
-- [ ] "Yakınımdakiler": konum izniyle, izin verilmezse de çalışsın
-- [ ] İnternetsiz harita: kendi barındırdığımız PMTiles/Protomaps Antalya bölge haritası (OSM karo sunucusundan toplu indirme YOK); lisans ve atıf metinleri
-- [ ] Karanlık mod, büyük yazı seçeneği, ekran okuyucu uyumu
+- [x] Arama (yer, yemek, cümle)
+- [x] Favoriler ve "Benim rotam" (cihazda saklanır)
+- [x] "Yakınımdakiler": konum izniyle, izin verilmezse de çalışsın
+- [x] İnternetsiz harita: kendi barındırdığımız PMTiles/Protomaps Antalya bölge haritası (OSM karo sunucusundan toplu indirme YOK); lisans ve atıf metinleri
+- [x] Karanlık mod, büyük yazı seçeneği, ekran okuyucu uyumu
 - [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
 
 ## FAZ 5 – Ticari altyapı

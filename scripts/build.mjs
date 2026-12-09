@@ -20,10 +20,12 @@ export function build() {
   mkdirSync(out, { recursive: true });
   cpSync(src, out, { recursive: true });
   const files = walk(out).filter((f) => f !== 'sw.js').sort();
+  // Large map archive is excluded from the precache; users can save it from the map screen.
+  const precache = files.filter((f) => !f.endsWith('.pmtiles'));
   const hash = createHash('sha256');
   for (const f of files) { hash.update(f); hash.update(readFileSync(path.join(out, f))); }
   const version = hash.digest('hex').slice(0, 12);
-  const assets = ['./', ...files];
+  const assets = ['./', ...precache];
   const swPath = path.join(out, 'sw.js');
   const sw = readFileSync(swPath, 'utf8').replace('__VERSION__', version).replace('__ASSETS__', JSON.stringify(assets));
   writeFileSync(swPath, sw);
