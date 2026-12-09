@@ -33,7 +33,7 @@ export function build() {
   cpSync(src, out, { recursive: true });
   const files = walk(out).filter((f) => f !== 'sw.js').sort();
   // Large map archive is excluded from the precache; users can save it from the map screen.
-  const precache = files.filter((f) => !f.endsWith('.pmtiles') && !f.startsWith('img/')); // photos are cached when first viewed
+  const precache = files.filter((f) => !f.endsWith('.pmtiles') && !f.startsWith('img/') && !f.startsWith('vendor/tesseract/')); // photos are cached when first viewed
   const hash = createHash('sha256');
   for (const f of files) { hash.update(f); hash.update(readFileSync(path.join(out, f))); }
   const version = hash.digest('hex').slice(0, 12);

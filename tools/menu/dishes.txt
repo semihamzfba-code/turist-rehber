@@ -1,0 +1,207 @@
+# id|aliases (comma)|kind|ingredient word ids|allergens|flags (V vegetarian, A alcohol)
+mercimek-corbasi|mercimek çorbası,mercimek corbasi|soup|mercimek,sogan,havuc,tereyagi|gluten?|V
+ezogelin|ezogelin çorbası,ezogelin|soup|mercimek,bulgur,pirinc,salca,nane|gluten|V
+domates-corbasi|domates çorbası|soup|domates,tereyagi,un|gluten,dairy|V
+tarhana|tarhana çorbası,tarhana|soup|yogurt,domates,biber,un|gluten,dairy|V
+yayla-corbasi|yayla çorbası,yayla|soup|yogurt,pirinc,nane,yumurta|dairy,egg|V
+iskembe-corbasi|işkembe çorbası|soup|iskembe,sarimsak,sirke,yumurta|dairy,egg|
+kelle-paca|kelle paça,paça çorbası|soup|kuzu,sarimsak,sirke||
+balik-corbasi|balık çorbası|soup|balik,limon,yumurta|fish,egg|
+dugun-corbasi|düğün çorbası|soup|et,yogurt,yumurta,un|gluten,dairy,egg|
+sebze-corbasi|sebze çorbası|soup|sebze,patates,havuc|gluten?|V
+adana-kebap|adana kebap,adana kebab|kebab|kiyma,kuzu,pul-biber,biber,sogan|gluten?|
+urfa-kebap|urfa kebap|kebab|kiyma,kuzu,sogan,biber||
+sis-kebap|şiş kebap,sis kebap,kuzu şiş|kebab|kuzu,biber,domates,sogan||
+tavuk-sis|tavuk şiş,tavuk sis|kebab|tavuk,yogurt,biber,baharat|dairy|
+iskender|iskender kebap,iskender|kebab|doner,domates,yogurt,tereyagi,ekmek|gluten,dairy|
+beyti|beyti sarma,beyti|kebab|kiyma,lavas,yogurt,domates|gluten,dairy|
+patlican-kebabi|patlıcan kebabı|kebab|kiyma,patlican,domates,biber||
+ali-nazik|ali nazik,alinazik|kebab|patlican,yogurt,sarimsak,kuzu|dairy|
+tas-kebabi|taş kebabı|stew|kuzu,patates,domates,sogan||
+testi-kebabi|testi kebabı|stew|kuzu,domates,biber,sogan|gluten|
+tandir-kebabi|tandır kebabı,kuzu tandır|kebab|kuzu,tandir||
+kuzu-incik|kuzu incik|stew|kuzu,sogan,sarimsak||
+kuzu-pirzola|kuzu pirzola|grill|kuzu,izgara,kekik||
+kuzu-guvec|kuzu güveç|stew|kuzu,patlican,domates,biber,guvec||
+doner-kebap|döner kebap,et döner,döner|kebab|doner,dana,kuzu|gluten?|
+tavuk-doner|tavuk döner|kebab|doner,tavuk|gluten?|
+doner-durum|döner dürüm,dürüm|wrap|doner,lavas,domates,sogan|gluten|
+tavuk-durum|tavuk dürüm|wrap|tavuk,lavas,marul,domates|gluten|
+kofte-ekmek|köfte ekmek|wrap|kofte,ekmek,domates,sogan|gluten|
+izgara-kofte|ızgara köfte,kasap köfte,köfte|meatball|kiyma,sogan,baharat,izgara|gluten?|
+inegol-kofte|inegöl köfte|meatball|kiyma,sogan,izgara||
+akcaabat-kofte|akçaabat köfte|meatball|kiyma,izgara,baharat||
+sulu-kofte|sulu köfte|stew|kiyma,patates,domates,pirinc||
+kadinbudu-kofte|kadınbudu köfte|meatball|kiyma,pirinc,yumurta,kizartma|gluten,egg|
+izmir-kofte|izmir köfte|stew|kofte,patates,domates,biber,firin|gluten?|
+cig-kofte|çiğ köfte|meze|bulgur,salca,pul-biber,marul,limon|gluten|V
+sis-kofte|şiş köfte|meatball|kiyma,sis,baharat||
+tavuk-izgara|tavuk ızgara,izgara tavuk|grill|tavuk,izgara,baharat||
+tavuk-kanat|tavuk kanat|grill|tavuk,izgara,baharat||
+tavuk-but|tavuk but,fırın tavuk|grill|tavuk,firin,patates||
+tavuk-sote|tavuk sote|stew|tavuk,biber,domates,sogan||
+tavuk-guvec|tavuk güveç|stew|tavuk,sebze,guvec||
+hunkar-begendi|hünkar beğendi|stew|kuzu,patlican,tereyagi,sut|dairy,gluten|
+karniyarik|karnıyarık|stew|patlican,kiyma,domates,biber,sogan||
+imam-bayildi|imam bayıldı|veg|patlican,sogan,domates,zeytinyagi|| V
+sakizli-patlican|soslu patlıcan|veg|patlican,domates,sarimsak||V
+musakka|musakka,musaka|stew|patlican,kiyma,domates,patates||
+kuru-fasulye|kuru fasulye|stew|fasulye,salca,sogan|M|V
+etli-nohut|etli nohut|stew|nohut,et,sogan||
+nohut-yemegi|nohut yemeği|stew|nohut,sogan,salca||V
+taze-fasulye|taze fasulye,zeytinyağlı fasulye|veg|fasulye,domates,sogan,zeytinyagi||V
+barbunya|barbunya pilaki,pilaki|veg|fasulye,havuc,sogan,zeytinyagi||V
+bamya|bamya|stew|bamya,domates,limon||V
+turlu|türlü|veg|patlican,kabak,biber,domates,patates||V
+ispanak-yemegi|ıspanak yemeği|veg|ispanak,sogan,pirinc||V
+kabak-mucver|kabak mücver,mücver|veg|kabak,yumurta,un,dereotu|egg,gluten|V
+kabak-dolmasi|kabak dolması|veg|kabak,kiyma,pirinc||
+biber-dolmasi|biber dolması|veg|biber,pirinc,kiyma,domates||
+domates-dolmasi|domates dolması|veg|domates,pirinc,kiyma||
+yaprak-sarma|yaprak sarma,zeytinyağlı yaprak sarma,sarma|meze|pirinc,zeytinyagi,nane,limon||V
+etli-sarma|etli yaprak sarma,etli sarma|stew|kiyma,pirinc,yogurt|dairy|
+lahana-sarma|lahana sarması|stew|lahana,kiyma,pirinc||
+midye-dolma|midye dolma|seafood|midye,pirinc,limon|mollusc|
+kuru-dolma|kuru patlıcan dolması,kuru dolma|veg|patlican,pirinc,nane||V
+pilav|pilav,pirinç pilavı,sade pilav|rice|pirinc,tereyagi|dairy|V
+bulgur-pilavi|bulgur pilavı|rice|bulgur,domates,biber|gluten|V
+sehriyeli-pilav|şehriyeli pilav|rice|pirinc,makarna,tereyagi|gluten,dairy|V
+nohutlu-pilav|nohutlu pilav|rice|pirinc,nohut,tereyagi|dairy|V
+iç-pilav|iç pilav|rice|pirinc,findik,tereyagi,baharat|nuts,dairy|
+perde-pilavi|perde pilavı|rice|pirinc,tavuk,badem,yufka|gluten,nuts,dairy|
+mantı|mantı|dumpling|un,kiyma,yogurt,sarimsak,tereyagi|gluten,egg,dairy|
+kayseri-mantisi|kayseri mantısı|dumpling|un,kiyma,yogurt,sarimsak|gluten,dairy|
+makarna-yogurt|yoğurtlu makarna|dumpling|makarna,yogurt,sarimsak|gluten,dairy|V
+erişte|erişte|dumpling|makarna,yumurta|gluten,egg|V
+sigara-boregi|sigara böreği,sigara böreği|pastry|yufka,peynir,maydanoz|gluten,dairy,egg|V
+su-boregi|su böreği|pastry|yufka,peynir,yumurta|gluten,dairy,egg|V
+ispanakli-borek|ıspanaklı börek|pastry|yufka,ispanak,peynir|gluten,dairy,egg|V
+peynirli-borek|peynirli börek|pastry|yufka,peynir|gluten,dairy,egg|V
+kiymali-borek|kıymalı börek|pastry|yufka,kiyma,sogan|gluten,egg|
+patatesli-borek|patatesli börek|pastry|yufka,patates|gluten,egg|V
+cig-borek|çiğ börek|pastry|un,kiyma,sogan,kizartma|gluten|
+gozleme|gözleme|pastry|un,peynir,ispanak,patates|gluten,dairy|V
+simit|simit|bread|un,susam|gluten,sesame|V
+pogaca|poğaça|pastry|un,peynir,tereyagi,yumurta|gluten,dairy,egg|V
+acma|açma|pastry|un,tereyagi,yumurta|gluten,dairy,egg|V
+katmer|katmer|dessert|yufka,fistik,kaymak,seker|gluten,nuts,dairy|V
+lahmacun|lahmacun|pide|un,kiyma,domates,biber,maydanoz,limon|gluten|
+pide|pide,karışık pide|pide|un,kiyma,peynir,yumurta|gluten,dairy,egg|
+kusbasili-pide|kuşbaşılı pide|pide|un,et,biber,domates|gluten|
+kasarli-pide|kaşarlı pide,peynirli pide|pide|un,peynir|gluten,dairy|V
+sucuklu-pide|sucuklu pide|pide|un,sucuk,peynir|gluten,dairy|
+yumurtali-pide|yumurtalı pide|pide|un,yumurta,peynir|gluten,dairy,egg|V
+karadeniz-pidesi|karadeniz pidesi,kayık pide|pide|un,peynir,yumurta,tereyagi|gluten,dairy,egg|V
+ekmek-kadayifi|ekmek kadayıfı|dessert|ekmek,seker,kaymak,findik|gluten,dairy,nuts|V
+menemen|menemen|egg|yumurta,domates,biber,sogan|egg|V
+sahanda-yumurta|sahanda yumurta,yumurta|egg|yumurta,tereyagi|egg,dairy|V
+sucuklu-yumurta|sucuklu yumurta|egg|yumurta,sucuk|egg|
+cilbir|çılbır|egg|yumurta,yogurt,sarimsak,tereyagi|egg,dairy|V
+omlet|omlet|egg|yumurta,peynir|egg,dairy|V
+kahvalti-tabagi|kahvaltı tabağı,serpme kahvaltı,kahvaltı|meze|peynir,zeytin,domates,salatalik,yumurta,recel,bal|dairy,egg,gluten|V
+kaymak-bal|kaymak bal|meze|kaymak,bal,ekmek|dairy,gluten|V
+pastirmali-yumurta|pastırmalı yumurta|egg|pastirma,yumurta|egg|
+piyaz|piyaz|meze|fasulye,sogan,maydanoz,tahin,zeytinyagi|sesame|V
+haydari|haydari|meze|yogurt,sarimsak,nane,dereotu|dairy|V
+cacik|cacık|meze|yogurt,salatalik,sarimsak,nane|dairy|V
+humus|humus|meze|nohut,tahin,limon,sarimsak|sesame|V
+babagannus|babagannuş,baba ganuş|meze|patlican,tahin,sarimsak,limon|sesame|V
+patlican-salatasi|patlıcan salatası|meze|patlican,sarimsak,zeytinyagi|V
+acili-ezme|acılı ezme|meze|domates,biber,sogan,pul-biber|nuts?|V
+muhammara|muhammara|meze|biber,ceviz,nar,ekmek|nuts,gluten|V
+atom|atom|meze|yogurt,biber,sarimsak|dairy|V
+sakizli-yaprak|zeytinyağlı enginar,enginar|veg|enginar,havuc,zeytinyagi||V
+girit-ezmesi|girit ezmesi|meze|peynir,dereotu,zeytinyagi,ceviz|dairy,nuts|V
+fava|fava|meze|bakla,dereotu,zeytinyagi|V
+cerkez-tavugu|çerkez tavuğu|meze|tavuk,ceviz,ekmek,sarimsak|nuts,gluten|
+topik|topik|meze|nohut,sogan,tahin,findik|sesame,nuts|V
+rus-salatasi|rus salatası|meze|patates,havuc,bezelye,yogurt|egg,dairy|V
+coban-salatasi|çoban salatası|salad|domates,salatalik,biber,sogan,maydanoz,zeytinyagi||V
+gavurdagi|gavurdağı salatası|salad|domates,ceviz,nar,sogan,pekmez|nuts|V
+mevsim-salata|mevsim salata|salad|marul,domates,salatalik,havuc||V
+roka-salatasi|roka salatası|salad|roka,peynir,limon|dairy|V
+beyaz-peynir|beyaz peynir,peynir tabağı|meze|peynir,zeytin|dairy|V
+kasar|kaşar,kaşar peyniri|meze|peynir|dairy|V
+sigara-mezesi|karışık meze,meze tabağı|meze|patlican,yogurt,nohut,peynir|dairy,sesame|V
+levrek-izgara|levrek ızgara|seafood|levrek,izgara,limon|fish|
+cipura-izgara|çipura ızgara|seafood|cipura,izgara,limon|fish|
+hamsi-tava|hamsi tava|seafood|hamsi,un,tava|fish,gluten|
+hamsi-pilav|hamsi pilavı|seafood|hamsi,pirinc|fish|
+somon|somon|seafood|balik,izgara|fish|
+alabalik|alabalık|seafood|balik,izgara,limon|fish|
+balik-ekmek|balık ekmek|wrap|balik,ekmek,sogan,marul|fish,gluten|
+kalamar-tava|kalamar tava|seafood|kalamar,un,tava|mollusc,gluten|
+karides-guvec|karides güveç|seafood|karides,peynir,domates,guvec|shellfish,dairy|
+karides-tava|karides tava|seafood|karides,sarimsak,tereyagi|shellfish,dairy|
+ahtapot-salatasi|ahtapot salatası|seafood|ahtapot,limon,zeytinyagi|mollusc|
+midye-tava|midye tava|seafood|midye,un,kizartma|mollusc,gluten|
+balik-buglama|balık buğulama|seafood|balik,domates,bugulama|fish|
+lufer|lüfer|seafood|balik,izgara|fish|
+istavrit|istavrit|seafood|balik,kizartma|fish|
+sardalya|sardalya|seafood|balik,izgara|fish|
+kofte-balik|karides ve midye tabağı,deniz ürünleri tabağı|seafood|deniz-urunleri,limon|shellfish,mollusc|
+baklava|baklava|dessert|yufka,fistik,tereyagi,seker|gluten,nuts,dairy|V
+fistikli-baklava|fıstıklı baklava|dessert|yufka,fistik,seker|gluten,nuts,dairy|V
+cevizli-baklava|cevizli baklava|dessert|yufka,ceviz,seker|gluten,nuts,dairy|V
+sutlu-nuriye|sütlü nuriye|dessert|yufka,sut,seker|gluten,dairy,nuts|V
+kunefe|künefe|dessert|kadayif,peynir,fistik,seker|gluten,dairy,nuts|V
+sekerpare|şekerpare|dessert|irmik,seker,findik|gluten,egg,nuts|V
+revani|revani|dessert|irmik,yumurta,seker,limon|gluten,egg|V
+tulumba|tulumba|dessert|un,yumurta,seker,kizartma|gluten,egg|V
+lokma|lokma|dessert|un,seker,kizartma|gluten|V
+halka-tatlisi|halka tatlısı|dessert|un,seker,kizartma|gluten|V
+sutlac|sütlaç|dessert|sut,pirinc,seker|dairy|V
+firin-sutlac|fırın sütlaç|dessert|sut,pirinc,seker,firin|dairy|V
+kazandibi|kazandibi|dessert|sut,seker,nisasta|dairy|V
+tavuk-gogsu|tavuk göğsü kazandibi,tavuk göğsü|dessert|sut,tavuk,seker|dairy|
+muhallebi|muhallebi|dessert|sut,seker,nisasta|dairy|V
+aşure|aşure|dessert|bugday,nohut,incir,kayisi,ceviz|nuts,gluten|V
+helva|irmik helvası,helva|dessert|irmik,seker,tereyagi,findik|gluten,dairy,nuts|V
+tahin-helvasi|tahin helvası|dessert|tahin,seker,susam|sesame|V
+kabak-tatlisi|kabak tatlısı|dessert|kabak,seker,tahin,ceviz|sesame,nuts|V
+ayva-tatlisi|ayva tatlısı|dessert|ayva,seker,kaymak|dairy|V
+incir-tatlisi|incir tatlısı|dessert|incir,seker,ceviz,kaymak|nuts,dairy|V
+dondurma-maras|maraş dondurması,dondurma|dessert|dondurma,sut|dairy|V
+lokum-tatli|lokum|dessert|lokum,seker,findik|nuts|V
+cay-demli|çay,demli çay|drink|cay|||V
+elma-cayi|elma çayı|drink|elma,seker|||V
+ada-cayi|adaçayı,ada çayı|drink|cay|||V
+turk-kahvesi-ic|türk kahvesi|drink|turk-kahvesi|||V
+filtre-kahve|filtre kahve|drink|kahve|||V
+sahlep|salep|drink|sut,seker,tarcin|dairy|V
+ayran-ic|ayran|drink|ayran,yogurt,tuz|dairy|V
+salgam-suyu|şalgam suyu,şalgam|drink|salgam|||V
+limonata-ic|limonata|drink|limonata,limon,seker|||V
+nar-suyu|nar suyu|drink|nar|||V
+portakal-suyu|portakal suyu,taze portakal suyu|drink|portakal|||V
+visne-suyu|vişne suyu|drink|visne,seker|||V
+kola-ic|kola,gazlı içecek|drink|kola|||V
+soda-ic|soda,maden suyu|drink|soda|||V
+su-ic|su,içme suyu|drink|su|||V
+boza|boza|drink|bugday,seker|gluten?|V
+raki-ic|rakı|alcohol|raki,anason|||A
+efes|efes,bira,fıçı bira|alcohol|bira|gluten|A
+sarap-ic|şarap,kırmızı şarap,beyaz şarap|alcohol|sarap|||A
+sicak-sarap|duble rakı,rakı balık|alcohol|raki||A
+ekmek-sepeti|ekmek sepeti,ekmek|bread|ekmek|gluten|V
+lavas-ekmek|lavaş|bread|lavas,un|gluten|V
+tereyagli-pilav|tereyağlı pilav|rice|pirinc,tereyagi|dairy|V
+yogurt-ic|yoğurt|side|yogurt|dairy|V
+tursu-tabagi|turşu|side|tursu,sirke|||V
+zeytinyagli-dolma|zeytinyağlı dolma|meze|biber,pirinc,zeytinyagi||V
+acili-sos|acı sos,acı|side|pul-biber,biber|||V
+sarimsakli-yogurt|sarımsaklı yoğurt|side|yogurt,sarimsak|dairy|V
+kofte-patates|patates kızartması,patates|side|patates,kizartma|||V
+mucver-ic|ıspanak mücver|veg|ispanak,yumurta,un|egg,gluten|V
+hasir-kebabi|ciğer şiş,ciğer|grill|ciger,sis,sogan||
+kokorec|kokoreç|wrap|kuzu,ekmek,baharat|gluten|
+islak-hamburger|ıslak hamburger|wrap|ekmek,kiyma,sarimsak,domates|gluten|
+tantuni|tantuni|wrap|dana,lavas,domates,biber,sogan|gluten|
+tost|tost,kaşarlı tost|wrap|ekmek,peynir|gluten,dairy|V
+sucuklu-tost|sucuklu tost,karışık tost|wrap|ekmek,sucuk,peynir|gluten,dairy|
+kumpir|kumpir|veg|patates,tereyagi,peynir,misir|dairy|V
+mantar-sote|mantar sote|veg|mantar,tereyagi,sarimsak|dairy|V
+sebze-guvec|sebze güveç|veg|patlican,biber,domates,guvec|V|V
+kuzu-kavurma|kuzu kavurma|stew|kuzu,kavurma,sogan||
+sac-kavurma|saç kavurma|stew|dana,biber,domates,sac||
+kebap-tabagi|kebap tabağı,karışık ızgara,karışık kebap|kebab|kuzu,tavuk,kofte,izgara||

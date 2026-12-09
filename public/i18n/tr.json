@@ -486,5 +486,21 @@
   "hotel.found_check": "Bulundu. İşareti kontrol edin, gerekirse dokunarak taşıyın.",
   "hotel.search_failed": "Arama şu an yapılamıyor (internet?). Haritaya dokunun.",
   "hotel.save": "Oteli kaydet",
-  "hotel.km_from": "Otelinize {km}"
+  "hotel.km_from": "Otelinize {km}",
+  "menu.title": "Menüyü çevir",
+  "menu.privacy": "Fotoğrafınız yalnızca bu telefonda okunur; hiçbir sunucuya gönderilmez.",
+  "menu.take": "Fotoğraf çek",
+  "menu.gallery": "Galeriden seç",
+  "menu.loading_ocr": "Yazı tanıma yükleniyor (yalnızca ilk seferde, yaklaşık 6 MB)…",
+  "menu.reading": "Menü okunuyor… %{p}",
+  "menu.done": "Bitti. Sonucu kontrol edin; fotoğraf yanlış okunmuş olabilir.",
+  "menu.failed": "Fotoğraf okunamadı. Aşağıya yemeğin adını yazın.",
+  "menu.recognised": "Okunan metin (düzeltebilirsiniz)",
+  "menu.again": "Yeniden çevir",
+  "menu.type_title": "Yemek adını yaz",
+  "menu.type_ph": "örn. iskender, mantı, künefe",
+  "menu.none": "Hiçbir şey tanınmadı. Daha net bir fotoğraf deneyin veya adı yazın.",
+  "menu.unknown": "Sözlüğümüzde yok",
+  "menu.guess": "tahmin",
+  "menu.allergen_note": "Genel bilgidir, garanti değildir. Alerjiniz veya diyetiniz varsa mutlaka personele sorun."
 }

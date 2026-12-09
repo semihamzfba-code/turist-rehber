@@ -1,0 +1,189 @@
+# id|turkish forms (comma)|en|de|ru|tr|pl|uk|ar|nl
+# --- meat, fish, dairy, eggs
+kuzu|kuzu|lamb|Lamm|баранина|kuzu eti|jagnięcina|баранина|لحم الضأن|lamsvlees
+dana|dana,biftek|beef|Rindfleisch|говядина|dana eti|wołowina|яловичина|لحم البقر|rundvlees
+tavuk|tavuk,piliç|chicken|Hähnchen|курица|tavuk eti|kurczak|курка|دجاج|kip
+hindi|hindi|turkey|Pute|индейка|hindi eti|indyk|індичка|ديك رومي|kalkoen
+kiyma|kıyma|minced meat|Hackfleisch|фарш|kıyma|mięso mielone|фарш|لحم مفروم|gehakt
+ciger|ciğer,ciger|liver|Leber|печень|ciğer|wątróbka|печінка|كبد|lever
+iskembe|işkembe,iskembe|tripe|Kutteln|рубец|işkembe|flaki|рубець|كرشة|pens
+sucuk|sucuk|spicy beef sausage|würzige Rindswurst|пряная говяжья колбаса|sucuk|pikantna kiełbasa wołowa|пікантна яловича ковбаса|سجق تركي حار|pittige rundworst
+pastirma|pastırma,pastirma|air-dried spiced beef|luftgetrocknetes gewürztes Rindfleisch|вяленая пряная говядина|pastırma|suszona przyprawiona wołowina|в'ялена пряна яловичина|لحم بقري مجفف بالتوابل|gedroogd gekruid rundvlees
+balik|balık,balik|fish|Fisch|рыба|balık|ryba|риба|سمك|vis
+levrek|levrek|sea bass|Wolfsbarsch|сибас|levrek|labraks|лаврак|قاروس|zeebaars
+cipura|çipura,cipura|sea bream|Dorade|дорада|çipura|dorada|дорада|دنيس|zeebrasem
+hamsi|hamsi|anchovy|Sardelle|анчоус|hamsi|sardela|анчоус|أنشوجة|ansjovis
+karides|karides|shrimp|Garnelen|креветки|karides|krewetki|креветки|روبيان|garnalen
+midye|midye|mussels|Muscheln|мидии|midye|małże|мідії|بلح البحر|mosselen
+kalamar|kalamar|squid|Tintenfisch|кальмар|kalamar|kalmar|кальмар|حبار|inktvis
+ahtapot|ahtapot|octopus|Oktopus|осьминог|ahtapot|ośmiornica|восьминіг|أخطبوط|octopus
+yogurt|yoğurt,yogurt|yogurt|Joghurt|йогурт|yoğurt|jogurt|йогурт|زبادي|yoghurt
+peynir|peynir|cheese|Käse|сыр|peynir|ser|сир|جبنة|kaas
+lor|lor|fresh curd cheese|Frischkäse (Quark)|свежий творожный сыр|lor peyniri|świeży twarożek|свіжий сир|جبنة لور الطرية|verse wrongel
+sut|süt,sut|milk|Milch|молоко|süt|mleko|молоко|حليب|melk
+tereyagi|tereyağı,tereyagi|butter|Butter|сливочное масло|tereyağı|masło|вершкове масло|زبدة|boter
+yumurta|yumurta|egg|Ei|яйцо|yumurta|jajko|яйце|بيض|ei
+krema|krema|cream|Sahne|сливки|krema|śmietana|вершки|قشطة|room
+# --- vegetables, legumes, grains
+patlican|patlıcan,patlican|eggplant|Aubergine|баклажан|patlıcan|bakłażan|баклажан|باذنجان|aubergine
+domates|domates|tomato|Tomate|помидор|domates|pomidor|помідор|طماطم|tomaat
+biber|biber|pepper|Paprika|перец|biber|papryka|перець|فلفل|paprika
+sogan|soğan,sogan|onion|Zwiebel|лук|soğan|cebula|цибуля|بصل|ui
+sarimsak|sarımsak,sarimsak|garlic|Knoblauch|чеснок|sarımsak|czosnek|часник|ثوم|knoflook
+salatalik|salatalık,salatalik,hıyar|cucumber|Gurke|огурец|salatalık|ogórek|огірок|خيار|komkommer
+maydanoz|maydanoz|parsley|Petersilie|петрушка|maydanoz|pietruszka|петрушка|بقدونس|peterselie
+nane|nane|mint|Minze|мята|nane|mięta|м'ята|نعناع|munt
+kabak|kabak|zucchini|Zucchini|кабачок|kabak|cukinia|кабачок|كوسا|courgette
+ispanak|ıspanak,ispanak|spinach|Spinat|шпинат|ıspanak|szpinak|шпинат|سبانخ|spinazie
+pirasa|pırasa,pirasa|leek|Lauch|лук-порей|pırasa|por|порей|كراث|prei
+havuc|havuç,havuc|carrot|Karotte|морковь|havuç|marchew|морква|جزر|wortel
+patates|patates|potato|Kartoffel|картофель|patates|ziemniak|картопля|بطاطس|aardappel
+lahana|lahana|cabbage|Kohl|капуста|lahana|kapusta|капуста|ملفوف|kool
+mantar|mantar|mushroom|Pilz|гриб|mantar|grzyb|гриб|فطر|champignon
+mercimek|mercimek|lentils|Linsen|чечевица|mercimek|soczewica|сочевиця|عدس|linzen
+nohut|nohut|chickpeas|Kichererbsen|нут|nohut|ciecierzyca|нут|حمص|kikkererwten
+fasulye|fasulye|beans|Bohnen|фасоль|fasulye|fasola|квасоля|فاصولياء|bonen
+bakla|bakla|broad beans|Saubohnen|бобы|bakla|bób|боби|فول|tuinbonen
+pirinc|pirinç,pirinc,pilav|rice|Reis|рис|pirinç|ryż|рис|أرز|rijst
+bulgur|bulgur|bulgur wheat|Bulgur|булгур|bulgur|kasza bulgur|булгур|برغل|bulgur
+un|un|flour|Mehl|мука|un|mąka|борошно|دقيق|bloem
+makarna|makarna,erişte|pasta|Nudeln|макароны|makarna|makaron|макарони|معكرونة|pasta
+ekmek|ekmek|bread|Brot|хлеб|ekmek|chleb|хліб|خبز|brood
+yufka|yufka,börek|thin pastry sheets|dünner Teig (Yufka)|тонкое тесто юфка|yufka|cienkie ciasto yufka|тонке тісто юфка|عجين رقيق (يوفكا)|dun bladerdeeg (yufka)
+irmik|irmik|semolina|Grieß|манная крупа|irmik|kasza manna|манна крупа|سميد|griesmeel
+nisasta|nişasta,nisasta|starch|Stärke|крахмал|nişasta|skrobia|крохмаль|نشا|zetmeel
+# --- nuts, seeds, fruit, sweet
+findik|fındık,findik|hazelnuts|Haselnüsse|фундук|fındık|orzechy laskowe|фундук|بندق|hazelnoten
+ceviz|ceviz|walnuts|Walnüsse|грецкие орехи|ceviz|orzechy włoskie|волоські горіхи|جوز|walnoten
+fistik|fıstık,fistik,antep fıstığı|pistachios|Pistazien|фисташки|Antep fıstığı|pistacje|фісташки|فستق حلبي|pistachenoten
+badem|badem|almonds|Mandeln|миндаль|badem|migdały|мигдаль|لوز|amandelen
+susam|susam|sesame|Sesam|кунжут|susam|sezam|кунжут|سمسم|sesam
+tahin|tahin|tahini (sesame paste)|Tahini (Sesampaste)|тахини (кунжутная паста)|tahin|tahini (pasta sezamowa)|тахіні (кунжутна паста)|طحينة|tahin (sesampasta)
+zeytin|zeytin|olives|Oliven|оливки|zeytin|oliwki|оливки|زيتون|olijven
+zeytinyagi|zeytinyağı,zeytinyagi|olive oil|Olivenöl|оливковое масло|zeytinyağı|oliwa z oliwek|оливкова олія|زيت الزيتون|olijfolie
+bal|bal|honey|Honig|мёд|bal|miód|мед|عسل|honing
+seker|şeker,seker|sugar|Zucker|сахар|şeker|cukier|цукор|سكر|suiker
+limon|limon|lemon|Zitrone|лимон|limon|cytryna|лимон|ليمون|citroen
+nar|nar|pomegranate|Granatapfel|гранат|nar|granat|гранат|رمان|granaatappel
+visne|vişne,visne|sour cherry|Sauerkirsche|вишня|vişne|wiśnia|вишня|كرز حامض|zure kers
+incir|incir|fig|Feige|инжир|incir|figa|інжир|تين|vijg
+kayisi|kayısı,kayisi|apricot|Aprikose|абрикос|kayısı|morela|абрикос|مشمش|abrikoos
+uzum|üzüm,uzum|grapes|Trauben|виноград|üzüm|winogrona|виноград|عنب|druiven
+karpuz|karpuz|watermelon|Wassermelone|арбуз|karpuz|arbuz|кавун|بطيخ أحمر|watermeloen
+kavun|kavun|melon|Melone|дыня|kavun|melon|диня|شمام|meloen
+portakal|portakal|orange|Orange|апельсин|portakal|pomarańcza|апельсин|برتقال|sinaasappel
+cikolata|çikolata,cikolata|chocolate|Schokolade|шоколад|çikolata|czekolada|шоколад|شوكولاتة|chocolade
+dondurma|dondurma|ice cream|Eis|мороженое|dondurma|lody|морозиво|بوظة|ijs
+sut-tatli|sütlü|milk-based|mit Milch|на молоке|sütlü|na mleku|на молоці|بالحليب|met melk
+# --- spices & drinks
+baharat|baharat|spices|Gewürze|специи|baharat|przyprawy|спеції|توابل|specerijen
+pul-biber|pul biber|chili flakes|Chiliflocken|хлопья чили|pul biber|płatki chili|пластівці чилі|رقائق الفلفل الحار|chilivlokken
+kimyon|kimyon|cumin|Kreuzkümmel|кумин|kimyon|kmin rzymski|кмин|كمون|komijn
+sumak|sumak|sumac|Sumach|сумах|sumak|sumak|сумах|سماق|sumak
+kekik|kekik|thyme / oregano|Thymian / Oregano|тимьян / орегано|kekik|tymianek / oregano|чебрець / орегано|زعتر|tijm / oregano
+tarcin|tarçın,tarcin|cinnamon|Zimt|корица|tarçın|cynamon|кориця|قرفة|kaneel
+anason|anason|aniseed|Anis|анис|anason|anyż|аніс|يانسون|anijs
+cay|çay,cay|tea|Tee|чай|çay|herbata|чай|شاي|thee
+kahve|kahve|coffee|Kaffee|кофе|kahve|kawa|кава|قهوة|koffie
+turk-kahvesi|türk kahvesi|Turkish coffee|Türkischer Kaffee|кофе по-турецки|Türk kahvesi|kawa po turecku|кава по-турецьки|قهوة تركية|Turkse koffie
+ayran|ayran|ayran (salted yogurt drink)|Ayran (gesalzenes Joghurtgetränk)|айран (солёный йогуртовый напиток)|ayran|ayran (słony napój jogurtowy)|айран (солоний йогуртовий напій)|عيران (مشروب لبن مملح)|ayran (gezouten yoghurtdrank)
+salgam|şalgam,salgam|turnip and carrot juice (salty)|salziger Rüben-Karotten-Saft|солёный сок из репы и моркови|şalgam|słony sok z rzepy i marchwi|солоний сік з ріпи та моркви|عصير اللفت والجزر المملح|zout raap-wortelsap
+serbet|şerbet,serbet|sweet fruit drink|süßes Fruchtgetränk|сладкий фруктовый напиток|şerbet|słodki napój owocowy|солодкий фруктовий напій|شراب حلو بالفواكه|zoete vruchtendrank
+limonata|limonata|lemonade|Limonade|лимонад|limonata|lemoniada|лимонад|عصير ليمون|limonade
+su|su|water|Wasser|вода|su|woda|вода|ماء|water
+soda|soda,maden suyu|sparkling water|Mineralwasser mit Kohlensäure|газированная вода|soda|woda gazowana|газована вода|مياه غازية|bruiswater
+kola|kola|cola|Cola|кола|kola|cola|кола|كولا|cola
+meyve-suyu|meyve suyu|fruit juice|Fruchtsaft|фруктовый сок|meyve suyu|sok owocowy|фруктовий сік|عصير فواكه|vruchtensap
+raki|rakı,raki|rakı (aniseed spirit, alcohol)|Rakı (Anisschnaps, Alkohol)|ракы (анисовая водка, алкоголь)|rakı|rakı (anyżówka, alkohol)|ракі (анісова горілка, алкоголь)|راقي (مشروب كحولي)|rakı (anijsbrandewijn, alcohol)
+bira|bira|beer (alcohol)|Bier (Alkohol)|пиво (алкоголь)|bira|piwo (alkohol)|пиво (алкоголь)|بيرة (كحول)|bier (alcohol)
+sarap|şarap,sarap|wine (alcohol)|Wein (Alkohol)|вино (алкоголь)|şarap|wino (alkohol)|вино (алкоголь)|نبيذ (كحول)|wijn (alcohol)
+# --- cooking methods and menu terms
+izgara|ızgara,izgara|grilled|gegrillt|на гриле|ızgara|z grilla|на грилі|مشوي على الجمر|gegrild
+kizartma|kızartma,kizartma,kızarmış|fried|frittiert|жареный|kızartma|smażone|смажене|مقلي|gebakken
+haslama|haşlama,haslama,haşlanmış|boiled|gekocht|варёный|haşlama|gotowane|варене|مسلوق|gekookt
+firin|fırın,firin,fırında|baked in the oven|im Ofen gebacken|запечённый|fırında|pieczone w piekarniku|запечене в духовці|مخبوز في الفرن|uit de oven
+kozlenmis|közlenmiş,kozlenmis,köz|roasted over embers|über Glut geröstet|обжаренный на углях|közlenmiş|pieczone na żarze|запечене на жару|مشوي على الجمر|geroosterd boven gloed
+bugulama|buğulama,bugulama|steamed|gedämpft|на пару|buğulama|gotowane na parze|на парі|مطهو على البخار|gestoomd
+tava|tava|pan-fried|in der Pfanne gebraten|жареный на сковороде|tava|smażone na patelni|смажене на сковороді|مقلي في المقلاة|uit de pan
+kavurma|kavurma|sautéed / braised in its own fat|angebraten / geschmort|обжаренный / тушёный|kavurma|podsmażone / duszone|підсмажене / тушковане|مقلي ومطهو|aangebraden / gesmoord
+dolma|dolma|stuffed|gefüllt|фаршированный|dolma|faszerowane|фаршировані|محشي|gevuld
+sarma|sarma|rolled (in leaves)|gerollt (in Blättern)|завёрнутый (в листья)|sarma|zawijane (w liściach)|загорнуте (в листя)|ملفوف|gerold (in bladeren)
+corba|çorba,corba|soup|Suppe|суп|çorba|zupa|суп|شوربة|soep
+tatli|tatlı,tatli|dessert|Nachtisch|десерт|tatlı|deser|десерт|حلوى|nagerecht
+icecek|içecek,icecek|drinks|Getränke|напитки|içecek|napoje|напої|مشروبات|dranken
+salata|salata|salad|Salat|салат|salata|sałatka|салат|سلطة|salade
+meze|meze|starter / small cold dish|Vorspeise / kleine kalte Speise|закуска / холодное блюдо|meze|przystawka / zimna zakąska|закуска / холодна страва|مقبلات|voorgerecht / koud hapje
+ana-yemek|ana yemek|main course|Hauptgericht|основное блюдо|ana yemek|danie główne|основна страва|الطبق الرئيسي|hoofdgerecht
+kahvalti|kahvaltı,kahvalti|breakfast|Frühstück|завтрак|kahvaltı|śniadanie|сніданок|فطور|ontbijt
+porsiyon|porsiyon|portion|Portion|порция|porsiyon|porcja|порція|حصة|portie
+yarim-porsiyon|yarım porsiyon|half portion|halbe Portion|половина порции|yarım porsiyon|pół porcji|півпорції|نصف حصة|halve portie
+acili|acılı,acili|spicy hot|scharf|острый|acılı|ostre|гостре|حار|pittig
+acisiz|acısız,acisiz|not spicy|nicht scharf|не острый|acısız|nieostre|не гостре|غير حار|niet pittig
+sade|sade|plain|natur|без добавок|sade|zwykłe|без добавок|سادة|puur
+karisik|karışık,karisik|mixed|gemischt|ассорти|karışık|mieszane|асорті|مشكل|gemengd
+ozel|özel,ozel|special|Spezial|особый|özel|specjalne|особливе|خاص|speciaal
+gunun-yemegi|günün yemeği|dish of the day|Tagesgericht|блюдо дня|günün yemeği|danie dnia|страва дня|طبق اليوم|gerecht van de dag
+menu|menü,menu|set menu|Menü|комплексное меню|menü|zestaw (menu)|комплексне меню|قائمة ثابتة|menu
+hesap|hesap|bill|Rechnung|счёт|hesap|rachunek|рахунок|الحساب|rekening
+servis|servis|service charge|Servicegebühr|плата за обслуживание|servis ücreti|opłata serwisowa|плата за обслуговування|رسوم الخدمة|bedieningsgeld
+kuver|kuver|cover charge (bread, table)|Gedeck (Brot, Tisch)|плата за столовый прибор|kuver|opłata za nakrycie|плата за столовий прилад|رسوم الجلوس|couvert
+ekstra|ekstra,ilave|extra|extra|дополнительно|ekstra|dodatkowo|додатково|إضافي|extra
+taze|taze|fresh|frisch|свежий|taze|świeże|свіже|طازج|vers
+gunluk|günlük,gunluk|of the day / fresh daily|tagesfrisch|ежедневно свежий|günlük|dnia / świeże codziennie|щоденно свіже|طازج يوميا|dagvers
+ev-yapimi|ev yapımı,ev yapimi|homemade|hausgemacht|домашний|ev yapımı|domowe|домашнє|منزلي|huisgemaakt
+adet|adet|piece|Stück|штука|adet|sztuka|штука|قطعة|stuk
+kilo|kilo,kg|kilogram (price per kg)|Kilogramm (Preis pro kg)|килограмм (цена за кг)|kilo|kilogram (cena za kg)|кілограм (ціна за кг)|كيلوغرام (السعر للكيلو)|kilogram (prijs per kg)
+et|et|meat|Fleisch|мясо|et|mięso|м'ясо|لحم|vlees
+sebze|sebze|vegetables|Gemüse|овощи|sebze|warzywa|овочі|خضروات|groenten
+meyve|meyve|fruit|Obst|фрукты|meyve|owoce|фрукти|فواكه|fruit
+deniz-urunleri|deniz ürünleri|seafood|Meeresfrüchte|морепродукты|deniz ürünleri|owoce morza|морепродукти|مأكولات بحرية|zeevruchten
+etli|etli|with meat|mit Fleisch|с мясом|etli|z mięsem|з м'ясом|باللحم|met vlees
+etsiz|etsiz|meatless|fleischlos|без мяса|etsiz|bez mięsa|без м'яса|بدون لحم|zonder vlees
+peynirli|peynirli|with cheese|mit Käse|с сыром|peynirli|z serem|з сиром|بالجبن|met kaas
+sogutma|soğuk|cold|kalt|холодный|soğuk|zimne|холодне|بارد|koud
+sicak|sıcak,sicak|hot (temperature)|heiß (Temperatur)|горячий|sıcak|gorące|гаряче|ساخن|warm
+kavrulmus|kavrulmuş|roasted|geröstet|обжаренный|kavrulmuş|prażone|смажене|محمص|geroosterd
+doner|döner,doner|rotating spit (döner)|Drehspieß (Döner)|вертел (дёнер)|döner|obracany rożen (kebab)|обертовий рожен (донер)|شاورما تركية|draaispit (döner)
+sis|şiş,sis|skewer|Spieß|шашлык (шампур)|şiş|szaszłyk|шашлик|سيخ|spies
+kofte|köfte,kofte|meatball / patty|Frikadelle / Hacksteak|котлета / тефтели|köfte|kotlet mielony / klopsik|котлета / тефтелі|كفتة|gehaktbal / gehaktschijf
+kebap|kebap,kebab|kebab (grilled or roasted meat)|Kebab (gegrilltes oder gebratenes Fleisch)|кебаб (мясо на гриле или огне)|kebap|kebab (mięso z grilla)|кебаб (м'ясо на грилі)|كباب|kebab (gegrild vlees)
+# --- more
+tuz|tuz|salt|Salz|соль|tuz|sól|сіль|ملح|zout
+karabiber|karabiber|black pepper|schwarzer Pfeffer|чёрный перец|karabiber|czarny pieprz|чорний перець|فلفل أسود|zwarte peper
+salca|salça,salca|tomato or pepper paste|Tomaten- oder Paprikamark|томатная или перечная паста|salça|koncentrat pomidorowy lub paprykowy|томатна або перцева паста|معجون الطماطم أو الفلفل|tomaten- of paprikapuree
+sirke|sirke|vinegar|Essig|уксус|sirke|ocet|оцет|خل|azijn
+tursu|turşu,tursu|pickles|eingelegtes Gemüse|маринованные овощи|turşu|kiszonki|квашені овочі|مخلل|ingemaakte groenten
+kuru|kuru|dried|getrocknet|сушёный|kuru|suszone|сушене|مجفف|gedroogd
+guvec|güveç,guvec|casserole (clay pot)|Auflauf (Tontopf)|запеканка (в глиняном горшке)|güveç|zapiekanka (w glinianym garnku)|запіканка (в глиняному горщику)|طاجن فخاري|ovenschotel (kleipot)
+tandir|tandır,tandir|slow-cooked in a tandoor-style oven|langsam im Tandır-Ofen gegart|медленно приготовленный в тандыре|tandır|długo pieczone w piecu tandır|довго приготовлене в тандирі|مطهو ببطء في التنور|langzaam gegaard in tandır-oven
+pekmez|pekmez|grape molasses|Traubensirup|виноградная патока|pekmez|melasa winogronowa|виноградна патока|دبس العنب|druivenstroop
+recel|reçel,recel|jam|Marmelade|варенье|reçel|dżem|варення|مربى|jam
+lokum|lokum|Turkish delight|Türkischer Honig (Lokum)|рахат-лукум|lokum|rachatłukum|рахат-лукум|راحة الحلقوم|Turks fruit
+kadayif|kadayıf,kadayif|shredded pastry|Engelshaar-Teig (Kadayıf)|тонкая вермишель из теста (кадаиф)|kadayıf|ciasto nitkowe (kadayıf)|тісто-вермішель (кадаїф)|كنافة|engelenhaar-deeg (kadayıf)
+seftali|şeftali,seftali|peach|Pfirsich|персик|şeftali|brzoskwinia|персик|خوخ|perzik
+elma|elma|apple|Apfel|яблоко|elma|jabłko|яблуко|تفاح|appel
+muz|muz|banana|Banane|банан|muz|banan|банан|موز|banaan
+cilek|çilek,cilek|strawberry|Erdbeere|клубника|çilek|truskawka|полуниця|فراولة|aardbei
+misir|mısır,misir|corn|Mais|кукуруза|mısır|kukurydza|кукурудза|ذرة|maïs
+bezelye|bezelye|peas|Erbsen|горох|bezelye|groszek|горошок|بازلاء|erwten
+turp|turp|radish|Rettich|редька|turp|rzodkiew|редька|فجل|radijs
+marul|marul|lettuce|Kopfsalat|салат-латук|marul|sałata|салат-латук|خس|sla
+roka|roka|arugula (rocket)|Rucola|руккола|roka|rukola|руккола|جرجير|rucola
+dereotu|dereotu|dill|Dill|укроп|dereotu|koperek|кріп|شبت|dille
+feslegen|fesleğen,feslegen|basil|Basilikum|базилик|fesleğen|bazylia|базилік|ريحان|basilicum
+kereviz|kereviz|celery|Sellerie|сельдерей|kereviz|seler|селера|كرفس|selderij
+hardal|hardal|mustard|Senf|горчица|hardal|musztarda|гірчиця|خردل|mosterd
+karnabahar|karnabahar|cauliflower|Blumenkohl|цветная капуста|karnabahar|kalafior|цвітна капуста|قرنبيط|bloemkool
+enginar|enginar|artichoke|Artischocke|артишок|enginar|karczoch|артишок|خرشوف|artisjok
+semizotu|semizotu|purslane|Portulak|портулак|semizotu|portulaka|портулак|رجلة|postelein
+yogurtlu|yoğurtlu,yogurtlu|with yogurt|mit Joghurt|с йогуртом|yoğurtlu|z jogurtem|з йогуртом|باللبن الزبادي|met yoghurt
+tuzlu|tuzlu|salty|salzig|солёный|tuzlu|słone|солоне|مالح|zout (hartig)
+tatli-lezzet|şekerli|sweetened|gesüßt|сладкий|şekerli|słodzone|солодке|محلى|gezoet
+lavas|lavaş,lavas|lavash flatbread|Lavash-Fladenbrot|лаваш|lavaş|lawasz|лаваш|خبز لواش|lavash-platbrood
+kuskus|kuskus|couscous|Couscous|кускус|kuskus|kuskus|кускус|كسكس|couscous
+kabuk|kabuk|crust / shell|Kruste / Schale|корочка / панцирь|kabuk|skórka / skorupa|скоринка / панцир|قشرة|korst / schaal
+bugday|buğday,bugday|wheat|Weizen|пшеница|buğday|pszenica|пшениця|قمح|tarwe
+ayva|ayva|quince|Quitte|айва|ayva|pigwa|айва|سفرجل|kweepeer
+bamya|bamya|okra|Okra|бамия|bamya|okra|окра|بامية|okra
+sac|saç,sac|saç (convex griddle)|Saç (gewölbte Backplatte)|саж (выпуклая сковорода)|saç|saç (wypukła blacha)|саж (опукла пательня)|صاج (صينية مقعرة)|saç (bolle bakplaat)
+kaymak|kaymak|clotted cream (kaymak)|Kaymak (dicke Sahne)|каймак (густые сливки)|kaymak|kajmak (gęsta śmietana)|каймак (густі вершки)|قيمر (قشطة)|kaymak (dikke room)

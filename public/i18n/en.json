@@ -486,5 +486,21 @@
   "hotel.found_check": "Found. Check the marker and move it by tapping if needed.",
   "hotel.search_failed": "Search is not available now (internet?). Tap the map instead.",
   "hotel.save": "Save hotel",
-  "hotel.km_from": "{km} from your hotel"
+  "hotel.km_from": "{km} from your hotel",
+  "menu.title": "Translate a menu",
+  "menu.privacy": "Your photo is read on this phone only. It is never sent to any server.",
+  "menu.take": "Take a photo",
+  "menu.gallery": "Choose from gallery",
+  "menu.loading_ocr": "Loading the text reader (first time only, about 6 MB)…",
+  "menu.reading": "Reading the menu… {p}%",
+  "menu.done": "Done. Check the result – photos can be misread.",
+  "menu.failed": "Could not read the photo. Type the dish name below instead.",
+  "menu.recognised": "Recognised text (you can correct it)",
+  "menu.again": "Translate again",
+  "menu.type_title": "Type a dish name",
+  "menu.type_ph": "e.g. iskender, mantı, künefe",
+  "menu.none": "Nothing recognised. Try a clearer photo or type the name.",
+  "menu.unknown": "Not in our dictionary",
+  "menu.guess": "best guess",
+  "menu.allergen_note": "General information, not a guarantee. If you have an allergy or follow a diet, always ask the staff."
 }

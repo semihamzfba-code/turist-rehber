@@ -486,5 +486,21 @@
   "hotel.found_check": "Gefunden. Marker prüfen und bei Bedarf durch Tippen verschieben.",
   "hotel.search_failed": "Suche gerade nicht möglich (Internet?). Tippen Sie auf die Karte.",
   "hotel.save": "Hotel speichern",
-  "hotel.km_from": "{km} vom Hotel"
+  "hotel.km_from": "{km} vom Hotel",
+  "menu.title": "Speisekarte übersetzen",
+  "menu.privacy": "Ihr Foto wird nur auf diesem Telefon gelesen. Es wird an keinen Server gesendet.",
+  "menu.take": "Foto aufnehmen",
+  "menu.gallery": "Aus Galerie wählen",
+  "menu.loading_ocr": "Texterkennung wird geladen (nur beim ersten Mal, ca. 6 MB) …",
+  "menu.reading": "Karte wird gelesen … {p} %",
+  "menu.done": "Fertig. Ergebnis prüfen – Fotos können falsch gelesen werden.",
+  "menu.failed": "Das Foto konnte nicht gelesen werden. Geben Sie unten den Gerichtnamen ein.",
+  "menu.recognised": "Erkannter Text (korrigierbar)",
+  "menu.again": "Erneut übersetzen",
+  "menu.type_title": "Gerichtnamen eingeben",
+  "menu.type_ph": "z. B. iskender, mantı, künefe",
+  "menu.none": "Nichts erkannt. Versuchen Sie ein schärferes Foto oder geben Sie den Namen ein.",
+  "menu.unknown": "Nicht in unserem Wörterbuch",
+  "menu.guess": "beste Vermutung",
+  "menu.allergen_note": "Allgemeine Angaben, keine Garantie. Bei Allergien oder Diäten fragen Sie bitte immer das Personal."
 }
