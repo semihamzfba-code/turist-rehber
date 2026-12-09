@@ -73,7 +73,7 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
 
 ## FAZ 9 – Kalite kontrol
-- [ ] Lighthouse (performans, erişilebilirlik, PWA) 90 üstü
-- [ ] Kırık link, eksik görsel, eksik çeviri taraması
-- [ ] DOGRULANACAK.md güncelle, son durumu ILERLEME.md'ye yaz
+- [x] Lighthouse (performans, erişilebilirlik, PWA) 90 üstü
+- [x] Kırık link, eksik görsel, eksik çeviri taraması
+- [x] DOGRULANACAK.md güncelle, son durumu ILERLEME.md'ye yaz
 - [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki

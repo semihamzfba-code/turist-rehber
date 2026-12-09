@@ -2,6 +2,7 @@
 // - every internal "#/route" link on every screen (all languages, all cities) must open a real screen
 // - every <img> must load; every file named in index.html, the manifest and the data must exist
 // - external links must be https, and target=_blank links must carry rel=noopener
+// LINK_LANGS=en limits the crawl to one language (CI); the full run covers all four.
 // - installability: manifest fields, 192/512/maskable icons, start_url inside scope, service worker controls the page
 import { createRequire } from 'node:module';
 import { existsSync, readFileSync } from 'node:fs';
@@ -55,7 +56,8 @@ async function screen(hash, where) {
 }
 
 const NOT_FOUND = { en: 'not found', de: 'nicht gefunden', ru: 'не найден', tr: 'bulunamadı' };
-for (const lang of ['en', 'de', 'ru', 'tr']) {
+const LANGS = (process.env.LINK_LANGS || 'en,de,ru,tr').split(',');
+for (const lang of LANGS) {
   for (const c of cities) {
     await ctx.addInitScript(([l, id]) => { try { localStorage.setItem('lang', l); localStorage.setItem('city', id); } catch {} }, [lang, c.id]);
     const queue = ['#/', '#/places', '#/routes', '#/more', '#/map', '#/search', '#/settings'];

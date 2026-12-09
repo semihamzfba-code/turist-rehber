@@ -23,3 +23,5 @@ jobs:
         run: node scripts/check-mobile.mjs dist
       - name: Offline test
         run: node scripts/check-offline.mjs
+      - name: Broken link / image / installability scan (English; full run is local)
+        run: LINK_LANGS=en node scripts/check-links.mjs dist
