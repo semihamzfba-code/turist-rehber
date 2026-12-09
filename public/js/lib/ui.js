@@ -5,6 +5,10 @@ import { isSponsored } from './sponsor.js';
 
 export const SECTIONS = [
   ['account', 'user', 'section.account', 'section.account.desc'],
+  ['now', 'sparkles', 'home.now', 'home.now.sub'],
+  ['events', 'calendar', 'section.events', 'section.events.desc'],
+  ['menu', 'camera', 'section.menu', 'section.menu.desc'],
+  ['hotel', 'building-2', 'section.hotel', 'section.hotel.desc'],
   ['routes', 'route', 'nav.routes', 'routes.desc'],
   ['nearby', 'locate-fixed', 'section.nearby', 'section.nearby.desc'],
   ['mine', 'star', 'section.mine', 'section.mine.desc'],
@@ -62,6 +66,7 @@ export function placeCard(p, lang, t, { compact = false, level = 3 } = {}) {
       <p class="oz">${esc(loc(p.ozet, lang))}</p>
       <span class="tags"><span class="badge">${esc(t('category.' + p.category))}</span><span class="badge ${p.entry?.fee === 'free' ? '' : 'warn'}">${esc(t('fee.' + p.entry?.fee))}</span></span>
       <span class="rate" data-rate="${esc(p.id)}" hidden></span>
+      ${p.coords ? `<span class="dist hdist" data-hkm="${p.coords[0]},${p.coords[1]}" hidden></span>` : ''}
       ${p.coords ? `<span class="dist" data-km="${p.coords[0]},${p.coords[1]}" hidden></span>` : ''}
     </span></a>`;
 }

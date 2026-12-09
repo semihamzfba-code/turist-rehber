@@ -251,3 +251,12 @@ details.acc summary .ic{margin-right:6px;color:var(--primary)}
 .rev-row{margin:10px 0}.rev-row .rb-l{font-weight:600}.rev-row .starpick{margin:4px 0}
 .rev textarea{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:var(--field);color:var(--text);margin-bottom:8px}
 .rev-c{border-top:1px solid var(--border);padding:8px 0}.rev-c p{margin:2px 0}
+
+.nowbtn{display:flex;align-items:center;gap:12px;margin:12px 0;padding:14px 16px;border-radius:14px;background:var(--primary,#0b6e8a);color:var(--primary-ink);text-decoration:none;min-height:56px}
+.nowbtn span{flex:1;min-width:0}.nowbtn b{display:block;font-size:1.0625rem}.nowbtn small{display:block;opacity:.9}.nowbtn .ic{width:24px;height:24px}
+.now-card{padding:10px}.now-card .why{margin:4px 0;font-weight:600}.now-card .btn{margin-top:8px}
+
+#hotel-fab{position:fixed;right:12px;bottom:calc(76px + env(safe-area-inset-bottom));z-index:30;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 16px;border-radius:24px;background:var(--accent);color:#1b2a30;font-weight:700;text-decoration:none;box-shadow:var(--shadow)}
+#hotel-fab[hidden]{display:none}#hotel-fab .ic{width:22px;height:22px}
+.hmap{height:300px;border-radius:12px;border:1px solid var(--border);margin:8px 0}
+.stack{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}

@@ -2,6 +2,7 @@
 import { esc } from '../util.js';
 import { icon } from '../lib/icons.js';
 import { loadCities } from '../data.js';
+import { loadLeaflet } from '../lib/leaflet.js';
 import { rest, rpc, isSignedIn, userEmail, uploadPhoto, deletePhoto } from '../lib/supa.js';
 import { bizCard } from './biz.js';
 import { levelText } from '../lib/biz.js';
@@ -234,13 +235,4 @@ async function toWebp(file, max = 1280, q = 0.78) {
   } catch { return null; }
 }
 
-let leaflet = null;
-function loadLeaflet() {
-  if (window.L) return Promise.resolve(window.L);
-  leaflet ||= new Promise((ok, no) => {
-    const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = new URL('../vendor/leaflet/leaflet.css', import.meta.url).href; document.head.appendChild(css);
-    const s = document.createElement('script'); s.src = new URL('../vendor/leaflet/leaflet.js', import.meta.url).href; s.onload = () => ok(window.L); s.onerror = no; document.head.appendChild(s);
-  });
-  return leaflet;
-}
 void tt;

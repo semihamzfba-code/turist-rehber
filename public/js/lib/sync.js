@@ -19,5 +19,6 @@ export async function pull() {
   const fav = merge(remote.yerler || [], favourites());
   const rt = merge(remote.rota || [], myRoute());
   try { localStorage.setItem('favs.v1', JSON.stringify(fav)); localStorage.setItem('myroute.v1', JSON.stringify(rt)); } catch { /* ignore */ }
+  import('./hotel.js').then((m) => m.pullHotel()).catch(() => {});
   return push();
 }
