@@ -131,5 +131,89 @@
   "license": "Pixabay Content License",
   "author": "ayingsalupan76",
   "title": "10325259"
+ },
+ "places/lara": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:MIRACLE_RESORT_HOTEL_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Jörg Fuhrmann (Intermerker)",
+  "title": "File:MIRACLE RESORT HOTEL 2.jpg"
+ },
+ "places/kemer": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Kemer_Antalya_T%C3%9CRK%C4%B0YE_-_panoramio_(11).jpg",
+  "license": "CC BY 3.0",
+  "author": "Emin Başar ÖZDEMİR",
+  "title": "File:Kemer Antalya TÜRKİYE - panoramio (11).jpg"
+ },
+ "places/kas": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Ka%C5%9F_Ak%C5%9Fam%C3%BCst%C3%BC_Manzaras%C4%B1.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Esginmurat",
+  "title": "File:Kaş Akşamüstü Manzarası.jpg"
+ },
+ "places/kaputas": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Kaputa%C5%9F_Plaj%C4%B1_(with_D5100).jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Alexander van Loon",
+  "title": "File:Kaputaş Plajı (with D5100).jpg"
+ },
+ "food/piyaz": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Piyaz_(details).jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "E4024",
+  "title": "File:Piyaz (details).jpg"
+ },
+ "food/hibes": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Hybe_-_zemianska_k%C3%BAria_na_n%C3%A1mest%C3%AD.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Patrik Kunec",
+  "title": "File:Hybe - zemianska kúria na námestí.jpg"
+ },
+ "food/sis-kofte": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:%C5%9Ei%C5%9F_k%C3%B6fte_platter.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "E4024",
+  "title": "File:Şiş köfte platter.jpg"
+ },
+ "food/meze": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Meze,_Wiesbaden.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Gerda Arendt",
+  "title": "File:Meze, Wiesbaden.jpg"
+ },
+ "food/grilled-fish": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/canape-salmon-appetizer-crackers-2802/",
+  "license": "Pixabay Content License",
+  "author": "PublicDomainPictures",
+  "title": "2802"
+ },
+ "food/menemen": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Menemen_in_pan.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "FakirNL",
+  "title": "File:Menemen in pan.jpg"
+ },
+ "food/baklava": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Baklava_kymi_greece.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Mari Beika",
+  "title": "File:Baklava kymi greece.jpg"
+ },
+ "food/orange-juice": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/canape-salmon-appetizer-crackers-2802/",
+  "license": "Pixabay Content License",
+  "author": "PublicDomainPictures",
+  "title": "2802"
  }
 }

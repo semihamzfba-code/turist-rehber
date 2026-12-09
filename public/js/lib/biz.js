@@ -1,5 +1,5 @@
 // Partner businesses (restaurants and tours) from Supabase, with a saved copy for offline use. Fails soft.
-import { rest } from './supa.js';
+import { rest, lastStatus } from './supa.js';
 import { DEFAULT_LANG } from '../util.js';
 
 const CACHE = 'biz.cache.v1';
@@ -14,11 +14,15 @@ const active = (b, today = new Date().toISOString().slice(0, 10)) => b.aktif !==
 /** { list, cached } – list of active businesses, newest data when online, last saved copy otherwise. */
 export async function loadBusinesses() {
   if (mem) return mem;
-  const live = await rest('isletmeler?select=*&aktif=eq.true&order=sira.asc,ad.asc');
+  // If the tables do not exist yet (SQL not run), remember that for two hours instead of failing on every screen.
+  let missingAt = 0;
+  try { missingAt = Number(localStorage.getItem('biz.missing')) || 0; } catch { /* ignore */ }
+  const live = Date.now() - missingAt < 2 * 3600 * 1000 ? null : await rest('isletmeler?select=*&aktif=eq.true&order=sira.asc,ad.asc');
   if (Array.isArray(live)) {
     try { localStorage.setItem(CACHE, JSON.stringify({ at: Date.now(), list: live })); } catch { /* ignore */ }
     mem = { list: live.filter((b) => active(b)), cached: false };
   } else {
+    if (lastStatus === 404 && Date.now() - missingAt >= 2 * 3600 * 1000) { try { localStorage.setItem('biz.missing', String(Date.now())); } catch { /* ignore */ } }
     const c = readCache();
     mem = { list: (c?.list || []).filter((b) => active(b)), cached: !!c };
   }

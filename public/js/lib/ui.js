@@ -31,7 +31,14 @@ const CAT_ICON = { history: 'landmark', nature: 'trees', beach: 'umbrella', muse
 
 /** Photo with a graceful placeholder: if the file is missing the <img> is removed and the tinted box with an icon stays. */
 export function photo(src, alt = '', cat = 'city', cls = '') {
-  return `<span class="ph ${cls}">${icon(CAT_ICON[cat] || 'image')}<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async"></span>`;
+  const m = /^img\/(\w+)\/(.+)\.webp$/.exec(src);
+  const have = !m || !HAVE || (HAVE[m[1]] || []).includes(m[2]);
+  return `<span class="ph ${cls}">${icon(CAT_ICON[cat] || 'image')}${have ? `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async">` : ''}</span>`;
+}
+let HAVE = null;
+/** Load the list of existing photos (img/manifest.json). Without it every photo is tried and a missing one is removed. */
+export async function loadImageManifest() {
+  try { const r = await fetch(new URL('../../img/manifest.json', import.meta.url)); if (r.ok) HAVE = await r.json(); } catch { /* optional */ }
 }
 export const placeImg = (id) => `img/places/${id}.webp`;
 export const foodImg = (id) => `img/food/${id}.webp`;

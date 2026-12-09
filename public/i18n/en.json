@@ -404,5 +404,6 @@
   "acct.b2": "Member-only discounts at partner businesses (short code)",
   "acct.privacy_link": "Privacy policy",
   "acct.admin": "Admin panel",
-  "acct.synced": "Favourites and routes are synced."
+  "acct.synced": "Favourites and routes are synced.",
+  "more.credits": "Photo credits and licences"
 }

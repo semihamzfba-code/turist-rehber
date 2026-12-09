@@ -15,7 +15,19 @@ function walk(dir, base = dir) {
   });
 }
 
+/** List of photos that exist, so the app never requests a missing image (no 404s in the console). */
+export function writeImageManifest() {
+  const out = {};
+  for (const kind of ['places', 'food', 'cities']) {
+    const d = path.join(src, 'img', kind);
+    try { out[kind] = readdirSync(d).filter((f) => f.endsWith('.webp')).map((f) => f.slice(0, -5)).sort(); } catch { out[kind] = []; }
+  }
+  writeFileSync(path.join(src, 'img', 'manifest.json'), JSON.stringify(out));
+  return out;
+}
+
 export function build() {
+  writeImageManifest();
   rmSync(out, { recursive: true, force: true });
   mkdirSync(out, { recursive: true });
   cpSync(src, out, { recursive: true });

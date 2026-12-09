@@ -69,15 +69,18 @@ export async function signOut() {
   store(null);
 }
 
+export let lastStatus = 0; // HTTP status of the last rest() call (0 = network error)
+
 /** PostgREST call. Returns parsed JSON, or null on any failure (offline, missing table, no permission). */
 export async function rest(path, { method = 'GET', body, prefer, signal } = {}) {
   try {
     await ensureFresh();
     const r = await fetch(`${SUPABASE_URL}/rest/v1/${path}`, { method, signal, headers: headers({ 'Content-Type': 'application/json', ...(prefer ? { Prefer: prefer } : {}) }), body: body === undefined ? undefined : JSON.stringify(body), keepalive: method === 'POST' && JSON.stringify(body || '').length < 60000 });
+    lastStatus = r.status;
     if (!r.ok) return null;
     const txt = await r.text();
     return txt ? JSON.parse(txt) : [];
-  } catch { return null; }
+  } catch { lastStatus = 0; return null; }
 }
 
 export async function rpc(name, args = {}) {

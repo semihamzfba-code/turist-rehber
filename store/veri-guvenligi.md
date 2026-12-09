@@ -1,5 +1,7 @@
 # Google Play – "Veri güvenliği" formu cevap taslağı
 
+> **GÜNCELLEME (Faz 11):** İsteğe bağlı üyelik eklendi (Supabase). Bu belgenin aşağıdaki "Hayır/yok" cevapları **üyelik açıldıktan sonra geçerli değildir**. Play Console'da şunları işaretleyin: *Kişisel bilgiler → E-posta adresi* (toplanıyor; uygulama işlevi/hesap yönetimi için; üçüncü tarafla paylaşılmıyor, işleyici: Supabase), *Kişisel bilgiler → Ad* (isteğe bağlı), *Uygulama etkinliği → Diğer eylemler* (anonim işletme tıklama sayaçları). Veri silme: uygulama içinde Daha fazla → Üyelik → "Hesabımı ve verilerimi sil"; Play'in istediği "hesap silme" URL'si olarak gizlilik politikası sayfası kullanılabilir. "Uygulama erişimi": giriş isteğe bağlı, tüm özellikler girişsiz de kullanılabilir. Supabase kurulumu yapılmadıkça uygulama hiçbir veri toplamaz.
+
 > Taslak: Gerçek form Play Console'da sorulur. Aşağıdaki cevaplar uygulamanın **bugünkü** davranışına göre yazıldı (Faz 6). Yeni özellik (analitik, giriş, reklam, ödeme) eklenirse yeniden gözden geçirin. Hukuki bağlayıcı değildir; son kararı siz verirsiniz.
 
 ## Uygulamanın veriyle ilgili gerçek davranışı

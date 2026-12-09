@@ -3,7 +3,7 @@ import { startRouter } from './router.js';
 import { esc } from './util.js';
 import * as prefs from './lib/prefs.js';
 import { onCityChange } from './data.js';
-import { skeleton, watchImages } from './lib/ui.js';
+import { skeleton, watchImages, loadImageManifest } from './lib/ui.js';
 import { consumeAuthHash } from './lib/supa.js';
 
 const views = {
@@ -79,6 +79,7 @@ async function render(route, { focus = true } = {}) {
 
 async function boot() {
   watchImages();
+  await loadImageManifest();
   prefs.apply();
   prefs.watchSystem();
   await initLang();
