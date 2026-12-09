@@ -2,9 +2,9 @@
 
 - **Tarih:** 2026-12-09
 - **Son biten madde:** Faz 9 ölçümleri tamam – Lighthouse (mobil, yerel): ana ekranlar performans 98–100, erişilebilirlik 100, en iyi uygulamalar 100, SEO 100; harita ekranı performans 87–91, erişilebilirlik 96. Kırık link/görsel/PWA taraması (1596 ekran, 4 dil × 7 şehir) ve çeviri taraması temiz
-- **Şu an yapılan:** Faz 9 sonu – PR, birleştirme
+- **Şu an yapılan:** Hiçbiri – Faz 1–9 tamam
 - **Sıradaki adım:** Tüm fazlar bitti; "BENDEN BEKLENEN" maddeleri (hesaplar, anahtarlar, gerçek bilgiler) sizde
-- **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (canlı; son birleşen: Faz 8, PR #8 – 7 şehir)
+- **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (canlı; son birleşen: Faz 9, PR #9)
 
 ## Faz özeti
 - Faz 9: Lighthouse düzeltmeleri (başlık sırası, geç yüklenen Leaflet CSS/kitaplıkları, tek şehirlik yer detayı, CSS harita işaretçileri), `check-translations.mjs` (npm test içinde), `check-links.mjs` (kırık link/görsel/kurulabilirlik; CI'da yalnız İngilizce). Mekan fotoğrafı yok, dış bağlantılar elle kontrol edilmeli (`DOGRULANACAK.md`).
@@ -29,6 +29,7 @@
 - İstenirse "bu fiyat makul mü" için sayısal TRY aralıkları: güncel ve doğrulanmış veriyle siz verirseniz `fairprice.json`'a eklerim.
 
 ## Bilinen sorunlar
+- (Çözüldü 2026-12-09) Yerler listesi ve anasayfa kartlarında özetin ilk cümlesi "6. yüzyıl" gibi sıra sayılarında kesiliyordu (kartta yalnızca "6" görünüyordu); `firstSentence` yardımcısı + birim testi + mobil testte kart metni denetimi eklendi.
 - Mekan fotoğrafı yok (telifsiz/kendi görsellerimiz olmadığı için); kendi/lisanslı fotoğraf sağlanırsa eklenir.
 - Harita ekranı Lighthouse performansı 87–91 (vektör harita motoru); Eski Şehir'de üst üste binen işaretçiler erişilebilirlikte 96'ya düşürüyor.
 - iOS simülatör derlemesi hiç doğrulanmadı (BENDEN BEKLENEN'e bakın).

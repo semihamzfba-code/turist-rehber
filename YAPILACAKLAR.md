@@ -76,4 +76,4 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] Lighthouse (performans, erişilebilirlik, PWA) 90 üstü
 - [x] Kırık link, eksik görsel, eksik çeviri taraması
 - [x] DOGRULANACAK.md güncelle, son durumu ILERLEME.md'ye yaz
-- [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
+- [x] Faz sonu: build + test, PR, main'e birleştirme, yayın linki

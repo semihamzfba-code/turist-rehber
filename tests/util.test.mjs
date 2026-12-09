@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { esc, loc, pickLang, formatDuration, osmLink } from '../public/js/util.js';
+import { esc, loc, pickLang, formatDuration, osmLink, firstSentence } from '../public/js/util.js';
 import { parseHash } from '../public/js/router.js';
 
 test('esc escapes HTML', () => assert.equal(esc('<a href="x">&\'</a>'), '&lt;a href=&quot;x&quot;&gt;&amp;&#39;&lt;/a&gt;'));
@@ -25,4 +25,12 @@ test('parseHash', () => {
   assert.deepEqual(parseHash(''), { name: 'home', params: [] });
   assert.deepEqual(parseHash('#/place/kaleici'), { name: 'place', params: ['kaleici'] });
   assert.deepEqual(parseHash('#/map?place=perge'), { name: 'map', params: [] });
+});
+
+test('firstSentence does not cut at ordinals or St.', () => {
+  assert.equal(firstSentence('Bir kilise. İkinci cümle.'), 'Bir kilise');
+  assert.equal(firstSentence("6. yüzyılda yapılan büyük kilise. Sonra cami oldu."), '6. yüzyılda yapılan büyük kilise');
+  assert.equal(firstSentence('Im 17. Jahrhundert gebaut. Danach Moschee.'), 'Im 17. Jahrhundert gebaut');
+  assert.equal(firstSentence('Only one sentence.'), 'Only one sentence');
+  assert.equal(firstSentence('No full stop'), 'No full stop');
 });

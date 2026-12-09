@@ -204,6 +204,11 @@ for (const lang of LANGS) {
       await cp.waitForTimeout(100);
       const o = await cp.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
       if (o > 0) problems.push(`${where}: horizontal overflow ${o}px`);
+      if (r === '' || r === 'places') {
+        // place cards show the first sentence of the summary: a stub like "6" means a sentence was cut at an ordinal
+        const stubs = await cp.evaluate(() => [...document.querySelectorAll('a.card:not(.tile)')].map((a) => a.querySelector('p')?.textContent.trim()).filter((x) => x !== undefined && x.length < 15));
+        if (stubs.length) problems.push(`${where}: card text too short: ${stubs.slice(0, 3).join(' | ')}`);
+      }
       if (cerr.length) problems.push(`${where}: console errors: ${cerr.slice(0, 2).join(' | ')}`);
       checked++;
     }
