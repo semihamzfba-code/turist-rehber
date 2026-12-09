@@ -28,7 +28,7 @@ a{color:var(--link)}
 .topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:8px;
   padding:8px 12px;padding-top:calc(8px + env(safe-area-inset-top));background:var(--primary);color:var(--primary-ink)}
 .brand{display:flex;align-items:center;gap:8px;color:inherit;text-decoration:none;font-weight:700;font-size:1.125rem;min-width:0}
-.brand span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.brand span:last-child{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.15;font-size:1rem}
 .brand-mark{color:var(--accent);font-size:1.5rem;line-height:1}
 .topbar .lang{margin-left:0}
 .iconbtn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin-left:auto;color:inherit;border-radius:50%}
@@ -139,3 +139,4 @@ ul.plain{padding-left:1.2em}
 .multi{white-space:pre-line}
 h3,summary,.btn,.chip,.badge{overflow-wrap:anywhere}
 .tile>span:last-child{min-width:0}
+[hidden]{display:none!important}

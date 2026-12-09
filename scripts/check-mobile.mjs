@@ -171,6 +171,16 @@ for (const lang of LANGS) {
   await page.waitForSelector('.leaflet-marker-icon', { timeout: 5000 }).catch(() => problems.push(`${lang}: map markers missing`));
   await page.waitForSelector('#map canvas', { timeout: 10000, state: 'attached' }).catch(() => problems.push(`${lang}: vector basemap canvas missing`));
   if (!(await page.locator('#map-note').isHidden())) problems.push(`${lang}: map fell back to raster tiles`);
+  // App shell (Capacitor) emulation: bundled map is read from memory, offline-download card is hidden, no service worker
+  if (lang === 'en') {
+    const native = await ctx.newPage();
+    await native.addInitScript(() => { window.Capacitor = { isNativePlatform: () => true }; });
+    native.on('pageerror', (e) => problems.push(`native shell: ${e}`));
+    await native.goto(`${base}#/map`);
+    await native.waitForSelector('#map canvas', { timeout: 15000, state: 'attached' }).catch(() => problems.push('native shell: bundled map did not render'));
+    if (await native.locator('#om-btn').isVisible()) problems.push('native shell: offline map card should be hidden');
+    await native.close();
+  }
   // Display settings: dark theme and large text apply, persist across reload and keep layout intact
   const baseFont = await page.evaluate(() => parseFloat(getComputedStyle(document.documentElement).fontSize));
   await page.goto(`${base}#/settings`);

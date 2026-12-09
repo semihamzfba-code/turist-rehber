@@ -80,7 +80,7 @@ async function boot() {
     render(current, { focus: false });
   });
   startRouter((r) => render(r));
-  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  if ('serviceWorker' in navigator && location.protocol !== 'file:' && !window.Capacitor?.isNativePlatform?.()) {
     navigator.serviceWorker.register('sw.js').catch(() => { /* offline support is optional */ });
   }
 }

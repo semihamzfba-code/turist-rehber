@@ -93,3 +93,11 @@ Biçim: `- [ ] [alan] bilgi — neden belirsiz — nasıl doğrulanır`. Doğrul
 - [ ] [open.er-api.com] Kullanıcının IP adresini gördüğü politikada yazıyor (Faz 3 maddesiyle bağlantılı)
 - [ ] [sponsorlu etiket] Reklam/sponsor işaretleme gereklilikleri (Türkiye Reklam Kurulu, AB tüketici kuralları) ilk gerçek sponsordan önce kontrol edilmeli
 - [ ] [affiliate] Ortaklık programlarının şartları (etiketleme, komisyon beyanı) program seçilince kontrol edilmeli
+
+## Faz 6 – Android
+- [ ] [Veri güvenliği cevabı] "Veri toplanmıyor" cevabı (IP adresinin döviz sorgusunda sunucuya ulaşması dahil) Play'in güncel tanımıyla teyit edilmeli; ayrıntı `store/veri-guvenligi.md`
+- [ ] [CI derlemesi] İmzalı/imzasız .aab yerelde (Android SDK 36, Gradle 8.14, JDK 21) derlendi ve imza doğrulandı; GitHub Actions üzerindeki ilk çalıştırma sonucu ILERLEME.md'de izlenmeli
+- [ ] [gerçek cihaz] Android uygulaması (WebView) gerçek telefonda denenmedi: konum izni istemi, harita (pakete gömülü), dış bağlantıların açılması, geri tuşu
+- [ ] [mağaza metinleri] Özellik listesi uygulamayla eşleşiyor (yayından önce yeniden kontrol); DE/RU/TR metinleri anadili konuşan biri tarafından okunmalı
+- [ ] [ekran görüntüleri] Play ekran görüntüleri tarayıcıda 360×640 @3x üretildi (gerçek cihaz görüntüsü değil); gerekirse gerçek telefonla yenilenebilir
+- [ ] [Play politikaları] Yeni kişisel hesaplar için "12 test kullanıcısı / 14 gün" koşulu Play'in güncel kurallarıyla teyit edilmeli

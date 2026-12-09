@@ -32,7 +32,7 @@ export async function render(el, route, { lang, t, stale }) {
     <h1>${esc(t('map.title'))}</h1>
     <div id="map" role="application" aria-label="${esc(t('map.title'))}"></div>
     <p class="foot" id="map-attr">${esc(t('map.attribution'))}</p>
-    <section class="card" aria-labelledby="om-h">
+    <section class="card" aria-labelledby="om-h"${offline.isNative() ? ' hidden' : ''}>
       <h2 id="om-h" style="margin-top:0">${esc(t('map.offline.title'))}</h2>
       <p id="om-text">${esc(t('map.offline.desc'))}</p>
       <progress id="om-progress" max="100" value="0" hidden aria-label="${esc(t('map.offline.title'))}"></progress>
