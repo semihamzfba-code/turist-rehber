@@ -1,0 +1,371 @@
+[
+  {
+    "id": "kaleici",
+    "category": "neighborhood",
+    "coords": [36.8855, 30.7050],
+    "duration": [2, 4],
+    "name": { "en": "Kaleiçi (Old Town)", "de": "Kaleiçi (Altstadt)", "ru": "Калеичи (Старый город)", "tr": "Kaleiçi" },
+    "summary": {
+      "en": "Antalya's walled old town: narrow lanes, restored Ottoman houses, small hotels, cafés and an old harbour below the cliffs. Roman, Byzantine, Seljuk and Ottoman layers sit side by side, so you can simply wander.",
+      "de": "Antalyas ummauerte Altstadt: enge Gassen, restaurierte osmanische Häuser, kleine Hotels, Cafés und ein alter Hafen unter den Klippen. Römische, byzantinische, seldschukische und osmanische Spuren liegen dicht beieinander – am besten einfach schlendern.",
+      "ru": "Старый город Антальи в крепостных стенах: узкие улочки, отреставрированные османские дома, небольшие отели, кафе и старая гавань под скалами. Римская, византийская, сельджукская и османская эпохи соседствуют рядом – здесь лучше просто гулять.",
+      "tr": "Antalya'nın surlarla çevrili eski şehri: dar sokaklar, restore edilmiş Osmanlı evleri, küçük oteller, kafeler ve falezlerin altında eski bir liman. Roma, Bizans, Selçuklu ve Osmanlı izleri yan yana; yürüyerek keşfetmek en iyisi."
+    },
+    "best_time": {
+      "en": "Early morning or evening, when it is cooler and the lanes are calm.",
+      "de": "Früh am Morgen oder am Abend – kühler und ruhiger.",
+      "ru": "Рано утром или вечером: прохладнее и спокойнее.",
+      "tr": "Sabah erken veya akşam; daha serin ve sakin."
+    },
+    "getting_there": {
+      "en": "Reachable on foot from the city centre. Cars are restricted in parts of the old town, so park outside the walls.",
+      "de": "Vom Stadtzentrum zu Fuß erreichbar. In Teilen der Altstadt ist der Autoverkehr eingeschränkt – parken Sie außerhalb der Mauern.",
+      "ru": "От центра города можно дойти пешком. В части старого города движение машин ограничено – паркуйтесь за стенами.",
+      "tr": "Şehir merkezinden yürüyerek ulaşılır. Eski şehrin bazı bölümlerinde araç girişi kısıtlıdır; aracı surların dışına bırakın."
+    },
+    "entry": {
+      "fee": "free",
+      "verified": false,
+      "note": {
+        "en": "Walking the streets is free. Individual museums, houses and boat trips from the harbour charge their own fees.",
+        "de": "Der Spaziergang durch die Gassen ist kostenlos. Einzelne Museen, Häuser und Bootsfahrten ab dem Hafen kosten extra.",
+        "ru": "Прогулка по улицам бесплатна. Отдельные музеи, дома и прогулки на лодке из гавани оплачиваются отдельно.",
+        "tr": "Sokaklarda yürümek ücretsizdir. Tek tek müzeler, evler ve limandan kalkan tekne turları ayrı ücretlidir."
+      }
+    },
+    "accessibility": {
+      "en": "Cobbled, uneven and sloping lanes – wheelchairs and pushchairs are difficult. Wear sturdy shoes.",
+      "de": "Kopfsteinpflaster, unebene und abschüssige Gassen – mit Rollstuhl oder Kinderwagen schwierig. Festes Schuhwerk tragen.",
+      "ru": "Булыжные, неровные улицы с уклонами – на коляске сложно. Надевайте удобную обувь.",
+      "tr": "Arnavut kaldırımlı, düzensiz ve eğimli sokaklar; tekerlekli sandalye ve bebek arabası için zor. Sağlam ayakkabı giyin."
+    }
+  },
+  {
+    "id": "hadrian-gate",
+    "category": "history",
+    "coords": [36.8873, 30.7088],
+    "duration": [0.25, 0.5],
+    "name": { "en": "Hadrian's Gate (Üçkapılar)", "de": "Hadrianstor (Üçkapılar)", "ru": "Ворота Адриана (Учкапылар)", "tr": "Hadrian Kapısı (Üçkapılar)" },
+    "summary": {
+      "en": "A marble triumphal gate with three arches, built in the 2nd century AD in honour of the Roman emperor Hadrian's visit. It is the classic entrance to Kaleiçi, flanked by city-wall towers.",
+      "de": "Ein marmornes Triumphtor mit drei Bögen aus dem 2. Jahrhundert n. Chr., errichtet zu Ehren des Besuchs von Kaiser Hadrian. Der klassische Eingang nach Kaleiçi, flankiert von Türmen der Stadtmauer.",
+      "ru": "Мраморная триумфальная арка с тремя проёмами, построенная во II веке н. э. в честь визита римского императора Адриана. Классический вход в Калеичи, по бокам – башни городской стены.",
+      "tr": "MS 2. yüzyılda Roma İmparatoru Hadrianus'un ziyareti onuruna yapılmış, üç kemerli mermer bir zafer takı. Kaleiçi'nin klasik girişidir; iki yanında sur kuleleri bulunur."
+    },
+    "best_time": {
+      "en": "Morning for photos without crowds; evening when it is lit.",
+      "de": "Morgens für Fotos ohne Andrang; abends, wenn es beleuchtet ist.",
+      "ru": "Утром – для снимков без толпы; вечером – при подсветке.",
+      "tr": "Kalabalıksız fotoğraf için sabah; aydınlatıldığı akşam saatleri."
+    },
+    "getting_there": {
+      "en": "On the edge of the old town, a short walk from the clock tower area and the main street.",
+      "de": "Am Rand der Altstadt, wenige Gehminuten vom Uhrturm und der Hauptstraße.",
+      "ru": "На границе старого города, в нескольких минутах ходьбы от Часовой башни и главной улицы.",
+      "tr": "Eski şehrin kenarında, Saat Kulesi çevresinden ve ana caddeden kısa bir yürüyüş mesafesi."
+    },
+    "entry": {
+      "fee": "free",
+      "verified": false,
+      "note": {
+        "en": "The gate stands in a public street and can be viewed freely.",
+        "de": "Das Tor steht an einer öffentlichen Straße und kann frei besichtigt werden.",
+        "ru": "Ворота стоят на общественной улице, осмотр свободный.",
+        "tr": "Kapı herkese açık bir caddede yer alır; serbestçe görülebilir."
+      }
+    },
+    "accessibility": {
+      "en": "Viewable from the street; the paving around it is old and uneven in places.",
+      "de": "Von der Straße aus zu sehen; der Belag ist stellenweise alt und uneben.",
+      "ru": "Виден с улицы; покрытие вокруг местами старое и неровное.",
+      "tr": "Sokaktan görülebilir; çevredeki zemin yer yer eski ve düzensizdir."
+    }
+  },
+  {
+    "id": "yivli-minare",
+    "category": "history",
+    "coords": [36.8847, 30.7062],
+    "duration": [0.25, 0.75],
+    "name": { "en": "Yivli Minaret", "de": "Yivli-Minarett (Gerilltes Minarett)", "ru": "Минарет Ивли (Рифлёный минарет)", "tr": "Yivli Minare" },
+    "summary": {
+      "en": "The fluted brick minaret from the Seljuk period (13th century) is the symbol of Antalya. It stands beside a mosque and a former dervish lodge in the heart of Kaleiçi.",
+      "de": "Das gerillte Backsteinminarett aus der Seldschukenzeit (13. Jahrhundert) ist das Wahrzeichen Antalyas. Es steht neben einer Moschee und einem ehemaligen Derwischkloster im Herzen von Kaleiçi.",
+      "ru": "Рифлёный кирпичный минарет сельджукской эпохи (XIII век) – символ Антальи. Он стоит рядом с мечетью и бывшей обителью дервишей в самом сердце Калеичи.",
+      "tr": "Selçuklu döneminden (13. yüzyıl) kalma yivli tuğla minare, Antalya'nın simgesidir. Kaleiçi'nin kalbinde, bir cami ve eski bir derviş tekkesinin yanında yer alır."
+    },
+    "best_time": {
+      "en": "Any time; the surroundings are quietest in the morning.",
+      "de": "Jederzeit; am ruhigsten ist es morgens.",
+      "ru": "В любое время; тише всего утром.",
+      "tr": "Her zaman; çevresi en sakin sabah saatlerindedir."
+    },
+    "getting_there": {
+      "en": "A few minutes' walk from Hadrian's Gate, inside the old town.",
+      "de": "Wenige Gehminuten vom Hadrianstor, innerhalb der Altstadt.",
+      "ru": "В нескольких минутах ходьбы от ворот Адриана, внутри старого города.",
+      "tr": "Hadrian Kapısı'ndan birkaç dakikalık yürüyüş, eski şehrin içinde."
+    },
+    "entry": {
+      "fee": "varies",
+      "verified": false,
+      "note": {
+        "en": "The minaret can be seen from outside. Part of the complex is an active mosque – see the etiquette notes before going in.",
+        "de": "Das Minarett ist von außen zu sehen. Ein Teil der Anlage ist eine aktive Moschee – beachten Sie vor dem Eintreten die Verhaltenshinweise.",
+        "ru": "Минарет можно осмотреть снаружи. Часть комплекса – действующая мечеть: перед входом ознакомьтесь с правилами поведения.",
+        "tr": "Minare dışarıdan görülebilir. Külliyenin bir bölümü ibadete açık camidir; girmeden önce görgü kurallarına bakın."
+      }
+    },
+    "accessibility": {
+      "en": "The outer area is mostly flat but paved with old stone; check access to the mosque yard locally.",
+      "de": "Der Außenbereich ist überwiegend eben, aber mit altem Stein gepflastert; Zugang zum Moscheehof vor Ort prüfen.",
+      "ru": "Территория снаружи в основном ровная, но вымощена старым камнем; доступ во двор мечети уточняйте на месте.",
+      "tr": "Dış alan çoğunlukla düz ama eski taşla döşelidir; cami avlusuna erişimi yerinde kontrol edin."
+    }
+  },
+  {
+    "id": "hidirlik-tower",
+    "category": "history",
+    "coords": [36.8828, 30.7035],
+    "duration": [0.25, 0.75],
+    "name": { "en": "Hıdırlık Tower", "de": "Hıdırlık-Turm", "ru": "Башня Хыдырлык", "tr": "Hıdırlık Kulesi" },
+    "summary": {
+      "en": "A round Roman-era tower at the edge of the cliffs on the south-west corner of Kaleiçi. It is a good spot for sea views and sunset, next to the park above the Mediterranean.",
+      "de": "Ein runder Turm aus römischer Zeit am Klippenrand im Südwesten von Kaleiçi. Gut für Meerblick und Sonnenuntergang, neben dem Park über dem Mittelmeer.",
+      "ru": "Круглая башня римской эпохи на краю скал в юго-западной части Калеичи. Хорошее место для видов на море и заката, рядом с парком над Средиземным морем.",
+      "tr": "Kaleiçi'nin güneybatı ucunda, falezlerin kenarında Roma dönemine ait yuvarlak bir kule. Deniz manzarası ve gün batımı için iyi bir nokta; Akdeniz'e bakan parkın hemen yanında."
+    },
+    "best_time": {
+      "en": "Late afternoon to sunset.",
+      "de": "Später Nachmittag bis Sonnenuntergang.",
+      "ru": "Поздний день – закат.",
+      "tr": "Geç öğleden sonra ile gün batımı arası."
+    },
+    "getting_there": {
+      "en": "A 10–15 minute walk through Kaleiçi from the harbour side, or along the park path.",
+      "de": "10–15 Gehminuten durch Kaleiçi vom Hafen aus oder über den Parkweg.",
+      "ru": "10–15 минут пешком через Калеичи от гавани или по парковой дорожке.",
+      "tr": "Limandan Kaleiçi'nin içinden veya park yolundan 10–15 dakikalık yürüyüş."
+    },
+    "entry": {
+      "fee": "varies",
+      "verified": false,
+      "note": {
+        "en": "The tower is easy to see from outside. Whether and when it can be entered is not confirmed – check locally.",
+        "de": "Der Turm ist von außen gut zu sehen. Ob und wann man hineinkann, ist nicht bestätigt – vor Ort prüfen.",
+        "ru": "Башню легко осмотреть снаружи. Можно ли и когда войти внутрь – не подтверждено, уточняйте на месте.",
+        "tr": "Kule dışarıdan rahatça görülür. İçeri girilip girilemeyeceği ve saatleri doğrulanmadı; yerinde kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Park paths are generally easier than the old town lanes, but there are steps and slopes nearby.",
+      "de": "Die Parkwege sind meist einfacher als die Altstadtgassen, in der Nähe gibt es aber Stufen und Steigungen.",
+      "ru": "Парковые дорожки обычно удобнее улочек старого города, но рядом есть ступени и уклоны.",
+      "tr": "Park yolları genelde eski şehir sokaklarından kolaydır; yakınlarda merdiven ve eğimler vardır."
+    }
+  },
+  {
+    "id": "antalya-museum",
+    "category": "museum",
+    "coords": [36.8863, 30.6808],
+    "duration": [1.5, 3],
+    "name": { "en": "Antalya Museum", "de": "Archäologisches Museum Antalya", "ru": "Музей Анталии", "tr": "Antalya Müzesi" },
+    "summary": {
+      "en": "One of Turkey's major archaeological museums, with statues, sarcophagi and finds from Perge, Aspendos and the surrounding region. A good rainy-day or midday-heat option and a helpful primer before visiting the ancient cities.",
+      "de": "Eines der bedeutenden archäologischen Museen der Türkei mit Statuen, Sarkophagen und Funden aus Perge, Aspendos und der Umgebung. Gut bei Regen oder Mittagshitze und eine hilfreiche Einführung vor den antiken Städten.",
+      "ru": "Один из крупных археологических музеев Турции: статуи, саркофаги и находки из Перге, Аспендоса и окрестностей. Хороший вариант в дождь или полуденную жару и полезное введение перед посещением античных городов.",
+      "tr": "Türkiye'nin önemli arkeoloji müzelerinden biri; Perge, Aspendos ve çevresinden heykeller, lahitler ve buluntular sergiler. Yağmurlu günler ve öğle sıcağı için iyi bir seçenek; antik kentlere gitmeden önce güzel bir hazırlık."
+    },
+    "best_time": {
+      "en": "Midday heat or a rainy day; arrive early to avoid tour groups.",
+      "de": "Mittagshitze oder Regentag; früh kommen, um Reisegruppen zu meiden.",
+      "ru": "В полуденную жару или в дождь; приходите пораньше, чтобы избежать туристических групп.",
+      "tr": "Öğle sıcağında veya yağmurlu günde; tur gruplarından kaçınmak için erken gidin."
+    },
+    "getting_there": {
+      "en": "On the western side of the city towards Konyaaltı. Reachable by taxi, local bus or the heritage tram – check current routes.",
+      "de": "Im Westen der Stadt Richtung Konyaaltı. Per Taxi, Stadtbus oder historischer Straßenbahn erreichbar – aktuelle Linien prüfen.",
+      "ru": "В западной части города в сторону Коньяалты. Добраться можно на такси, городском автобусе или ретро-трамвае – уточняйте актуальные маршруты.",
+      "tr": "Şehrin batısında, Konyaaltı yönünde. Taksi, şehir otobüsü veya nostaljik tramvayla ulaşılır; güncel hatları kontrol edin."
+    },
+    "entry": {
+      "fee": "paid",
+      "verified": false,
+      "note": {
+        "en": "A ticket is required. The price and closing day are not confirmed here – check the museum's official page or a museum pass.",
+        "de": "Eintrittskarte erforderlich. Preis und Ruhetag sind hier nicht bestätigt – offizielle Museumsseite oder Museumspass prüfen.",
+        "ru": "Нужен билет. Цена и выходной день здесь не подтверждены – проверьте официальную страницу музея или музейную карту.",
+        "tr": "Bilet gereklidir. Ücret ve kapalı olduğu gün burada doğrulanmadı; müzenin resmi sayfasına veya müze kartına bakın."
+      }
+    },
+    "accessibility": {
+      "en": "Modern building. Step-free access and lifts are not confirmed – ask the museum before you go.",
+      "de": "Modernes Gebäude. Stufenloser Zugang und Aufzüge sind nicht bestätigt – fragen Sie vorab beim Museum nach.",
+      "ru": "Современное здание. Безбарьерный доступ и лифты не подтверждены – уточните в музее заранее.",
+      "tr": "Modern bir bina. Basamaksız erişim ve asansör doğrulanmadı; gitmeden önce müzeye sorun."
+    }
+  },
+  {
+    "id": "upper-duden",
+    "category": "nature",
+    "coords": [36.9335, 30.7370],
+    "duration": [1, 2],
+    "name": { "en": "Upper Düden Waterfalls", "de": "Obere Düden-Wasserfälle", "ru": "Верхний водопад Дюден", "tr": "Yukarı Düden Şelalesi" },
+    "summary": {
+      "en": "The Düden stream tumbles through a shaded park north of the city, with paths along the water and a cool spot to escape summer heat. The lower falls drop into the sea on the Lara side.",
+      "de": "Der Düden-Bach stürzt in einem schattigen Park nördlich der Stadt herab, mit Wegen am Wasser und einem kühlen Ort gegen die Sommerhitze. Die unteren Fälle stürzen auf der Lara-Seite ins Meer.",
+      "ru": "Ручей Дюден падает каскадами в тенистом парке к северу от города, вдоль воды проложены дорожки – прохладное место в летнюю жару. Нижний водопад падает в море со стороны Лары.",
+      "tr": "Düden Çayı, şehrin kuzeyindeki gölgeli bir parkta akarak şelaleler oluşturur; suyun kenarında yürüyüş yolları ve yaz sıcağından kaçmak için serin bir köşe sunar. Aşağı şelale Lara tarafında denize dökülür."
+    },
+    "best_time": {
+      "en": "Morning or late afternoon; weekends can be busy with local families.",
+      "de": "Morgens oder später Nachmittag; am Wochenende kommen viele einheimische Familien.",
+      "ru": "Утром или поздно днём; в выходные много местных семей.",
+      "tr": "Sabah veya geç öğleden sonra; hafta sonları yerel ailelerle kalabalık olabilir."
+    },
+    "getting_there": {
+      "en": "About 10 km north of the centre. Taxi or city bus – check the current line; allow extra time in traffic.",
+      "de": "Rund 10 km nördlich des Zentrums. Taxi oder Stadtbus – aktuelle Linie prüfen; im Verkehr mehr Zeit einplanen.",
+      "ru": "Около 10 км к северу от центра. Такси или городской автобус – уточните актуальную линию; в пробках закладывайте запас времени.",
+      "tr": "Merkezin yaklaşık 10 km kuzeyinde. Taksi veya şehir otobüsü; güncel hattı kontrol edin, trafikte fazladan süre ayırın."
+    },
+    "entry": {
+      "fee": "varies",
+      "verified": false,
+      "note": {
+        "en": "Parks like this sometimes charge a small entry fee – not confirmed here, check at the gate.",
+        "de": "Parks wie dieser verlangen teils eine kleine Eintrittsgebühr – hier nicht bestätigt, am Eingang prüfen.",
+        "ru": "В подобных парках иногда берут небольшую плату за вход – здесь не подтверждено, уточните у входа.",
+        "tr": "Bu tür parklar bazen küçük bir giriş ücreti alır; burada doğrulanmadı, girişte kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Paths and steps near the water can be wet and slippery; wear shoes with grip.",
+      "de": "Wege und Stufen am Wasser können nass und rutschig sein; Schuhe mit Profil tragen.",
+      "ru": "Дорожки и ступени у воды могут быть мокрыми и скользкими; берите обувь с протектором.",
+      "tr": "Suyun yanındaki yollar ve basamaklar ıslak ve kaygan olabilir; tabanı tutuşlu ayakkabı giyin."
+    }
+  },
+  {
+    "id": "perge",
+    "category": "history",
+    "coords": [36.9609, 30.8537],
+    "duration": [2, 3],
+    "name": { "en": "Perge Ancient City", "de": "Antike Stadt Perge", "ru": "Античный город Перге", "tr": "Perge Antik Kenti" },
+    "summary": {
+      "en": "A major city of ancient Pamphylia east of Antalya. Walk the colonnaded main street, the Hellenistic city gate with its two towers, the large stadium and the baths. Much of the site is open and exposed.",
+      "de": "Eine bedeutende Stadt des antiken Pamphylien östlich von Antalya. Sie laufen über die Säulenstraße, durch das hellenistische Stadttor mit zwei Türmen, vorbei am großen Stadion und den Thermen. Das Gelände ist weitgehend offen und sonnig.",
+      "ru": "Крупный город античной Памфилии к востоку от Антальи. Колоннада главной улицы, эллинистические городские ворота с двумя башнями, большой стадион и термы. Территория в основном открытая, тени мало.",
+      "tr": "Antalya'nın doğusunda, antik Pamphylia'nın önemli şehirlerinden biri. Sütunlu ana cadde, iki kuleli Helenistik şehir kapısı, büyük stadyum ve hamamlar gezilir. Alanın büyük kısmı açık ve gölgesizdir."
+    },
+    "best_time": {
+      "en": "Right at opening or late afternoon in summer; bring water, a hat and sun protection.",
+      "de": "Im Sommer gleich zur Öffnung oder am späten Nachmittag; Wasser, Hut und Sonnenschutz mitnehmen.",
+      "ru": "Летом – сразу после открытия или поздно днём; возьмите воду, головной убор и солнцезащитный крем.",
+      "tr": "Yazın açılışta veya geç öğleden sonra; su, şapka ve güneş koruyucu alın."
+    },
+    "getting_there": {
+      "en": "About 15 km east of the city centre (Aksu district). Taxi, tour or a local bus/minibus towards Aksu – check current lines.",
+      "de": "Rund 15 km östlich des Zentrums (Bezirk Aksu). Taxi, Tour oder Stadtbus/Dolmuş Richtung Aksu – aktuelle Linien prüfen.",
+      "ru": "Около 15 км к востоку от центра (район Аксу). Такси, экскурсия или городской автобус/маршрутка в сторону Аксу – уточняйте актуальные линии.",
+      "tr": "Şehir merkezinin yaklaşık 15 km doğusunda (Aksu). Taksi, tur veya Aksu yönüne giden otobüs/dolmuş; güncel hatları kontrol edin."
+    },
+    "entry": {
+      "fee": "paid",
+      "verified": false,
+      "note": {
+        "en": "A ticket is required (a museum pass may apply). Price and opening hours are not confirmed here – check the official source.",
+        "de": "Eintrittskarte erforderlich (ggf. gilt ein Museumspass). Preis und Öffnungszeiten sind hier nicht bestätigt – offizielle Quelle prüfen.",
+        "ru": "Нужен билет (возможно, действует музейная карта). Цена и часы работы здесь не подтверждены – проверьте официальный источник.",
+        "tr": "Bilet gereklidir (müze kartı geçerli olabilir). Ücret ve çalışma saatleri burada doğrulanmadı; resmî kaynaktan kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Uneven ancient stone paving and long distances in the sun; difficult for wheelchairs and for people with limited mobility.",
+      "de": "Unebenes antikes Steinpflaster und lange Wege in der Sonne; für Rollstühle und eingeschränkte Mobilität schwierig.",
+      "ru": "Неровная античная каменная мостовая и длинные дистанции под солнцем; сложно для колясок и людей с ограниченной подвижностью.",
+      "tr": "Düzensiz antik taş zemin ve güneşte uzun mesafeler; tekerlekli sandalye ve hareket kısıtlılığı olanlar için zor."
+    }
+  },
+  {
+    "id": "aspendos",
+    "category": "history",
+    "coords": [36.9391, 31.1722],
+    "duration": [1.5, 2.5],
+    "name": { "en": "Aspendos Theatre", "de": "Theater von Aspendos", "ru": "Театр Аспендоса", "tr": "Aspendos Antik Tiyatrosu" },
+    "summary": {
+      "en": "A Roman theatre of the 2nd century AD, among the best preserved from antiquity, with its stage building still standing. A Roman aqueduct is also nearby. Concerts and performances are sometimes held here.",
+      "de": "Ein römisches Theater aus dem 2. Jahrhundert n. Chr., eines der am besten erhaltenen der Antike, mit noch stehendem Bühnenhaus. In der Nähe liegt auch ein römisches Aquädukt. Gelegentlich finden hier Konzerte und Aufführungen statt.",
+      "ru": "Римский театр II века н. э., один из лучше всего сохранившихся с античности: сценическое здание до сих пор стоит. Рядом – римский акведук. Иногда здесь проходят концерты и спектакли.",
+      "tr": "MS 2. yüzyıldan kalma, antik çağdan günümüze en iyi korunmuş Roma tiyatrolarından biri; sahne binası hâlâ ayakta. Yakınında bir Roma su kemeri de vardır. Zaman zaman konser ve gösteriler yapılır."
+    },
+    "best_time": {
+      "en": "Early morning or late afternoon; the stone seats get very hot in summer.",
+      "de": "Früh am Morgen oder am späten Nachmittag; die Steinsitze werden im Sommer sehr heiß.",
+      "ru": "Рано утром или поздно днём; каменные сиденья летом сильно нагреваются.",
+      "tr": "Sabah erken veya geç öğleden sonra; taş oturaklar yazın çok ısınır."
+    },
+    "getting_there": {
+      "en": "About 45 km east of Antalya. A tour, taxi or a rental car is easiest; public transport usually needs a change – check locally.",
+      "de": "Rund 45 km östlich von Antalya. Tour, Taxi oder Mietwagen sind am einfachsten; mit öffentlichen Verkehrsmitteln muss man meist umsteigen – vor Ort prüfen.",
+      "ru": "Около 45 км к востоку от Антальи. Проще всего – экскурсия, такси или аренда машины; на общественном транспорте обычно нужна пересадка – уточняйте на месте.",
+      "tr": "Antalya'nın yaklaşık 45 km doğusunda. Tur, taksi veya kiralık araç en kolayıdır; toplu taşımada genellikle aktarma gerekir, yerinde kontrol edin."
+    },
+    "entry": {
+      "fee": "paid",
+      "verified": false,
+      "note": {
+        "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
+        "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
+        "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Steep stone seating and uneven ground; the stage area is easier than the upper rows.",
+      "de": "Steile Steinränge und unebener Boden; der Bühnenbereich ist leichter zugänglich als die oberen Reihen.",
+      "ru": "Крутые каменные ряды и неровная земля; сцена доступнее, чем верхние ряды.",
+      "tr": "Dik taş basamaklar ve düzensiz zemin; sahne bölümü üst sıralara göre daha kolaydır."
+    }
+  },
+  {
+    "id": "konyaalti",
+    "category": "beach",
+    "coords": [36.8600, 30.6350],
+    "duration": [1, 4],
+    "name": { "en": "Konyaaltı Beach", "de": "Strand Konyaaltı", "ru": "Пляж Коньяалты", "tr": "Konyaaltı Plajı" },
+    "summary": {
+      "en": "A long pebble beach west of the centre with the Taurus mountains behind it. There are free stretches and organised sections with sunbeds, plus a promenade with cafés. Swimming conditions depend on the weather – follow the flag colours.",
+      "de": "Ein langer Kieselstrand westlich des Zentrums mit dem Taurusgebirge im Hintergrund. Es gibt freie Abschnitte und organisierte Bereiche mit Liegen sowie eine Promenade mit Cafés. Die Badebedingungen hängen vom Wetter ab – achten Sie auf die Flaggenfarben.",
+      "ru": "Длинный галечный пляж к западу от центра, на фоне гор Тавр. Есть свободные участки и организованные зоны с лежаками, а также набережная с кафе. Условия для купания зависят от погоды – следите за цветом флагов.",
+      "tr": "Merkezin batısında, arkasında Toros Dağları olan uzun çakıl bir plaj. Ücretsiz bölümler ve şezlonglu düzenli bölümler ile kafelerin bulunduğu bir yürüyüş yolu vardır. Yüzme koşulları havaya bağlıdır; bayrak renklerine uyun."
+    },
+    "best_time": {
+      "en": "Mornings in summer; evenings for the promenade and sunset.",
+      "de": "Im Sommer vormittags; abends für Promenade und Sonnenuntergang.",
+      "ru": "Летом – утром; вечером – для прогулки по набережной и заката.",
+      "tr": "Yazın sabah saatleri; yürüyüş yolu ve gün batımı için akşam."
+    },
+    "getting_there": {
+      "en": "West of the old town along the coast road. Taxi, local bus or the heritage tram towards the museum end – check current routes.",
+      "de": "Westlich der Altstadt an der Küstenstraße. Taxi, Stadtbus oder historische Straßenbahn zum Museumsende – aktuelle Linien prüfen.",
+      "ru": "К западу от старого города вдоль прибрежной дороги. Такси, городской автобус или ретро-трамвай в сторону музея – уточняйте актуальные маршруты.",
+      "tr": "Eski şehrin batısında sahil yolu boyunca. Taksi, şehir otobüsü veya müze yönündeki nostaljik tramvay; güncel hatları kontrol edin."
+    },
+    "entry": {
+      "fee": "varies",
+      "verified": false,
+      "note": {
+        "en": "Public stretches are free. Sunbed and umbrella areas charge fees that are not confirmed here.",
+        "de": "Öffentliche Abschnitte sind kostenlos. Liegen- und Schirmbereiche kosten extra; Preise sind hier nicht bestätigt.",
+        "ru": "Общественные участки бесплатны. За лежаки и зонтики берут плату, её размер здесь не подтверждён.",
+        "tr": "Halka açık bölümler ücretsizdir. Şezlong ve şemsiye alanları ücretlidir; ücretler burada doğrulanmadı."
+      }
+    },
+    "accessibility": {
+      "en": "The promenade is largely flat. The shore is pebbles, which is hard to cross with wheels; water shoes help.",
+      "de": "Die Promenade ist weitgehend eben. Der Strand besteht aus Kieseln und ist mit Rädern schwer zu queren; Wasserschuhe helfen.",
+      "ru": "Набережная в основном ровная. Берег галечный, на колёсах пересечь трудно; пригодятся коралловые тапочки.",
+      "tr": "Yürüyüş yolu büyük oranda düzdür. Kıyı çakıllıdır ve tekerlekle geçmek zordur; deniz ayakkabısı işe yarar."
+    }
+  }
+]
