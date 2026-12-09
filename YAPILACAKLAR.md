@@ -47,7 +47,7 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] Premium yer tutucusu: reklamsız ve çevrimdışı harita (ödeme sonra)
 - [x] Gizlilik politikası ve kullanım şartları (KVKK + GDPR, 4 dil), iletişim sayfası
 - [x] Çerezsiz, kişisel veri toplamayan basit ziyaret sayacı; yoksa hiç ekleme (karar: HİÇ EKLENMEDİ; gizlilik politikası "analiz yok" diyor, bkz. docs/SPONSOR_VE_ORTAKLIK.md)
-- [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
+- [x] Faz sonu: build + test, PR #5, main'e birleştirme, yayın linki
 
 ## FAZ 6 – Android (Google Play)
 - [ ] Capacitor ile Android projesi; uygulama adı, paket adı (com.YERTUTUCU.turistrehber), ikon, açılış ekranı

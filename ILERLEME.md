@@ -1,10 +1,10 @@
 # İLERLEME
 
 - **Tarih:** 2026-12-09
-- **Son biten madde:** Faz 5 maddeleri (sponsorlu mekan, işletme formu, ortaklık alanı, premium yer tutucu, gizlilik/şartlar/iletişim; sayaç eklenmedi)
-- **Şu an yapılan:** Faz 5 sonu – build + test, PR, birleştirme
+- **Son biten madde:** Faz 5 tamam (PR #5 birleşti) – (sponsorlu mekan, işletme formu, ortaklık alanı, premium yer tutucu, gizlilik/şartlar/iletişim; sayaç eklenmedi)
+- **Şu an yapılan:** Faz 6 – Android (Capacitor)
 - **Sıradaki adım:** Faz 6 – Android (Capacitor)
-- **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (canlı; son birleşen: Faz 4, PR #4)
+- **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (canlı; son birleşen: Faz 5, PR #5)
 
 ## Faz özeti
 - Faz 1 (PR #1): temel uygulama. Faz 2 (PR #2): 24 mekan, 9 rota, mevsim/kültür/güvenlik. Faz 3 (PR #3): döviz, bahşiş, acil durum, ulaşım, eczane.
