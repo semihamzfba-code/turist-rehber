@@ -10,9 +10,22 @@ function loadScript(src, globalName) {
   return new Promise((resolve, reject) => {
     const s = document.createElement('script');
     s.src = src;
+    s.async = false; // download in parallel, but run in the order they were added (Leaflet before its plugins)
     s.onload = () => resolve(window[globalName]);
     s.onerror = () => reject(new Error(`failed to load ${src}`));
     document.head.appendChild(s);
+  });
+}
+
+function loadCss(href) {
+  if (document.querySelector(`link[href="${href}"]`)) return Promise.resolve();
+  return new Promise((resolve) => {
+    const l = document.createElement('link');
+    l.rel = 'stylesheet';
+    l.href = href;
+    l.onload = resolve;
+    l.onerror = resolve; // a missing stylesheet must not block the map script
+    document.head.appendChild(l);
   });
 }
 
@@ -46,6 +59,12 @@ export async function render(el, route, { lang, t, stale }) {
   const $ = (s) => el.querySelector(s);
   let map = null;
   let alive = true;
+  // Let the page paint first, then fetch the heavy map libraries in parallel (they run in order).
+  await new Promise((r) => requestAnimationFrame(() => setTimeout(r, 0)));
+  const libs = Promise.all([loadScript(vendor('leaflet/leaflet.js'), 'L'), loadCss(vendor('leaflet/leaflet.css'))]);
+  const vec = city.pmtiles ? Promise.all([loadScript(vendor('pmtiles/pmtiles.js'), 'pmtiles'), loadScript(vendor('protomaps-leaflet/protomaps-leaflet.js'), 'protomapsL')]) : null;
+  libs.catch(() => {});
+  vec?.catch(() => {});
 
   // Offline map controls
   const btn = $('#om-btn');
@@ -82,7 +101,7 @@ export async function render(el, route, { lang, t, stale }) {
 
 
   try {
-    const L = await loadScript(vendor('leaflet/leaflet.js'), 'L');
+    const [L] = await libs;
     if (stale()) { alive = false; return () => {}; }
     const [min, max] = [city.bounds[0], city.bounds[1]];
     map = L.map('map', { zoomControl: true, zoomAnimation: false, fadeAnimation: false, markerZoomAnimation: false, minZoom: 8, maxZoom: 18, maxBounds: [[min[0] - 0.3, min[1] - 0.3], [max[0] + 0.3, max[1] + 0.3]] })
@@ -90,7 +109,7 @@ export async function render(el, route, { lang, t, stale }) {
 
     let baseOk = false;
     if (city.pmtiles) try {
-      const [pm, pl] = await Promise.all([loadScript(vendor('pmtiles/pmtiles.js'), 'pmtiles'), loadScript(vendor('protomaps-leaflet/protomaps-leaflet.js'), 'protomapsL')]);
+      const [pm, pl] = await vec;
       const archive = (await offline.offlineArchive(pm.PMTiles)) || new pm.PMTiles(offline.MAP_URL);
       await archive.getHeader(); // fails (404 / network) if the archive is unreachable
       pl.leafletLayer({ url: archive, flavor: isDark() ? 'dark' : 'light', lang, maxDataZoom: 14, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, <a href="https://protomaps.com">Protomaps</a>' }).addTo(map);
@@ -106,7 +125,9 @@ export async function render(el, route, { lang, t, stale }) {
     const markers = new Map();
     const mapped = places.filter((p) => p.coords);
     for (const p of mapped) {
-      const m = L.marker(p.coords, { title: loc(p.name, lang), alt: loc(p.name, lang) }).addTo(map);
+      // A CSS pin (no image files): a 44px touch target and no separate shadow image.
+      const m = L.marker(p.coords, { title: loc(p.name, lang), icon: L.divIcon({ className: 'pin', html: '<span></span>', iconSize: [44, 44], iconAnchor: [22, 40], popupAnchor: [0, -34] }) }).addTo(map);
+      m.getElement()?.setAttribute('aria-label', loc(p.name, lang));
       m.bindPopup(`<a href="#/place/${esc(p.id)}"><strong>${esc(loc(p.name, lang))}</strong></a>`);
       markers.set(p.id, m);
     }

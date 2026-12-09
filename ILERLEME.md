@@ -1,13 +1,14 @@
 # İLERLEME
 
 - **Tarih:** 2026-12-09
-- **Son biten madde:** Faz 8 içeriği tamam – çok şehirli yapı + İstanbul, Kapadokya, Bodrum, Fethiye/Ölüdeniz, İzmir/Efes, Pamukkale (her biri: mekan, rota, yemek, mevsim, kültür, güvenlik, pratik, ulaşım, acil durum, adil fiyat)
-- **Şu an yapılan:** Faz 8 sonu – commit, PR, birleştirme
-- **Sıradaki adım:** Faz 9 – kalite kontrol (Lighthouse, kırık link/görsel/çeviri taraması)
-- **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (canlı; son birleşen: Faz 6, PR #6)
+- **Son biten madde:** Faz 9 ölçümleri tamam – Lighthouse (mobil, yerel): ana ekranlar performans 98–100, erişilebilirlik 100, en iyi uygulamalar 100, SEO 100; harita ekranı performans 87–91, erişilebilirlik 96. Kırık link/görsel/PWA taraması (1596 ekran, 4 dil × 7 şehir) ve çeviri taraması temiz
+- **Şu an yapılan:** Faz 9 sonu – PR, birleştirme
+- **Sıradaki adım:** Tüm fazlar bitti; "BENDEN BEKLENEN" maddeleri (hesaplar, anahtarlar, gerçek bilgiler) sizde
+- **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (canlı; son birleşen: Faz 8, PR #8 – 7 şehir)
 
 ## Faz özeti
-- Faz 8: çok şehirli veri yapısı (`cities.json`, `data.js` şehir seçimi, ortak `shared` dosyaları, anasayfada şehir seçici, mekan kimlikleri tüm şehirlerde tekil); 6 yeni şehir toplam 55 mekan/18 rota. Yerelde `build`, `test`, mobil test (572 ekran, her şehir için ayrı geçiş) ve çevrimdışı harita testi geçti. Antalya dışı şehirlerde harita OSM raster; yayın linki PR birleşince yazılacak.
+- Faz 9: Lighthouse düzeltmeleri (başlık sırası, geç yüklenen Leaflet CSS/kitaplıkları, tek şehirlik yer detayı, CSS harita işaretçileri), `check-translations.mjs` (npm test içinde), `check-links.mjs` (kırık link/görsel/kurulabilirlik; CI'da yalnız İngilizce). Mekan fotoğrafı yok, dış bağlantılar elle kontrol edilmeli (`DOGRULANACAK.md`).
+- Faz 8: çok şehirli veri yapısı (`cities.json`, `data.js` şehir seçimi, ortak `shared` dosyaları, anasayfada şehir seçici, mekan kimlikleri tüm şehirlerde tekil); 6 yeni şehir toplam 55 mekan/18 rota. Yerelde `build`, `test`, mobil test (572 ekran, her şehir için ayrı geçiş) ve çevrimdışı harita testi geçti. Antalya dışı şehirlerde harita OSM raster; PR #8 ile main'e birleşti, canlıda.
 - Faz 1 (PR #1): temel uygulama. Faz 2 (PR #2): 24 mekan, 9 rota, mevsim/kültür/güvenlik. Faz 3 (PR #3): döviz, bahşiş, acil durum, ulaşım, eczane.
 - Faz 7: `ios/` Capacitor projesi, ikon/açılış ekranı, konum izni metni, `ios.yml` (imzasız simülatör derlemesi), `ios-release.yml` (hesap gerekli, denenmedi), `IOS.md`.
 - Faz 6: Android projesi (`android/`), `.github/workflows/android.yml` (imzalı .aab, yalnızca GitHub Secrets), ikon/açılış ekranı, `store/` (4 dil metin, 20 ekran görüntüsü, 4 öne çıkan grafik, Veri güvenliği taslağı, test davetleri), `ANDROID.md`.
@@ -28,5 +29,7 @@
 - İstenirse "bu fiyat makul mü" için sayısal TRY aralıkları: güncel ve doğrulanmış veriyle siz verirseniz `fairprice.json`'a eklerim.
 
 ## Bilinen sorunlar
-- Mekan fotoğrafı yok (telifsiz/kendi görsellerimiz olmadığı için); Faz 9 taramasında ele alınacak.
+- Mekan fotoğrafı yok (telifsiz/kendi görsellerimiz olmadığı için); kendi/lisanslı fotoğraf sağlanırsa eklenir.
+- Harita ekranı Lighthouse performansı 87–91 (vektör harita motoru); Eski Şehir'de üst üste binen işaretçiler erişilebilirlikte 96'ya düşürüyor.
+- iOS simülatör derlemesi hiç doğrulanmadı (BENDEN BEKLENEN'e bakın).
 - Kurşunlu Şelalesi ve Tünektepe için koordinat bilinmediğinden haritada işaretli değil.

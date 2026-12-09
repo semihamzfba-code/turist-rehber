@@ -8,12 +8,17 @@ const CATS = ['history', 'nature', 'beach', 'museum', 'neighborhood', 'town', 'a
 export async function render(el, route, ctx) {
   const city = await defaultCity();
   if (route.name === 'place') {
+    // Look in the current city first (one small file); only if the place is not there, search the others.
     // A saved place may belong to another city: switch to that city (quietly) so map links work.
+    const id = route.params[0];
+    const here = await loadCityFile(city, 'places');
+    if (ctx.stale()) return;
+    if (here.some((x) => x.id === id)) return detail(el, here, id, ctx);
     const all = await loadAllPlaces();
     if (ctx.stale()) return;
-    const hit = all.find((x) => x.id === route.params[0]);
+    const hit = all.find((x) => x.id === id);
     if (hit && hit.city !== city) setCity(hit.city, { silent: true });
-    return detail(el, all, route.params[0], ctx);
+    return detail(el, all, id, ctx);
   }
   const places = await loadCityFile(city, 'places');
   if (ctx.stale()) return;
@@ -33,7 +38,7 @@ function list(el, places, { lang, t }) {
         <a class="card" href="#/place/${esc(p.id)}">
           ${isSponsored(p) ? `<span class="badge sponsor">${esc(t('sponsor.label'))}</span>` : ''}<span class="badge">${esc(t('category.' + p.category))}</span>
           <span class="badge ${p.entry.fee === 'free' ? '' : 'warn'}">${esc(t('fee.' + p.entry.fee))}</span>
-          <h3>${esc(loc(p.name, lang))}</h3>
+          <h2 class="ct">${esc(loc(p.name, lang))}</h2>
           <p>${esc(loc(p.summary, lang).split('. ')[0])}.</p>
         </a>`).join('')}</div>`;
     el.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => { cat = b.dataset.cat; draw(); el.querySelector(`.chip[data-cat="${cat}"]`).focus(); }));
