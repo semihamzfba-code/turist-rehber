@@ -34,6 +34,8 @@ for (const lang of LANGS) {
   await ctx.route(/tile\.openstreetmap\.org/, (r) => r.abort());
   // Fake rates (test-only numbers, not real) so the converter can be exercised hermetically.
   let rateMode = 'ok';
+  await ctx.route(/supabase\.co/, (r) => r.fulfill({ json: [] }));
+  await ctx.route(/open-meteo\.com/, (r) => r.fulfill({ json: r.request().url().includes('marine') ? { current: { sea_surface_temperature: 18.2 } } : { current: { temperature_2m: 21.4, weather_code: 1, wind_speed_10m: 9.2 }, daily: { temperature_2m_max: [24.1], temperature_2m_min: [16.3], uv_index_max: [5.2] } } }));
   await ctx.route(/open\.er-api\.com/, (r) => (rateMode === 'ok'
     ? r.fulfill({ contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ result: 'success', base_code: 'EUR', time_last_update_unix: 1700000000, rates: { EUR: 1, TRY: 10, USD: 2, GBP: 0.5, RUB: 100 } }) })
     : r.abort()));
@@ -61,7 +63,7 @@ for (const lang of LANGS) {
         if (fs < minFont) small.push(`${el.tagName.toLowerCase()}(${fs}px): ${n.textContent.trim().slice(0, 30)}`);
       }
       const wide = [...document.querySelectorAll('main *, header *, nav *')].filter((e) => {
-        if (e.closest('.leaflet-container')) return false;
+        if (e.closest('.leaflet-container, .hscroll, .gallery, .overlay')) return false;
         const b = e.getBoundingClientRect();
         return b.width > 0 && (b.right > innerWidth + 1 || b.left < -1);
       }).slice(0, 3).map((e) => e.tagName.toLowerCase() + '.' + e.className);
@@ -92,8 +94,8 @@ for (const lang of LANGS) {
   }
   // Phrase overlay opens and closes
   await page.goto(`${base}#/phrases`);
-  await page.waitForSelector('.phrase button');
-  await page.click('.phrase button');
+  await page.waitForSelector('.pcard-phrase .show');
+  await page.click('.pcard-phrase .show');
   if (!(await page.$('.overlay'))) problems.push(`${lang}: phrase overlay did not open`);
   await page.keyboard.press('Escape');
   if (await page.$('.overlay')) problems.push(`${lang}: phrase overlay did not close`);
@@ -160,7 +162,7 @@ for (const lang of LANGS) {
   await page.goto(`${base}#/places`);
   await page.reload(); // data files are cached per page load
   await page.waitForSelector('.badge.sponsor');
-  if ((await page.locator('a.card').first().getAttribute('href')) !== '#/place/perge') problems.push(`${lang}: sponsored place not listed first`);
+  if ((await page.locator('a.pcard').first().getAttribute('href')) !== '#/place/perge') problems.push(`${lang}: sponsored place not listed first`);
   await page.goto(`${base}#/place/perge`);
   await page.waitForSelector('.badge.sponsor');
   if (!(await page.$('a[rel~="sponsored"][href="https://partner.example/book"]'))) problems.push(`${lang}: partner link missing`);
@@ -206,8 +208,8 @@ for (const lang of LANGS) {
       if (o > 0) problems.push(`${where}: horizontal overflow ${o}px`);
       if (r === '' || r === 'places') {
         // place cards show the first sentence of the summary: a stub like "6" means a sentence was cut at an ordinal
-        const stubs = await cp.evaluate(() => [...document.querySelectorAll('a.card:not(.tile)')].map((a) => a.querySelector('p')?.textContent.trim()).filter((x) => x !== undefined && x.length < 15));
-        if (stubs.length) problems.push(`${where}: card text too short: ${stubs.slice(0, 3).join(' | ')}`);
+        const stubs = await cp.evaluate(() => [...document.querySelectorAll('a.pcard:not(.mini) .oz')].map((p) => p.textContent.trim()).filter((x) => x.length < 25));
+        if (stubs.length) problems.push(`${where}: card summary too short: ${stubs.slice(0, 3).join(' | ')}`);
       }
       if (cerr.length) problems.push(`${where}: console errors: ${cerr.slice(0, 2).join(' | ')}`);
       checked++;

@@ -15,13 +15,25 @@ function walk(dir, base = dir) {
   });
 }
 
+/** List of photos that exist, so the app never requests a missing image (no 404s in the console). */
+export function writeImageManifest() {
+  const out = {};
+  for (const kind of ['places', 'food', 'cities']) {
+    const d = path.join(src, 'img', kind);
+    try { out[kind] = readdirSync(d).filter((f) => f.endsWith('.webp')).map((f) => f.slice(0, -5)).sort(); } catch { out[kind] = []; }
+  }
+  writeFileSync(path.join(src, 'img', 'manifest.json'), JSON.stringify(out));
+  return out;
+}
+
 export function build() {
+  writeImageManifest();
   rmSync(out, { recursive: true, force: true });
   mkdirSync(out, { recursive: true });
   cpSync(src, out, { recursive: true });
   const files = walk(out).filter((f) => f !== 'sw.js').sort();
   // Large map archive is excluded from the precache; users can save it from the map screen.
-  const precache = files.filter((f) => !f.endsWith('.pmtiles'));
+  const precache = files.filter((f) => !f.endsWith('.pmtiles') && !f.startsWith('img/')); // photos are cached when first viewed
   const hash = createHash('sha256');
   for (const f of files) { hash.update(f); hash.update(readFileSync(path.join(out, f))); }
   const version = hash.digest('hex').slice(0, 12);

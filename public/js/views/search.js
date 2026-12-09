@@ -27,6 +27,8 @@ export async function render(el, _route, { lang, t, stale }) {
       return list.length ? `<h2>${esc(t(key))}</h2>${list.map((r) => `<a class="card" href="${esc(r.href)}"><h3>${esc(r.title)}</h3>${r.sub ? `<p>${esc(r.sub)}</p>` : ''}</a>`).join('')}` : '';
     }).join('');
   }
+  const q0 = new URLSearchParams((location.hash.split('?')[1]) || '').get('q');
+  if (q0) input.value = q0;
   input.addEventListener('input', draw);
   draw();
   input.focus({ preventScroll: true });

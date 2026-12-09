@@ -126,3 +126,14 @@ Biçim: `- [ ] [alan] bilgi — neden belirsiz — nasıl doğrulanır`. Doğrul
 - [ ] [mekan fotoğrafı] Uygulamada mekan fotoğrafı yok (telifsiz/kendi görselimiz olmadığı için); eksik görsel taraması bu yüzden boş geçer. Kendi çektiğiniz veya lisansı belli fotoğraflar eklenirse `alt` metniyle birlikte kullanılmalı
 - [ ] [dış bağlantılar] Dış bağlantıların (OSM, resmî siteler) canlı olup olmadığı otomatik denetlenmez (testler ağsız çalışır); yayından önce elle tıklanıp kontrol edilmeli
 
+
+## Faz 10–12 eklemeleri
+- [ ] [kart özetleri ("ozet")] 79 yerin tek cümlelik özeti `summary` metninden kısaltılarak yazıldı; içerikte yeni bilgi yok ama tarihsel ifadeler ("6. yüzyıl", "Yedi Harika" vb.) kaynakla bir kez karşılaştırılmalı
+- [ ] [fotoğraflar] Görseller Wikimedia Commons/Pixabay aramasıyla otomatik seçildi; yanlış mekân/konu eşleşmesi olabilir. Her görsel `KAYNAKLAR.md`'de bağlantılı — özellikle tek tek gözle kontrol edilmeli, yanlışsa `public/img/...webp` silinir (uygulama yer tutucu gösterir)
+- [ ] [taksi ücreti] `public/data/taxi.json` boş: açılış ücreti, km ücreti, minimum ücret ve tarife tarihi resmî tarifeden (belediye/ticaret odası) doğrulanıp şehir başına girilmeli. Girilene kadar ekran kullanıcıdan rakamları ister, "resmî tarifeyi kontrol edin" aramasına bağlanır
+- [ ] [hava durumu] Open-Meteo tahmini yaklaşıktır; şehir merkezi koordinatı kullanılır (kıyı/dağ farkı yok). Deniz sıcaklığı her şehirde dönmeyebilir (iç bölge)
+- [ ] [döviz] Kurlar open.er-api.com'dan, bilgi amaçlı
+- [ ] [Supabase/üyelik] SQL çalıştırılmadan üyelik, önerilen restoran/tur ve yönetim paneli kapalı kalır. Çalıştırıldıktan sonra RLS politikaları (yalnızca aktif işletmeler herkese açık) test hesabıyla doğrulanmalı
+- [ ] [işletme bilgileri] Panelden girilen telefon/WhatsApp/fiyat/saat bilgileri işletmeyle teyit edilmeli; uygulama fiyatı "…'dan başlayan, tarihli" olarak gösterir
+- [ ] [hukuki] Gizlilik politikasının üyelik/Supabase bölümleri (GDPR/KVKK) avukat tarafından gözden geçirilmeli; Supabase veri bölgesi (proje bölgesi) politikaya yazılmadı — Dashboard → Project Settings'ten bakıp eklenmeli
+- [ ] [genel Pixabay görselleri] Köprülü Kanyon, Tünektepe, Gül Vadisi, Gümüşlük, Saklıkent, Fethiye (şehir), Kemeraltı ve Asansör için Wikimedia hız sınırına takıldığından Pixabay'den genel sorgu görseli kondu; mekânı tam göstermeyebilir — değiştirilmeli

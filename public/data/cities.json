@@ -24,7 +24,13 @@
           32.0
         ]
       ],
-      "pmtiles": "map/antalya.pmtiles"
+      "pmtiles": "map/antalya.pmtiles",
+      "intro": {
+        "en": "Beaches, old town and ancient ruins on the Turkish Riviera.",
+        "de": "Strände, Altstadt und antike Ruinen an der Türkischen Riviera.",
+        "ru": "Пляжи, старый город и античные руины на Турецкой Ривьере.",
+        "tr": "Türk Rivierası'nda plajlar, eski şehir ve antik kentler."
+      }
     },
     {
       "id": "istanbul",
@@ -52,6 +58,12 @@
       "shared": {
         "phrases": "antalya",
         "tipping": "antalya"
+      },
+      "intro": {
+        "en": "Two continents, mosques, bazaars and the Bosphorus.",
+        "de": "Zwei Kontinente, Moscheen, Basare und der Bosporus.",
+        "ru": "Два континента, мечети, базары и Босфор.",
+        "tr": "İki kıta, camiler, çarşılar ve Boğaz."
       }
     },
     {
@@ -80,6 +92,12 @@
       "shared": {
         "phrases": "antalya",
         "tipping": "antalya"
+      },
+      "intro": {
+        "en": "Fairy chimneys, cave hotels and sunrise balloons.",
+        "de": "Feenkamine, Höhlenhotels und Ballons bei Sonnenaufgang.",
+        "ru": "Каминные скалы, пещерные отели и шары на рассвете.",
+        "tr": "Peribacaları, mağara oteller ve gün doğumunda balonlar."
       }
     },
     {
@@ -108,6 +126,12 @@
       "shared": {
         "phrases": "antalya",
         "tipping": "antalya"
+      },
+      "intro": {
+        "en": "Whitewashed harbour town, castle and calm bays.",
+        "de": "Weiße Hafenstadt, Burg und ruhige Buchten.",
+        "ru": "Белый портовый город, замок и тихие бухты.",
+        "tr": "Beyaz liman kasabası, kale ve sakin koylar."
       }
     },
     {
@@ -136,6 +160,12 @@
       "shared": {
         "phrases": "antalya",
         "tipping": "antalya"
+      },
+      "intro": {
+        "en": "Turquoise lagoon, paragliding and Lycian tombs.",
+        "de": "Türkisfarbene Lagune, Gleitschirmfliegen und lykische Gräber.",
+        "ru": "Бирюзовая лагуна, парапланы и ликийские гробницы.",
+        "tr": "Turkuaz lagün, yamaç paraşütü ve Likya mezarları."
       }
     },
     {
@@ -164,6 +194,12 @@
       "shared": {
         "phrases": "antalya",
         "tipping": "antalya"
+      },
+      "intro": {
+        "en": "Ephesus, the Aegean coast and a lively old bazaar.",
+        "de": "Ephesos, Ägäisküste und ein lebhafter Basar.",
+        "ru": "Эфес, берег Эгейского моря и оживлённый базар.",
+        "tr": "Efes, Ege kıyıları ve canlı bir tarihî çarşı."
       }
     },
     {
@@ -192,6 +228,12 @@
       "shared": {
         "phrases": "antalya",
         "tipping": "antalya"
+      },
+      "intro": {
+        "en": "White travertine terraces and the ancient spa city.",
+        "de": "Weiße Kalksinterterrassen und die antike Kurstadt.",
+        "ru": "Белые травертиновые террасы и античный город-курорт.",
+        "tr": "Beyaz travertenler ve antik kaplıca kenti."
       }
     }
   ]

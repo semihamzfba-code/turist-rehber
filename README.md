@@ -1,4 +1,4 @@
-# Antalya Rehberi / Antalya Guide
+# Türkiye Cep Rehberi
 
 Dört dilli (EN varsayılan, DE, RU, TR), internetsiz çalışabilen, hesap gerektirmeyen Antalya turist rehberi (PWA).
 A four-language (EN default, DE, RU, TR) offline-capable pocket guide to Antalya. No account, no cookies, no tracking.
@@ -37,3 +37,6 @@ Tek seferlik ayar: **Settings → Pages → Build and deployment → Source: Git
 - Uydurma mekan, puan, yorum, fiyat veya telefon yok. Google Haritalar verisi/yorumu/fotoğrafı kullanılmaz.
 - Emin olunmayan bilgi `DOGRULANACAK.md`'ye yazılır, uygulamada "yaklaşık / kontrol edin" olarak görünür.
 - Harita verisi © OpenStreetMap katkıda bulunanlar (ODbL); harita kütüphanesi Leaflet (BSD-2-Clause).
+
+## Üyelik, önerilen restoran/turlar ve yönetim paneli
+Supabase kurulumu, ilk admin e-postası, Google girişi ve panel kullanımı: [`supabase/README.md`](supabase/README.md). Veritabanı komutları: [`supabase/kurulum.sql`](supabase/kurulum.sql).

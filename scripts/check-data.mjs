@@ -47,6 +47,7 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
   for (const city of cities.cities) {
     const dir = city.id;
     loc(`${dir}: city name`, city.name);
+    loc(`${dir}: city intro`, city.intro);
     const [[s, w], [n, e]] = city.bounds;
     const FILES = ['places', 'routes', 'food', 'phrases', 'practical', 'season', 'culture', 'safety', 'tipping', 'fairprice', 'emergency', 'transport'];
     for (const [f, from] of Object.entries(city.shared || {})) {
@@ -79,7 +80,8 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
       if (typeof p.ortaklik_linki !== 'string' || (p.ortaklik_linki && !/^https:\/\//.test(p.ortaklik_linki))) err(`${w0}: ortaklik_linki must be "" or an https URL`);
       if (typeof p.coords_approx !== 'boolean') err(`${w0}: coords_approx must be boolean`);
       if (!Array.isArray(p.duration) || p.duration.length !== 2 || p.duration[0] > p.duration[1] || p.duration[0] <= 0) err(`${w0}: duration must be [minHours,maxHours]`);
-      for (const f of ['name', 'summary', 'best_time', 'getting_there', 'accessibility']) loc(`${w0}.${f}`, p[f]);
+      for (const f of ['name', 'summary', 'ozet', 'best_time', 'getting_there', 'accessibility']) loc(`${w0}.${f}`, p[f]);
+      for (const l of LANGS) if ((p.ozet?.[l] || '').length > 110) err(`${w0}.ozet.${l}: longer than 110 characters`);
       if (!p.entry || !FEES.includes(p.entry.fee)) err(`${w0}: entry.fee must be one of ${FEES}`);
       else {
         loc(`${w0}.entry.note`, p.entry.note);

@@ -1,3 +1,4 @@
+import { emojiIcon } from '../lib/ui.js';
 import { esc, loc } from '../util.js';
 import { defaultCity, loadCityFile } from '../data.js';
 
@@ -15,7 +16,7 @@ export async function render(el, _route, { lang, t, stale }) {
       <a class="btn secondary" href="https://www.openstreetmap.org/search?query=hospital" target="_blank" rel="noopener">${esc(t('emergency.hospital_osm'))}</a>
     </div>
     ${cards.map((c) => `<details class="acc" ${c.id === cards[0].id ? 'open' : ''}>
-      <summary><span aria-hidden="true">${esc(c.icon)}</span> ${esc(loc(c.title, lang))}</summary>
+      <summary>${emojiIcon(c.icon)} ${esc(loc(c.title, lang))}</summary>
       <div><p class="multi">${esc(loc(c.body, lang))}</p>${(c.links || []).map((l) => `<p><a class="btn secondary" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(loc(l.label, lang))}</a></p>`).join('')}
       ${c.verify ? `<span class="badge warn">${esc(t('common.verify'))}</span>` : ''}</div></details>`).join('')}
     <p class="note">${esc(t('emergency.disclaimer'))}</p>`;

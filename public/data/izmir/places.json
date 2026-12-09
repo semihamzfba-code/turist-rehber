@@ -23,6 +23,12 @@
       "ru": "Один из лучше всего сохранившихся древних городов Средиземноморья: библиотека Цельса, Большой театр, мраморная улица Куретов и террасные дома. Заложите минимум полдня; тени мало.",
       "tr": "Akdeniz'in en iyi korunmuş antik kentlerinden biri; Celsus Kütüphanesi, Büyük Tiyatro, mermer Kuretler Caddesi ve yamaç evleri. En az yarım gün ayırın; gölge azdır."
     },
+    "ozet": {
+      "en": "Remarkably preserved ancient city with the Library of Celsus and Great Theatre.",
+      "de": "Hervorragend erhaltene antike Stadt mit Celsusbibliothek und Großem Theater.",
+      "ru": "Прекрасно сохранившийся античный город с библиотекой Цельса и Большим театром.",
+      "tr": "İyi korunmuş antik kent; Celsus Kütüphanesi ve Büyük Tiyatro."
+    },
     "best_time": {
       "en": "Arrive at opening time or late afternoon to avoid cruise-ship crowds and midday heat.",
       "de": "Zur Öffnung oder am späten Nachmittag kommen, um Kreuzfahrtgruppen und Mittagshitze zu meiden.",
@@ -79,6 +85,12 @@
       "de": "Eine kleine Steinkapelle an einem bewaldeten Hang, die nach christlicher Überlieferung das letzte Zuhause Marias war. Sie ist ein Wallfahrtsort für Christen und wird auch von Muslimen besucht; verhalten Sie sich ruhig und respektvoll.",
       "ru": "Небольшая каменная часовня на лесистом склоне; по христианскому преданию, последний дом Марии. Место паломничества христиан, его посещают и мусульмане; ведите себя тихо и уважительно.",
       "tr": "Ormanlık bir yamaçta, Hristiyan geleneğine göre Meryem'in son evi olduğu söylenen küçük bir taş şapel. Hristiyanlar için hac yeridir, Müslümanlar da ziyaret eder; sessiz ve saygılı davranın."
+    },
+    "ozet": {
+      "en": "Small stone chapel on a wooded hill, held to be Mary's last home.",
+      "de": "Kleine Steinkapelle auf einem Waldhügel, nach Überlieferung Marias letztes Zuhause.",
+      "ru": "Небольшая каменная часовня на лесистом холме, по преданию последний дом Марии.",
+      "tr": "Ormanlık tepede küçük taş kilise; geleneğe göre Meryem'in son evi."
     },
     "best_time": {
       "en": "Morning, when it is quieter and cooler.",
@@ -137,6 +149,12 @@
       "ru": "Руины большой базилики VI века на холме Аясулук, по преданию возведённой над гробницей св. Иоанна; рядом мечеть Иса-бея и крепость Сельчука. Сельчук – спокойный городок и удобная база для Эфеса.",
       "tr": "Ayasuluk Tepesi'nde, geleneğe göre Aziz Yuhanna'nın mezarı üzerine yapılan altıncı yüzyıldan kalma büyük bir bazilikanın kalıntıları; yakında İsa Bey Camii ve Selçuk Kalesi. Selçuk sakin bir kasabadır ve Efes için iyi bir üstür."
     },
+    "ozet": {
+      "en": "Ruins of a sixth-century basilica over the traditional tomb of St John.",
+      "de": "Ruinen einer Basilika des 6. Jh. über dem überlieferten Grab des Johannes.",
+      "ru": "Руины базилики VI века над традиционной гробницей св. Иоанна.",
+      "tr": "Aziz Yuhanna'nın geleneksel mezarı üzerinde 6. yüzyıl bazilikası kalıntıları."
+    },
     "best_time": {
       "en": "Late afternoon for the view and light over the plain.",
       "de": "Später Nachmittag für Aussicht und Licht über der Ebene.",
@@ -193,6 +211,12 @@
       "de": "Die Stätte des Artemistempels, eines der sieben Weltwunder der Antike. Erhalten sind nur eine wieder aufgerichtete Säule und Fundamente, doch der Ort ist leicht erreichbar und schnell besichtigt.",
       "ru": "Место храма Артемиды – одного из семи чудес света. Сохранились лишь одна заново установленная колонна и фундаменты, но место легко найти и быстро осмотреть.",
       "tr": "Antik Dünya'nın yedi harikasından biri olan Artemis Tapınağı'nın alanı. Yalnızca yeniden dikilmiş tek bir sütun ve temeller kalmıştır; ancak ulaşımı kolay, görmesi kısadır."
+    },
+    "ozet": {
+      "en": "Site of a Wonder of the Ancient World; one re-erected column remains.",
+      "de": "Ort eines antiken Weltwunders; eine wiedererrichtete Säule ist geblieben.",
+      "ru": "Место одного из чудес света; осталась одна восстановленная колонна.",
+      "tr": "Antik dünya harikasının yeri; yalnızca tek bir dikilmiş sütun duruyor."
     },
     "best_time": {
       "en": "Any time; a short stop on the way between sites.",
@@ -251,6 +275,12 @@
       "ru": "Деревня на склоне из каменных и побелённых домов с лавками фруктовых вин, оливковым маслом, ремёслами и небольшими ресторанами. Туристическая, но приятная вечером, с видами на виноградники и сады.",
       "tr": "Taş ve beyaz badanalı evlerden oluşan, meyve şarabı dükkânları, zeytinyağı, el sanatları ve küçük restoranlarıyla bir dağ köyü. Turistik ama akşamları hoştur; bağlara ve bahçelere bakar."
     },
+    "ozet": {
+      "en": "Hill village of stone houses with fruit wine, olive oil and small restaurants.",
+      "de": "Bergdorf mit Steinhäusern, Fruchtwein, Olivenöl und kleinen Restaurants.",
+      "ru": "Горная деревня с каменными домами, фруктовым вином и оливковым маслом.",
+      "tr": "Taş evleri, meyve şarapları ve zeytinyağıyla tepe köyü."
+    },
     "best_time": {
       "en": "Late afternoon to evening, after the day-tour groups have left.",
       "de": "Später Nachmittag bis Abend, nachdem die Tagesgruppen abgereist sind.",
@@ -307,6 +337,12 @@
       "de": "Ein weitläufiges altes Marktviertel aus Gassen, Karawansereien, Moscheen und winzigen Läden mit Imbissständen, Kaffeehäusern und traditionellem Kunsthandwerk. Es ist das historische Herz von İzmir; erwarten Sie Gedränge und ein Gewirr von Seitengassen.",
       "ru": "Обширный старый рыночный квартал с переулками, караван-сараями, мечетями и крошечными лавками, ларьками с едой, кофейнями и традиционными ремёслами. Это исторический центр Измира; будьте готовы к толпе и лабиринту улочек.",
       "tr": "Sokaklar, hanlar, camiler ve minik dükkânlardan oluşan geniş eski bir çarşı bölgesi; yemek tezgâhları, kahvehaneler ve geleneksel el sanatları var. İzmir'in tarihi kalbidir; kalabalık ve dolambaçlı ara sokaklar bekleyin."
+    },
+    "ozet": {
+      "en": "Sprawling old bazaar district of lanes, caravanserais, mosques and food stalls.",
+      "de": "Weitläufiges Basarviertel mit Gassen, Karawansereien, Moscheen und Imbissen.",
+      "ru": "Большой старый рынок: улочки, караван-сараи, мечети и еда.",
+      "tr": "Sokaklar, hanlar, camiler ve yemek tezgâhlarıyla geniş tarihî çarşı."
     },
     "best_time": {
       "en": "Morning to mid-afternoon; many shops close on Sundays and in the evening.",
@@ -365,6 +401,12 @@
       "ru": "Длинная набережная вдоль залива Измир с кафе, паромами, уличными музыкантами и видами на закат. За ней улочки Алсанджака, застроенные ресторанами, барами и магазинами.",
       "tr": "İzmir Körfezi boyunca kafeler, vapurlar, sokak müzisyenleri ve gün batımı manzarasıyla uzanan sahil yolu. Arkasında Alsancak'ın restoranlar, barlar ve dükkânlarla dolu sokakları vardır."
     },
+    "ozet": {
+      "en": "Seafront promenade along the gulf with cafés, ferries and sunset views.",
+      "de": "Uferpromenade am Golf mit Cafés, Fähren und Sonnenuntergängen.",
+      "ru": "Набережная вдоль залива: кафе, паромы и закаты.",
+      "tr": "Körfez boyunca kafeler, vapurlar ve gün batımlı sahil yolu."
+    },
     "best_time": {
       "en": "Late afternoon until sunset, then dinner in Alsancak.",
       "de": "Später Nachmittag bis Sonnenuntergang, dann Abendessen in Alsancak.",
@@ -421,6 +463,12 @@
       "de": "Die Überreste des römischen Marktplatzes des antiken Smyrna mit Arkaden, Säulen und unterirdischen Gewölben, umgeben von modernen Häuserblöcken. Ein ruhiger, kompakter Besuch abseits des Basartrubels.",
       "ru": "Остатки римской рыночной площади древней Смирны с аркадами, колоннами и подземными сводами среди современных кварталов. Тихий, компактный визит вдали от базарной толпы.",
       "tr": "Antik Smyrna'nın Roma dönemi pazar meydanından kalan arkadlar, sütunlar ve yeraltı tonozları; modern şehir bloklarının arasında. Çarşı kalabalığından uzak, sakin ve kompakt bir ziyaret."
+    },
+    "ozet": {
+      "en": "Remains of the Roman market square of ancient Smyrna among city blocks.",
+      "de": "Reste des römischen Marktplatzes des antiken Smyrna zwischen modernen Häusern.",
+      "ru": "Остатки римской агоры древней Смирны среди городских кварталов.",
+      "tr": "Antik Smyrna'nın Roma agorasının kalıntıları; şehrin içinde sakin bir durak."
     },
     "best_time": {
       "en": "Morning or afternoon; short visit.",
@@ -479,6 +527,12 @@
       "ru": "Исторический лифт-башня начала XX века, поднимающий посетителей по крутой улице на террасу с кафе и широким видом на залив. На площади Конак внизу – часовая башня, символ Измира.",
       "tr": "Yirminci yüzyıl başından kalma, ziyaretçileri dik bir sokaktan körfeze bakan, kafeli bir terasa çıkaran tarihî asansör kulesi. Aşağıdaki Konak Meydanı'nda İzmir'in simgesi saat kulesi bulunur."
     },
+    "ozet": {
+      "en": "Historic lift tower leading to a terrace café with a wide view of the gulf.",
+      "de": "Historischer Aufzugsturm zu einer Café-Terrasse mit weitem Blick auf den Golf.",
+      "ru": "Исторический лифт-башня к террасе с кафе и видом на залив.",
+      "tr": "Körfeze bakan kafe terasına çıkan tarihî asansör kulesi."
+    },
     "best_time": {
       "en": "Late afternoon for the view and sunset.",
       "de": "Später Nachmittag für Aussicht und Sonnenuntergang.",
@@ -535,6 +589,12 @@
       "de": "Eine Halbinsel-Urlaubsregion westlich von İzmir mit Hafenburg, langen Stränden und dem Steinhausstädtchen Alaçatı, bekannt für Windsurfen, Boutiquehotels und Cafés. Ein längerer Tagesausflug oder eine Übernachtung.",
       "ru": "Курортный полуостров к западу от Измира с портовой крепостью, длинными пляжами и городком каменных домов Алачатъ, известным виндсёрфингом, бутик-отелями и кафе. Длинная однодневная или ночная поездка.",
       "tr": "İzmir'in batısında, liman kalesi, uzun plajlar ve rüzgâr sörfü, butik oteller ve kafeleriyle bilinen taş evli Alaçatı kasabasına sahip yarımada tatil bölgesi. Uzun bir gün veya konaklamalı gezi."
+    },
+    "ozet": {
+      "en": "Peninsula resort west of İzmir with a castle, long beaches and stone-house Alaçatı.",
+      "de": "Halbinsel-Urlaubsort westlich von İzmir mit Burg, Stränden und Steinhaus-Ort Alaçatı.",
+      "ru": "Курорт на полуострове к западу от Измира: крепость, пляжи и каменный Алачатты.",
+      "tr": "İzmir'in batısında kalesi, plajları ve taş evli Alaçatı'sı olan yarımada beldesi."
     },
     "best_time": {
       "en": "Summer for beaches; spring and autumn are calmer and cheaper.",

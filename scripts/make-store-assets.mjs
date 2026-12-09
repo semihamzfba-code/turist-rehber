@@ -14,7 +14,8 @@ const base = `http://localhost:${server.address().port}/`;
 const browser = await chromium.launch();
 const SHOTS = [['01-home', ''], ['02-place', 'place/perge'], ['03-route', 'route/old-town-walk'], ['04-map', 'map'], ['05-phrases', 'phrases']];
 const TAG = { en: 'Offline pocket guide', de: 'Offline-Reiseführer für die Tasche', ru: 'Офлайн-путеводитель в кармане', tr: 'Cebinizde çevrimdışı rehber' };
-const TITLE = { en: 'Antalya Guide', de: 'Antalya Reiseführer', ru: 'Гид по Анталье', tr: 'Antalya Rehberi' };
+import { APP_NAME } from '../public/js/config.js';
+const TITLE = { en: APP_NAME, de: APP_NAME, ru: APP_NAME, tr: APP_NAME };
 const svg = readFileSync(path.join(root, 'public/icons/icon.svg'), 'utf8').replace('<svg ', '<svg width="100%" height="100%" ');
 
 for (const lang of ['en', 'de', 'ru', 'tr']) {

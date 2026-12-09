@@ -23,6 +23,12 @@
       "ru": "Защищённая бирюзовая лагуна на фоне покрытых сосной гор – один из самых известных пляжей Турции. Территория лагуны – охраняемый природный парк, а на главном пляже и набережной есть рестораны, лежаки и водные развлечения.",
       "tr": "Çam kaplı dağların önünde korunaklı turkuaz bir lagün; Türkiye'nin en bilinen plajlarından biri. Lagün bölgesi korunan bir tabiat parkıdır; ana plajda ve gezi yolunda restoranlar, şezlonglar ve su sporları vardır."
     },
+    "ozet": {
+      "en": "Sheltered turquoise lagoon backed by pine mountains, a protected park.",
+      "de": "Geschützte türkisfarbene Lagune vor Kiefernbergen, geschützter Naturpark.",
+      "ru": "Закрытая бирюзовая лагуна на фоне сосновых гор, охраняемый парк.",
+      "tr": "Çam kaplı dağların önünde korunaklı turkuaz lagün; koruma altında park."
+    },
     "best_time": {
       "en": "Mornings for calm water and fewer people; peak summer afternoons are crowded.",
       "de": "Vormittags für ruhiges Wasser und weniger Leute; an Sommernachmittagen ist es voll.",
@@ -79,6 +85,12 @@
       "de": "Tandem-Gleitschirmfliegen von den Hängen des Babadağ mit Landung am Strand von Ölüdeniz gehört zu den typischen Aktivitäten der Gegend. Wählen Sie einen lizenzierten Anbieter, fragen Sie nach Pilotenzertifikat und Versicherung und fliegen Sie nicht, wenn das Wetter nicht passt.",
       "ru": "Тандемный парапланеризм со склонов Бабадага с посадкой на пляже Олюдениза – одно из главных развлечений региона. Выбирайте лицензированного оператора, спрашивайте о сертификации пилота и страховке и не летите при плохой погоде.",
       "tr": "Babadağ yamaçlarından kalkıp Ölüdeniz plajına inen tandem yamaç paraşütü, yöreye özgü başlıca etkinliklerdendir. Lisanslı bir işletmeci seçin, pilot sertifikasını ve sigortayı sorun, hava uygun değilse uçmayın."
+    },
+    "ozet": {
+      "en": "Tandem paragliding from Babadağ, landing on the Ölüdeniz beach.",
+      "de": "Tandem-Gleitschirmflug vom Babadağ mit Landung am Strand von Ölüdeniz.",
+      "ru": "Парапланерный тандем с горы Бабадаг с посадкой на пляже Олюдениз.",
+      "tr": "Babadağ'dan tandem yamaç paraşütü; Ölüdeniz plajına iniş."
     },
     "best_time": {
       "en": "Mornings and early afternoons in clear, calm weather.",
@@ -137,6 +149,12 @@
       "ru": "Узкий каньон, выходящий к небольшому пляжу, добраться до которого можно в основном на лодке. Внутри водопад и простые пляжные кафе. Пешие тропы туда крутые и тяжёлые; большинство едет на лодке из Олюдениза.",
       "tr": "Çoğunlukla tekneyle ulaşılan küçük bir plaja açılan dar bir kanyon. İçeride bir şelale ve basit plaj kafeleri vardır. Yürüyüş yolları dik ve engebelidir; çoğu kişi Ölüdeniz'den tekneyle gider."
     },
+    "ozet": {
+      "en": "Narrow canyon opening onto a small beach, reached mainly by boat.",
+      "de": "Schmaler Canyon mit kleinem Strand, hauptsächlich per Boot erreichbar.",
+      "ru": "Узкий каньон с маленьким пляжем, добраться можно в основном на лодке.",
+      "tr": "Küçük bir plaja açılan dar kanyon; çoğunlukla tekneyle ulaşılır."
+    },
     "best_time": {
       "en": "Morning boats; leave before the last boat back.",
       "de": "Morgens mit dem Boot hin; vor dem letzten Boot zurück wieder abreisen.",
@@ -193,6 +211,12 @@
       "de": "Ein Dorf am Hang mit Hunderten dachlosen Steinhäusern, verlassen nach dem Bevölkerungsaustausch zwischen Griechenland und der Türkei 1923. Ein stiller, bewegender Ort zum Durchwandern; zeigen Sie Respekt und bleiben Sie auf den Wegen.",
       "ru": "Деревня на склоне с сотнями каменных домов без крыш, оставленная после обмена населением между Грецией и Турцией в 1923 году. Тихое, трогательное место для прогулки; проявляйте уважение и не сходите с троп.",
       "tr": "Yunanistan ile Türkiye arasındaki 1923 nüfus mübadelesinden sonra terk edilmiş, yüzlerce çatısız taş evin bulunduğu bir yamaç köyü. İçinde yürümek için sakin ve dokunaklı bir yer; saygılı olun, patikalarda kalın."
+    },
+    "ozet": {
+      "en": "Hillside village of hundreds of roofless stone houses, abandoned in 1923.",
+      "de": "Dorf am Hang mit hunderten dachlosen Steinhäusern, 1923 verlassen.",
+      "ru": "Деревня на склоне с сотнями бескрышных каменных домов, брошенная в 1923 году.",
+      "tr": "Yamaçta yüzlerce çatısız taş evi olan, 1923'te terk edilen köy."
     },
     "best_time": {
       "en": "Morning or late afternoon; hot and exposed at midday.",
@@ -251,6 +275,12 @@
       "ru": "Оживлённый портовый город на широкой бухте с маринoй, рыбным рынком, набережной и рынком по вторникам. Практичный центр региона с лучшим выбором еды и транспорта.",
       "tr": "Geniş bir koyda marinası, balık pazarı, sahil yolu ve salı pazarıyla hareketli bir liman kasabası. Yemek ve devam eden ulaşım seçenekleriyle bölgenin pratik merkezidir."
     },
+    "ozet": {
+      "en": "Busy harbour town with a marina, fish market and Tuesday market.",
+      "de": "Lebhafte Hafenstadt mit Marina, Fischmarkt und Dienstagsmarkt.",
+      "ru": "Оживлённый порт с мариной, рыбным рынком и рынком по вторникам.",
+      "tr": "Marinası, balık pazarı ve salı pazarıyla hareketli liman kenti."
+    },
     "best_time": {
       "en": "Morning for the market and harbour; evening for dinner on the water.",
       "de": "Vormittags für Markt und Hafen; abends zum Essen am Wasser.",
@@ -307,6 +337,12 @@
       "de": "Lykische Gräber in der Felswand über Fethiye, mit der tempelartigen Fassade des bekanntesten und Aussicht über die Stadt. Ein kurzer Aufstieg über Stufen macht einen guten Besuch am frühen Morgen oder späten Tag.",
       "ru": "Ликийские гробницы, высеченные в скале над Фетхие; у самой известной храмоподобный фасад, открывается вид на город. Короткий подъём по ступеням – хорошая идея рано утром или к вечеру.",
       "tr": "Fethiye'nin üzerindeki kayalığa oyulmuş Likya mezarları; en bilinenin tapınağa benzeyen cephesi ve kent manzarası. Basamakla kısa bir tırmanış; sabah erken ya da günün sonunda iyi bir ziyaret."
+    },
+    "ozet": {
+      "en": "Lycian tombs carved into the cliff above Fethiye, with views over the town.",
+      "de": "Lykische Felsgräber über Fethiye mit Blick auf die Stadt.",
+      "ru": "Ликийские гробницы в скале над Фетхие с видом на город.",
+      "tr": "Fethiye'nin üstünde kayaya oyulmuş Likya mezarları; kent manzarası."
     },
     "best_time": {
       "en": "Early morning or late afternoon; steps are hot at midday.",
@@ -365,6 +401,12 @@
       "ru": "Глубокое известняковое ущелье, питаемое холодной рекой. Внутрь ведут мостки, а в сезон можно пройти дальше вброд в подходящей обуви. Рядом на реке стоят рестораны с форелью. Никогда не заходите в ущелье после сильного дождя.",
       "tr": "Soğuk bir nehrin beslediği derin kireçtaşı kanyonu. İçeri geçitler gider; sezonda uygun ayakkabıyla suda daha ileri yürünebilir. Yakında nehir kıyısında alabalık restoranları var. Şiddetli yağıştan sonra kanyona asla girmeyin."
     },
+    "ozet": {
+      "en": "Deep limestone gorge with a cold river, walkways and trout restaurants.",
+      "de": "Tiefe Kalksteinschlucht mit kaltem Fluss, Stegen und Forellenlokalen.",
+      "ru": "Глубокое известняковое ущелье с холодной рекой и форелевыми ресторанами.",
+      "tr": "Soğuk nehirli derin kireçtaşı kanyonu; geçitler ve alabalık lokantaları."
+    },
     "best_time": {
       "en": "Summer, when the water is lower and the day is hot; midday for the coolest feel.",
       "de": "Sommer, wenn der Wasserstand niedriger und der Tag heiß ist; mittags fühlt es sich am kühlsten an.",
@@ -422,6 +464,12 @@
       "ru": "Один из древнейших ликийских городов на скалистой возвышенности: скальные гробницы, театр, акрополь с османской крепостью на вершине и широкие виды на долину. Часто сочетается с Саклыкентом.",
       "tr": "En eski Likya kentlerinden biri; kayalık bir yükseltide kaya mezarları, tiyatro, üstünde Osmanlı kalesi olan akropol ve vadiye geniş manzara. Çoğu kez Saklıkent ile birleştirilir."
     },
+    "ozet": {
+      "en": "Ancient Lycian city on a rocky height with tombs, a theatre and an Ottoman fortress.",
+      "de": "Alte lykische Stadt auf einer Felshöhe mit Gräbern, Theater und osmanischer Festung.",
+      "ru": "Древний ликийский город на скале: гробницы, театр и османская крепость.",
+      "tr": "Kayalık tepede Likya kenti; mezarlar, tiyatro ve Osmanlı kalesi."
+    },
     "best_time": {
       "en": "Morning, before the heat; wear shoes with grip on the rock.",
       "de": "Vormittags vor der Hitze; auf dem Fels Schuhe mit Profil tragen.",
@@ -478,6 +526,12 @@
       "de": "Eine Tagesbootstour zu Inseln und Buchten im Golf von Fethiye mit mehreren Badestopps, Mittagessen an Bord und manchmal einem Aussichtspunkt zur versunkenen Stadt. Vergleichen Sie Anbieter, Gruppengröße und Leistungen.",
       "ru": "Однодневная морская прогулка по островам и бухтам залива Фетхие с несколькими остановками для купания, обедом на борту и иногда посещением точки обзора «затонувшего города». Сравнивайте операторов, размер группы и состав услуг.",
       "tr": "Fethiye Körfezi'ndeki adalara ve koylara birkaç yüzme molalı, teknede öğle yemekli, bazen batık kent seyir noktasına uğrayan günübirlik tekne turu. İşletmecileri, grup büyüklüğünü ve nelerin dahil olduğunu karşılaştırın."
+    },
+    "ozet": {
+      "en": "Day boat tour of islands and bays with swimming stops and lunch on board.",
+      "de": "Bootstour zu Inseln und Buchten mit Badestopps und Mittagessen an Bord.",
+      "ru": "Дневная лодочная поездка по островам и бухтам с купанием и обедом.",
+      "tr": "Adalar ve koylara yüzme molalı, yemekli günübirlik tekne turu."
     },
     "best_time": {
       "en": "Between late spring and early autumn; calm mornings are best.",

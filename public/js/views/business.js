@@ -9,7 +9,7 @@ const TYPE_EN = { restaurant: 'restaurant / café', hotel: 'hotel / guesthouse',
 export function buildMessage(f, lang) {
   const line = (k, v) => (v && v.trim() ? `${k}: ${v.trim()}` : null);
   return [
-    'Business listing request – Antalya Guide',
+    'Business listing request – Türkiye Cep Rehberi',
     line('Business name', f.name),
     line('Type', f.type),
     line('Area / address', f.area),

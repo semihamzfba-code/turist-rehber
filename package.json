@@ -13,6 +13,8 @@
     "test:unit": "node --test \"tests/*.test.mjs\"",
     "test:mobile": "node scripts/check-mobile.mjs",
     "test": "npm run check:i18n && npm run check:translations && npm run check:data && npm run check:store && npm run test:unit",
+    "sync:name": "node scripts/sync-name.mjs",
+    "test:biz": "node scripts/check-biz.mjs",
     "check:store": "node scripts/check-store.mjs",
     "check:translations": "node scripts/check-translations.mjs",
     "check:links": "node scripts/check-links.mjs"

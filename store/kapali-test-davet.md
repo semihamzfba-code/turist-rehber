@@ -9,7 +9,7 @@ Pratik: 15–20 kişiye sorun (bazıları kaçar); herkesten Gmail adresini iste
 ---
 
 ## Türkçe
-**Konu:** Antalya Rehberi uygulamasını test eder misiniz? (14 gün, 2 dakikanızı alır)
+**Konu:** Türkiye Cep Rehberi uygulamasını test eder misiniz? (14 gün, 2 dakikanızı alır)
 
 Merhaba, ben {ISIM}. Antalya için çevrimdışı çalışan, ücretsiz bir gezi rehberi uygulaması hazırladım ve Google Play'de yayınlamadan önce 12 kişiyle 14 günlük bir test yapmam gerekiyor.
 
@@ -22,7 +22,7 @@ Yardımcı olmak için:
 Uygulamada hesap, reklam takibi veya kişisel veri toplama yoktur. Teşekkürler!
 
 ## English
-**Subject:** Could you test the Antalya Guide app? (14 days, takes 2 minutes)
+**Subject:** Could you test the Türkiye Cep Rehberi app? (14 days, takes 2 minutes)
 
 Hi, I'm {ISIM}. I built a free offline travel guide app for Antalya. Before I can publish it on Google Play I need 12 people to test it for 14 days.
 
@@ -48,7 +48,7 @@ So kannst du helfen:
 Die App hat kein Konto, kein Werbetracking und erhebt keine personenbezogenen Daten. Danke!
 
 ## Русский
-**Тема:** Протестируете приложение «Гид по Анталье»? (14 дней, займёт 2 минуты)
+**Тема:** Протестируете приложение «Türkiye Cep Rehberi»? (14 дней, займёт 2 минуты)
 
 Привет, я {ISIM}. Я сделал(а) бесплатное офлайн-приложение-путеводитель по Анталье. Чтобы опубликовать его в Google Play, нужно, чтобы 12 человек тестировали его 14 дней.
 

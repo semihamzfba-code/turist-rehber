@@ -3,6 +3,8 @@ import { startRouter } from './router.js';
 import { esc } from './util.js';
 import * as prefs from './lib/prefs.js';
 import { onCityChange } from './data.js';
+import { skeleton, watchImages, loadImageManifest } from './lib/ui.js';
+import { consumeAuthHash } from './lib/supa.js';
 
 const views = {
   home: () => import('./views/home.js'),
@@ -19,6 +21,12 @@ const views = {
   tips: () => import('./views/tips.js'),
   emergency: () => import('./views/emergency.js'),
   transport: () => import('./views/cards.js'),
+  taxi: () => import('./views/taxi.js'),
+  restaurants: () => import('./views/biz.js'),
+  tours: () => import('./views/biz.js'),
+  biz: () => import('./views/biz.js'),
+  account: () => import('./views/account.js'),
+  admin: () => import('./views/admin.js'),
   search: () => import('./views/search.js'),
   mine: () => import('./views/mine.js'),
   nearby: () => import('./views/nearby.js'),
@@ -32,9 +40,9 @@ const views = {
   terms: () => import('./views/legal.js'),
   contact: () => import('./views/contact.js'),
 };
-const tabOf = { home: 'home', places: 'places', place: 'places', map: 'map', routes: 'routes', route: 'routes',
+const tabOf = { restaurants: 'restaurants', tours: 'tours', biz: 'restaurants', account: 'more', admin: 'more', home: 'home', places: 'places', place: 'places', map: 'map', routes: 'more', route: 'more',
   more: 'more', practical: 'more', phrases: 'more', food: 'more', season: 'more', culture: 'more', safety: 'more',
-  currency: 'more', tips: 'more', emergency: 'more', transport: 'more',
+  currency: 'more', taxi: 'more', tips: 'more', emergency: 'more', transport: 'more',
   search: 'home', mine: 'more', nearby: 'places', settings: 'more',
   'add-business': 'more', premium: 'more', privacy: 'more', terms: 'more', contact: 'more' };
 
@@ -51,11 +59,12 @@ async function render(route, { focus = true } = {}) {
     if (a.dataset.tab === tabOf[route.name]) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
   const loader = views[route.name];
+  main.innerHTML = skeleton(route.name === 'home' ? 'home' : 'list');
+  main.setAttribute('aria-busy', 'true');
   try {
     if (!loader) throw Object.assign(new Error('not found'), { notFound: true });
     const mod = await loader();
     if (token !== renderToken) return;
-    main.innerHTML = '';
     const result = await mod.render(main, route, { lang: getLang(), t, stale: () => token !== renderToken });
     if (token !== renderToken) { if (typeof result === 'function') result(); return; }
     cleanup = typeof result === 'function' ? result : null;
@@ -64,10 +73,13 @@ async function render(route, { focus = true } = {}) {
     if (err.notFound) main.innerHTML = `<h1>${esc(t('notfound.title'))}</h1><p>${esc(t('notfound.body'))}</p><a class="btn" href="#/">${esc(t('nav.home'))}</a>`;
     else { console.error(err); main.innerHTML = `<p class="note" role="alert">${esc(t('common.error'))}</p>`; }
   }
+  main.removeAttribute('aria-busy');
   if (focus) { window.scrollTo(0, 0); main.focus({ preventScroll: true }); }
 }
 
 async function boot() {
+  watchImages();
+  await loadImageManifest();
   prefs.apply();
   prefs.watchSystem();
   await initLang();
@@ -81,6 +93,7 @@ async function boot() {
     render(current, { focus: false });
   });
   onCityChange(() => render(current, { focus: false }));
+  consumeAuthHash();
   startRouter((r) => render(r));
   if ('serviceWorker' in navigator && location.protocol !== 'file:' && !window.Capacitor?.isNativePlatform?.()) {
     navigator.serviceWorker.register('sw.js').catch(() => { /* offline support is optional */ });

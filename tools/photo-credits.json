@@ -1,0 +1,821 @@
+{
+ "cities/antalya": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Antalya,_Turkey_skyline_19_February_2022.jpg",
+  "license": "CC BY 2.0",
+  "author": "Sharon Hahn Darlin",
+  "title": "File:Antalya, Turkey skyline 19 February 2022.jpg"
+ },
+ "places/kaleici": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Kalei%C3%A7i_Old_Town,_Antalya,_Turkey_2022_-_Mekan_M%C3%BCdavim.jpg",
+  "license": "CC BY 2.0",
+  "author": "Sharon Hahn Darlin",
+  "title": "File:Kaleiçi Old Town, Antalya, Turkey 2022 - Mekan Müdavim.jpg"
+ },
+ "places/hadrian-gate": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Hadrian%27s_Gate,_Antalya_01.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Bernard Gagnon",
+  "title": "File:Hadrian's Gate, Antalya 01.jpg"
+ },
+ "places/yivli-minare": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Yivli_Minaret_Mosque_Antalya.jpg",
+  "license": "CC BY 3.0",
+  "author": "Saffron Blaze",
+  "title": "File:Yivli Minaret Mosque Antalya.jpg"
+ },
+ "places/hidirlik-tower": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:H%C4%B1d%C4%B1rl%C4%B1k_Tower_01.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Bernard Gagnon",
+  "title": "File:Hıdırlık Tower 01.jpg"
+ },
+ "places/antalya-museum": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Dancing_Woman_Antalya_Museum_P9281518.jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Joe Wallace",
+  "title": "File:Dancing Woman Antalya Museum P9281518.jpg"
+ },
+ "places/upper-duden": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Uper_D%C3%BCden_Waterfalls_2018.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Azerifactory",
+  "title": "File:Uper Düden Waterfalls 2018.jpg"
+ },
+ "places/perge": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:The_ancient_city_%22Perge%22-2021_Antalya.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Emine Beyza Batyar",
+  "title": "File:The ancient city \"Perge\"-2021 Antalya.jpg"
+ },
+ "places/aspendos": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Antalya_Museum_Diorama_of_Aspendos_-_theatre_6471.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Dosseman",
+  "title": "File:Antalya Museum Diorama of Aspendos - theatre 6471.jpg"
+ },
+ "places/konyaalti": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Konyaalt%C4%B1_Beach,_Antalya,_Turkey,_March_2022_-_Cafe.jpg",
+  "license": "CC BY 2.0",
+  "author": "Sharon Hahn Darlin",
+  "title": "File:Konyaaltı Beach, Antalya, Turkey, March 2022 - Cafe.jpg"
+ },
+ "places/lower-duden": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Antalya,_Turkey_March_2022_-_D%C3%BCden_Park_-_Lower_D%C3%BCden_Waterfalls.jpg",
+  "license": "CC BY 2.0",
+  "author": "Sharon Hahn Darlin",
+  "title": "File:Antalya, Turkey March 2022 - Düden Park - Lower Düden Waterfalls.jpg"
+ },
+ "places/kursunlu": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Kursunlu_Waterfall_Nature_Park_in_city_of_Antalya.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Leyla kılınç",
+  "title": "File:Kursunlu Waterfall Nature Park in city of Antalya.jpg"
+ },
+ "places/manavgat-waterfall": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Manavgat_Waterfall_6.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Tevfik Teker",
+  "title": "File:Manavgat Waterfall 6.jpg"
+ },
+ "places/side": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:2023-01-14_TUI_Magic_Life_Jacaranda_Hotel,_Side_8.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Maksym Kozlenko",
+  "title": "File:2023-01-14 TUI Magic Life Jacaranda Hotel, Side 8.jpg"
+ },
+ "places/termessos": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Termessos_-_Theatre_-_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Ingo Mehling",
+  "title": "File:Termessos - Theatre - 2.jpg"
+ },
+ "places/phaselis": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Phaselis_Antalya.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Zamir94",
+  "title": "File:Phaselis Antalya.jpg"
+ },
+ "places/olimpos": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/tree-forest-mountains-sky-antalya-7101268/",
+  "license": "Pixabay Content License",
+  "author": "AyşegülAytören",
+  "title": "7101268"
+ },
+ "places/myra": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Nicholas_fresco_in_dome_(Myra_Demre,Antalya,_Turkey)_04.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Eleroja",
+  "title": "File:Church of Saint Nicholas fresco in dome (Myra Demre,Antalya, Turkey) 04.jpg"
+ },
+ "places/kekova": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/boat-river-nature-jungle-family-10325259/",
+  "license": "Pixabay Content License",
+  "author": "ayingsalupan76",
+  "title": "10325259"
+ },
+ "places/lara": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:MIRACLE_RESORT_HOTEL_2.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Jörg Fuhrmann (Intermerker)",
+  "title": "File:MIRACLE RESORT HOTEL 2.jpg"
+ },
+ "places/kemer": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Kemer_Antalya_T%C3%9CRK%C4%B0YE_-_panoramio_(11).jpg",
+  "license": "CC BY 3.0",
+  "author": "Emin Başar ÖZDEMİR",
+  "title": "File:Kemer Antalya TÜRKİYE - panoramio (11).jpg"
+ },
+ "places/kas": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Ka%C5%9F_Ak%C5%9Fam%C3%BCst%C3%BC_Manzaras%C4%B1.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Esginmurat",
+  "title": "File:Kaş Akşamüstü Manzarası.jpg"
+ },
+ "places/kaputas": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Kaputa%C5%9F_Plaj%C4%B1_(with_D5100).jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Alexander van Loon",
+  "title": "File:Kaputaş Plajı (with D5100).jpg"
+ },
+ "food/piyaz": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Piyaz_(details).jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "E4024",
+  "title": "File:Piyaz (details).jpg"
+ },
+ "food/hibes": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Hybe_-_zemianska_k%C3%BAria_na_n%C3%A1mest%C3%AD.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Patrik Kunec",
+  "title": "File:Hybe - zemianska kúria na námestí.jpg"
+ },
+ "food/sis-kofte": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:%C5%9Ei%C5%9F_k%C3%B6fte_platter.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "E4024",
+  "title": "File:Şiş köfte platter.jpg"
+ },
+ "food/meze": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Meze,_Wiesbaden.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Gerda Arendt",
+  "title": "File:Meze, Wiesbaden.jpg"
+ },
+ "food/grilled-fish": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/canape-salmon-appetizer-crackers-2802/",
+  "license": "Pixabay Content License",
+  "author": "PublicDomainPictures",
+  "title": "2802"
+ },
+ "food/menemen": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Menemen_in_pan.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "FakirNL",
+  "title": "File:Menemen in pan.jpg"
+ },
+ "food/baklava": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Baklava_kymi_greece.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Mari Beika",
+  "title": "File:Baklava kymi greece.jpg"
+ },
+ "food/orange-juice": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/canape-salmon-appetizer-crackers-2802/",
+  "license": "Pixabay Content License",
+  "author": "PublicDomainPictures",
+  "title": "2802"
+ },
+ "food/ayran-tea": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/pastry-tartar-cooking-cast-iron-10485938/",
+  "license": "Pixabay Content License",
+  "author": "FernandoZ",
+  "title": "10485938"
+ },
+ "cities/istanbul": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Skyline_-_Istanbul,_Turkey_-_October_11,_2025.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Giorgio Galeotti",
+  "title": "File:Skyline - Istanbul, Turkey - October 11, 2025.jpg"
+ },
+ "places/sultanahmet": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Sultanahmet_ferry_on_the_Bosphorus_in_Istanbul,_Turkey_001.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Moonik",
+  "title": "File:Sultanahmet ferry on the Bosphorus in Istanbul, Turkey 001.jpg"
+ },
+ "places/hagia-sophia": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Arild Vågen",
+  "title": "File:Hagia Sophia Mars 2013.jpg"
+ },
+ "places/blue-mosque": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Blue_Mosque_Courtyard_Dusk_Wikimedia_Commons.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Benh LIEU SONG (Flickr)",
+  "title": "File:Blue Mosque Courtyard Dusk Wikimedia Commons.jpg"
+ },
+ "places/topkapi-palace": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Palacio_de_Topkap%C4%B1,_Estambul,_Turqu%C3%ADa,_2024-09-30,_DD_90-92_HDR.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Diego Delso",
+  "title": "File:Palacio de Topkapı, Estambul, Turquía, 2024-09-30, DD 90-92 HDR.jpg"
+ },
+ "places/basilica-cistern": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Istanbul_Basilica_Cistern_2009.JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "Bjørn Christian Tørrissen",
+  "title": "File:Istanbul Basilica Cistern 2009.JPG"
+ },
+ "places/grand-bazaar": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Sample_of_Tee_-_Grand_Bazaar.JPG",
+  "license": "CC BY-SA 4.0",
+  "author": "Martin Falbisoner",
+  "title": "File:Sample of Tee - Grand Bazaar.JPG"
+ },
+ "places/suleymaniye-mosque": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Courtyard_of_the_S%C3%BCleymaniye_Mosque_in_Istanbul,_Turkey_004.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Moonik",
+  "title": "File:Courtyard of the Süleymaniye Mosque in Istanbul, Turkey 004.jpg"
+ },
+ "places/galata-tower": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Taksim,_Istanbul,_Turkey_(9603563963).jpg",
+  "license": "CC BY 2.0",
+  "author": "l0da_ralta",
+  "title": "File:Taksim, Istanbul, Turkey (9603563963).jpg"
+ },
+ "places/bosphorus-cruise": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Golden_Horn_-_Bosphorous_River_cruise_-_Istanbul,_Turkey_(10583127103).jpg",
+  "license": "CC BY 2.0",
+  "author": "David Berkowitz from New York, NY, USA",
+  "title": "File:Golden Horn - Bosphorous River cruise - Istanbul, Turkey (10583127103).jpg"
+ },
+ "places/dolmabahce-palace": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_Dolmabah%C3%A7e_Palace,_Architectural_Panorama.jpg",
+  "license": "CC0",
+  "author": "Julian Lupyan",
+  "title": "File:Entrance to Dolmabahçe Palace, Architectural Panorama.jpg"
+ },
+ "places/kadikoy": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Moda_istanbul_t%C3%BCrkiye_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "author": "bynyalcin",
+  "title": "File:Moda istanbul türkiye - panoramio.jpg"
+ },
+ "food/simit": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Simit_in_a_plate.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "E4024",
+  "title": "File:Simit in a plate.jpg"
+ },
+ "food/balik-ekmek": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Bal%C4%B1k-ekmek_boat_(Meral_Imbiss).jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Dr. Thomas Liptak",
+  "title": "File:Frankfurt am Main, Balık-ekmek boat (Meral Imbiss).jpg"
+ },
+ "food/manti": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Manti_-_oval_plate.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "E4024",
+  "title": "File:Manti - oval plate.jpg"
+ },
+ "food/borek": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Su_b%C3%B6re%C4%9Fi_and_tea.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "E4024",
+  "title": "File:Su böreği and tea.jpg"
+ },
+ "food/lokum": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Confiserie_orientale_berlin_lokum_minze.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "c.berlin",
+  "title": "File:Confiserie orientale berlin lokum minze.jpg"
+ },
+ "cities/cappadocia": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Extensive_rock_skylines_in_Cappadocia.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Michael Kam Barngrover",
+  "title": "File:Extensive rock skylines in Cappadocia.jpg"
+ },
+ "places/goreme-open-air-museum": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:G%C3%B6reme_Open_Air_Museum_01.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Bernard Gagnon",
+  "title": "File:Göreme Open Air Museum 01.jpg"
+ },
+ "places/goreme-town": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Cappadocia_March_2006.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Brocken Inaglory",
+  "title": "File:Cappadocia March 2006.jpg"
+ },
+ "places/hot-air-balloon": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Hot_air_balloon_flight_over_Cappadocia_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "author": "Alexey Komarov",
+  "title": "File:Hot air balloon flight over Cappadocia - panoramio.jpg"
+ },
+ "places/uchisar-castle": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Castle_U%C3%A7hisar_in_Cappadocia.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me a  message. \n\n\n\nThis image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate.\n\n\n\nPlease do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+  "title": "File:Castle Uçhisar in Cappadocia.jpg"
+ },
+ "places/zelve-open-air-museum": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Zelve_Cappadocia.JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "Noumenon",
+  "title": "File:Zelve Cappadocia.JPG"
+ },
+ "places/pasabagi": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Pasabag,_Capadocia,_Turqu%C3%ADa,_2024-10-01,_DD_11.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Diego Delso",
+  "title": "File:Pasabag, Capadocia, Turquía, 2024-10-01, DD 11.jpg"
+ },
+ "places/avanos": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Avanos_ceramics_in_2003_2839.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Dosseman",
+  "title": "File:Avanos ceramics in 2003 2839.jpg"
+ },
+ "places/derinkuyu": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_9831_Nevit.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Nevit Dilmen (talk)",
+  "title": "File:Derinkuyu Underground City 9831 Nevit.jpg"
+ },
+ "places/ihlara-valley": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Ihlara_valley_canyon.jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Benh LIEU SONG",
+  "title": "File:Ihlara valley canyon.jpg"
+ },
+ "food/testi-kebabi": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:TestiKebabGoreme.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Niels Elgaard Larsen",
+  "title": "File:TestiKebabGoreme.jpg"
+ },
+ "food/mercimek-corbasi": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Mercimek_%C3%A7orbas%C4%B1_in_Ankara,_Turkey.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "E4024",
+  "title": "File:Mercimek çorbası in Ankara, Turkey.jpg"
+ },
+ "food/sutlac": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:S%C3%BCtla%C3%A7_in_Istanbul.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "E4024",
+  "title": "File:Sütlaç in Istanbul.jpg"
+ },
+ "cities/bodrum": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Port_Atami-Bodrum_Marina-panorama-big.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Ebru Oztaylan",
+  "title": "File:Port Atami-Bodrum Marina-panorama-big.jpg"
+ },
+ "places/bodrum-castle": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Bodrum_Castle_(2017).jpg",
+  "license": "CC BY 4.0",
+  "author": "Serhio Magpie",
+  "title": "File:Bodrum Castle (2017).jpg"
+ },
+ "places/mausoleum-halicarnassus": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:The_ruins_of_the_Mausoleum_at_Halicarnassus.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "FollowingHadrian",
+  "title": "File:The ruins of the Mausoleum at Halicarnassus.jpg"
+ },
+ "places/bodrum-town": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/city-castle-cityscape-architecture-4675259/",
+  "license": "Pixabay Content License",
+  "author": "Alpcem",
+  "title": "4675259"
+ },
+ "places/yalikavak": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Yal%C4%B1kavak_bay,_taken_from_hilltop_to_the_south,_Sept_2011.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "DoubleGrazing",
+  "title": "File:Yalıkavak bay, taken from hilltop to the south, Sept 2011.jpg"
+ },
+ "places/bitez-gumbet": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/basement-the-house-gate-blue-1686734/",
+  "license": "Pixabay Content License",
+  "author": "yeshimss",
+  "title": "1686734"
+ },
+ "places/boat-trip": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:A_River_Cruise_Through_Porto_Iconic_Bridge_and_Riverside_Charm_(55242349610).jpg",
+  "license": "CC BY 4.0",
+  "author": "Michael Gaylard from Horsham, UK",
+  "title": "File:A River Cruise Through Porto Iconic Bridge and Riverside Charm (55242349610).jpg"
+ },
+ "food/otlar": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/canape-salmon-appetizer-crackers-2802/",
+  "license": "Pixabay Content License",
+  "author": "PublicDomainPictures",
+  "title": "2802"
+ },
+ "food/midye-dolma": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:A_plate_of_%22midye_dolma%22.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "E4024",
+  "title": "File:A plate of \"midye dolma\".jpg"
+ },
+ "food/mandalina": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/basement-the-house-gate-blue-1686734/",
+  "license": "Pixabay Content License",
+  "author": "yeshimss",
+  "title": "1686734"
+ },
+ "places/oludeniz-beach": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:%C3%96l%C3%BCdeniz,_Blue_Lagoon.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Kadirxmert",
+  "title": "File:Ölüdeniz, Blue Lagoon.jpg"
+ },
+ "places/babadag-paragliding": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Paragliding_from_Babadag_Mountain_over_the_Blue_Lagoon_in_%C3%96l%C3%BCdeniz,_Turkey_(49070938897).jpg",
+  "license": "CC BY 2.0",
+  "author": "dronepicr",
+  "title": "File:Paragliding from Babadag Mountain over the Blue Lagoon in Ölüdeniz, Turkey (49070938897).jpg"
+ },
+ "places/butterfly-valley": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Butterfly_Valley_Oludeniz_-_panoramio.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "angelius1979",
+  "title": "File:Butterfly Valley Oludeniz - panoramio.jpg"
+ },
+ "places/kayakoy": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:%C3%96l%C3%BCdeniz_lagoon.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Hsuparneeuq",
+  "title": "File:Ölüdeniz lagoon.jpg"
+ },
+ "places/fethiye-harbour": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Port_G%C3%B6cek_early_evening.jpg",
+  "license": "CC BY 2.0",
+  "author": "Poet Laureate",
+  "title": "File:Port Göcek early evening.jpg"
+ },
+ "places/amyntas-tombs": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Fethiye_Rock_graves_tomb_of_Amyntas_in_1995_087.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Dosseman",
+  "title": "File:Fethiye Rock graves tomb of Amyntas in 1995 087.jpg"
+ },
+ "places/tlos": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Tlos_ruins_Turkey.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Toksave",
+  "title": "File:Tlos ruins Turkey.jpg"
+ },
+ "places/twelve-islands": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/river-boat-bridge-canal-fall-lake-5578051/",
+  "license": "Pixabay Content License",
+  "author": "16692474",
+  "title": "5578051"
+ },
+ "food/alabalik": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Alabalik1.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Citrat at Turkish Wikipedia",
+  "title": "File:Alabalik1.jpg"
+ },
+ "food/fish-market": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/french-fries-potato-fast-food-chips-2640743/",
+  "license": "Pixabay Content License",
+  "author": "Fotorech",
+  "title": "2640743"
+ },
+ "food/village-breakfast": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/koi-fish-fish-pond-water-koi-7071556/",
+  "license": "Pixabay Content License",
+  "author": "Lancier",
+  "title": "7071556"
+ },
+ "food/pine-honey": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Bluefoot_mushroom_souffle_with_pine_honey_%26_burnt_lemon_(2332578222).jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "D.L.",
+  "title": "File:Bluefoot mushroom souffle with pine honey & burnt lemon (2332578222).jpg"
+ },
+ "cities/izmir": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:TR.IZ.Selcuk_Ephesus_2011-10-04_Theatre-of-Ephesus_242.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Roy Egloff\n\n      \n\n\n\n\n\nNOTE: This image is a panorama  consisting of multiple frames that were merged or stitched in software. As a result, this image necessarily underwent some form of digital manipulation. These manipulations may include blending, blurring, cloning, and color and perspective adjustments. As a result of these adjustments, the image content may be slightly different from reality at the points where multiple images were combined. This manipulation is often required due to lens, perspective, and parallax distortions.\n\nالعربية ∙ Boarisch ∙ български ∙ dansk ∙ Deutsch ∙ Zazaki ∙ Ελληνικά ∙ English ∙ Canadian English ∙ British English ∙ Esperanto ∙ español ∙ eesti ∙ suomi ∙ français ∙ हिन्दी ∙ hrvatski ∙ magyar ∙ italiano ∙ 日本語 ∙ 한국어 ∙ македонски ∙ മലയാളം ∙ Nederlands ∙ polski ∙ português ∙ русский ∙ sicilianu ∙ slovenščina ∙ svenska ∙ Türkçe ∙ українська ∙ 中文 ∙ +/−",
+  "title": "File:TR.IZ.Selcuk Ephesus 2011-10-04 Theatre-of-Ephesus 242.jpg"
+ },
+ "places/ephesus": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Ephesus_Ancient_City_2016.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Kadı",
+  "title": "File:Ephesus Ancient City 2016.jpg"
+ },
+ "places/house-of-virgin-mary": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Jandarma_Station_in_Ephesus.JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "Ominae",
+  "title": "File:Jandarma Station in Ephesus.JPG"
+ },
+ "places/basilica-st-john": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Basilica_of_St._John_-_Sel%C3%A7uk,_%C4%B0zmir_Province,_Turkey_-_October_7,_2025_02.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Giorgio Galeotti",
+  "title": "File:Basilica of St. John - Selçuk, İzmir Province, Turkey - October 7, 2025 02.jpg"
+ },
+ "places/temple-of-artemis": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Temple_of_Hadrian_(16127691050).jpg",
+  "license": "CC BY 2.0",
+  "author": "shankar s. from Dubai, united arab emirates",
+  "title": "File:The Temple of Hadrian (16127691050).jpg"
+ },
+ "places/sirince": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:%C5%9Eirince,_visible_city.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Helen Owl",
+  "title": "File:Şirince, visible city.jpg"
+ },
+ "places/izmir-kordon": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/norway-mountains-houses-port-city-4252178/",
+  "license": "Pixabay Content License",
+  "author": "Randgruppe",
+  "title": "4252178"
+ },
+ "places/izmir-agora": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Izmir_Agora.JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "",
+  "title": "File:Izmir Agora.JPG"
+ },
+ "places/cesme": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Unnamed_Road,_35930_Ala%C3%A7at%C4%B1-%C3%87e%C5%9Fme-%C4%B0zmir,_Turkey_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "author": "Bir_Ege_Hikayesi ©",
+  "title": "File:Unnamed Road, 35930 Alaçatı-Çeşme-İzmir, Turkey - panoramio.jpg"
+ },
+ "food/boyoz": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Boyoz_in_Ankara.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "E4024",
+  "title": "File:Boyoz in Ankara.jpg"
+ },
+ "food/lokma": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:%C4%B0zmir_lokmas%C4%B1.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "The original uploader was Atacameño at Turkish Wikipedia.",
+  "title": "File:İzmir lokması.jpg"
+ },
+ "food/kumru": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Radika_yeme%C4%9Fi.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "E4024",
+  "title": "File:Radika yemeği.jpg"
+ },
+ "food/aegean-herbs": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/canape-salmon-appetizer-crackers-2802/",
+  "license": "Pixabay Content License",
+  "author": "PublicDomainPictures",
+  "title": "2802"
+ },
+ "cities/pamukkale": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Pamukkale.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "CherryX",
+  "title": "File:Pamukkale.jpg"
+ },
+ "places/travertines": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Pamukkale_01.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Bernard Gagnon",
+  "title": "File:Pamukkale 01.jpg"
+ },
+ "places/hierapolis": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Necropolis_of_Hierapolis_03.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "Bernard Gagnon",
+  "title": "File:Necropolis of Hierapolis 03.jpg"
+ },
+ "places/cleopatra-pool": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Cleopatra_Antique_pool_(15688240214).jpg",
+  "license": "CC BY 2.0",
+  "author": "shankar s. from Dubai, united arab emirates",
+  "title": "File:Cleopatra Antique pool (15688240214).jpg"
+ },
+ "places/laodikeia": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Laodicea_Ancient_City_2026,_137.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Biologg",
+  "title": "File:Laodicea Ancient City 2026, 137.jpg"
+ },
+ "places/karahayit": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:The_%27red_water%27_pool_(16310837435).jpg",
+  "license": "CC BY 2.0",
+  "author": "shankar s. from Dubai, united arab emirates",
+  "title": "File:The 'red water' pool (16310837435).jpg"
+ },
+ "places/pamukkale-village": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Pamukkale_deposits.jpg",
+  "license": "CC BY 4.0",
+  "author": "Bilovitskiy",
+  "title": "File:Pamukkale deposits.jpg"
+ },
+ "places/denizli": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Pamukkale_002.JPG",
+  "license": "CC BY-SA 3.0",
+  "author": "Ad Meskens/Eva Meskens",
+  "title": "File:Pamukkale 002.JPG"
+ },
+ "food/denizli-kebab": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/calcium-pools-terraces-14979/",
+  "license": "Pixabay Content License",
+  "author": "LoggaWiggler",
+  "title": "14979"
+ },
+ "food/tirit": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Konya_Tiridi.jpg",
+  "license": "CC BY 4.0",
+  "author": "Zafer",
+  "title": "File:Konya Tiridi.jpg"
+ },
+ "food/kayseri-manti": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Manti_in_a_metal_plate.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "E4024",
+  "title": "File:Manti in a metal plate.jpg"
+ },
+ "places/ancient-theatre": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:The_theatre_of_ancient_Halicarnassus,_built_in_the_4th_century_BC_during_the_reign_of_King_Mausolos_and_enlarged_in_the_2nd_century_AD,_the_original_capacity_of_the_theatre_was_10,000,_Bodrum,_Turkey_(16456817694).jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Carole Raddato from FRANKFURT, Germany",
+  "title": "File:The theatre of ancient Halicarnassus, built in the 4th century BC during the reign of King Mausolos and enlarged in the 2nd century AD, the original capacity of the theatre was 10,000, Bodrum, Turkey (16456817694).jpg"
+ },
+ "places/koprulu-canyon": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/antelope-canyon-sandstone-canyon-1128815/",
+  "license": "Pixabay Content License",
+  "author": "PatternPictures",
+  "title": "1128815"
+ },
+ "places/tunektepe": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/cable-car-dare-rope-fall-mountains-8357178/",
+  "license": "Pixabay Content License",
+  "author": "Leonhard_Niederwimmer",
+  "title": "8357178"
+ },
+ "places/rose-valley": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/turkey-fairy-chimneys-5201498/",
+  "license": "Pixabay Content License",
+  "author": "flaviospugna",
+  "title": "5201498"
+ },
+ "places/gumusluk": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/basement-the-house-gate-blue-1686734/",
+  "license": "Pixabay Content License",
+  "author": "yeshimss",
+  "title": "1686734"
+ },
+ "places/saklikent-gorge": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/saklikent-turkey-river-stones-1701821/",
+  "license": "Pixabay Content License",
+  "author": "PavelTen",
+  "title": "1701821"
+ },
+ "cities/fethiye": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/heart-love-exotic-scenery-romantic-875204/",
+  "license": "Pixabay Content License",
+  "author": "ecowa",
+  "title": "875204"
+ },
+ "places/kemeralti": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/turkey-izmir-street-market-106638/",
+  "license": "Pixabay Content License",
+  "author": "31774",
+  "title": "106638"
+ },
+ "places/asansor-konak": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/izmir-clock-tower-aegean-turkey-2005213/",
+  "license": "Pixabay Content License",
+  "author": "alimcvk",
+  "title": "2005213"
+ }
+}
