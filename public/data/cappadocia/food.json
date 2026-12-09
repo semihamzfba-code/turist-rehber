@@ -8,13 +8,21 @@
       "en": "Testi kebab (pottery kebab)",
       "de": "Testi-Kebab (Krugkebab)",
       "ru": "Тести-кебаб (кебаб в горшке)",
-      "tr": "Testi kebabı"
+      "tr": "Testi kebabı",
+      "pl": "Testi kebab (kebab w glinianym garnku)",
+      "uk": "Тесті кебаб (кебаб у глиняному горщику)",
+      "ar": "تستي كباب (كباب في إناء فخاري)",
+      "nl": "Testi kebab (kebab in een aarden pot)"
     },
     "description": {
       "en": "Meat and vegetables slow-cooked in a sealed clay pot that is cracked open at the table. A Cappadocia speciality; ask whether it needs to be ordered in advance.",
       "de": "Fleisch und Gemüse, langsam in einem versiegelten Tontopf gegart, der am Tisch aufgeschlagen wird. Eine Spezialität Kappadokiens; fragen Sie, ob man vorbestellen muss.",
       "ru": "Мясо с овощами, томлёное в запечатанном глиняном горшке, который разбивают у стола. Специалитет Каппадокии; спросите, нужно ли заказывать заранее.",
-      "tr": "Mühürlü bir toprak testide yavaş pişirilen et ve sebze; testi masada kırılır. Kapadokya'ya özgü bir yemek; önceden sipariş gerekip gerekmediğini sorun."
+      "tr": "Mühürlü bir toprak testide yavaş pişirilen et ve sebze; testi masada kırılır. Kapadokya'ya özgü bir yemek; önceden sipariş gerekip gerekmediğini sorun.",
+      "pl": "Mięso i warzywa duszone powoli w zamkniętym glinianym garnku, który rozbija się przy stole. Specjalność Kapadocji; zapytaj, czy trzeba zamawiać z wyprzedzeniem.",
+      "uk": "М'ясо й овочі, повільно тушковані в запечатаному глиняному горщику, який розбивають за столом. Каппадокійська спеціальність; запитайте, чи потрібно замовляти заздалегідь.",
+      "ar": "لحم وخضار مطبوخة ببطء في إناء فخاري مغلق يُكسر على الطاولة. تخصص كابادوكي؛ اسأل إن كان يجب طلبه مسبقا.",
+      "nl": "Vlees en groenten langzaam gegaard in een verzegelde aarden pot die aan tafel wordt gebroken. Een specialiteit van Cappadocië; vraag of je vooraf moet bestellen."
     }
   },
   {
@@ -29,13 +37,21 @@
       "en": "Kayseri mantı",
       "de": "Kayseri-Mantı",
       "ru": "Кайсери манты",
-      "tr": "Kayseri mantısı"
+      "tr": "Kayseri mantısı",
+      "pl": "Mantı z Kayseri",
+      "uk": "Манти з Кайсері",
+      "ar": "مانتي قيصري",
+      "nl": "Kayseri mantı"
     },
     "description": {
       "en": "Very small dumplings filled with spiced meat, served with garlic yoghurt and a red pepper sauce. The Kayseri city style is famous across Turkey.",
       "de": "Sehr kleine Teigtaschen mit gewürzter Fleischfüllung, serviert mit Knoblauchjoghurt und roter Paprikasauce. Die Kayseri-Art ist in der ganzen Türkei berühmt.",
       "ru": "Очень маленькие пельмени с пряной мясной начинкой, подаются с чесночным йогуртом и соусом из красного перца. Кайсерийский стиль известен по всей Турции.",
-      "tr": "Baharatlı kıymalı çok küçük mantılar; sarımsaklı yoğurt ve kırmızı biber sosuyla servis edilir. Kayseri usulü Türkiye genelinde ünlüdür."
+      "tr": "Baharatlı kıymalı çok küçük mantılar; sarımsaklı yoğurt ve kırmızı biber sosuyla servis edilir. Kayseri usulü Türkiye genelinde ünlüdür.",
+      "pl": "Bardzo małe pierożki nadziewane przyprawionym mięsem, podawane z jogurtem z czosnkiem i sosem z czerwonej papryki. Styl z miasta Kayseri jest znany w całej Turcji.",
+      "uk": "Дуже маленькі пельмені з приправленим м'ясом, подаються з часниковим йогуртом і соусом із червоного перцю. Стиль міста Кайсері відомий по всій Туреччині.",
+      "ar": "زلابية صغيرة جدا محشوة بلحم متبّل تُقدَّم مع لبن بالثوم وصلصة فلفل أحمر. اشتهر أسلوب مدينة قيصري في أنحاء تركيا.",
+      "nl": "Heel kleine dumplings gevuld met gekruid vlees, geserveerd met knoflookyoghurt en een saus van rode peper. De stijl van de stad Kayseri is door heel Turkije beroemd."
     }
   },
   {
@@ -56,7 +72,11 @@
       "en": "Thin flatbread folded around cheese, spinach or potato and cooked on a griddle, often in village-style cafés. A cheap, filling lunch; choose the filling to suit your diet.",
       "de": "Dünnes Fladenbrot, um Käse, Spinat oder Kartoffeln gefaltet und auf der Platte gebacken, oft in Cafés im Dorfstil. Ein günstiges, sättigendes Mittagessen; wählen Sie die Füllung passend zu Ihrer Ernährung.",
       "ru": "Тонкая лепёшка с сыром, шпинатом или картофелем, обжаренная на листе, часто в деревенских кафе. Недорогой сытный обед; выбирайте начинку по своим предпочтениям.",
-      "tr": "Peynir, ıspanak veya patatesle katlanıp sacda pişirilen ince yufka; çoğu kez köy usulü kafelerde. Ucuz ve doyurucu bir öğle yemeği; dolguyu beslenme tarzınıza göre seçin."
+      "tr": "Peynir, ıspanak veya patatesle katlanıp sacda pişirilen ince yufka; çoğu kez köy usulü kafelerde. Ucuz ve doyurucu bir öğle yemeği; dolguyu beslenme tarzınıza göre seçin.",
+      "pl": "Cienki placek składany wokół sera, szpinaku lub ziemniaków i smażony na blasze, często w kawiarniach w wiejskim stylu. Tani, sycący lunch; wybierz nadzienie pasujące do Twojej diety.",
+      "uk": "Тонкий корж, складений навколо сиру, шпинату чи картоплі й спечений на пательні, часто в кафе сільського стилю. Дешевий ситний обід; оберіть начинку відповідно до вашої дієти.",
+      "ar": "خبز رقيق مطوي حول الجبن أو السبانخ أو البطاطا ويُطهى على صاج، غالبا في مقاهٍ بأسلوب ريفي. غداء رخيص ومشبع؛ اختر الحشوة المناسبة لنظامك الغذائي.",
+      "nl": "Dun platbrood gevouwen om kaas, spinazie of aardappel en gebakken op een plaat, vaak in cafés in dorpsstijl. Een goedkope, vullende lunch; kies de vulling die bij je dieet past."
     }
   },
   {
@@ -70,13 +90,21 @@
       "en": "Lentil soup (mercimek çorbası)",
       "de": "Linsensuppe (Mercimek çorbası)",
       "ru": "Чечевичный суп (мерджимек чорбасы)",
-      "tr": "Mercimek çorbası"
+      "tr": "Mercimek çorbası",
+      "pl": "Zupa z soczewicy (mercimek çorbası)",
+      "uk": "Суп із сочевиці (mercimek çorbası)",
+      "ar": "شوربة العدس (mercimek çorbası)",
+      "nl": "Linzensoep (mercimek çorbası)"
     },
     "description": {
       "en": "A smooth red-lentil soup served with lemon and bread. A warming choice in the cool Cappadocia evenings; many places can make it without meat stock on request.",
       "de": "Eine cremige Suppe aus roten Linsen mit Zitrone und Brot. Eine wärmende Wahl an den kühlen Abenden in Kappadokien; viele Lokale können sie auf Wunsch ohne Fleischbrühe zubereiten.",
       "ru": "Нежный суп из красной чечевицы с лимоном и хлебом. Согревающий выбор в прохладные вечера Каппадокии; во многих местах по просьбе готовят без мясного бульона.",
-      "tr": "Limon ve ekmekle servis edilen pürüzsüz kırmızı mercimek çorbası. Kapadokya'nın serin akşamlarında ısıtan bir seçim; birçok yer isteğe göre et suyu olmadan yapabilir."
+      "tr": "Limon ve ekmekle servis edilen pürüzsüz kırmızı mercimek çorbası. Kapadokya'nın serin akşamlarında ısıtan bir seçim; birçok yer isteğe göre et suyu olmadan yapabilir.",
+      "pl": "Gładka zupa z czerwonej soczewicy podawana z cytryną i chlebem. Rozgrzewający wybór w chłodne wieczory w Kapadocji; wiele miejsc może ją przygotować bez wywaru mięsnego na życzenie.",
+      "uk": "Однорідний суп із червоної сочевиці, подається з лимоном і хлібом. Зігріваючий вибір прохолодними каппадокійськими вечорами; у багатьох закладах за проханням можуть приготувати без м'ясного бульйону.",
+      "ar": "شوربة عدس أحمر ناعمة تُقدَّم مع الليمون والخبز. خيار مدفئ في أمسيات كابادوكيا الباردة؛ تستطيع أماكن كثيرة تحضيرها بلا مرق لحم عند الطلب.",
+      "nl": "Een gladde soep van rode linzen geserveerd met citroen en brood. Een verwarmende keuze op de koele avonden in Cappadocië; veel zaken kunnen hem op verzoek zonder vleesbouillon maken."
     }
   },
   {
@@ -91,13 +119,21 @@
       "en": "Sütlaç (rice pudding)",
       "de": "Sütlaç (Milchreis)",
       "ru": "Сютлач (рисовый пудинг)",
-      "tr": "Sütlaç"
+      "tr": "Sütlaç",
+      "pl": "Sütlaç (pudding ryżowy)",
+      "uk": "Сютлач (рисовий пудинг)",
+      "ar": "سوتلاج (أرز بالحليب)",
+      "nl": "Sütlaç (rijstpudding)"
     },
     "description": {
       "en": "A creamy baked rice pudding with a browned top, served cold. A typical Turkish dessert found in most restaurants; it contains milk.",
       "de": "Ein cremiger, gebackener Milchreis mit gebräunter Oberfläche, kalt serviert. Ein typisches türkisches Dessert in fast jedem Restaurant; enthält Milch.",
       "ru": "Сливочный запечённый рисовый пудинг с зарумяненной корочкой, подаётся холодным. Типичный турецкий десерт, есть почти в каждом ресторане; содержит молоко.",
-      "tr": "Üstü kızarmış, kremsi fırın sütlaç; soğuk servis edilir. Hemen her restoranda bulunan tipik bir Türk tatlısı; süt içerir."
+      "tr": "Üstü kızarmış, kremsi fırın sütlaç; soğuk servis edilir. Hemen her restoranda bulunan tipik bir Türk tatlısı; süt içerir.",
+      "pl": "Kremowy pieczony pudding ryżowy z zarumienioną wierzchnią warstwą, podawany na zimno. Typowy turecki deser dostępny w większości restauracji; zawiera mleko.",
+      "uk": "Кремовий запечений рисовий пудинг із підрум'яненою скоринкою, подається холодним. Типовий турецький десерт, який є в більшості ресторанів; містить молоко.",
+      "ar": "أرز بالحليب مخبوز كريمي بسطح مُحمَّر يُقدَّم باردا. حلوى تركية نموذجية في معظم المطاعم؛ يحتوي على حليب.",
+      "nl": "Een romige gebakken rijstpudding met een gebruinde bovenkant, koud geserveerd. Een typisch Turks dessert dat in de meeste restaurants te vinden is; bevat melk."
     }
   }
 ]

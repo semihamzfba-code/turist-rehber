@@ -150,13 +150,21 @@
       "en": "Balloon flights",
       "de": "Ballonfahrten",
       "ru": "Полёты на воздушных шарах",
-      "tr": "Balon uçuşları"
+      "tr": "Balon uçuşları",
+      "pl": "Loty balonem",
+      "uk": "Польоти на повітряних кулях",
+      "ar": "رحلات المناطيد",
+      "nl": "Ballonvaarten"
     },
     "body": {
       "en": "Choose a licensed operator and read the safety, insurance and cancellation terms. Flights depend on the wind; the decision to fly belongs to the pilot and the authorities. Never pressure a pilot to fly in poor weather.",
       "de": "Wählen Sie einen lizenzierten Anbieter und lesen Sie die Sicherheits-, Versicherungs- und Stornobedingungen. Die Fahrten hängen vom Wind ab; über das Fliegen entscheiden Pilot und Behörden. Drängen Sie einen Piloten nie, bei schlechtem Wetter zu starten.",
       "ru": "Выбирайте лицензированного оператора и читайте условия безопасности, страхования и отмены. Полёты зависят от ветра; решение о вылете принимают пилот и власти. Никогда не давите на пилота, чтобы он летел в плохую погоду.",
-      "tr": "Lisanslı bir işletmeci seçin; güvenlik, sigorta ve iptal koşullarını okuyun. Uçuşlar rüzgâra bağlıdır; uçup uçmama kararı pilota ve yetkililere aittir. Pilotu kötü havada uçmaya asla zorlamayın."
+      "tr": "Lisanslı bir işletmeci seçin; güvenlik, sigorta ve iptal koşullarını okuyun. Uçuşlar rüzgâra bağlıdır; uçup uçmama kararı pilota ve yetkililere aittir. Pilotu kötü havada uçmaya asla zorlamayın.",
+      "pl": "Wybierz licencjonowanego operatora i przeczytaj warunki bezpieczeństwa, ubezpieczenia i anulowania. Loty zależą od wiatru; decyzja o locie należy do pilota i władz. Nigdy nie naciskaj na pilota, by latał w złej pogodzie.",
+      "uk": "Оберіть ліцензованого оператора й прочитайте умови безпеки, страхування та скасування. Польоти залежать від вітру; рішення про політ ухвалюють пілот і влада. Ніколи не тисніть на пілота, щоб він летів у погану погоду.",
+      "ar": "اختر مشغلا مرخّصا واقرأ شروط السلامة والتأمين والإلغاء. تعتمد الرحلات على الرياح؛ وقرار الطيران يعود للطيار والسلطات. لا تضغط على الطيار ليطير في طقس سيئ أبدا.",
+      "nl": "Kies een erkende aanbieder en lees de veiligheids-, verzekerings- en annuleringsvoorwaarden. Vluchten hangen af van de wind; de beslissing om te vliegen ligt bij de piloot en de autoriteiten. Zet een piloot nooit onder druk om bij slecht weer te vliegen."
     },
     "verify": true
   },
@@ -167,13 +175,21 @@
       "en": "Rock trails and caves",
       "de": "Felswege und Höhlen",
       "ru": "Скальные тропы и пещеры",
-      "tr": "Kaya patikaları ve mağaralar"
+      "tr": "Kaya patikaları ve mağaralar",
+      "pl": "Szlaki skalne i jaskinie",
+      "uk": "Скельні стежки й печери",
+      "ar": "المسارات الصخرية والكهوف",
+      "nl": "Rotspaden en grotten"
     },
     "body": {
       "en": "Soft volcanic rock is slippery when wet and can crumble at edges. Stay on marked paths, keep away from cliff edges and from closed or unstable caves, wear shoes with grip and tell someone your plan if you hike alone.",
       "de": "Weiches Vulkangestein ist nass rutschig und kann an Kanten bröckeln. Bleiben Sie auf markierten Wegen, halten Sie Abstand zu Klippenrändern und zu gesperrten oder instabilen Höhlen, tragen Sie Schuhe mit Profil und sagen Sie jemandem Ihren Plan, wenn Sie allein wandern.",
       "ru": "Мягкая вулканическая порода скользит во влажном состоянии и может крошиться по краям. Держитесь размеченных троп, не подходите к краям обрывов и к закрытым или неустойчивым пещерам, носите обувь с протектором и сообщайте о плане, если идёте один.",
-      "tr": "Yumuşak volkanik kaya ıslakken kayar ve kenarlarda ufalanabilir. İşaretli yollarda kalın, uçurum kenarlarından ve kapalı ya da dengesiz mağaralardan uzak durun, tutuşlu ayakkabı giyin; yalnız yürüyorsanız planınızı birine söyleyin."
+      "tr": "Yumuşak volkanik kaya ıslakken kayar ve kenarlarda ufalanabilir. İşaretli yollarda kalın, uçurum kenarlarından ve kapalı ya da dengesiz mağaralardan uzak durun, tutuşlu ayakkabı giyin; yalnız yürüyorsanız planınızı birine söyleyin.",
+      "pl": "Miękka skała wulkaniczna jest śliska, gdy jest mokra, i może się kruszyć przy krawędziach. Trzymaj się oznakowanych ścieżek, trzymaj się z dala od krawędzi klifów oraz zamkniętych lub niestabilnych jaskiń, noś buty z dobrą przyczepnością i powiedz komuś o swoim planie, jeśli idziesz sam.",
+      "uk": "М'яка вулканічна порода слизька, коли волога, і може кришитися по краях. Тримайтеся позначених стежок, не підходьте до країв скель і до закритих чи нестійких печер, взувайте взуття з добрим зчепленням і повідомте комусь про свій план, якщо йдете сам.",
+      "ar": "الصخر البركاني اللين زلق عندما يبتل وقد يتفتت عند الحواف. التزم بالمسارات المعلَّمة وابتعد عن حواف الجروف وعن الكهوف المغلقة أو غير المستقرة وارتدِ حذاء بقبضة جيدة وأخبر أحدا بخطتك إن كنت تمشي وحدك.",
+      "nl": "Zacht vulkanisch gesteente is glad als het nat is en kan aan de randen afbrokkelen. Blijf op gemarkeerde paden, blijf uit de buurt van klifranden en van gesloten of onstabiele grotten, draag schoenen met grip en vertel iemand je plan als je alleen wandelt."
     },
     "verify": false
   },
@@ -184,13 +200,21 @@
       "en": "Quads, scooters and rental cars",
       "de": "Quads, Roller und Mietwagen",
       "ru": "Квадроциклы, скутеры и аренда авто",
-      "tr": "Dört teker, scooter ve kiralık araç"
+      "tr": "Dört teker, scooter ve kiralık araç",
+      "pl": "Quady, skutery i wynajęte samochody",
+      "uk": "Квадроцикли, скутери й орендовані авто",
+      "ar": "الدراجات الرباعية والدراجات النارية الصغيرة والسيارات المستأجرة",
+      "nl": "Quads, scooters en huurauto's"
     },
     "body": {
       "en": "Quad and scooter rental is common but accidents happen on dusty, uneven tracks. Wear a helmet, ride slowly, check the insurance and the vehicle's condition, and photograph existing damage before you drive off.",
       "de": "Quad- und Rollervermietung ist üblich, aber auf staubigen, unebenen Pisten passieren Unfälle. Tragen Sie einen Helm, fahren Sie langsam, prüfen Sie Versicherung und Zustand des Fahrzeugs und fotografieren Sie vorhandene Schäden, bevor Sie losfahren.",
       "ru": "Аренда квадроциклов и скутеров распространена, но на пыльных неровных дорогах случаются аварии. Надевайте шлем, ездите медленно, проверьте страховку и состояние техники и сфотографируйте имеющиеся повреждения до выезда.",
-      "tr": "Dört teker ve scooter kiralama yaygındır ama tozlu ve engebeli yollarda kazalar olur. Kask takın, yavaş sürün, sigortayı ve aracın durumunu kontrol edin, yola çıkmadan önce mevcut hasarı fotoğraflayın."
+      "tr": "Dört teker ve scooter kiralama yaygındır ama tozlu ve engebeli yollarda kazalar olur. Kask takın, yavaş sürün, sigortayı ve aracın durumunu kontrol edin, yola çıkmadan önce mevcut hasarı fotoğraflayın.",
+      "pl": "Wypożyczanie quadów i skuterów jest powszechne, ale na zakurzonych, nierównych drogach zdarzają się wypadki. Noś kask, jedź powoli, sprawdź ubezpieczenie i stan pojazdu oraz sfotografuj istniejące uszkodzenia, zanim odjedziesz.",
+      "uk": "Оренда квадроциклів і скутерів поширена, але на курних нерівних дорогах трапляються аварії. Одягайте шолом, їдьте повільно, перевіряйте страховку та стан транспорту й сфотографуйте наявні пошкодження, перш ніж рушити.",
+      "ar": "تأجير الدراجات الرباعية والنارية الصغيرة شائع لكن تقع حوادث على المسارات المغبرة وغير المستوية. ارتدِ خوذة وقد ببطء وتحقق من التأمين وحالة المركبة وصوّر الأضرار الموجودة قبل الانطلاق.",
+      "nl": "Het verhuren van quads en scooters is gebruikelijk, maar op stoffige, ongelijke wegen gebeuren ongelukken. Draag een helm, rij langzaam, controleer de verzekering en de staat van het voertuig en fotografeer bestaande schade voordat je wegrijdt."
     },
     "verify": false
   }

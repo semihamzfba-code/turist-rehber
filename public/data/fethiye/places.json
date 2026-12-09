@@ -202,7 +202,11 @@
       "en": "Natural terrain: paths can be rough, steep or slippery. Not step-free; check conditions locally and take water.",
       "de": "Naturgelände: Wege können uneben, steil oder rutschig sein. Nicht stufenlos; Bedingungen vor Ort prüfen und Wasser mitnehmen.",
       "ru": "Природная местность: тропы могут быть неровными, крутыми или скользкими. Без ступеней не обойтись; уточните условия на месте и возьмите воду.",
-      "tr": "Doğal arazi: patikalar engebeli, dik veya kaygan olabilir. Basamaksız değildir; koşulları yerinde kontrol edin, su alın."
+      "tr": "Doğal arazi: patikalar engebeli, dik veya kaygan olabilir. Basamaksız değildir; koşulları yerinde kontrol edin, su alın.",
+      "pl": "Naturalny teren: ścieżki mogą być wyboiste, strome lub śliskie. Bez dostępu bez schodów; sprawdź warunki na miejscu i zabierz wodę.",
+      "uk": "Природна місцевість: стежки можуть бути грубими, крутими чи слизькими. Безбар'єрного доступу немає; уточніть умови на місці й візьміть воду.",
+      "ar": "تضاريس طبيعية: قد تكون الممرات وعرة أو شديدة الانحدار أو زلقة. لا يوجد وصول بلا درج؛ تحقق من الأحوال محليا وأحضر ماء.",
+      "nl": "Natuurlijk terrein: paden kunnen ruw, steil of glad zijn. Niet trapvrij; controleer de omstandigheden ter plaatse en neem water mee."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,
@@ -482,7 +486,11 @@
       "en": "Natural terrain: paths can be rough, steep or slippery. Not step-free; check conditions locally and take water.",
       "de": "Naturgelände: Wege können uneben, steil oder rutschig sein. Nicht stufenlos; Bedingungen vor Ort prüfen und Wasser mitnehmen.",
       "ru": "Природная местность: тропы могут быть неровными, крутыми или скользкими. Без ступеней не обойтись; уточните условия на месте и возьмите воду.",
-      "tr": "Doğal arazi: patikalar engebeli, dik veya kaygan olabilir. Basamaksız değildir; koşulları yerinde kontrol edin, su alın."
+      "tr": "Doğal arazi: patikalar engebeli, dik veya kaygan olabilir. Basamaksız değildir; koşulları yerinde kontrol edin, su alın.",
+      "pl": "Naturalny teren: ścieżki mogą być wyboiste, strome lub śliskie. Bez dostępu bez schodów; sprawdź warunki na miejscu i zabierz wodę.",
+      "uk": "Природна місцевість: стежки можуть бути грубими, крутими чи слизькими. Безбар'єрного доступу немає; уточніть умови на місці й візьміть воду.",
+      "ar": "تضاريس طبيعية: قد تكون الممرات وعرة أو شديدة الانحدار أو زلقة. لا يوجد وصول بلا درج؛ تحقق من الأحوال محليا وأحضر ماء.",
+      "nl": "Natuurlijk terrein: paden kunnen ruw, steil of glad zijn. Niet trapvrij; controleer de omstandigheden ter plaatse en neem water mee."
     },
     "one_cikan": false,
     "one_cikan_bitis": null,

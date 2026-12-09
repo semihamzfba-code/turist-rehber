@@ -174,13 +174,21 @@
       "en": "Dress inland",
       "de": "Kleidung im Landesinneren",
       "ru": "Одежда во внутренних районах",
-      "tr": "İç bölgede giyim"
+      "tr": "İç bölgede giyim",
+      "pl": "Ubiór w głębi lądu",
+      "uk": "Одяг у внутрішніх районах",
+      "ar": "اللباس في المناطق الداخلية",
+      "nl": "Kleding in het binnenland"
     },
     "body": {
       "en": "Cappadocia is inland and more traditional than the coast. In villages and at religious sites cover shoulders and knees; carry a scarf. Warm layers matter more than swimwear.",
       "de": "Kappadokien liegt im Landesinneren und ist traditioneller als die Küste. In Dörfern und an religiösen Stätten Schultern und Knie bedecken; ein Tuch mitführen. Warme Schichten sind wichtiger als Badebekleidung.",
       "ru": "Каппадокия находится вдали от моря и традиционнее побережья. В деревнях и у религиозных объектов закрывайте плечи и колени; носите платок. Тёплые слои важнее купальной одежды.",
-      "tr": "Kapadokya iç bölgededir ve kıyıdan daha gelenekseldir. Köylerde ve dinî mekânlarda omuz ve dizleri örtün; eşarp taşıyın. Mayodan çok sıcak katmanlar önemlidir."
+      "tr": "Kapadokya iç bölgededir ve kıyıdan daha gelenekseldir. Köylerde ve dinî mekânlarda omuz ve dizleri örtün; eşarp taşıyın. Mayodan çok sıcak katmanlar önemlidir.",
+      "pl": "Kapadocja leży w głębi lądu i jest bardziej tradycyjna niż wybrzeże. W wioskach i przy miejscach kultu zakrywaj ramiona i kolana; noś chustę. Ciepłe warstwy liczą się bardziej niż strój kąpielowy.",
+      "uk": "Каппадокія лежить углиб країни й традиційніша за узбережжя. У селах і біля релігійних місць прикривайте плечі й коліна; майте хустку. Теплі шари важливіші за купальник.",
+      "ar": "كابادوكيا منطقة داخلية وأكثر تقليدية من الساحل. في القرى وعند المواقع الدينية غطِّ الكتفين والركبتين واحمل وشاحا. الطبقات الدافئة أهم من ملابس السباحة.",
+      "nl": "Cappadocië ligt in het binnenland en is traditioneler dan de kust. In dorpen en bij religieuze plaatsen bedek je schouders en knieën; neem een sjaal mee. Warme lagen zijn belangrijker dan zwemkleding."
     },
     "verify": false
   },
@@ -191,13 +199,21 @@
       "en": "Rock churches and frescoes",
       "de": "Felsenkirchen und Fresken",
       "ru": "Скальные церкви и фрески",
-      "tr": "Kaya kiliseleri ve freskler"
+      "tr": "Kaya kiliseleri ve freskler",
+      "pl": "Kościoły skalne i freski",
+      "uk": "Скельні церкви й фрески",
+      "ar": "الكنائس الصخرية والجداريات",
+      "nl": "Rotskerken en fresco's"
     },
     "body": {
       "en": "Frescoes are fragile. Follow the signs about photography, never use flash where it is forbidden, and do not touch the walls. Some churches are closed for conservation.",
       "de": "Fresken sind empfindlich. Beachten Sie die Hinweise zum Fotografieren, benutzen Sie dort, wo es verboten ist, nie einen Blitz und berühren Sie die Wände nicht. Einige Kirchen sind zur Konservierung geschlossen.",
       "ru": "Фрески хрупки. Следуйте указателям о фотографировании, не используйте вспышку там, где она запрещена, и не трогайте стены. Некоторые церкви закрыты на консервацию.",
-      "tr": "Fresklar hassastır. Fotoğraf çekimiyle ilgili işaretlere uyun, yasak olan yerde asla flaş kullanmayın, duvarlara dokunmayın. Bazı kiliseler koruma amacıyla kapalıdır."
+      "tr": "Fresklar hassastır. Fotoğraf çekimiyle ilgili işaretlere uyun, yasak olan yerde asla flaş kullanmayın, duvarlara dokunmayın. Bazı kiliseler koruma amacıyla kapalıdır.",
+      "pl": "Freski są kruche. Przestrzegaj znaków dotyczących fotografowania, nigdy nie używaj lampy błyskowej tam, gdzie jest zakazana, i nie dotykaj ścian. Niektóre kościoły są zamknięte z powodu konserwacji.",
+      "uk": "Фрески крихкі. Дотримуйтеся знаків щодо фотографування, ніколи не користуйтеся спалахом там, де це заборонено, і не торкайтеся стін. Деякі церкви зачинені на реставрацію.",
+      "ar": "الجداريات هشة. اتبع اللافتات المتعلقة بالتصوير ولا تستخدم الفلاش حيث يُمنع ولا تلمس الجدران. بعض الكنائس مغلقة للترميم.",
+      "nl": "Fresco's zijn kwetsbaar. Volg de borden over fotograferen, gebruik nooit flits waar het verboden is en raak de muren niet aan. Sommige kerken zijn gesloten voor restauratie."
     },
     "verify": true
   }
