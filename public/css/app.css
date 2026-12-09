@@ -173,8 +173,8 @@ h2.first{margin-top:.6em}
 .qtile .qs{font-size:.75rem;color:var(--muted);line-height:1.25;overflow-wrap:anywhere}
 .qtile.sos{background:var(--sos-bg);border-color:var(--sos)}.qtile.sos .ic{color:var(--sos)}
 .hsec{margin-top:6px}
-.hhead{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
-.hhead a{font-size:.9375rem;font-weight:600;white-space:nowrap}
+.hhead{display:flex;align-items:baseline;justify-content:space-between;gap:4px 12px;flex-wrap:wrap}
+.hhead a{font-size:.9375rem;font-weight:600;margin-left:auto}
 .hscroll{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;margin:0 -14px;padding:2px 14px 10px;-webkit-overflow-scrolling:touch}
 .hscroll>*{scroll-snap-align:start;flex:none}
 .pcard{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;color:inherit;text-decoration:none;min-width:0}
