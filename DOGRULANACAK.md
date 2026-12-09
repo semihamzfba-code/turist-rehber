@@ -153,6 +153,6 @@ Uygulamaya hiçbir gerçek etkinlik elle yazılmadı; etkinlikleri siz admin pan
 - "Şu an ne yapsam?" kuralları (sıcakta şelale/müze, 17–20 gün batımı noktaları, sabah erken kalabalık yerler) genel planlama ipuçlarıdır; açılış günü/saati verisi doğrulanmadığı için "pazartesi kapalı" kuralı uygulanmadı.
 
 ## Faz 13b – Yeni diller (pl, uk, ar, nl)
-- Lehçe, Ukraynaca, Arapça ve Felemenkçe çevirileri (arayüz ~530 metin, sözlük 23 ifade, 10 yemek, menü sözlüğü) tarafımdan yazıldı; **her dil için anadili konuşan biri tarafından gözden geçirilmeli** (özellikle Arapça cümle düzeni ve sağlık/acil durum ifadeleri). Okunuş (pron) bu diller için henüz yok; sözlükte İngilizce okunuş gösterilir.
+- Lehçe, Ukraynaca, Arapça ve Felemenkçe çevirileri (arayüz ~530 metin, sözlük 23 ifade, 10 yemek, menü sözlüğü) tarafımdan yazıldı; **her dil için anadili konuşan biri tarafından gözden geçirilmeli** (özellikle Arapça cümle düzeni ve sağlık/acil durum ifadeleri). Şehir içeriği (yerler, rotalar, pratik bilgi, kültür, güvenlik, yemekler), sözlük okunuşları ve mağaza metinleri de bu dillerde tarafımdan yazıldı; okunuşlar yaklaşık yazımdır (özellikle Arapça harfli okunuş). Mağaza metinleri yayından önce anadili konuşan biri tarafından okunmalı.
 - Uzun şehir içeriği (yer açıklamaları, rotalar, kültür, güvenlik, yasal metinler) bu dillerde **İngilizce** görünür; çevirisi ayrı bir iş.
 - Arapça RTL: haritalar, telefon/koordinat ve Türkçe metinler soldan sağa kalır; gerçek cihazda göz kontrolü önerilir.

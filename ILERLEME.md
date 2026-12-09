@@ -1,5 +1,11 @@
 # İLERLEME
 
+## FAZ 13c – PAKET ADI VE YENİ DİLLERDE İÇERİK (2026-12-09)
+- Paket adı **com.semihamzfba.turistrehber** (kesin); YERTUTUCU her yerden kalktı, Android klasörü `com/semihamzfba` oldu.
+- Şehir içeriği (yerler, özetler, rotalar, pratik bilgi, kültür, güvenlik, mevsim, acil durum, ulaşım, yemek) 7 şehir için pl/uk/ar/nl'ye çevrildi. Özel adlar (en=de=tr) çevrilmedi; aynı İngilizce metinler tekrar kullanıldı (`tools/ctx.py`, `tools/ctxfill.py`). Şehir dosyaları büyüdü (tüm diller tek dosyada, önbelleğe alınıyor) – kabul edildi.
+- Sözlük okunuşları pl/uk/ar/nl için eklendi (yaklaşık yazım). `store/` metinleri (başlık, kısa, tam, anahtar kelime) 4 yeni dilde yazıldı; görseller yalnızca en/de/ru/tr'de (Play varsayılan dil görselini kullanır). `check-store` 8 dil denetler.
+- **BENDEN BEKLENEN:** (1) Play Console'da uygulamayı com.semihamzfba.turistrehber paket adıyla oluştur (ilk yüklemeden sonra paket adı değişmez); (2) çevirilerin anadili konuşanlarca gözden geçirilmesi (`DOGRULANACAK.md`); (3) SQL sırası aynı: kurulum → geri_bildirim → 001 → 002 → 003.
+
 ## FAZ 13b – TURİSTE KOLAYLIK (2026-12-09)
 **BENDEN BEKLENEN – Supabase SQL'leri, SIRAYLA** (SQL Editor → New query → içeriği yapıştır → Run; hepsi tekrar çalıştırılabilir, veri silmez; adımlar `supabase/README.md`):
 1. `supabase/kurulum.sql` – ilk kurulum (**zaten çalıştırdın**).
@@ -23,7 +29,7 @@ Gizlilik metni (4 dil) otel, menü fotoğrafı (cihazda okunur) ve etkinlikler i
 - "Pazartesi kapalı" kuralı uygulanmadı: doğrulanmış açık/kapalı gün verisi yok (uydurma yok).
 - Örnek etkinlikler pasif (`aktif=false`, `ornek=true`, 2099) eklendi, istersen admin panelinden etkinleştirirsin.
 - Otel adres araması yalnızca ücretsiz Nominatim; taksi tarifesi boş, ücret girilmeden tahmin gösterilmez.
-- Okunuş (telaffuz) yeni dillerde yok; İngilizce okunuş gösterilir.
+- Okunuş artık yeni dillerde de var (Antalya sözlüğü, 23 ifade; yaklaşık yazım).
 
 **Test:** `npm test` 48 geçti, `check:i18n` (8 dil), `check:data`, `check:translations`, `check-biz`, `check-flows`, `check-mobile` (1176 ekran, 8 dil, 360px), `check-rtl` temiz. Lighthouse (mobil, yerel): ana sayfa 96/100/96/100, Şu an 99 (CLS 0,18 → 0,05 düzeltildi), Menü 99/100/100/100, Etkinlikler 99/100/96/100.
 

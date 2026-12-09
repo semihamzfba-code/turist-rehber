@@ -12,7 +12,7 @@ DAS BIETET DIE APP
 • Praktisches: Verkehr, AntalyaKart, Taxis, Nachtapotheken, Trinkgeld, Preise prüfen, Kultur- und Sicherheitstipps.
 • Geld: Währungsrechner (speichert die letzten Kurse für offline) und Trinkgeldrechner.
 • Notfall: ein Tipp zur 112 und Hinweise bei verlorenen Sachen und typischen Problemen.
-• Vier Sprachen: Englisch, Deutsch, Russisch und Türkisch.
+• Acht Sprachen: Englisch, Deutsch, Russisch, Türkisch, Polnisch, Ukrainisch, Arabisch (rechts-nach-links) und Niederländisch.
 • Dunkelmodus, drei Schriftgrößen und Screenreader-Unterstützung.
 
 EHRLICH GEMACHT

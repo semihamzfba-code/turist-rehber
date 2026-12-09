@@ -12,7 +12,7 @@ NELER VAR
 • Pratik bilgiler: ulaşım, AntalyaKart, taksi, nöbetçi eczane, bahşiş, makul fiyat kontrolü, kültür ve güvenlik ipuçları.
 • Para: döviz çevirici (son kurları çevrimdışı için saklar) ve bahşiş hesaplayıcı.
 • Acil durum: tek dokunuşla 112 ve kayıp eşya ile sık karşılaşılan sorunlar için ipuçları.
-• Dört dil: İngilizce, Almanca, Rusça ve Türkçe.
+• Sekiz dil: İngilizce, Almanca, Rusça, Türkçe, Lehçe, Ukraynaca, Arapça (sağdan sola) ve Felemenkçe.
 • Koyu mod, üç yazı boyutu ve ekran okuyucu desteği.
 
 DÜRÜST TASARIM

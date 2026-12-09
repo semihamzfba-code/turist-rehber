@@ -125,7 +125,7 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
       const w0 = `${dir}/phrases/${p.id}`;
       if (!PHRASE_GROUPS.includes(p.group)) err(`${w0}: bad group`);
       if (!p.tr || !p.tr.trim()) err(`${w0}: missing Turkish phrase`);
-      loc(`${w0}.pron`, p.pron, ['en', 'de', 'ru']);
+      loc(`${w0}.pron`, p.pron, ['en', 'de', 'ru', 'pl', 'uk', 'ar', 'nl']);
       loc(`${w0}.meaning`, p.meaning, ['en', 'de', 'ru', ...NEW_LANGS]);
     }
 

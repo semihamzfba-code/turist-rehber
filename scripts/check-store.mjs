@@ -5,7 +5,9 @@ import path from 'node:path';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const LIMITS = { title: 30, short: 80, full: 4000, keywords: 200 };
-const LANGS = ['en', 'de', 'ru', 'tr'];
+const LANGS = ['en', 'de', 'ru', 'tr', 'pl', 'uk', 'ar', 'nl'];
+// New languages ship texts only; Play falls back to the default-language graphics and screenshots.
+const GRAPHIC_LANGS = ['en', 'de', 'ru', 'tr'];
 
 export function checkStore(dir = path.join(root, 'store')) {
   const errors = [];
@@ -17,6 +19,7 @@ export function checkStore(dir = path.join(root, 'store')) {
       if (!text) errors.push(`store/${l}/${f}.txt empty`);
       if ([...text].length > max) errors.push(`store/${l}/${f}.txt is ${[...text].length} chars (limit ${max})`);
     }
+    if (!GRAPHIC_LANGS.includes(l)) continue;
     const shots = path.join(dir, l, 'screenshots');
     const files = existsSync(shots) ? readdirSync(shots).filter((x) => x.endsWith('.png')) : [];
     if (files.length < 4 || files.length > 8) errors.push(`store/${l}/screenshots: need 4-8 PNG files, found ${files.length}`);

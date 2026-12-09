@@ -6,7 +6,11 @@
     "pron": {
       "en": "mehr-hah-BAH",
       "de": "mer-ha-BA",
-      "ru": "мер-ха-БА"
+      "ru": "мер-ха-БА",
+      "pl": "mer-ha-BA",
+      "uk": "мер-ха-БА",
+      "ar": "مرهبا",
+      "nl": "mer-ha-BA"
     },
     "meaning": {
       "en": "Hello",
@@ -25,7 +29,11 @@
     "pron": {
       "en": "gew-nye-DUHN",
       "de": "gü-nai-DIN",
-      "ru": "гюн-ай-ДЫН"
+      "ru": "гюн-ай-ДЫН",
+      "pl": "giu-naj-DYN",
+      "uk": "гюн-ай-ДИН",
+      "ar": "غونايدن",
+      "nl": "chui-nai-DUN"
     },
     "meaning": {
       "en": "Good morning",
@@ -44,7 +52,11 @@
     "pron": {
       "en": "ee-YEE ahk-shahm-LAHR",
       "de": "i-ji ak-scham-LAR",
-      "ru": "и-ЙИ акшам-ЛАР"
+      "ru": "и-ЙИ акшам-ЛАР",
+      "pl": "i-JI ak-szam-LAR",
+      "uk": "і-ЙІ акшам-ЛАР",
+      "ar": "إيي أقشاملار",
+      "nl": "ie-JIE ak-sjam-LAR"
     },
     "meaning": {
       "en": "Good evening",
@@ -63,7 +75,11 @@
     "pron": {
       "en": "teh-sheh-KEWR eh-deh-REEM",
       "de": "te-sche-KÜR e-de-RIM",
-      "ru": "тешеккЮр эдерИм"
+      "ru": "тешеккЮр эдерИм",
+      "pl": "te-szek-KIUR e-de-RIM",
+      "uk": "теш-екКЮР еде-РІМ",
+      "ar": "تشكّر إيدريم",
+      "nl": "te-sjek-KUUR e-de-RIEM"
     },
     "meaning": {
       "en": "Thank you",
@@ -82,7 +98,11 @@
     "pron": {
       "en": "LEWT-fen",
       "de": "LÜT-fen",
-      "ru": "ЛЮТ-фен"
+      "ru": "ЛЮТ-фен",
+      "pl": "LIUT-fen",
+      "uk": "ЛЮТ-фен",
+      "ar": "لوتفن",
+      "nl": "LUUT-fen"
     },
     "meaning": {
       "en": "Please",
@@ -101,7 +121,11 @@
     "pron": {
       "en": "eh-VET / HAH-yuhr",
       "de": "e-WET / HA-jır",
-      "ru": "эвЕт / ХА-йыр"
+      "ru": "эвЕт / ХА-йыр",
+      "pl": "e-WET / HA-jyr",
+      "uk": "е-ВЕТ / ХА-йир",
+      "ar": "إيفت / هايِر",
+      "nl": "e-VET / HA-jur"
     },
     "meaning": {
       "en": "Yes / No",
@@ -120,7 +144,11 @@
     "pron": {
       "en": "ahf-feh-DEHR-see-neez",
       "de": "af-fe-DER-si-niz",
-      "ru": "аффедЕрсиниз"
+      "ru": "аффедЕрсиниз",
+      "pl": "af-fe-DER-si-niz",
+      "uk": "аф-фе-ДЕР-сі-ніз",
+      "ar": "عفّ إيدرسينيز",
+      "nl": "af-fe-DER-si-niz"
     },
     "meaning": {
       "en": "Excuse me / Sorry",
@@ -139,7 +167,11 @@
     "pron": {
       "en": "AHN-lah-muh-yoh-room",
       "de": "an-LA-mı-jo-rum",
-      "ru": "анлАмыйорум"
+      "ru": "анлАмыйорум",
+      "pl": "an-LA-my-jo-rum",
+      "uk": "ан-ЛА-му-йо-рум",
+      "ar": "أنلاميورم",
+      "nl": "an-LA-mu-jo-room"
     },
     "meaning": {
       "en": "I don't understand",
@@ -158,7 +190,11 @@
     "pron": {
       "en": "een-gee-LEEZ-jeh bee-lee-YOR moo-soo-NOOZ",
       "de": "in-gi-LIS-dsche bi-li-JOR mu-su-NUS",
-      "ru": "ингилИзджэ билийОр мусунУз"
+      "ru": "ингилИзджэ билийОр мусунУз",
+      "pl": "in-gi-LIZ-dże bi-li-JOR mu-su-NUZ",
+      "uk": "ін-гі-ЛІЗ-дже бі-лі-ЙОР му-су-НУЗ",
+      "ar": "إنغيليزجه بيليور موسونوز",
+      "nl": "in-gie-LIEZ-dzje bie-lie-JOR moe-soe-NOEZ"
     },
     "meaning": {
       "en": "Do you speak English?",
@@ -177,7 +213,11 @@
     "pron": {
       "en": "gew-LEH gew-LEH",
       "de": "gü-LE gü-LE",
-      "ru": "гюлЕ гюлЕ"
+      "ru": "гюлЕ гюлЕ",
+      "pl": "giu-LE giu-LE",
+      "uk": "гю-ЛЕ гю-ЛЕ",
+      "ar": "غولِه غولِه",
+      "nl": "chuu-LE chuu-LE"
     },
     "meaning": {
       "en": "Goodbye",
@@ -196,7 +236,11 @@
     "pron": {
       "en": "meh-NEW vahr muh",
       "de": "me-NÜ war mı",
-      "ru": "менЮ вар мы"
+      "ru": "менЮ вар мы",
+      "pl": "me-NIU war my",
+      "uk": "ме-НЮ вар мир",
+      "ar": "منو فار مي",
+      "nl": "me-NUU var mu"
     },
     "meaning": {
       "en": "Do you have a menu?",
@@ -215,7 +259,11 @@
     "pron": {
       "en": "boo neh kah-DAHR",
       "de": "bu ne ka-DAR",
-      "ru": "бу нэ кадАр"
+      "ru": "бу нэ кадАр",
+      "pl": "bu ne ka-DAR",
+      "uk": "бу не ка-ДАР",
+      "ar": "بو نه قدار",
+      "nl": "boe ne ka-DAR"
     },
     "meaning": {
       "en": "How much is this?",
@@ -234,7 +282,11 @@
     "pron": {
       "en": "soo LEWT-fen",
       "de": "su LÜT-fen",
-      "ru": "су, ЛЮТ-фен"
+      "ru": "су, ЛЮТ-фен",
+      "pl": "su LIUT-fen",
+      "uk": "су, ЛЮТ-фен",
+      "ar": "سو لوتفن",
+      "nl": "soe LUUT-fen"
     },
     "meaning": {
       "en": "Water, please",
@@ -253,7 +305,11 @@
     "pron": {
       "en": "heh-SAHP LEWT-fen",
       "de": "he-SAP LÜT-fen",
-      "ru": "хесАп, ЛЮТ-фен"
+      "ru": "хесАп, ЛЮТ-фен",
+      "pl": "he-SAP LIUT-fen",
+      "uk": "хе-САП ЛЮТ-фен",
+      "ar": "حساب لوتفن",
+      "nl": "he-SAP LUUT-fen"
     },
     "meaning": {
       "en": "The bill, please",
@@ -272,7 +328,11 @@
     "pron": {
       "en": "veh-zheh-tahr-YEHN yeh-meh-EE vahr muh",
       "de": "we-sche-tar-JEN je-me-I war mı",
-      "ru": "вежетарьЕн емеЫ вар мы"
+      "ru": "вежетарьЕн емеЫ вар мы",
+      "pl": "we-że-tar-JEN je-me-I war my",
+      "uk": "ве-же-тар-ЙЕН є-ме-І вар мир",
+      "ar": "فيجيتاريان يميي فار مي",
+      "nl": "ve-zje-tar-JEN je-me-I var mu"
     },
     "meaning": {
       "en": "Do you have vegetarian dishes?",
@@ -291,7 +351,11 @@
     "pron": {
       "en": "fuhs-TUHK ah-lehr-ZHEEM vahr",
       "de": "fıs-TIK a-ler-SCHIM war",
-      "ru": "фыстЫк алержИм вар"
+      "ru": "фыстЫк алержИм вар",
+      "pl": "fys-TYK a-ler-DŻIM war",
+      "uk": "фис-ТИК а-лер-ДЖИМ вар",
+      "ar": "فستق أليرجيم فار",
+      "nl": "fus-TUK a-ler-DZJIEM var"
     },
     "meaning": {
       "en": "I am allergic to peanuts",
@@ -310,7 +374,11 @@
     "pron": {
       "en": "hah-vah-lee-mah-nuh-NAH geet-MEK ees-tee-yoh-ROOM",
       "de": "ha-wa-li-ma-nı-NA git-MEK is-ti-jo-RUM",
-      "ru": "хавалиманЫна гитмЭк истийорУм"
+      "ru": "хавалиманЫна гитмЭк истийорУм",
+      "pl": "ha-wa-li-ma-ny-NA git-MEK is-ti-jo-RUM",
+      "uk": "ха-ва-лі-ма-ни-НА гіт-МЕК іс-ті-йо-РУМ",
+      "ar": "هاوالِيمانينا غيتمك إستيورم",
+      "nl": "ha-va-lie-ma-nu-NA git-MEK is-tie-jo-ROEM"
     },
     "meaning": {
       "en": "I want to go to the airport",
@@ -329,7 +397,11 @@
     "pron": {
       "en": "tahk-see-MET-reh-yee ah-CHUHN LEWT-fen",
       "de": "tak-si-MET-re-ji a-TSCHIN LÜT-fen",
-      "ru": "таксимЕтрейи ачЫн, ЛЮТ-фен"
+      "ru": "таксимЕтрейи ачЫн, ЛЮТ-фен",
+      "pl": "tak-si-MET-re-ji a-CZYN LIUT-fen",
+      "uk": "так-сі-МЕТ-ре-йі а-ЧИН ЛЮТ-фен",
+      "ar": "تاكسيمتره يي أتشن لوتفن",
+      "nl": "tak-sie-MET-re-jie a-TSJUN LUUT-fen"
     },
     "meaning": {
       "en": "Please turn on the meter",
@@ -348,7 +420,11 @@
     "pron": {
       "en": "boo-rah-DAH doo-rah-bee-LEER mee-see-NEEZ",
       "de": "bu-ra-DA du-ra-bi-LIR mi-si-NIS",
-      "ru": "бурадА дурабилИр мисинИз"
+      "ru": "бурадА дурабилИр мисинИз",
+      "pl": "bu-ra-DA du-ra-bi-LIR mi-si-NIZ",
+      "uk": "бу-ра-ДА ду-ра-бі-ЛІР мі-сі-НІЗ",
+      "ar": "بورادا دورابيلير ميسينيز",
+      "nl": "boe-ra-DA doe-ra-bie-LIR mie-sie-NIZ"
     },
     "meaning": {
       "en": "Can you stop here?",
@@ -367,7 +443,11 @@
     "pron": {
       "en": "too-vah-LET neh-reh-DEH",
       "de": "tu-wa-LET ne-re-DE",
-      "ru": "тувалЕт нерЕде"
+      "ru": "тувалЕт нерЕде",
+      "pl": "tu-wa-LET ne-re-DE",
+      "uk": "ту-ва-ЛЕТ не-ре-ДЕ",
+      "ar": "توالت نرده",
+      "nl": "too-va-LET ne-re-DE"
     },
     "meaning": {
       "en": "Where is the toilet?",
@@ -386,7 +466,11 @@
     "pron": {
       "en": "yahr-DUHM eh-DEEN",
       "de": "jar-DIM e-DIN",
-      "ru": "ярдЫм эдИн"
+      "ru": "ярдЫм эдИн",
+      "pl": "jar-DYM e-DIN",
+      "uk": "яр-ДИМ е-ДІН",
+      "ar": "يردم إدين",
+      "nl": "jar-DUM e-DIEN"
     },
     "meaning": {
       "en": "Help!",
@@ -405,7 +489,11 @@
     "pron": {
       "en": "dohk-toh-RAH eeh-tee-yah-JUHM vahr",
       "de": "dok-to-RA ih-ti-ja-DSCHIM war",
-      "ru": "докторА ихтияджЫм вар"
+      "ru": "докторА ихтияджЫм вар",
+      "pl": "dok-to-RA ih-ti-ja-DŻYM war",
+      "uk": "док-то-РА іх-ті-я-ДЖИМ вар",
+      "ar": "دوكتورا إحتياجم فار",
+      "nl": "dok-to-RA ich-tie-ja-DZJUM var"
     },
     "meaning": {
       "en": "I need a doctor",
@@ -424,7 +512,11 @@
     "pron": {
       "en": "ahm-boo-LAHNS chah-uh-RUHN",
       "de": "am-bu-LANS tscha-ı-RIN",
-      "ru": "амбулАнс чаарЫн"
+      "ru": "амбулАнс чаарЫн",
+      "pl": "am-bu-LANS cza-y-RYN",
+      "uk": "ам-бу-ЛАНС ча-и-РИН",
+      "ar": "أمبولانس تشاعرن",
+      "nl": "am-boe-LANS tsja-u-RUN"
     },
     "meaning": {
       "en": "Call an ambulance",
