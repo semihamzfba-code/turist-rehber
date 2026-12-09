@@ -1,5 +1,29 @@
 # İLERLEME
 
+## SON KONTROL RAPORU (2026-12-09)
+**Güvenlik – bulunan açıklar ve düzeltmeler** (hepsi `supabase/guncelleme-001.sql`, veri silmez, tekrar çalıştırılabilir)
+- `istatistik / genel_ozet / hesabimi_sil` fonksiyonları anonim kullanıcıya açıktı → `anon` yetkisi kaldırıldı.
+- Admin kontrolü (`ben_admin`) yalnızca e-posta eşleşmesine bakıyordu → artık e-postası **doğrulanmış** hesap şartı var.
+- İndirim kodunu kullanıcı kendi silebiliyordu (kullanılmış olsa bile) → yalnızca kullanılmamış kodu silebilir.
+- `tiklamalar` tablosuna keyfi/spam ekleme → yalnızca var olan işletme için, işletme+olay başına dakikada 60 sınırı.
+- Fotoğraf deposu: boyut (5 MB) ve tür (webp/jpeg/png) sınırı eklendi.
+- Yorumlar: ham tablo yerine yalnızca onaylı yorumları gösteren `yorumlar` görünümü; kullanıcı başına 300 değerlendirme sınırı; kod/yer_id biçim kısıtları.
+- Gizli anahtar / kişisel veri taraması temiz (repoda yalnızca herkese açık anon anahtar var; PIXABAY_API_KEY yalnızca ortam değişkeni). Admin olmayan biri `/admin`'de yalnızca "yönetici listesinde değil" görür, veri sızmaz (test: `npm run test:biz`).
+
+**Düzeltilen hatalar / iyileştirmeler**
+- RU, büyük yazı + karanlık modda ana sayfada "Смотреть все" bağlantısı 11px taşıyordu → başlık satırı sarılabilir yapıldı (CI yakaladı).
+- Mağaza metinleri "hesap yok" diyordu; isteğe bağlı üyelik ve hesap silme ile uyumlu hale getirildi (4 dil).
+- Paylaşım önizlemesi: Open Graph başlık/açıklama/görsel (`icons/og.png`), PNG favicon.
+- Yeni otomatik test `npm run check:flows`: 4 dilde 360px; arama, favori, rota+paylaşım linki içe aktarma, döviz, bahşiş, sözlük (sesli okuma tr-TR + Göster), 112 linki, işletme Ara/Yol tarifi, WhatsApp rezervasyon metni (4 dil), konsol hatası yok; derlenmiş sürümde çevrimdışı ve Supabase kapalıyken çökmeme.
+- Android derleme iş akışı (android.yml) son çalışmalarda başarılı; ek düzeltme gerekmedi.
+- Sonraki iyileştirmeler `YAPILACAKLAR.md` → "Sonraki iyileştirmeler" (10 madde, 5'i yapıldı).
+- Lighthouse (mobil): Faz 12 ölçümü geçerli — performans 92–99, erişilebilirlik 98–100, en iyi uygulamalar 96–100, SEO 100 (önce: ana sayfa 89, yer sayfası erişilebilirlik 98). Bu turda yalnızca meta/CSS değişti; yeniden ölçüm bir sonraki turda.
+
+**BENDEN BEKLENEN (telefondan)**
+1. Supabase → SQL Editor: önce (çalıştırmadıysan) `supabase/geri_bildirim.sql`, sonra `supabase/guncelleme-001.sql` → Run. Adımlar: `supabase/README.md` bölüm 7–8.
+2. Google Play: geliştirici hesabı (25 $), yeni uygulama, mağaza metinleri `store/<dil>/`, gizlilik politikası adresi `https://semihamzfba-code.github.io/turist-rehber/#/privacy`, Veri güvenliği formu için `store/veri-guvenligi.md`, ekran görüntüleri `store/<dil>/screenshots`. Keystore + 4 GitHub Secret ve paket adı (`com.YERTUTUCU.turistrehber` yerine kendi adın) için `ANDROID.md`. Yeni kişisel hesaplarda 12 test kullanıcısı / 14 gün kapalı test şartı: `store/kapali-test-davet.md`.
+3. Gerçek WhatsApp/telefon/e-posta bilgilerini işletmeleri admin panelinden sen gir (uydurma veri yok).
+
 ## SABAH RAPORU (2026-12-09)
 **Yayın:** https://semihamzfba-code.github.io/turist-rehber/ (Faz 10+11 PR #11 ile canlıda, adı "Türkiye Cep Rehberi")
 
@@ -25,6 +49,7 @@
 - **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (son birleşen: Faz 9)
 
 ## Aldığım kararlar
+- **Yer değerlendirmeleri (kullanıcı isteği, 2026-12-09):** yalnızca üyeler 1–5 yıldız verir, yorum isteğe bağlı ve admin onayından sonra isimsiz görünür; ortalama ≥3 oyda gösterilir. SQL: `supabase/geri_bildirim.sql` (sizin çalıştırmanız gerekir). Anlaşmalı restoran/turlarda puan/yorum yine yok. Hiçbir puan uydurulmadı; veri yokken bölüm gizli.
 - **Ad:** "Türkiye Cep Rehberi", `public/js/config.js` → `APP_NAME`; `npm run sync:name` manifest, index.html, Capacitor, Android/iOS adı ve mağaza başlıklarını eşitler. Paket adı (`com.YERTUTUCU.turistrehber`) değişmedi.
 - **Fotoğraflar:** önce Wikimedia Commons (CC lisanslı, yazar `KAYNAKLAR.md`'de), bulunamazsa Pixabay. Otomatik seçim olduğu için yanlış eşleşme olabilir (DOGRULANACAK.md). Her görselin 800 px ve 420 px (kart) WebP sürümü var; fotoğrafı olmayan yerde yer tutucu çıkar. Fotoğraflar çevrimdışı ön yüklemeye alınmaz (yalnızca görüldükçe önbelleğe girer).
 - **Kart özetleri:** `ozet` alanı (≤110 karakter) elle yazıldı; `check:data` uzunluğu ve 4 dili doğrular.

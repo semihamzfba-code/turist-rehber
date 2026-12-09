@@ -26,6 +26,8 @@ async function page(ctx, { supa }) {
     const u = r.request().url();
     if (!supa) return r.abort();
     if (u.includes('/rest/v1/isletmeler')) return r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(BIZ) });
+    if (u.includes('/rpc/yer_puanlari')) return r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify([{ yer_id: 'kaleici', ortalama: 4.5, adet: 5 }]) });
+    if (u.includes('/rest/v1/degerlendirmeler') || u.includes('/rest/v1/yorumlar')) return r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify([{ puan: 5, yorum: 'Sehr schön hier', created_at: '2026-12-01T10:00:00Z' }]) });
     if (u.includes('/rest/v1/tiklamalar')) return r.fulfill({ status: 201, body: '' });
     return r.fulfill({ status: 404, contentType: 'application/json', body: '{}' });
   });
@@ -49,6 +51,10 @@ const ctx = await browser.newContext({ viewport: { width: 360, height: 740 }, lo
   const href = await p.getAttribute('#rf-send', 'href');
   ok(href.startsWith('https://wa.me/905000000000?text='), 'reservation: wa.me link'); ok(decodeURIComponent(href).indexOf('Merhaba') < decodeURIComponent(href).indexOf('Guten Tag'), 'reservation: Turkish first');
   ok(/Anmelden|Rabattcode/.test(await p.textContent('#disc-box')), 'discount: sign-in prompt when logged out');
+  await p.goto(base + '#/place/kaleici'); await p.waitForSelector('#rev .rev', { timeout: 5000 }).catch(() => ok(false, 'reviews: section missing'));
+  ok(/4,5/.test(await p.locator('#rev').innerText()), 'reviews: average shown'); ok(/Sehr schön hier/.test(await p.locator('#rev').innerText()), 'reviews: approved comment shown');
+  ok(await p.locator('#rev-f').count() === 0 && await p.locator('#rev a[href="#/account"]').count() === 1, 'reviews: sign-in prompt when logged out');
+  await p.goto(base + '#/places'); await p.waitForSelector('[data-rate="kaleici"]:not([hidden])', { timeout: 5000 }).catch(() => ok(false, 'reviews: card badge missing'));
   await p.goto(base + '#/tours'); await p.waitForSelector('.pcard.biz');
   await p.goto(base + '#/admin'); await p.waitForSelector('h1');
   ok(/giriş yapın/i.test(await p.textContent('main')), 'admin: gate when signed out');
@@ -63,10 +69,22 @@ const ctx = await browser.newContext({ viewport: { width: 360, height: 740 }, lo
     await p.goto(base + '#/' + r); await p.waitForTimeout(600);
     ok(await p.locator('main').innerText().then((x) => x.length > 20), `offline: ${r || 'home'} is empty`);
   }
+  await p.goto(base + '#/place/kaleici'); await p.waitForSelector('h1'); await p.waitForTimeout(500);
+  ok(await p.locator('#rev .rev').count() === 0, 'reviews: hidden when Supabase is down');
   await p.goto(base + '#/restaurants'); await p.waitForSelector('.pcard.biz', { timeout: 5000 }).catch(() => ok(false, 'offline: last saved partners not shown'));
   ok(await p.locator('.note').count() >= 1, 'offline: saved-list notice missing');
   ok(errs.length === 0, 'console errors with Supabase down: ' + errs.join(' | '));
   await p.close();
+}
+{
+  // signed in but NOT an admin: no panel, no admin data requests
+  const c2 = await browser.newContext({ viewport: { width: 360, height: 740 }, locale: 'tr' });
+  await c2.addInitScript(() => localStorage.setItem('sb.session.v1', JSON.stringify({ access_token: 'x.y.z', refresh_token: 'r', expires_at: 4102444800, user: { id: 'u1', email: 'biri@example.com' } })));
+  const p = await c2.newPage(); const reqs = [];
+  await p.route('**/*.supabase.co/**', (r) => { const u = r.request().url(); reqs.push(u); if (u.includes('/rpc/ben_admin')) return r.fulfill({ status: 200, contentType: 'application/json', body: 'false' }); return r.fulfill({ status: 200, contentType: 'application/json', body: '[]' }); });
+  for (const h of ['admin', 'admin/stats', 'admin/reviews', 'admin/edit/new']) { await p.goto(base + '#/' + h); await p.waitForTimeout(600); const txt = await p.locator('main').innerText(); ok(/yönetici listesinde değil/.test(txt), `non-admin ${h}: should see the denied message`); ok(!/\+ Yeni ekle|İstatistik|Kaydet/.test(txt), `non-admin ${h}: admin UI leaked`); }
+  ok(!reqs.some((u) => /istatistik|genel_ozet|adminler|degerlendirmeler\?select=id|uye_indirimleri\?select=id,kod/.test(u)), 'non-admin: admin data was requested');
+  await c2.close();
 }
 await browser.close(); server.close();
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }

@@ -61,6 +61,7 @@ export function placeCard(p, lang, t, { compact = false, level = 3 } = {}) {
       <h${level}>${esc(name)}</h${level}>
       <p class="oz">${esc(loc(p.ozet, lang))}</p>
       <span class="tags"><span class="badge">${esc(t('category.' + p.category))}</span><span class="badge ${p.entry?.fee === 'free' ? '' : 'warn'}">${esc(t('fee.' + p.entry?.fee))}</span></span>
+      <span class="rate" data-rate="${esc(p.id)}" hidden></span>
       ${p.coords ? `<span class="dist" data-km="${p.coords[0]},${p.coords[1]}" hidden></span>` : ''}
     </span></a>`;
 }

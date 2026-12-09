@@ -41,6 +41,18 @@ Yönetim paneli (`#/admin`) → **+ Yeni ekle**: alanları doldurun, telefondan 
 Panel → **İstatistik**: işletme başına son 30 gün görüntülenme, WhatsApp, arama, yol tarifi ve bilgi tıklamaları (anonim), üye sayısı ve indirim kodu kullanımı. Her işletmede **Aylık rapor özetini kopyala** düğmesi, işletmeye WhatsApp'tan gönderebileceğiniz metni panoya alır. Sayılar tıklamadır; gerçek rezervasyon/satış değildir.
 İndirim kodu doğrulama: işletmeye gelen müşteri "TCR-XXXXXX" kodunu gösterir; panelde **Kod doğrulama** kutusuna yazıp işaretleyin (aynı kod tekrar kullanılamaz).
 
+## 7) Yer değerlendirmeleri (yıldız + yorum)
+- Daha önce `kurulum.sql` çalıştırdıysanız yalnızca **`supabase/geri_bildirim.sql`** dosyasını SQL Editor'da çalıştırın (tekrar çalıştırmak güvenli). Yeni kurulumlarda `kurulum.sql` bunu zaten içerir.
+- Üyeler her yere 1–5 yıldız verir (kişi başı yer başına bir kez, sonradan değiştirebilir); yorum isteğe bağlıdır (en çok 500 karakter). Ortalama en az 3 oy olunca yer kartlarında ve detayda görünür.
+- **Yorumlar siz onaylayana kadar yayınlanmaz.** Panel → **Yorumlar**: *Onayla (yayınla)* ya da *Yorumu sil (puan kalır)*. Yayınlanan yorumlar isimsiz görünür.
+- Anlaşmalı restoran/turlarda puan veya yorum yoktur (yalnızca yerlerde).
+
+## 8) Güvenlik güncellemesi (`guncelleme-001.sql`) – telefondan nasıl çalıştırılır
+Veri **silmez**; tekrar çalıştırmak güvenlidir. Sıra: önce (henüz çalıştırmadıysanız) `geri_bildirim.sql`, sonra `guncelleme-001.sql`.
+1. Telefonda GitHub'da depoyu açın → `supabase` klasörü → `guncelleme-001.sql` → sağ üstte **Raw** → metni **tümünü seç → Kopyala**.
+2. Supabase'te projenize girin → sol menü **SQL Editor** → **New query** → yapıştırın → **Run**.
+3. "Success. No rows returned" görürseniz tamamdır. Hata görürseniz ekran görüntüsünü gönderin.
+
 ## Güvenlik özeti
 - Herkes yalnızca **aktif** ve süresi dolmamış işletmeleri okuyabilir; ekleme/düzenleme/silme ve fotoğraf yükleme yalnızca `adminler` tablosundaki e-postalara açıktır (Row Level Security).
 - Kullanıcı yalnızca kendi profilini, favorilerini ve indirim kodlarını görür.

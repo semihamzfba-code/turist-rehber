@@ -119,3 +119,21 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] 3. DOGRULANACAK.md güncelle
 - [x] 4. ILERLEME.md en üstüne SABAH RAPORU
 - [x] Faz sonu: build + test, PR, main'e birleştirme
+
+## FAZ 13 – Son kalite kontrolü (SON KONTROL RAPORU, ILERLEME.md en üstte)
+- [x] Güvenlik denetimi: `supabase/guncelleme-001.sql`, `yorumlar` görünümü, admin sızıntı testi
+- [x] Akış testi `npm run check:flows` (4 dil, 360px, çevrimdışı, Supabase kapalı)
+- [x] Open Graph + og.png, mağaza gizlilik metni (4 dil), README SQL adımları
+- [x] Faz sonu: build + test, PR, main'e birleştirme
+
+## Sonraki iyileştirmeler (turist gözüyle ilk 10 sorun; 1–5 yapıldı)
+1. [x] Paylaşılınca önizleme yok → Open Graph başlık/açıklama/görsel
+2. [x] Mağaza metni "hesap yok" diyordu, üyelik eklenince yanlıştı → 4 dilde düzeltildi
+3. [x] Çevrimdışı akış, Supabase kapalıyken çökmeme → otomatik testle güvence altına alındı
+4. [x] Yer değerlendirmeleri yok → yıldız + onaylı yorum (üyelere)
+5. [x] Telefondan SQL güncellemesi yönergesi yoktu → README bölüm 8
+6. [ ] Yer listesinde "bana yakın" sıralama / filtre (konum izniyle)
+7. [ ] Döviz çevirici son seçilen çifti hatırlasın
+8. [ ] Önerilen restoran/tur boşken "işletmenizi ekleyin" çağrısı (iletişim sayfasına)
+9. [ ] Admin: "Ekle" formunda yalnızca zorunlu alanlar açık, ayrıntılar katlanır (şu an ~9 adım: giriş → Ekle → tür → ad → şehir → açıklama → iletişim → fotoğraf → Kaydet)
+10. [ ] Çevrimdışı olunca üstte küçük "çevrimdışı" şeridi

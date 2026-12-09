@@ -19,4 +19,4 @@ EHRLICH GEMACHT
 Wir erfinden keine Bewertungen, Rezensionen, Telefonnummern oder Preise. Wo wir bei Eintritt, Öffnungszeit oder Route unsicher sind, steht „vor Ort prüfen“ mit Link zur offiziellen Quelle. Gesponserte Platzierungen sind – falls vorhanden – immer als „Gesponsert“ gekennzeichnet.
 
 DATENSCHUTZ
-Kein Konto, kein Werbetracking, keine Analyse. Favoriten und Route bleiben auf Ihrem Gerät. Der Standort ist optional und verlässt Ihr Telefon nie. Kartendaten © OpenStreetMap-Mitwirkende, Basiskarte von Protomaps.
+Für den Guide ist kein Konto nötig, kein Werbetracking. Die Anmeldung per E-Mail ist optional (Favoriten synchronisieren, Orte bewerten, Mitgliederangebote); Ihr Konto können Sie jederzeit in der App löschen. Ohne Anmeldung bleiben Favoriten und Route auf Ihrem Gerät. Der Standort ist optional und verlässt Ihr Telefon nie. Kartendaten © OpenStreetMap-Mitwirkende, Basiskarte von Protomaps.

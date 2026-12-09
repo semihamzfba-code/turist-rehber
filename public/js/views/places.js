@@ -2,6 +2,7 @@ import { esc, loc, formatDuration, osmLink } from '../util.js';
 import { icon } from '../lib/icons.js';
 import { photo, placeImg, placeCard, skeleton } from '../lib/ui.js';
 import { fillDistances } from '../lib/where.js';
+import { fillRatings, mount as mountReviews } from '../lib/reviews.js';
 import { defaultCity, loadCityFile, loadAllPlaces, setCity } from '../data.js';
 import { isFav, inRoute, toggleFav, toggleRoute } from '../lib/store.js';
 import { isSponsored, sortSponsored, partnerUrl } from '../lib/sponsor.js';
@@ -40,6 +41,7 @@ function list(el, places, { lang, t }) {
       </div>
       <div class="plist">${shown.map((p) => placeCard(p, lang, t, { level: 2 })).join('')}</div>`;
     fillDistances(el, lang, t);
+    fillRatings(el, lang);
     el.querySelectorAll('.chip').forEach((b) => b.addEventListener('click', () => { cat = b.dataset.cat; draw(); el.querySelector(`.chip[data-cat="${cat}"]`).focus(); }));
   };
   draw();
@@ -70,6 +72,7 @@ function detail(el, places, id, { lang, t }) {
       ${tile('ticket', t('common.entry'), `${esc(loc(p.entry.note, lang))}<br><small class="foot">${esc(t('common.written', { date: p.entry.written }))}</small>`, approx)}
       ${tile('accessibility', t('common.accessibility'), esc(loc(p.accessibility, lang)), approx)}
     </div>
+    <div id="rev"></div>
     <p class="note">${esc(t('common.approx'))}${p.coords && p.coords_approx ? ' ' + esc(t('common.coords_approx')) + '.' : ''}</p>
     ${partnerUrl(p) ? `<p><a class="btn secondary" href="${esc(partnerUrl(p))}" target="_blank" rel="sponsored nofollow noopener">${esc(t('partner.cta'))}</a><br><small class="foot">${esc(t('partner.note'))}</small></p>` : ''}
     <div class="actions">
@@ -78,6 +81,7 @@ function detail(el, places, id, { lang, t }) {
       <a class="btn secondary" href="${osmLink(p.coords)}" target="_blank" rel="noopener">${icon('external-link')}${esc(t('common.open_osm'))}</a>` : ''}
     </div>`;
 
+  mountReviews(el.querySelector('#rev'), p.id, { lang, t });
   const fav = el.querySelector('#fav-btn');
   const rt = el.querySelector('#route-btn');
   const refresh = () => {

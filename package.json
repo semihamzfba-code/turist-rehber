@@ -6,6 +6,7 @@
   "description": "Four-language (EN/DE/RU/TR) offline-capable tourist guide PWA for Antalya.",
   "scripts": {
     "check:i18n": "node scripts/check-i18n.mjs",
+    "check:flows": "node scripts/check-flows.mjs",
     "check:data": "node scripts/check-data.mjs",
     "build": "node scripts/build.mjs",
     "serve": "node scripts/serve.mjs public",

@@ -405,5 +405,20 @@
   "acct.privacy_link": "Datenschutzerklärung",
   "acct.admin": "Verwaltung",
   "acct.synced": "Favoriten und Routen sind synchronisiert.",
-  "more.credits": "Fotonachweise und Lizenzen"
+  "more.credits": "Fotonachweise und Lizenzen",
+  "rev.title": "Bewertungen",
+  "rev.none": "Noch nicht genug Bewertungen.",
+  "rev.avg": "{avg} von 5 · {n} Bewertungen",
+  "rev.rate_this": "Diesen Ort bewerten",
+  "rev.your": "Ihre Bewertung (änderbar)",
+  "rev.stars": "{n} von 5 Sternen",
+  "rev.comment_ph": "Ihre Erfahrung (optional, max. 500 Zeichen)",
+  "rev.submit": "Senden",
+  "rev.thanks": "Danke! Ihre Bewertung ist gespeichert. Ein Kommentar erscheint nach Prüfung.",
+  "rev.login": "Melden Sie sich (kostenlos) an, um diesen Ort zu bewerten.",
+  "rev.moderation": "Kommentare erscheinen anonym und erst nach unserer Prüfung.",
+  "rev.error": "Speichern derzeit nicht möglich. Bitte später erneut versuchen.",
+  "rev.pick": "Bitte zuerst Sterne wählen.",
+  "rev.comments": "Kommentare von Besuchern",
+  "rev.visitor": "Besucher"
 }
