@@ -263,5 +263,8 @@
   "legal.unset": "[to be added]",
   "legal.draft": "Draft: the data controller name and contact address are not published yet. This text should be reviewed by a lawyer before the app is promoted.",
   "home.tagline": "Pocket guide: {city}",
-  "home.destination": "Destination"
+  "home.destination": "Destination",
+  "home.sub.map": "Every place on one map – Antalya also works offline",
+  "home.sub.routes": "Ready-made day plans and itineraries",
+  "home.sub.map_plain": "Every place pinned on one map"
 }

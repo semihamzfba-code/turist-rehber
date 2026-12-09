@@ -6,8 +6,8 @@ const TILES = [
   ['mine', '⭐', 'section.mine', 'section.mine.desc'],
   ['emergency', '🚨', 'section.emergency', 'section.emergency.desc'],
   ['places', '📍', 'nav.places', 'places.title'],
-  ['map', '🗺️', 'nav.map', 'map.title'],
-  ['routes', '🧭', 'nav.routes', 'routes.desc'],
+  ['map', '🗺️', 'nav.map', 'home.sub.map'],
+  ['routes', '🧭', 'nav.routes', 'home.sub.routes'],
   ['practical', 'ℹ️', 'section.practical', 'section.practical.desc'],
   ['phrases', '💬', 'section.phrases', 'section.phrases.desc'],
   ['food', '🍽️', 'section.food', 'section.food.desc'],
@@ -34,7 +34,7 @@ export async function render(el, _route, { lang, t, stale }) {
     ${start.map((p) => `<a class="card" href="#/place/${esc(p.id)}"><h3>${esc(loc(p.name, lang))}</h3><p>${esc(loc(p.ozet, lang))}</p></a>`).join('')}
     <h2>${esc(t('home.explore'))}</h2>
     <div class="grid two">
-      ${TILES.map(([href, ico, title, desc]) => `<a class="card tile${href === 'emergency' ? ' sos-tile' : ''}" href="#/${href}"><span class="ico" aria-hidden="true">${ico}</span><span><h3>${esc(t(title))}</h3><p>${esc(t(desc === 'places.title' ? 'places.count' : desc, { n: places.length }))}</p></span></a>`).join('')}
+      ${TILES.map(([href, ico, title, desc]) => `<a class="card tile${href === 'emergency' ? ' sos-tile' : ''}" href="#/${href}"><span class="ico" aria-hidden="true">${ico}</span><span><h3>${esc(t(title))}</h3><p>${esc(t(desc === 'places.title' ? 'places.count' : desc === 'home.sub.map' && !cur.pmtiles ? 'home.sub.map_plain' : desc, { n: places.length }))}</p></span></a>`).join('')}
     </div>
     <p class="note">${esc(t('home.disclaimer'))}</p>`;
   el.querySelector('#city-select')?.addEventListener('change', (e) => setCity(e.target.value));

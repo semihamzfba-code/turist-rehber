@@ -1,7 +1,7 @@
 # İLERLEME
 
 - **Tarih:** 2026-12-09
-- **Son biten madde:** Faz 10 – 3: 79 yer için 4 dilde tek cümlelik 'ozet' (en çok 110 karakter), kartlar artık metni noktadan bölmüyor, check-data doğruluyor
+- **Son biten madde:** Faz 10 – 4: ana sayfa alt yazıları (24 yer, Harita/Rotalar için anlamlı alt yazı; tüm alt yazılar 4 dilde gözden geçirildi, şehre göre harita alt yazısı)
 - **Şu an yapılan:** Faz 10 (düzeltme ve tasarım) maddeleri sırayla
 - **Sıradaki adım:** Faz 10'daki ilk işaretlenmemiş madde (YAPILACAKLAR.md)
 - **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (canlı; son birleşen: Faz 9, PR #9)

@@ -263,5 +263,8 @@
   "legal.unset": "[wird ergänzt]",
   "legal.draft": "Entwurf: Name des Verantwortlichen und Kontaktadresse sind noch nicht veröffentlicht. Dieser Text sollte vor der Bewerbung der App rechtlich geprüft werden.",
   "home.tagline": "Taschenführer: {city}",
-  "home.destination": "Reiseziel"
+  "home.destination": "Reiseziel",
+  "home.sub.map": "Alle Orte auf einer Karte – Antalya auch offline",
+  "home.sub.routes": "Fertige Tagespläne und Routen",
+  "home.sub.map_plain": "Alle Orte auf einer Karte"
 }

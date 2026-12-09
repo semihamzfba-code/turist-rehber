@@ -263,5 +263,8 @@
   "legal.unset": "[eklenecek]",
   "legal.draft": "Taslak: veri sorumlusu adı ve iletişim adresi henüz yayımlanmadı. Uygulama tanıtılmadan önce bu metin bir hukukçu tarafından gözden geçirilmelidir.",
   "home.tagline": "Cep rehberi: {city}",
-  "home.destination": "Gidilecek yer"
+  "home.destination": "Gidilecek yer",
+  "home.sub.map": "Tüm yerler tek haritada – Antalya internetsiz de çalışır",
+  "home.sub.routes": "Hazır günlük planlar ve rotalar",
+  "home.sub.map_plain": "Tüm yerler tek haritada"
 }
