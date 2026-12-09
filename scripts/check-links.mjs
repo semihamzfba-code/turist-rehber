@@ -46,6 +46,9 @@ page.on('response', (r) => { if (r.status() >= 400 && r.url().startsWith(base)) 
 async function screen(hash, where) {
   await page.goto(`${base}${hash}`);
   await page.waitForSelector('main h1', { timeout: 6000 }).catch(() => problems.push(`${where}: no h1`));
+  // lazy photos below the fold only load when scrolled to: load them all before checking
+  await page.evaluate(() => { document.querySelectorAll('img[loading=lazy]').forEach((i) => { i.loading = 'eager'; }); });
+  await page.waitForFunction(() => [...document.images].every((i) => i.complete), null, { timeout: 4000 }).catch(() => {});
   await page.waitForTimeout(120);
   screens++;
   return page.evaluate(() => ({
