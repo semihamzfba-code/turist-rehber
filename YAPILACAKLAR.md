@@ -50,12 +50,12 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] Faz sonu: build + test, PR #5, main'e birleştirme, yayın linki
 
 ## FAZ 6 – Android (Google Play)
-- [ ] Capacitor ile Android projesi; uygulama adı, paket adı (com.YERTUTUCU.turistrehber), ikon, açılış ekranı
-- [ ] GitHub Actions ile imzalı .aab; keystore/şifreler yalnızca GitHub Secrets; telefondan yapılabilir adım adım README anlatımı
-- [ ] Mağaza metinleri (4 dil): kısa açıklama, uzun açıklama, anahtar kelimeler
-- [ ] Mağaza ekran görüntüleri (telefon boyutu, 4-6 adet) ve özellik görseli
-- [ ] Google Play "Veri güvenliği" formu cevap taslağı
-- [ ] 12 kişilik 14 günlük kapalı test davet metni (4 dil)
+- [x] Capacitor ile Android projesi; uygulama adı, paket adı (com.YERTUTUCU.turistrehber), ikon, açılış ekranı (imzalı .aab yerelde derlenip doğrulandı; paket adı yer tutucu → yayından önce değişmeli, bkz. ANDROID.md)
+- [x] GitHub Actions ile imzalı .aab; keystore/şifreler yalnızca GitHub Secrets; telefondan yapılabilir adım adım README anlatımı
+- [x] Mağaza metinleri (4 dil): kısa açıklama, uzun açıklama, anahtar kelimeler
+- [x] Mağaza ekran görüntüleri (telefon boyutu, 4-6 adet) ve özellik görseli
+- [x] Google Play "Veri güvenliği" formu cevap taslağı
+- [x] 12 kişilik 14 günlük kapalı test davet metni (4 dil)
 - [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
 
 ## FAZ 7 – iOS hazırlığı
