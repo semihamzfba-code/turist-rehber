@@ -230,7 +230,11 @@ for (const lang of LANGS) {
     await page.goto(`${base}#/${r}`);
     await page.waitForSelector('main h1');
     const ow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
-    if (ow > 0) problems.push(`${lang} #/${r} (large text, dark): horizontal overflow ${ow}px`);
+    if (ow > 0) {
+      const who = await page.evaluate(() => { const W = document.documentElement.clientWidth; const inS = (e) => { for (let n = e.parentElement; n && n !== document.body; n = n.parentElement) { const o = getComputedStyle(n).overflowX; if (o === 'auto' || o === 'scroll' || o === 'hidden') return true; } return false; };
+        return [...document.querySelectorAll('body *')].filter((e) => e.getBoundingClientRect().right > W + 1 && !inS(e)).slice(0, 4).map((e) => `${e.tagName}.${e.className}:${Math.round(e.getBoundingClientRect().right)} ${(e.textContent || '').trim().slice(0, 30)}`); });
+      problems.push(`${lang} #/${r} (large text, dark): horizontal overflow ${ow}px ${who.join(' | ')}`);
+    }
   }
   if (shots) await page.screenshot({ path: path.join(shots, `${lang}-dark-xlarge.png`) });
   await ctx.close();
