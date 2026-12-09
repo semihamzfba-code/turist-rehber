@@ -5,16 +5,16 @@
 - Paket adı **com.semihamzfba.turistrehber** (kesin); YERTUTUCU her yerden kalktı, Android klasörü `com/semihamzfba` oldu.
 - Şehir içeriği (yerler, özetler, rotalar, pratik bilgi, kültür, güvenlik, mevsim, acil durum, ulaşım, yemek) 7 şehir için pl/uk/ar/nl'ye çevrildi. Özel adlar (en=de=tr) çevrilmedi; aynı İngilizce metinler tekrar kullanıldı (`tools/ctx.py`, `tools/ctxfill.py`). Şehir dosyaları büyüdü (tüm diller tek dosyada, önbelleğe alınıyor) – kabul edildi.
 - Sözlük okunuşları pl/uk/ar/nl için eklendi (yaklaşık yazım). `store/` metinleri (başlık, kısa, tam, anahtar kelime) 4 yeni dilde yazıldı; görseller yalnızca en/de/ru/tr'de (Play varsayılan dil görselini kullanır). `check-store` 8 dil denetler.
-- **BENDEN BEKLENEN:** (1) Play Console'da uygulamayı com.semihamzfba.turistrehber paket adıyla oluştur (ilk yüklemeden sonra paket adı değişmez); (2) çevirilerin anadili konuşanlarca gözden geçirilmesi (`DOGRULANACAK.md`); (3) SQL sırası aynı: kurulum → geri_bildirim → 001 → 002 → 003.
+- **BENDEN BEKLENEN:** (1) Play Console'da uygulamayı com.semihamzfba.turistrehber paket adıyla oluştur (ilk yüklemeden sonra paket adı değişmez); (2) çevirilerin anadili konuşanlarca gözden geçirilmesi (`DOGRULANACAK.md`); (3) Supabase SQL'lerinin hepsi uygulandı (kurulum, geri_bildirim, 001, 002, 003 – hepsi Success); bu konuda bekleyen iş yok.
 
 ## FAZ 13b – TURİSTE KOLAYLIK (2026-12-09)
-**BENDEN BEKLENEN – Supabase SQL'leri, SIRAYLA** (SQL Editor → New query → içeriği yapıştır → Run; hepsi tekrar çalıştırılabilir, veri silmez; adımlar `supabase/README.md`):
-1. `supabase/kurulum.sql` – ilk kurulum (**zaten çalıştırdın**).
+**Supabase SQL'leri – HEPSİ UYGULANDI (kullanıcı teyidi: kurulum, geri_bildirim, 001, 002, 003 Success).** Sıfırdan kurulum gerekirse sırası ve adımlar `supabase/README.md`'de:
+1. `supabase/kurulum.sql` – ilk kurulum (çalıştırıldı).
 2. `supabase/geri_bildirim.sql` – eski değerlendirme tablosunu kurar (3. dosya buna dayanır).
 3. `supabase/guncelleme-001.sql` – güvenlik sıkılaştırması (yetkisiz fonksiyon erişimi, doğrulanmış admin, sınırlar).
 4. `supabase/guncelleme-002.sql` – çok başlıklı puan sistemi (`puanlar`, ortalama fonksiyonları, hız sınırı).
-5. `supabase/guncelleme-003.sql` – **yeni**: `etkinlikler` tablosu + `profiller.otel` sütunu; herkes yalnızca aktif etkinlikleri okur, yalnızca admin yazar; 2 pasif "örnek" kayıt.
-(Sıfırdan kurulumda `kurulum.sql` hepsini içerir.) SQL çalışmadan etkinlik listesi boş görünür, otel yalnızca cihazda saklanır; uygulama hata vermez.
+5. `supabase/guncelleme-003.sql` – `etkinlikler` tablosu + `profiller.otel` sütunu; herkes yalnızca aktif etkinlikleri okur, yalnızca admin yazar; 2 pasif "örnek" kayıt.
+(Sıfırdan kurulumda `kurulum.sql` hepsini içerir.)
 Diğer: Arapça/Lehçe/Ukraynaca/Felemenkçe metinleri için anadili konuşan gözden geçirmesi (`DOGRULANACAK.md`); Antalya düzenli etkinliklerinin tarihleri `DOGRULANACAK.md`'de.
 
 **Yapılanlar**
@@ -34,7 +34,7 @@ Gizlilik metni (4 dil) otel, menü fotoğrafı (cihazda okunur) ve etkinlikler i
 
 **Test:** `npm test` 48 geçti, `check:i18n` (8 dil), `check:data`, `check:translations`, `check-biz`, `check-flows`, `check-mobile` (1176 ekran, 8 dil, 360px), `check-rtl` temiz. Lighthouse (mobil, yerel): ana sayfa 96/100/96/100, Şu an 99 (CLS 0,18 → 0,05 düzeltildi), Menü 99/100/100/100, Etkinlikler 99/100/96/100.
 
-## ÇOK BAŞLIKLI PUAN SİSTEMİ (2026-12-09) – ÇALIŞTIRMAN GEREKEN SQL'LER, SIRAYLA
+## ÇOK BAŞLIKLI PUAN SİSTEMİ (2026-12-09) – SQL'LER (HEPSİ UYGULANDI)
 Supabase → SQL Editor → New query → dosyanın içeriğini yapıştır → Run. Hepsi tekrar çalıştırılabilir ve veri silmez.
 1. `supabase/kurulum.sql` – ilk kurulum: tablolar, güvenlik kuralları, fotoğraf kovası (**zaten çalıştırdın, tekrar gerekmez**).
 2. `supabase/geri_bildirim.sql` – eski tek yıldız tablosunu (`degerlendirmeler`) oluşturur; 3. dosya ona dayandığı için, daha önce çalıştırmadıysan **gerekli**.
