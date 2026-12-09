@@ -136,3 +136,4 @@ Biçim: `- [ ] [alan] bilgi — neden belirsiz — nasıl doğrulanır`. Doğrul
 - [ ] [Supabase/üyelik] SQL çalıştırılmadan üyelik, önerilen restoran/tur ve yönetim paneli kapalı kalır. Çalıştırıldıktan sonra RLS politikaları (yalnızca aktif işletmeler herkese açık) test hesabıyla doğrulanmalı
 - [ ] [işletme bilgileri] Panelden girilen telefon/WhatsApp/fiyat/saat bilgileri işletmeyle teyit edilmeli; uygulama fiyatı "…'dan başlayan, tarihli" olarak gösterir
 - [ ] [hukuki] Gizlilik politikasının üyelik/Supabase bölümleri (GDPR/KVKK) avukat tarafından gözden geçirilmeli; Supabase veri bölgesi (proje bölgesi) politikaya yazılmadı — Dashboard → Project Settings'ten bakıp eklenmeli
+- [ ] [genel Pixabay görselleri] Köprülü Kanyon, Tünektepe, Gül Vadisi, Gümüşlük, Saklıkent, Fethiye (şehir), Kemeraltı ve Asansör için Wikimedia hız sınırına takıldığından Pixabay'den genel sorgu görseli kondu; mekânı tam göstermeyebilir — değiştirilmeli

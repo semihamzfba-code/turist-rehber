@@ -747,5 +747,75 @@
   "license": "CC BY 4.0",
   "author": "Zafer",
   "title": "File:Konya Tiridi.jpg"
+ },
+ "food/kayseri-manti": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Manti_in_a_metal_plate.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "E4024",
+  "title": "File:Manti in a metal plate.jpg"
+ },
+ "places/ancient-theatre": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:The_theatre_of_ancient_Halicarnassus,_built_in_the_4th_century_BC_during_the_reign_of_King_Mausolos_and_enlarged_in_the_2nd_century_AD,_the_original_capacity_of_the_theatre_was_10,000,_Bodrum,_Turkey_(16456817694).jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Carole Raddato from FRANKFURT, Germany",
+  "title": "File:The theatre of ancient Halicarnassus, built in the 4th century BC during the reign of King Mausolos and enlarged in the 2nd century AD, the original capacity of the theatre was 10,000, Bodrum, Turkey (16456817694).jpg"
+ },
+ "places/koprulu-canyon": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/antelope-canyon-sandstone-canyon-1128815/",
+  "license": "Pixabay Content License",
+  "author": "PatternPictures",
+  "title": "1128815"
+ },
+ "places/tunektepe": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/cable-car-dare-rope-fall-mountains-8357178/",
+  "license": "Pixabay Content License",
+  "author": "Leonhard_Niederwimmer",
+  "title": "8357178"
+ },
+ "places/rose-valley": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/turkey-fairy-chimneys-5201498/",
+  "license": "Pixabay Content License",
+  "author": "flaviospugna",
+  "title": "5201498"
+ },
+ "places/gumusluk": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/basement-the-house-gate-blue-1686734/",
+  "license": "Pixabay Content License",
+  "author": "yeshimss",
+  "title": "1686734"
+ },
+ "places/saklikent-gorge": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/saklikent-turkey-river-stones-1701821/",
+  "license": "Pixabay Content License",
+  "author": "PavelTen",
+  "title": "1701821"
+ },
+ "cities/fethiye": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/heart-love-exotic-scenery-romantic-875204/",
+  "license": "Pixabay Content License",
+  "author": "ecowa",
+  "title": "875204"
+ },
+ "places/kemeralti": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/turkey-izmir-street-market-106638/",
+  "license": "Pixabay Content License",
+  "author": "31774",
+  "title": "106638"
+ },
+ "places/asansor-konak": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/izmir-clock-tower-aegean-turkey-2005213/",
+  "license": "Pixabay Content License",
+  "author": "alimcvk",
+  "title": "2005213"
  }
 }

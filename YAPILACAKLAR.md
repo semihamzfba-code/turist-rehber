@@ -86,7 +86,7 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] 5. İsim "Türkiye Cep Rehberi" (tek config); manifest, başlık, mağaza metinleri; şehir kartında kısa tanıtım
 - [x] 6. Sayfa geçişinde iskelet (skeleton) yükleme
 - [x] 7. Döviz çevirici: sonuç üstte/büyük, anında hesap, hızlı tutarlar 10/50/100/500
-- [ ] 8. Fotoğraflar (Pixabay/Wikimedia, WebP), KAYNAKLAR.md
+- [x] 8. Fotoğraflar (Pixabay/Wikimedia, WebP), KAYNAKLAR.md
 - [x] 9. Ana sayfa: hero + arama, Hızlı erişim ızgarası, yatay bölümler
 - [x] 10. Yer kartları: fotoğraf, başlık, özet, etiket, mesafe
 - [x] 11. Yer detayı: galeri, Google Haritalar yol tarifi, Kaydet, Paylaş, ikonlu kutucuklar
