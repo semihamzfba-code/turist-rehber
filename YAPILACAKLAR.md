@@ -1,0 +1,79 @@
+# YAPILACAKLAR
+
+Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden: ILERLEME.md → "BENDEN BEKLENEN").
+Çalışma kuralları için bkz. `CLAUDE.md`.
+
+## FAZ 1 – Temel sürüm
+- [ ] 1.1 Proje iskeleti: PWA kabuğu, hash yönlendirici, 4 dilli arayüz (EN varsayılan, DE, RU, TR), eksik çeviri kontrol script'i
+- [ ] 1.2 Mekan JSON yapısı (çok şehre hazır) + veri doğrulama script'i
+- [ ] 1.3 Ekranlar: ana sayfa, yerler listesi ve mekan detayı
+- [ ] 1.4 Harita ekranı
+- [ ] 1.5 Rotalar ekranı
+- [ ] 1.6 Pratik bilgi ekranı
+- [ ] 1.7 Cep sözlüğü
+- [ ] 1.8 Yemek bölümü
+- [ ] 1.9 GitHub Pages yayını (CI + dağıtım iş akışı)
+- [ ] 1.10 Telefonda (360px) görünüm testi: taşma ve küçük yazı yok
+- [ ] 1.11 Faz sonu: build + test, PR, main'e birleştirme, yayın linki
+
+## FAZ 2 – Antalya içeriğini derinleştir
+- [ ] Yerler: Kaleiçi, Hadrian Kapısı, Yivli Minare, Hıdırlık Kulesi, Antalya Müzesi, Düden ve Kurşunlu şelaleleri, Manavgat Şelalesi, Perge, Aspendos, Side, Termessos, Phaselis, Olimpos, Myra (Demre), Kekova, Köprülü Kanyon, Tünektepe teleferik, Konyaaltı ve Lara plajları, Kemer, Kaş, Kaputaş — her birinde açıklama, ne kadar sürer, en iyi saat, ulaşım, giriş bilgisi (yaklaşık, tarihli), erişilebilirlik notu
+- [ ] Rotalar: 1 gün, 3 gün, 5 gün; çocuklu aile, bütçe, antik kentler, doğa rotası
+- [ ] Mevsim rehberi: ay ay hava, deniz sıcaklığı, kalabalık, ne giyilir
+- [ ] Kültür ve görgü: cami ziyareti kuralları, kıyafet, Ramazan dönemi, selamlaşma
+- [ ] Güvenlik: güneş ve sıcak çarpması, plaj bayrakları, sık görülen turist tuzakları ve dolandırıcılıklar
+- [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
+
+## FAZ 3 – Pratik araçlar
+- [ ] Döviz çevirici: TRY, EUR, USD, GBP, RUB; internetsizken son kaydedilen kur, kurun tarihi görünsün
+- [ ] Bahşiş hesaplayıcı ve "bu fiyat makul mü" rehberi (yaklaşık aralıklar)
+- [ ] Acil durum ekranı: 112, turizm polisi, en yakın hastaneye yol tarifi, kayıp eşya; konsolosluk bilgisi DOGRULANACAK.md'ye
+- [ ] Ulaşım: havalimanından şehre seçenekler, AntalyaKart, tramvay hatları, dolmuş kullanımı, taksi uygulamaları
+- [ ] Nöbetçi eczane: resmi kaynağa link
+- [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
+
+## FAZ 4 – Kullanıcı özellikleri
+- [ ] Arama (yer, yemek, cümle)
+- [ ] Favoriler ve "Benim rotam" (cihazda saklanır)
+- [ ] "Yakınımdakiler": konum izniyle, izin verilmezse de çalışsın
+- [ ] İnternetsiz harita: kendi barındırdığımız PMTiles/Protomaps Antalya bölge haritası (OSM karo sunucusundan toplu indirme YOK); lisans ve atıf metinleri
+- [ ] Karanlık mod, büyük yazı seçeneği, ekran okuyucu uyumu
+- [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
+
+## FAZ 5 – Ticari altyapı
+- [ ] Sponsorlu mekan sistemi: `one_cikan` alanı, "Sponsorlu" etiketi, listede üstte gösterim, bitiş tarihi alanı
+- [ ] "İşletmenizi ekleyin" sayfası: bilgileri WhatsApp'a hazır mesaj olarak gönderen form (numara: YER_TUTUCU)
+- [ ] Tur ve aktivite önerilerinde ortaklık linki alanı (şimdilik boş, yapı hazır)
+- [ ] Premium yer tutucusu: reklamsız ve çevrimdışı harita (ödeme sonra)
+- [ ] Gizlilik politikası ve kullanım şartları (KVKK + GDPR, 4 dil), iletişim sayfası
+- [ ] Çerezsiz, kişisel veri toplamayan basit ziyaret sayacı; yoksa hiç ekleme
+- [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
+
+## FAZ 6 – Android (Google Play)
+- [ ] Capacitor ile Android projesi; uygulama adı, paket adı (com.YERTUTUCU.turistrehber), ikon, açılış ekranı
+- [ ] GitHub Actions ile imzalı .aab; keystore/şifreler yalnızca GitHub Secrets; telefondan yapılabilir adım adım README anlatımı
+- [ ] Mağaza metinleri (4 dil): kısa açıklama, uzun açıklama, anahtar kelimeler
+- [ ] Mağaza ekran görüntüleri (telefon boyutu, 4-6 adet) ve özellik görseli
+- [ ] Google Play "Veri güvenliği" formu cevap taslağı
+- [ ] 12 kişilik 14 günlük kapalı test davet metni (4 dil)
+- [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
+
+## FAZ 7 – iOS hazırlığı
+- [ ] Capacitor iOS projesi ve bulutta derleme (GitHub Actions macOS veya Codemagic) kurulumu, Apple hesabı olmadan çalıştırmadan; gerekenler "BENDEN BEKLENEN"e
+- [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
+
+## FAZ 8 – Yeni şehirler (Faz 2'deki tüm içerik başlıklarıyla)
+- [ ] Veri yapısını çok şehirli hale getir
+- [ ] İstanbul
+- [ ] Kapadokya
+- [ ] Bodrum
+- [ ] Fethiye ve Ölüdeniz
+- [ ] İzmir ve Efes
+- [ ] Pamukkale
+- [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
+
+## FAZ 9 – Kalite kontrol
+- [ ] Lighthouse (performans, erişilebilirlik, PWA) 90 üstü
+- [ ] Kırık link, eksik görsel, eksik çeviri taraması
+- [ ] DOGRULANACAK.md güncelle, son durumu ILERLEME.md'ye yaz
+- [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
