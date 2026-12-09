@@ -174,13 +174,21 @@
       "en": "Dress in a big city",
       "de": "Kleidung in der Großstadt",
       "ru": "Одежда в большом городе",
-      "tr": "Büyük şehirde giyim"
+      "tr": "Büyük şehirde giyim",
+      "pl": "Ubiór w dużym mieście",
+      "uk": "Одяг у великому місті",
+      "ar": "اللباس في مدينة كبيرة",
+      "nl": "Kleding in een grote stad"
     },
     "body": {
       "en": "Istanbul is large and mixed: smart-casual clothes are fine almost everywhere. For mosques cover shoulders and knees (women also cover their hair) and carry a light scarf. Beachwear belongs at the beach or pool.",
       "de": "Istanbul ist groß und gemischt: Smart-casual passt fast überall. In Moscheen Schultern und Knie bedecken (Frauen auch das Haar) und ein leichtes Tuch mitführen. Badebekleidung gehört an den Strand oder Pool.",
       "ru": "Стамбул большой и разный: повседневная аккуратная одежда подходит почти везде. В мечетях закрывайте плечи и колени (женщинам – ещё и волосы) и носите лёгкий платок. Пляжная одежда – для пляжа или бассейна.",
-      "tr": "İstanbul büyük ve karma bir şehirdir: rahat ve düzgün giysiler hemen her yerde uygundur. Camilerde omuz ve dizleri örtün (kadınlar saçlarını da), hafif bir eşarp taşıyın. Plaj kıyafeti plaj ve havuz içindir."
+      "tr": "İstanbul büyük ve karma bir şehirdir: rahat ve düzgün giysiler hemen her yerde uygundur. Camilerde omuz ve dizleri örtün (kadınlar saçlarını da), hafif bir eşarp taşıyın. Plaj kıyafeti plaj ve havuz içindir.",
+      "pl": "Stambuł jest duży i zróżnicowany: ubiór elegancko-swobodny sprawdza się prawie wszędzie. Do meczetów zakrywaj ramiona i kolana (kobiety także włosy) i noś lekką chustę. Strój plażowy jest na plażę lub basen.",
+      "uk": "Стамбул великий і різноманітний: смарт-кежуал підходить майже скрізь. До мечетей прикривайте плечі й коліна (жінки також волосся) і майте легку хустку. Пляжний одяг — для пляжу чи басейну.",
+      "ar": "إسطنبول كبيرة ومتنوعة: الملابس الأنيقة غير الرسمية تناسب تقريبا كل مكان. للمساجد غطِّ الكتفين والركبتين (وتغطي النساء الشعر أيضا) واحمل وشاحا خفيفا. ملابس الشاطئ للشاطئ أو المسبح.",
+      "nl": "Istanbul is groot en gemengd: smart-casual kleding is vrijwel overal prima. Voor moskeeën bedek je schouders en knieën (vrouwen ook hun haar) en neem je een lichte sjaal mee. Strandkleding hoort bij het strand of zwembad."
     },
     "verify": false
   },
@@ -191,13 +199,21 @@
       "en": "Prayer times in popular mosques",
       "de": "Gebetszeiten in beliebten Moscheen",
       "ru": "Время молитв в популярных мечетях",
-      "tr": "Popüler camilerde namaz vakitleri"
+      "tr": "Popüler camilerde namaz vakitleri",
+      "pl": "Godziny modlitwy w popularnych meczetach",
+      "uk": "Час молитви в популярних мечетях",
+      "ar": "أوقات الصلاة في المساجد الشهيرة",
+      "nl": "Gebedstijden in populaire moskeeën"
     },
     "body": {
       "en": "Famous mosques close to sightseeing at the five daily prayers, and Friday midday is especially busy. Check the prayer times for the day, plan around them and queue patiently when the doors reopen.",
       "de": "Berühmte Moscheen sind zu den fünf täglichen Gebeten für Besichtigungen geschlossen, und der Freitagmittag ist besonders voll. Prüfen Sie die Gebetszeiten des Tages, planen Sie darum herum und stellen Sie sich geduldig an, wenn die Türen wieder öffnen.",
       "ru": "Знаменитые мечети закрываются для осмотра на время пяти ежедневных молитв, а в полдень пятницы особенно многолюдно. Проверьте время молитв на день, планируйте с учётом этого и спокойно ждите открытия дверей.",
-      "tr": "Ünlü camiler günlük beş vakit namazda gezilere kapanır; cuma öğle vakti özellikle kalabalıktır. O günün namaz vakitlerine bakın, planınızı buna göre yapın, kapılar açılınca sabırla sıraya girin."
+      "tr": "Ünlü camiler günlük beş vakit namazda gezilere kapanır; cuma öğle vakti özellikle kalabalıktır. O günün namaz vakitlerine bakın, planınızı buna göre yapın, kapılar açılınca sabırla sıraya girin.",
+      "pl": "Słynne meczety zamykają się dla zwiedzających podczas pięciu codziennych modlitw, a piątkowe południe jest szczególnie tłoczne. Sprawdź godziny modlitwy na dany dzień, zaplanuj wokół nich i cierpliwie stój w kolejce, gdy drzwi się otwierają.",
+      "uk": "Відомі мечеті закриваються для оглядин під час п'яти щоденних молитов, а п'ятничний полудень особливо людний. Перевірте час молитов на день, плануйте з огляду на них і терпляче стійте в черзі, коли двері відчиняються.",
+      "ar": "تُغلق المساجد الشهيرة أمام الزوار أثناء الصلوات الخمس اليومية، ويكون ظهر الجمعة مزدحما بشكل خاص. تحقق من أوقات الصلاة لليوم وخطط وفقها وانتظر بصبر في الطابور عند إعادة فتح الأبواب.",
+      "nl": "Beroemde moskeeën sluiten voor bezoekers tijdens de vijf dagelijkse gebeden en vrijdagmiddag is het bijzonder druk. Controleer de gebedstijden van de dag, plan eromheen en sta geduldig in de rij wanneer de deuren heropenen."
     },
     "verify": true
   }

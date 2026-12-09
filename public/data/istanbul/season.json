@@ -25,13 +25,21 @@
         "en": "Cold, damp and grey, with rain and occasional snow. Fewer visitors and shorter queues, but short days and wet streets.",
         "de": "Kalt, feucht und grau, mit Regen und gelegentlich Schnee. Weniger Besucher und kürzere Schlangen, aber kurze Tage und nasse Straßen.",
         "ru": "Холодно, сыро и серо, бывают дожди и редкий снег. Меньше туристов и короче очереди, но короткий день и мокрые улицы.",
-        "tr": "Soğuk, nemli ve gri; yağmur ve ara sıra kar. Daha az ziyaretçi ve daha kısa kuyruklar, ama kısa günler ve ıslak sokaklar."
+        "tr": "Soğuk, nemli ve gri; yağmur ve ara sıra kar. Daha az ziyaretçi ve daha kısa kuyruklar, ama kısa günler ve ıslak sokaklar.",
+        "pl": "Zimno, wilgotno i szaro, z deszczem i okazjonalnym śniegiem. Mniej odwiedzających i krótsze kolejki, ale krótkie dni i mokre ulice.",
+        "uk": "Холодно, волого й сіро, з дощем і зрідка снігом. Менше відвідувачів і коротші черги, але короткі дні й мокрі вулиці.",
+        "ar": "بارد ورطب ورمادي مع مطر وثلج أحيانا. زوار أقل وطوابير أقصر لكن الأيام قصيرة والشوارع مبللة.",
+        "nl": "Koud, vochtig en grijs, met regen en af en toe sneeuw. Minder bezoekers en kortere rijen, maar korte dagen en natte straten."
       },
       "wear": {
         "en": "Warm coat, waterproof shoes, an umbrella and layers for heated interiors.",
         "de": "Warmer Mantel, wasserdichte Schuhe, Regenschirm und Schichten für beheizte Innenräume.",
         "ru": "Тёплое пальто, непромокаемая обувь, зонт и многослойная одежда для отапливаемых помещений.",
-        "tr": "Kalın mont, su geçirmez ayakkabı, şemsiye ve ısıtılan iç mekânlar için katmanlı giyim."
+        "tr": "Kalın mont, su geçirmez ayakkabı, şemsiye ve ısıtılan iç mekânlar için katmanlı giyim.",
+        "pl": "Ciepły płaszcz, wodoodporne buty, parasol i warstwy do ogrzewanych wnętrz.",
+        "uk": "Тепле пальто, водонепроникне взуття, парасоля й шари одягу для опалюваних приміщень.",
+        "ar": "معطف دافئ وحذاء مقاوم للماء ومظلة وطبقات للأماكن المدفأة.",
+        "nl": "Een warme jas, waterdichte schoenen, een paraplu en lagen voor verwarmde interieurs."
       }
     },
     "spring": {
@@ -49,13 +57,21 @@
         "en": "Mild and changeable, with sunny spells and showers. Parks bloom (tulips in April are a local highlight). Popular and increasingly busy.",
         "de": "Mild und wechselhaft, mit sonnigen Abschnitten und Schauern. Die Parks blühen (Tulpen im April sind ein lokaler Höhepunkt). Beliebt und zunehmend voll.",
         "ru": "Мягко и переменчиво, солнечные промежутки и ливни. Парки цветут (тюльпаны в апреле – местная достопримечательность). Популярное и всё более людное время.",
-        "tr": "Ilık ve değişken; güneşli aralıklar ve sağanaklar. Parklar çiçek açar (Nisan'daki laleler yerel bir güzelliktir). Popüler ve giderek kalabalık."
+        "tr": "Ilık ve değişken; güneşli aralıklar ve sağanaklar. Parklar çiçek açar (Nisan'daki laleler yerel bir güzelliktir). Popüler ve giderek kalabalık.",
+        "pl": "Łagodnie i zmiennie, z przejaśnieniami i przelotnymi opadami. Parki kwitną (tulipany w kwietniu to lokalna atrakcja). Popularnie i coraz tłoczniej.",
+        "uk": "М'яко й мінливо, з сонячними проміжками й короткими дощами. Парки цвітуть (тюльпани в квітні — місцева родзинка). Популярно й дедалі людніше.",
+        "ar": "معتدل ومتقلب مع فترات مشمسة وزخات. تتفتح الحدائق (توليب أبريل من أبرز ما يميز المدينة). رائج ويزداد ازدحاما.",
+        "nl": "Mild en wisselvallig, met zonnige perioden en buien. Parken bloeien (tulpen in april zijn een lokaal hoogtepunt). Populair en steeds drukker."
       },
       "wear": {
         "en": "Layers, a light waterproof jacket and comfortable shoes.",
         "de": "Schichten, eine leichte wasserdichte Jacke und bequeme Schuhe.",
         "ru": "Многослойная одежда, лёгкая непромокаемая куртка и удобная обувь.",
-        "tr": "Katmanlı giyim, hafif su geçirmez ceket ve rahat ayakkabı."
+        "tr": "Katmanlı giyim, hafif su geçirmez ceket ve rahat ayakkabı.",
+        "pl": "Warstwy, lekka kurtka przeciwdeszczowa i wygodne buty.",
+        "uk": "Шари одягу, легка водонепроникна куртка й зручне взуття.",
+        "ar": "طبقات وسترة خفيفة مقاومة للماء وحذاء مريح.",
+        "nl": "Lagen, een lichte regenjas en comfortabele schoenen."
       }
     },
     "summer": {
@@ -73,13 +89,21 @@
         "en": "Hot and humid, busiest in the old city. Mornings and evenings are best for walking; museums and the cistern give shade. The Bosphorus breeze helps.",
         "de": "Heiß und schwül, die Altstadt ist am vollsten. Morgens und abends ist es am besten zum Gehen; Museen und die Zisterne bieten Schatten. Die Brise am Bosporus hilft.",
         "ru": "Жарко и влажно, в Старом городе больше всего людей. Лучше гулять утром и вечером; музеи и цистерна дают тень. Помогает бриз с Босфора.",
-        "tr": "Sıcak ve nemli; Tarihî Yarımada en kalabalık hâlinde. Yürüyüş için sabah ve akşam en iyisidir; müzeler ve sarnıç gölge sunar. Boğaz esintisi iyi gelir."
+        "tr": "Sıcak ve nemli; Tarihî Yarımada en kalabalık hâlinde. Yürüyüş için sabah ve akşam en iyisidir; müzeler ve sarnıç gölge sunar. Boğaz esintisi iyi gelir.",
+        "pl": "Gorąco i wilgotno, najbardziej tłoczno na starym mieście. Poranki i wieczory są najlepsze na spacery; muzea i cysterna dają cień. Pomaga bryza znad Bosforu.",
+        "uk": "Спекотно й волого, найлюдніше у старому місті. Ранки й вечори найкращі для прогулянок; музеї та цистерна дають тінь. Допомагає бриз із Босфору.",
+        "ar": "حار ورطب وأكثر ازدحاما في المدينة القديمة. الصباح والمساء أفضل للمشي؛ وتمنح المتاحف والصهريج الظل. يساعد نسيم البوسفور.",
+        "nl": "Heet en vochtig, het drukst in de oude stad. Ochtenden en avonden zijn het best om te wandelen; musea en de cisterne bieden schaduw. De bries van de Bosporus helpt."
       },
       "wear": {
         "en": "Light, breathable clothes, a hat, sunscreen and a scarf for mosques.",
         "de": "Leichte, atmungsaktive Kleidung, Hut, Sonnencreme und ein Tuch für Moscheen.",
         "ru": "Лёгкая дышащая одежда, шляпа, солнцезащитный крем и платок для мечетей.",
-        "tr": "Hafif, nefes alan giysiler, şapka, güneş kremi ve camiler için eşarp."
+        "tr": "Hafif, nefes alan giysiler, şapka, güneş kremi ve camiler için eşarp.",
+        "pl": "Lekkie, przewiewne ubrania, kapelusz, krem z filtrem i chusta do meczetów.",
+        "uk": "Легкий повітропроникний одяг, капелюх, сонцезахисний крем і хустка для мечетей.",
+        "ar": "ملابس خفيفة مسامية وقبعة وكريم واقٍ من الشمس ووشاح للمساجد.",
+        "nl": "Lichte, ademende kleding, een hoed, zonnecrème en een sjaal voor moskeeën."
       }
     },
     "autumn": {
@@ -97,13 +121,21 @@
         "en": "Pleasant and often sunny in September and October, then cooler and rainier into November. A very good time to visit.",
         "de": "Im September und Oktober angenehm und oft sonnig, dann bis November kühler und regnerischer. Eine sehr gute Reisezeit.",
         "ru": "В сентябре и октябре приятно и часто солнечно, к ноябрю прохладнее и дождливее. Очень хорошее время для поездки.",
-        "tr": "Eylül ve Ekim'de güzel ve çoğunlukla güneşli, Kasım'a doğru serin ve yağmurlu. Gezmek için çok iyi bir dönem."
+        "tr": "Eylül ve Ekim'de güzel ve çoğunlukla güneşli, Kasım'a doğru serin ve yağmurlu. Gezmek için çok iyi bir dönem.",
+        "pl": "Przyjemnie i często słonecznie we wrześniu i październiku, potem chłodniej i deszczowo do listopada. Bardzo dobra pora na wizytę.",
+        "uk": "Приємно й часто сонячно у вересні та жовтні, потім прохолодніше й дощовіше до листопада. Дуже гарна пора для відвідин.",
+        "ar": "لطيف ومشمس غالبا في سبتمبر وأكتوبر ثم أبرد وأكثر مطرا حتى نوفمبر. وقت ممتاز للزيارة.",
+        "nl": "Aangenaam en vaak zonnig in september en oktober, daarna koeler en regenachtiger richting november. Een zeer goede tijd voor een bezoek."
       },
       "wear": {
         "en": "Layers and a light jacket; add a raincoat from late October.",
         "de": "Schichten und eine leichte Jacke; ab Ende Oktober einen Regenmantel dazu.",
         "ru": "Многослойная одежда и лёгкая куртка; с конца октября добавьте дождевик.",
-        "tr": "Katmanlı giyim ve hafif bir ceket; Ekim sonundan itibaren yağmurluk ekleyin."
+        "tr": "Katmanlı giyim ve hafif bir ceket; Ekim sonundan itibaren yağmurluk ekleyin.",
+        "pl": "Warstwy i lekka kurtka; od końca października dodaj płaszcz przeciwdeszczowy.",
+        "uk": "Шари одягу та легка куртка; із кінця жовтня додайте дощовик.",
+        "ar": "طبقات وسترة خفيفة؛ وأضف معطف مطر من أواخر أكتوبر.",
+        "nl": "Lagen en een lichte jas; voeg vanaf eind oktober een regenjas toe."
       }
     }
   },

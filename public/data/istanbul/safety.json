@@ -126,13 +126,21 @@
       "en": "Crowds and pickpockets",
       "de": "Gedränge und Taschendiebe",
       "ru": "Толпа и карманники",
-      "tr": "Kalabalık ve yankesiciler"
+      "tr": "Kalabalık ve yankesiciler",
+      "pl": "Tłumy i kieszonkowcy",
+      "uk": "Натовпи й кишенькові злодії",
+      "ar": "الزحام والنشالون",
+      "nl": "Drukte en zakkenrollers"
     },
     "body": {
       "en": "In crowded places such as trams, ferries, the bazaar and busy streets, keep bags closed in front of you and phones in inside pockets. Most visits are trouble-free; a little attention is enough.",
       "de": "An überfüllten Orten wie Straßenbahnen, Fähren, im Basar und in belebten Straßen die Taschen geschlossen vor dem Körper tragen und Telefone in Innentaschen. Die meisten Besuche verlaufen problemlos; etwas Aufmerksamkeit genügt.",
       "ru": "В людных местах – в трамваях, на паромах, на базаре, на оживлённых улицах – держите сумки закрытыми перед собой, а телефоны во внутренних карманах. Большинство поездок проходит спокойно: достаточно немного внимания.",
-      "tr": "Tramvay, vapur, çarşı ve kalabalık sokaklar gibi yerlerde çantanızı kapalı ve önünüzde, telefonunuzu iç cebinizde tutun. Çoğu ziyaret sorunsuz geçer; biraz dikkat yeter."
+      "tr": "Tramvay, vapur, çarşı ve kalabalık sokaklar gibi yerlerde çantanızı kapalı ve önünüzde, telefonunuzu iç cebinizde tutun. Çoğu ziyaret sorunsuz geçer; biraz dikkat yeter.",
+      "pl": "W zatłoczonych miejscach, takich jak tramwaje, promy, bazar i ruchliwe ulice, trzymaj torby zamknięte przed sobą, a telefony w wewnętrznych kieszeniach. Większość wizyt przebiega bez problemów; wystarczy odrobina uwagi.",
+      "uk": "У людних місцях — трамваях, паромах, на базарі та жвавих вулицях — тримайте сумки закритими перед собою, а телефони у внутрішніх кишенях. Більшість візитів проходить без проблем; достатньо трохи уваги.",
+      "ar": "في الأماكن المزدحمة مثل الترام والعبّارات والبازار والشوارع المكتظة أبقِ الحقائب مغلقة أمامك والهواتف في الجيوب الداخلية. معظم الزيارات تمر دون مشاكل؛ ويكفي قليل من الانتباه.",
+      "nl": "Houd op drukke plaatsen zoals trams, veerboten, de bazaar en drukke straten je tassen gesloten voor je en je telefoon in binnenzakken. De meeste bezoeken verlopen zonder problemen; een beetje oplettendheid is genoeg."
     },
     "verify": false
   },
@@ -143,13 +151,21 @@
       "en": "The “friendly stranger” and shoe-shine tricks",
       "de": "Der „freundliche Fremde“ und der Schuhputzer-Trick",
       "ru": "Уловки «дружелюбного незнакомца» и чистильщика обуви",
-      "tr": "“Dost canlısı yabancı” ve boya sandığı numarası"
+      "tr": "“Dost canlısı yabancı” ve boya sandığı numarası",
+      "pl": "Sztuczki „przyjaznego nieznajomego” i pastowania butów",
+      "uk": "Трюки «привітного незнайомця» й чистильників взуття",
+      "ar": "حيلة «الغريب الودود» وحيلة ملمّع الأحذية",
+      "nl": "De trucs van de “vriendelijke vreemdeling” en de schoenpoetser"
     },
     "body": {
       "en": "A common trick near the main sights: a stranger starts a friendly chat and invites you for a drink to a place where the bill is huge, or a shoe-shine man drops his brush and then asks to be paid. Politely decline, never go to a bar with a stranger, and check prices on the menu before ordering.",
       "de": "Ein verbreiteter Trick bei den Hauptsehenswürdigkeiten: Ein Fremder beginnt ein freundliches Gespräch und lädt Sie zu einem Drink in ein Lokal mit horrender Rechnung ein, oder ein Schuhputzer lässt seine Bürste fallen und verlangt dann Geld. Lehnen Sie höflich ab, gehen Sie nie mit Fremden in eine Bar und prüfen Sie die Preise auf der Karte vor dem Bestellen.",
       "ru": "Распространённая уловка у главных достопримечательностей: незнакомец заводит дружескую беседу и приглашает выпить в заведение с огромным счётом, или чистильщик обуви «роняет» щётку и потом просит плату. Вежливо откажитесь, никогда не идите с незнакомцем в бар и проверяйте цены в меню до заказа.",
-      "tr": "Ana turistik yerlerin yakınında yaygın bir numara: biri dostça sohbet başlatıp sizi hesabın çok yüksek geldiği bir yere içkiye çağırır ya da boyacı fırçasını düşürüp sonra para ister. Nazikçe reddedin, yabancıyla asla bara gitmeyin, sipariş vermeden önce menüdeki fiyatlara bakın."
+      "tr": "Ana turistik yerlerin yakınında yaygın bir numara: biri dostça sohbet başlatıp sizi hesabın çok yüksek geldiği bir yere içkiye çağırır ya da boyacı fırçasını düşürüp sonra para ister. Nazikçe reddedin, yabancıyla asla bara gitmeyin, sipariş vermeden önce menüdeki fiyatlara bakın.",
+      "pl": "Częsta sztuczka w pobliżu głównych atrakcji: nieznajomy zaczyna przyjazną rozmowę i zaprasza na drinka do miejsca, gdzie rachunek jest ogromny, albo pastowacz butów upuszcza szczotkę i potem prosi o zapłatę. Grzecznie odmów, nigdy nie idź do baru z nieznajomym i sprawdzaj ceny w menu przed zamówieniem.",
+      "uk": "Поширений трюк біля головних пам'яток: незнайомець зав'язує дружню розмову й запрошує на напій у місце з величезним рахунком, або чистильник взуття впускає щітку, а потім просить плату. Чемно відмовтеся, ніколи не йдіть до бару з незнайомцем і перевіряйте ціни в меню перед замовленням.",
+      "ar": "حيلة شائعة قرب المعالم الرئيسية: غريب يبدأ حديثا ودودا ويدعوك إلى مشروب في مكان فاتورته ضخمة، أو ملمّع أحذية يُسقط فرشاته ثم يطلب أجرا. اعتذر بلباقة ولا تذهب إلى حانة مع غريب أبدا وتحقق من الأسعار في القائمة قبل الطلب.",
+      "nl": "Een veelvoorkomende truc bij de belangrijkste bezienswaardigheden: een vreemdeling begint een vriendelijk gesprek en nodigt je uit voor een drankje op een plek waar de rekening enorm is, of een schoenpoetser laat zijn borstel vallen en vraagt dan om betaling. Weiger beleefd, ga nooit met een vreemdeling naar een bar en controleer de prijzen op de kaart voordat je bestelt."
     },
     "verify": true
   },
@@ -160,13 +176,21 @@
       "en": "Hills, steps and traffic",
       "de": "Hügel, Treppen und Verkehr",
       "ru": "Холмы, лестницы и транспорт",
-      "tr": "Tepeler, merdivenler ve trafik"
+      "tr": "Tepeler, merdivenler ve trafik",
+      "pl": "Wzgórza, schody i ruch",
+      "uk": "Пагорби, сходи й рух",
+      "ar": "التلال والدرجات والمرور",
+      "nl": "Heuvels, trappen en verkeer"
     },
     "body": {
       "en": "Istanbul is hilly and traffic is heavy and fast. Use crossings, watch for trams, and expect steep, uneven streets in Galata and the old city. Allow extra time for any journey.",
       "de": "Istanbul ist hügelig, der Verkehr dicht und schnell. Nutzen Sie Übergänge, achten Sie auf Straßenbahnen und rechnen Sie in Galata und der Altstadt mit steilen, unebenen Straßen. Planen Sie für jede Strecke Zusatzzeit ein.",
       "ru": "Стамбул холмистый, движение плотное и быстрое. Переходите по переходам, следите за трамваями и готовьтесь к крутым неровным улицам в Галате и Старом городе. Закладывайте на любую дорогу запас времени.",
-      "tr": "İstanbul tepelikir, trafik yoğun ve hızlıdır. Yaya geçitlerini kullanın, tramvaylara dikkat edin; Galata ve Tarihî Yarımada'da dik ve düzensiz sokaklar bekleyin. Her yolculuk için ek süre ayırın."
+      "tr": "İstanbul tepelikir, trafik yoğun ve hızlıdır. Yaya geçitlerini kullanın, tramvaylara dikkat edin; Galata ve Tarihî Yarımada'da dik ve düzensiz sokaklar bekleyin. Her yolculuk için ek süre ayırın.",
+      "pl": "Stambuł jest pagórkowaty, a ruch jest duży i szybki. Korzystaj z przejść, uważaj na tramwaje i spodziewaj się stromych, nierównych ulic w Galacie i na starym mieście. Zaplanuj więcej czasu na każdy przejazd.",
+      "uk": "Стамбул горбистий, а рух інтенсивний і швидкий. Користуйтеся переходами, стежте за трамваями й очікуйте крутих нерівних вулиць у Галаті та старому місті. Закладайте додатковий час на кожну поїздку.",
+      "ar": "إسطنبول تلالية والمرور كثيف وسريع. استخدم المعابر وانتبه للترام وتوقع شوارع شديدة الانحدار وغير مستوية في غلاطة والمدينة القديمة. اترك وقتا إضافيا لأي رحلة.",
+      "nl": "Istanbul is heuvelachtig en het verkeer is druk en snel. Gebruik zebrapaden, let op trams en verwacht steile, ongelijke straten in Galata en de oude stad. Reken extra tijd voor elke verplaatsing."
     },
     "verify": false
   }

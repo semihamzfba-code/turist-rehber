@@ -206,13 +206,21 @@
       "en": "Two continents, three districts",
       "de": "Zwei Kontinente, drei Stadtteile",
       "ru": "Два континента, три района",
-      "tr": "İki kıta, üç bölge"
+      "tr": "İki kıta, üç bölge",
+      "pl": "Dwa kontynenty, trzy dzielnice",
+      "uk": "Два континенти, три райони",
+      "ar": "قارتان وثلاثة أحياء",
+      "nl": "Twee continenten, drie wijken"
     },
     "body": {
       "en": "Istanbul spans Europe and Asia. Most sights are on the European side: Sultanahmet (the old city), Beyoğlu and Galata across the Golden Horn, and the Bosphorus shore. The Asian side (Kadıköy, Üsküdar) is quieter and local. Ferries connect both sides.",
       "de": "Istanbul liegt in Europa und Asien. Die meisten Sehenswürdigkeiten befinden sich auf der europäischen Seite: Sultanahmet (Altstadt), Beyoğlu und Galata jenseits des Goldenen Horns sowie das Bosporusufer. Die asiatische Seite (Kadıköy, Üsküdar) ist ruhiger und einheimischer. Fähren verbinden beide Seiten.",
       "ru": "Стамбул раскинулся на двух континентах. Большинство достопримечательностей на европейской стороне: Султанахмет (Старый город), Бейоглу и Галата за Золотым Рогом и берег Босфора. Азиатская сторона (Кадыкёй, Ускюдар) тише и местнее. Паромы соединяют оба берега.",
-      "tr": "İstanbul Avrupa ve Asya'ya yayılır. Görülecek yerlerin çoğu Avrupa yakasındadır: Sultanahmet (Tarihî Yarımada), Haliç'in karşısında Beyoğlu ve Galata, Boğaz kıyısı. Anadolu yakası (Kadıköy, Üsküdar) daha sakin ve yereldir. Vapurlar iki yakayı birbirine bağlar."
+      "tr": "İstanbul Avrupa ve Asya'ya yayılır. Görülecek yerlerin çoğu Avrupa yakasındadır: Sultanahmet (Tarihî Yarımada), Haliç'in karşısında Beyoğlu ve Galata, Boğaz kıyısı. Anadolu yakası (Kadıköy, Üsküdar) daha sakin ve yereldir. Vapurlar iki yakayı birbirine bağlar.",
+      "pl": "Stambuł rozciąga się na Europę i Azję. Większość atrakcji leży po stronie europejskiej: Sułtanahmet (stare miasto), Beyoğlu i Galata po drugiej stronie Złotego Rogu oraz brzeg Bosforu. Strona azjatycka (Kadıköy, Üsküdar) jest spokojniejsza i bardziej lokalna. Promy łączą obie strony.",
+      "uk": "Стамбул розкинувся на Європу й Азію. Більшість пам'яток — на європейській стороні: Султанахмет (старе місто), Бейоглу й Галата за Золотим Рогом і берег Босфору. Азійська сторона (Кадикьой, Юскюдар) тихіша й місцева. Пороми сполучають обидві сторони.",
+      "ar": "تمتد إسطنبول بين أوروبا وآسيا. معظم المعالم على الجانب الأوروبي: السلطان أحمد (المدينة القديمة) وبك أوغلو وغلاطة عبر القرن الذهبي وضفة البوسفور. الجانب الآسيوي (كاديكوي وأسكودار) أهدأ وأكثر محلية. تربط العبّارات الجانبين.",
+      "nl": "Istanbul ligt op twee continenten, Europa en Azië. De meeste bezienswaardigheden liggen aan de Europese kant: Sultanahmet (de oude stad), Beyoğlu en Galata aan de overkant van de Gouden Hoorn, en de oever van de Bosporus. De Aziatische kant (Kadıköy, Üsküdar) is rustiger en lokaler. Veerboten verbinden beide kanten."
     },
     "verify": false
   }
