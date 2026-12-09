@@ -4,16 +4,16 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 Çalışma kuralları için bkz. `CLAUDE.md`.
 
 ## FAZ 1 – Temel sürüm
-- [ ] 1.1 Proje iskeleti: PWA kabuğu, hash yönlendirici, 4 dilli arayüz (EN varsayılan, DE, RU, TR), eksik çeviri kontrol script'i
-- [ ] 1.2 Mekan JSON yapısı (çok şehre hazır) + veri doğrulama script'i
-- [ ] 1.3 Ekranlar: ana sayfa, yerler listesi ve mekan detayı
-- [ ] 1.4 Harita ekranı
-- [ ] 1.5 Rotalar ekranı
-- [ ] 1.6 Pratik bilgi ekranı
-- [ ] 1.7 Cep sözlüğü
-- [ ] 1.8 Yemek bölümü
-- [ ] 1.9 GitHub Pages yayını (CI + dağıtım iş akışı)
-- [ ] 1.10 Telefonda (360px) görünüm testi: taşma ve küçük yazı yok
+- [x] 1.1 Proje iskeleti: PWA kabuğu, hash yönlendirici, 4 dilli arayüz (EN varsayılan, DE, RU, TR), eksik çeviri kontrol script'i
+- [x] 1.2 Mekan JSON yapısı (çok şehre hazır) + veri doğrulama script'i
+- [x] 1.3 Ekranlar: ana sayfa, yerler listesi ve mekan detayı
+- [x] 1.4 Harita ekranı
+- [x] 1.5 Rotalar ekranı
+- [x] 1.6 Pratik bilgi ekranı
+- [x] 1.7 Cep sözlüğü
+- [x] 1.8 Yemek bölümü
+- [x] 1.9 GitHub Pages yayını (CI + dağıtım iş akışı) — iş akışları hazır; Pages kaynağını "GitHub Actions" yapmak BENDEN BEKLENEN
+- [x] 1.10 Telefonda (360px) görünüm testi: taşma ve küçük yazı yok
 - [ ] 1.11 Faz sonu: build + test, PR, main'e birleştirme, yayın linki
 
 ## FAZ 2 – Antalya içeriğini derinleştir

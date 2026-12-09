@@ -1,0 +1,27 @@
+import { esc, loc } from '../util.js';
+import { defaultCity, loadCityFile } from '../data.js';
+
+const TILES = [
+  ['places', '📍', 'nav.places', 'places.title'],
+  ['map', '🗺️', 'nav.map', 'map.title'],
+  ['routes', '🧭', 'nav.routes', 'routes.desc'],
+  ['practical', 'ℹ️', 'section.practical', 'section.practical.desc'],
+  ['phrases', '💬', 'section.phrases', 'section.phrases.desc'],
+  ['food', '🍽️', 'section.food', 'section.food.desc'],
+];
+
+export async function render(el, _route, { lang, t, stale }) {
+  const city = await defaultCity();
+  const places = await loadCityFile(city, 'places');
+  if (stale()) return;
+  const start = places.slice(0, 3);
+  el.innerHTML = `
+    <section class="hero"><h1>${esc(t('app.name'))}</h1><p>${esc(t('app.tagline'))}</p></section>
+    <h2>${esc(t('home.start'))}</h2>
+    ${start.map((p) => `<a class="card" href="#/place/${esc(p.id)}"><h3>${esc(loc(p.name, lang))}</h3><p>${esc(loc(p.summary, lang).split('. ')[0])}.</p></a>`).join('')}
+    <h2>${esc(t('home.explore'))}</h2>
+    <div class="grid two">
+      ${TILES.map(([href, ico, title, desc]) => `<a class="card tile" href="#/${href}"><span class="ico" aria-hidden="true">${ico}</span><span><h3>${esc(t(title))}</h3><p>${esc(t(desc === 'places.title' ? 'places.count' : desc, { n: places.length }))}</p></span></a>`).join('')}
+    </div>
+    <p class="note">${esc(t('home.disclaimer'))}</p>`;
+}
