@@ -4,6 +4,8 @@ import { icon } from './icons.js';
 import { isSponsored } from './sponsor.js';
 
 export const SECTIONS = [
+  ['account', 'user', 'section.account', 'section.account.desc'],
+  ['routes', 'route', 'nav.routes', 'routes.desc'],
   ['nearby', 'locate-fixed', 'section.nearby', 'section.nearby.desc'],
   ['mine', 'star', 'section.mine', 'section.mine.desc'],
   ['emergency', 'siren', 'section.emergency', 'section.emergency.desc'],

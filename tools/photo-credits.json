@@ -103,5 +103,33 @@
   "license": "CC BY-SA 4.0",
   "author": "Ingo Mehling",
   "title": "File:Termessos - Theatre - 2.jpg"
+ },
+ "places/phaselis": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Phaselis_Antalya.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Zamir94",
+  "title": "File:Phaselis Antalya.jpg"
+ },
+ "places/olimpos": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/tree-forest-mountains-sky-antalya-7101268/",
+  "license": "Pixabay Content License",
+  "author": "AyşegülAytören",
+  "title": "7101268"
+ },
+ "places/myra": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Nicholas_fresco_in_dome_(Myra_Demre,Antalya,_Turkey)_04.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Eleroja",
+  "title": "File:Church of Saint Nicholas fresco in dome (Myra Demre,Antalya, Turkey) 04.jpg"
+ },
+ "places/kekova": {
+  "site": "Pixabay",
+  "page": "https://pixabay.com/photos/boat-river-nature-jungle-family-10325259/",
+  "license": "Pixabay Content License",
+  "author": "ayingsalupan76",
+  "title": "10325259"
  }
 }

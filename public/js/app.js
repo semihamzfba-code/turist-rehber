@@ -4,6 +4,7 @@ import { esc } from './util.js';
 import * as prefs from './lib/prefs.js';
 import { onCityChange } from './data.js';
 import { skeleton, watchImages } from './lib/ui.js';
+import { consumeAuthHash } from './lib/supa.js';
 
 const views = {
   home: () => import('./views/home.js'),
@@ -21,6 +22,11 @@ const views = {
   emergency: () => import('./views/emergency.js'),
   transport: () => import('./views/cards.js'),
   taxi: () => import('./views/taxi.js'),
+  restaurants: () => import('./views/biz.js'),
+  tours: () => import('./views/biz.js'),
+  biz: () => import('./views/biz.js'),
+  account: () => import('./views/account.js'),
+  admin: () => import('./views/admin.js'),
   search: () => import('./views/search.js'),
   mine: () => import('./views/mine.js'),
   nearby: () => import('./views/nearby.js'),
@@ -34,7 +40,7 @@ const views = {
   terms: () => import('./views/legal.js'),
   contact: () => import('./views/contact.js'),
 };
-const tabOf = { home: 'home', places: 'places', place: 'places', map: 'map', routes: 'routes', route: 'routes',
+const tabOf = { restaurants: 'restaurants', tours: 'tours', biz: 'restaurants', account: 'more', admin: 'more', home: 'home', places: 'places', place: 'places', map: 'map', routes: 'more', route: 'more',
   more: 'more', practical: 'more', phrases: 'more', food: 'more', season: 'more', culture: 'more', safety: 'more',
   currency: 'more', taxi: 'more', tips: 'more', emergency: 'more', transport: 'more',
   search: 'home', mine: 'more', nearby: 'places', settings: 'more',
@@ -86,6 +92,7 @@ async function boot() {
     render(current, { focus: false });
   });
   onCityChange(() => render(current, { focus: false }));
+  consumeAuthHash();
   startRouter((r) => render(r));
   if ('serviceWorker' in navigator && location.protocol !== 'file:' && !window.Capacitor?.isNativePlatform?.()) {
     navigator.serviceWorker.register('sw.js').catch(() => { /* offline support is optional */ });

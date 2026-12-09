@@ -87,8 +87,8 @@ details.acc{background:var(--surface);border:1px solid var(--border);border-radi
 details.acc summary{cursor:pointer;padding:14px;font-weight:700;min-height:48px;list-style-position:inside}
 details.acc div{padding:0 14px 12px}
 .tabbar{position:fixed;left:0;right:0;bottom:0;z-index:30;height:calc(var(--tabbar-h) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);
-  display:grid;grid-template-columns:repeat(5,1fr);background:var(--surface);border-top:1px solid var(--border)}
-.tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-decoration:none;color:var(--muted);font-size:.75rem;min-width:0;padding:4px 2px}
+  display:grid;grid-template-columns:repeat(6,1fr);background:var(--surface);border-top:1px solid var(--border)}
+.tabbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-decoration:none;color:var(--muted);font-size:.6875rem;min-width:0;padding:4px 1px}
 .tabbar a span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .tabbar svg{width:24px;height:24px}
 .tabbar a[aria-current="page"]{color:var(--primary);font-weight:700}
@@ -228,3 +228,12 @@ details.acc summary .ic{margin-right:6px;color:var(--primary)}
 .fcard{padding:0;overflow:hidden}.fcard>*:not(.fph){margin-left:14px;margin-right:14px}.fcard>.badge{margin-top:12px}
 .fcard>.fph{margin:0}.fph{height:150px}.fcard h2.ct{margin-top:6px}.fcard>p:last-child{margin-bottom:14px}.fcard>p:not(:last-child){margin-bottom:8px}
 .rhero{height:200px;border-radius:var(--radius);margin:6px 0 10px}
+.badge.partner{background:var(--primary);color:var(--primary-ink);font-weight:700}
+.code{font-size:1.75rem;font-weight:800;letter-spacing:.08em;margin:4px 0;font-family:ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.disc{border-color:var(--accent)}
+.btn.danger{background:var(--sos-bg);color:var(--sos);border:1px solid var(--sos)}
+.form .opt{font-weight:400;align-items:flex-start;padding:6px 0}.form .opt input{margin-top:2px}
+.admin-nav{margin-top:0}.admin-nav a.chip{display:inline-flex;align-items:center;text-decoration:none;color:var(--text)}.admin-nav a.chip[aria-pressed="true"]{background:var(--primary);color:var(--primary-ink)}
+.card.adm .row-actions .chip{display:inline-flex;align-items:center;text-decoration:none;color:var(--text)}
+.photos{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}.phbox{position:relative;width:96px;height:72px;border-radius:10px;overflow:hidden}.phbox img{width:100%;height:100%;object-fit:cover}.phbox .chip{position:absolute;top:2px;right:2px;min-height:32px;padding:0 8px}
+.form textarea{margin-bottom:6px}

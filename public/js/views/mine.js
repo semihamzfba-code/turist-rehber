@@ -15,7 +15,7 @@ export async function render(el, _route, { lang, t, stale }) {
     el.innerHTML = `<h1>${esc(t('mine.shared_title'))}</h1>
       <ol class="stops">${ids.map((id) => `<li><h3><a href="#/place/${esc(id)}">${esc(name(id))}</a></h3></li>`).join('')}</ol>
       <div class="actions"><button type="button" class="btn" id="imp">${esc(t('mine.import'))}</button><a class="btn secondary" href="#/mine">${esc(t('mine.title'))}</a></div>`;
-    el.querySelector('#imp').addEventListener('click', () => { const cur = myRoute(); ids.filter((id) => !cur.includes(id)).forEach((id) => toggleRoute(id)); location.hash = '#/mine'; });
+    el.querySelector('#imp').addEventListener('click', () => { const cur = myRoute(); ids.filter((id) => !cur.includes(id)).forEach((id) => toggleRoute(id)); import('../lib/sync.js').then((m) => m.push()).catch(() => {}); location.hash = '#/mine'; });
     return;
   }
 
@@ -50,6 +50,7 @@ export async function render(el, _route, { lang, t, stale }) {
       else if (act === 'rm') toggleRoute(id);
       else if (act === 'unfav') toggleFav(id);
       else if (act === 'addroute') toggleRoute(id);
+      import('../lib/sync.js').then((m) => m.push()).catch(() => {});
       draw();
       const again = el.querySelector(`button[data-act="${act}"][data-id="${id}"]:not([disabled])`) || el.querySelector('h1');
       if (again) { if (again.tagName === 'H1') again.setAttribute('tabindex', '-1'); again.focus(); }
