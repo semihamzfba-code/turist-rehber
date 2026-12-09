@@ -1,5 +1,6 @@
 import { esc, loc } from '../util.js';
 import { loadCities, defaultCity, loadCityFile } from '../data.js';
+import { myRoute } from '../lib/store.js';
 
 const LEAFLET_JS = new URL('../../vendor/leaflet/leaflet.js', import.meta.url).href;
 
@@ -20,7 +21,9 @@ export async function render(el, route, { lang, t, stale }) {
   const city = cities.cities.find((c) => c.id === cityId);
   const places = await loadCityFile(cityId, 'places');
   if (stale()) return;
-  const focusId = new URLSearchParams((location.hash.split('?')[1]) || '').get('place');
+  const qs = new URLSearchParams((location.hash.split('?')[1]) || '');
+  const focusId = qs.get('place');
+  const showMine = qs.get('mine') === '1';
 
   el.innerHTML = `
     <h1>${esc(t('map.title'))}</h1>
@@ -45,7 +48,11 @@ export async function render(el, route, { lang, t, stale }) {
       markers.set(p.id, m);
     }
     const pts = mapped.map((p) => p.coords);
-    if (focusId && markers.has(focusId)) {
+    const mine = showMine ? myRoute().map((id) => mapped.find((p) => p.id === id)).filter(Boolean) : [];
+    if (mine.length) {
+      L.polyline(mine.map((p) => p.coords), { color: '#b3261e', weight: 4, dashArray: '8 6' }).addTo(map);
+      map.fitBounds(mine.map((p) => p.coords), { padding: [30, 30], animate: false, maxZoom: 15 });
+    } else if (focusId && markers.has(focusId)) {
       const f = mapped.find((p) => p.id === focusId);
       map.setView(f.coords, 15, { animate: false });
       markers.get(focusId).openPopup();

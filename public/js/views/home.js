@@ -2,6 +2,8 @@ import { esc, loc } from '../util.js';
 import { defaultCity, loadCityFile } from '../data.js';
 
 const TILES = [
+  ['nearby', '📡', 'section.nearby', 'section.nearby.desc'],
+  ['mine', '⭐', 'section.mine', 'section.mine.desc'],
   ['emergency', '🚨', 'section.emergency', 'section.emergency.desc'],
   ['places', '📍', 'nav.places', 'places.title'],
   ['map', '🗺️', 'nav.map', 'map.title'],

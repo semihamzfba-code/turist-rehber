@@ -10,7 +10,7 @@ const { chromium } = require('playwright');
 const dir = process.argv[2] || 'public';
 const shots = process.env.SHOTS;
 const LANGS = ['en', 'de', 'ru', 'tr'];
-const ROUTES = ['', 'places', 'place/kaleici', 'place/aspendos', 'map', 'map?place=perge', 'routes', 'route/old-town-walk', 'route/ancient-cities-day', 'route/three-days', 'route/five-days', 'route/family', 'route/budget', 'route/nature', 'place/kas', 'place/tunektepe', 'more', 'practical', 'phrases', 'food', 'season', 'culture', 'safety', 'currency', 'tips', 'emergency', 'transport', 'nope'];
+const ROUTES = ['', 'places', 'place/kaleici', 'place/aspendos', 'map', 'map?place=perge', 'routes', 'route/old-town-walk', 'route/ancient-cities-day', 'route/three-days', 'route/five-days', 'route/family', 'route/budget', 'route/nature', 'place/kas', 'place/tunektepe', 'more', 'practical', 'phrases', 'food', 'season', 'culture', 'safety', 'currency', 'tips', 'emergency', 'transport', 'search', 'mine', 'nearby', 'map?mine=1', 'nope'];
 const MIN_FONT = 12;
 
 const server = await serve(dir, 0);
@@ -92,6 +92,31 @@ for (const lang of LANGS) {
   await page.fill('#tip-bill', '200');
   await page.fill('#tip-people', '4');
   if (!/55/.test(await page.textContent('#tip-out'))) problems.push(`${lang}: tip calculator wrong`);
+  // Search
+  await page.goto(`${base}#/search`);
+  await page.fill('#q', 'kaleici');
+  if (!(await page.$('#results a[href="#/place/kaleici"]'))) problems.push(`${lang}: search found nothing for kaleici`);
+  // Favourites and my route, then map polyline
+  await page.goto(`${base}#/place/perge`);
+  await page.click('#fav-btn');
+  await page.click('#route-btn');
+  await page.goto(`${base}#/place/kaleici`);
+  await page.click('#route-btn');
+  await page.goto(`${base}#/mine`);
+  await page.waitForSelector('ol.stops li');
+  if ((await page.locator('ol.stops li').count()) !== 2) problems.push(`${lang}: my route should have 2 stops`);
+  await page.click('button[data-act="down"]:not([disabled])');
+  await page.goto(`${base}#/map?mine=1`);
+  await page.waitForSelector('path.leaflet-interactive', { timeout: 5000 }).catch(() => problems.push(`${lang}: my route polyline missing`));
+  // Nearby works without location permission (geolocation is not granted in the test context)
+  await page.goto(`${base}#/nearby`);
+  await page.waitForSelector('#list a');
+  if ((await page.locator('#list a').count()) < 5) problems.push(`${lang}: nearby list too short`);
+  await page.selectOption('#origin-select', 'perge');
+  if ((await page.locator('#list a').first().textContent()).length === 0) problems.push(`${lang}: nearby list empty after picking origin`);
+  await page.click('#loc-btn');
+  await page.waitForFunction(() => (document.querySelector('#loc-status')?.textContent.length ?? 0) > 0, null, { timeout: 15000 })
+    .catch(() => problems.push(`${lang}: no message after location request`));
   // Leaflet map got markers
   await page.goto(`${base}#/map`);
   await page.waitForSelector('.leaflet-marker-icon', { timeout: 5000 }).catch(() => problems.push(`${lang}: map markers missing`));

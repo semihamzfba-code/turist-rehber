@@ -17,13 +17,17 @@ const views = {
   tips: () => import('./views/tips.js'),
   emergency: () => import('./views/emergency.js'),
   transport: () => import('./views/cards.js'),
+  search: () => import('./views/search.js'),
+  mine: () => import('./views/mine.js'),
+  nearby: () => import('./views/nearby.js'),
   season: () => import('./views/season.js'),
   culture: () => import('./views/cards.js'),
   safety: () => import('./views/cards.js'),
 };
 const tabOf = { home: 'home', places: 'places', place: 'places', map: 'map', routes: 'routes', route: 'routes',
   more: 'more', practical: 'more', phrases: 'more', food: 'more', season: 'more', culture: 'more', safety: 'more',
-  currency: 'more', tips: 'more', emergency: 'more', transport: 'more' };
+  currency: 'more', tips: 'more', emergency: 'more', transport: 'more',
+  search: 'home', mine: 'more', nearby: 'places' };
 
 const main = document.getElementById('main');
 let current = { name: 'home', params: [] };
