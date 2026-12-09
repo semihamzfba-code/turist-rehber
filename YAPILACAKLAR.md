@@ -36,8 +36,8 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] Arama (yer, yemek, cümle)
 - [x] Favoriler ve "Benim rotam" (cihazda saklanır)
 - [x] "Yakınımdakiler": konum izniyle, izin verilmezse de çalışsın
-- [ ] İnternetsiz harita: kendi barındırdığımız PMTiles/Protomaps Antalya bölge haritası (OSM karo sunucusundan toplu indirme YOK); lisans ve atıf metinleri
-- [ ] Karanlık mod, büyük yazı seçeneği, ekran okuyucu uyumu
+- [x] İnternetsiz harita: kendi barındırdığımız PMTiles/Protomaps Antalya bölge haritası (OSM karo sunucusundan toplu indirme YOK); lisans ve atıf metinleri
+- [x] Karanlık mod, büyük yazı seçeneği, ekran okuyucu uyumu
 - [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
 
 ## FAZ 5 – Ticari altyapı

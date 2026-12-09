@@ -10,7 +10,7 @@ const { chromium } = require('playwright');
 const dir = process.argv[2] || 'public';
 const shots = process.env.SHOTS;
 const LANGS = ['en', 'de', 'ru', 'tr'];
-const ROUTES = ['', 'places', 'place/kaleici', 'place/aspendos', 'map', 'map?place=perge', 'routes', 'route/old-town-walk', 'route/ancient-cities-day', 'route/three-days', 'route/five-days', 'route/family', 'route/budget', 'route/nature', 'place/kas', 'place/tunektepe', 'more', 'practical', 'phrases', 'food', 'season', 'culture', 'safety', 'currency', 'tips', 'emergency', 'transport', 'search', 'mine', 'nearby', 'map?mine=1', 'nope'];
+const ROUTES = ['', 'places', 'place/kaleici', 'place/aspendos', 'map', 'map?place=perge', 'routes', 'route/old-town-walk', 'route/ancient-cities-day', 'route/three-days', 'route/five-days', 'route/family', 'route/budget', 'route/nature', 'place/kas', 'place/tunektepe', 'more', 'practical', 'phrases', 'food', 'season', 'culture', 'safety', 'currency', 'tips', 'emergency', 'transport', 'search', 'mine', 'nearby', 'settings', 'map?mine=1', 'nope'];
 const MIN_FONT = 12;
 
 const server = await serve(dir, 0);
@@ -57,11 +57,26 @@ for (const lang of LANGS) {
         const b = e.getBoundingClientRect();
         return b.width > 0 && (b.right > innerWidth + 1 || b.left < -1);
       }).slice(0, 3).map((e) => e.tagName.toLowerCase() + '.' + e.className);
-      return { overflow: de.scrollWidth - de.clientWidth, small, wide, h1: document.querySelector('main h1')?.textContent };
+      // Basic screen-reader audit: names for controls, labels for fields, alt on images, one h1, document language.
+      const name = (e) => (e.getAttribute('aria-label') || e.getAttribute('aria-labelledby') || e.textContent || e.getAttribute('title') || e.value || '').trim();
+      const a11y = [];
+      for (const e of document.querySelectorAll('main a, main button, header a, nav a, header button')) {
+        if (e.closest('.leaflet-container')) continue;
+        if (!name(e) && !e.querySelector('img[alt]:not([alt=""])')) a11y.push(`no name: ${e.tagName.toLowerCase()} ${e.className}`);
+      }
+      for (const e of document.querySelectorAll('main input:not([type=hidden]), main select, main textarea, header select')) {
+        const labelled = e.getAttribute('aria-label') || e.getAttribute('aria-labelledby') || (e.id && document.querySelector(`label[for="${e.id}"]`)) || e.closest('label');
+        if (!labelled) a11y.push(`unlabelled field: ${e.tagName.toLowerCase()}#${e.id}`);
+      }
+      for (const e of document.querySelectorAll('main img')) if (!e.hasAttribute('alt')) a11y.push('img without alt');
+      if (document.querySelectorAll('main h1').length > 1) a11y.push('more than one h1');
+      if (!de.lang) a11y.push('no html lang');
+      return { overflow: de.scrollWidth - de.clientWidth, small, wide, a11y, h1: document.querySelector('main h1')?.textContent };
     }, MIN_FONT);
     if (r !== 'nope' && !res.h1) problems.push(`${where}: missing h1`);
     if (res.overflow > 0) problems.push(`${where}: horizontal overflow ${res.overflow}px`);
     if (res.wide.length) problems.push(`${where}: elements outside viewport: ${res.wide.join(', ')}`);
+    if (res.a11y.length) problems.push(`${where}: accessibility: ${res.a11y.slice(0, 3).join(' | ')}`);
     if (res.small.length) problems.push(`${where}: text under ${MIN_FONT}px: ${res.small.slice(0, 3).join(' | ')}`);
     for (const e of errors) problems.push(`${where}: console error: ${e}`);
     if (shots) await page.screenshot({ path: path.join(shots, `${lang}-${r.replace(/[/?=]/g, '_') || 'home'}.png`) });
@@ -117,9 +132,28 @@ for (const lang of LANGS) {
   await page.click('#loc-btn');
   await page.waitForFunction(() => (document.querySelector('#loc-status')?.textContent.length ?? 0) > 0, null, { timeout: 15000 })
     .catch(() => problems.push(`${lang}: no message after location request`));
-  // Leaflet map got markers
+  // Leaflet map got markers and the self-hosted vector basemap (canvas tiles, no raster fallback note)
   await page.goto(`${base}#/map`);
   await page.waitForSelector('.leaflet-marker-icon', { timeout: 5000 }).catch(() => problems.push(`${lang}: map markers missing`));
+  await page.waitForSelector('#map canvas', { timeout: 10000, state: 'attached' }).catch(() => problems.push(`${lang}: vector basemap canvas missing`));
+  if (!(await page.locator('#map-note').isHidden())) problems.push(`${lang}: map fell back to raster tiles`);
+  // Display settings: dark theme and large text apply, persist across reload and keep layout intact
+  const baseFont = await page.evaluate(() => parseFloat(getComputedStyle(document.documentElement).fontSize));
+  await page.goto(`${base}#/settings`);
+  await page.check('input[name="theme"][value="dark"]');
+  await page.check('input[name="size"][value="xlarge"]');
+  await page.reload();
+  await page.waitForSelector('main h1');
+  const st = await page.evaluate(() => ({ th: document.documentElement.dataset.themeResolved, sz: parseFloat(getComputedStyle(document.documentElement).fontSize), bg: getComputedStyle(document.body).backgroundColor, ow: document.documentElement.scrollWidth - document.documentElement.clientWidth }));
+  if (st.th !== 'dark' || st.bg === 'rgb(246, 244, 238)') problems.push(`${lang}: dark theme not applied (${JSON.stringify(st)})`);
+  if (!(st.sz > baseFont * 1.3)) problems.push(`${lang}: large text not applied`);
+  for (const r of ['', 'places', 'phrases', 'more', 'settings']) {
+    await page.goto(`${base}#/${r}`);
+    await page.waitForSelector('main h1');
+    const ow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+    if (ow > 0) problems.push(`${lang} #/${r} (large text, dark): horizontal overflow ${ow}px`);
+  }
+  if (shots) await page.screenshot({ path: path.join(shots, `${lang}-dark-xlarge.png`) });
   await ctx.close();
 }
 await browser.close();

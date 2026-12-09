@@ -86,23 +86,20 @@ def main():
     walk(header['root_offset'], header['root_length'])
     print(f'{len(found)} tiles present', file=sys.stderr)
 
-    cache = {}
-    with write(args.out) as writer:
-        for count, tid in enumerate(sorted(found), 1):
-            off, length = found[tid]
-            key = (off, length)
-            if key not in cache:
-                cache = {key: get(header['tile_data_offset'] + off, length)}  # keep only the last tile in memory
-            writer.write_tile(tid, cache[key])
-            if count % 500 == 0:
-                print(f'  {count}/{len(found)}', file=sys.stderr)
+    from concurrent.futures import ThreadPoolExecutor
+
+    ids = sorted(found)
+    with ThreadPoolExecutor(max_workers=16) as pool, write(args.out) as writer:
+        blobs = pool.map(lambda tid: get(header['tile_data_offset'] + found[tid][0], found[tid][1]), ids)
+        for count, (tid, blob) in enumerate(zip(ids, blobs), 1):
+            writer.write_tile(tid, blob)
+            if count % 1000 == 0:
+                print(f'  {count}/{len(ids)}', file=sys.stderr)
         meta = {
             'name': 'Antalya region',
             'description': 'Extract of the Protomaps basemap (OpenStreetMap data)',
             'attribution': '© OpenStreetMap contributors',
         }
-        for k in ('vector_layers', 'version'):
-            pass
         src = json.loads(unpack(get(header['metadata_offset'], header['metadata_length'])))
         for k in ('vector_layers', 'planetiler:osm:osmosisreplicationtime', 'planetiler:version'):
             if k in src:

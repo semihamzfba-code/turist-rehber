@@ -1,6 +1,7 @@
 import { initLang, setLang, getLang, applyStatic, t } from './i18n.js';
 import { startRouter } from './router.js';
 import { esc } from './util.js';
+import * as prefs from './lib/prefs.js';
 
 const views = {
   home: () => import('./views/home.js'),
@@ -23,11 +24,12 @@ const views = {
   season: () => import('./views/season.js'),
   culture: () => import('./views/cards.js'),
   safety: () => import('./views/cards.js'),
+  settings: () => import('./views/settings.js'),
 };
 const tabOf = { home: 'home', places: 'places', place: 'places', map: 'map', routes: 'routes', route: 'routes',
   more: 'more', practical: 'more', phrases: 'more', food: 'more', season: 'more', culture: 'more', safety: 'more',
   currency: 'more', tips: 'more', emergency: 'more', transport: 'more',
-  search: 'home', mine: 'more', nearby: 'places' };
+  search: 'home', mine: 'more', nearby: 'places', settings: 'more' };
 
 const main = document.getElementById('main');
 let current = { name: 'home', params: [] };
@@ -59,6 +61,8 @@ async function render(route, { focus = true } = {}) {
 }
 
 async function boot() {
+  prefs.apply();
+  prefs.watchSystem();
   await initLang();
   applyStatic();
   const sel = document.getElementById('lang-select');

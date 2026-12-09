@@ -15,7 +15,15 @@ export function serve(dir, port = 8080) {
       const file = path.resolve(base, '.' + p);
       if (!file.startsWith(base + path.sep) && file !== base) { res.writeHead(403).end(); return; }
       const data = await readFile(file);
-      res.writeHead(200, { 'content-type': MIME[path.extname(file)] || 'application/octet-stream' }).end(data);
+      const type = MIME[path.extname(file)] || 'application/octet-stream';
+      const m = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range || '');
+      if (m) {
+        const start = m[1] === '' ? Math.max(0, data.length - Number(m[2])) : Number(m[1]);
+        const end = m[1] === '' || m[2] === '' ? data.length - 1 : Math.min(Number(m[2]), data.length - 1);
+        res.writeHead(206, { 'content-type': type, 'accept-ranges': 'bytes', 'content-range': `bytes ${start}-${end}/${data.length}`, 'content-length': end - start + 1 }).end(data.subarray(start, end + 1));
+        return;
+      }
+      res.writeHead(200, { 'content-type': type, 'accept-ranges': 'bytes', 'content-length': data.length }).end(data);
     } catch { res.writeHead(404).end('not found'); }
   });
   return new Promise((r) => server.listen(port, () => r(server)));

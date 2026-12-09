@@ -1,14 +1,14 @@
 # İLERLEME
 
 - **Tarih:** 2026-12-09
-- **Son biten madde:** Faz 4 – arama, favoriler ve "Benim rotam", "Yakınımdakiler"
-- **Şu an yapılan:** Faz 4 – çevrimdışı harita (kendi barındırdığımız PMTiles)
-- **Sıradaki adım:** Karanlık mod + büyük yazı + ekran okuyucu uyumu; sonra Faz 4 sonu PR
+- **Son biten madde:** Faz 4 – çevrimdışı PMTiles haritası (24 MB, z0–z14), karanlık mod, büyük yazı, ekran okuyucu denetimi
+- **Şu an yapılan:** Faz 4 sonu – build + test, PR, birleştirme
+- **Sıradaki adım:** Faz 5 – ticari altyapı
 - **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (canlı; son birleşen: Faz 3, PR #3)
 
 ## Faz özeti
 - Faz 1 (PR #1): temel uygulama. Faz 2 (PR #2): 24 mekan, 9 rota, mevsim/kültür/güvenlik. Faz 3 (PR #3): döviz, bahşiş, acil durum, ulaşım, eczane.
-- Faz 4 (devam): arama ve cihazda saklanan favori/rota, konum izni olmadan da çalışan "Yakınımdakiler" bitti.
+- Faz 4: arama, favori/Benim rotam, konum izni olmadan çalışan "Yakınımdakiler"; kendi barındırdığımız Antalya PMTiles haritası (internetsizde Cache Storage'dan okunur, lisans/atıf `LISANSLAR.md` ve uygulamada); karanlık mod, 3 yazı boyutu, ekran okuyucu denetimi (`#/settings`).
 
 ## BENDEN BEKLENEN
 - `DOGRULANACAK.md` içindeki maddeler resmî kaynaklardan doğrulanmalı (giriş ücretleri, saatler, ulaşım hat numaraları, konsolosluk bilgisi). Hiçbir fiyat/saat/telefon uydurulmadı.

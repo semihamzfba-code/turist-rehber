@@ -9,6 +9,21 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    // Apply saved display preferences before first paint (no flash of the wrong theme).
+    (function () {
+      try {
+        var p = JSON.parse(localStorage.getItem('prefs.v1')) || {};
+        var d = document.documentElement;
+        var dark = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches;
+        var th = ['light', 'dark'].indexOf(p.theme) >= 0 ? p.theme : 'auto';
+        d.dataset.theme = th;
+        d.dataset.themeResolved = th === 'auto' ? (dark ? 'dark' : 'light') : th;
+        d.dataset.text = ['large', 'xlarge'].indexOf(p.size) >= 0 ? p.size : 'normal';
+      } catch (e) {}
+    })();
+  </script>
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="css/app.css">
 </head>

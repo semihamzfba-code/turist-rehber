@@ -57,3 +57,29 @@ test('store: favourites and route order', () => {
   s.setItem('favs.v1', '{oops');
   assert.deepEqual(store.favourites(s), []);
 });
+
+import { resolveTheme, THEMES, SIZES } from '../public/js/lib/prefs.js';
+import { BufferSource } from '../public/js/lib/offlinemap.js';
+
+test('theme resolution follows the device only in auto mode', () => {
+  assert.equal(resolveTheme('auto', true), 'dark');
+  assert.equal(resolveTheme('auto', false), 'light');
+  assert.equal(resolveTheme('light', true), 'light');
+  assert.equal(resolveTheme('dark', false), 'dark');
+  assert.deepEqual(THEMES, ['auto', 'light', 'dark']);
+  assert.deepEqual(SIZES, ['normal', 'large', 'xlarge']);
+});
+
+test('offline map buffer source serves byte ranges', async () => {
+  const src = new BufferSource(new Uint8Array([0, 1, 2, 3, 4, 5]).buffer);
+  const { data } = await src.getBytes(2, 3);
+  assert.deepEqual([...new Uint8Array(data)], [2, 3, 4]);
+});
+
+test('bundled map is a PMTiles v3 archive within the size budget', () => {
+  const f = new URL('../public/data/map/antalya.pmtiles', import.meta.url);
+  const head = readFileSync(f).subarray(0, 8);
+  assert.equal(head.subarray(0, 7).toString('latin1'), 'PMTiles');
+  assert.equal(head[7], 3);
+  assert.ok(readFileSync(f).length < 60 * 1024 * 1024);
+});

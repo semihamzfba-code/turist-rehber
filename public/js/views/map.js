@@ -1,19 +1,22 @@
 import { esc, loc } from '../util.js';
 import { loadCities, defaultCity, loadCityFile } from '../data.js';
 import { myRoute } from '../lib/store.js';
+import * as offline from '../lib/offlinemap.js';
 
-const LEAFLET_JS = new URL('../../vendor/leaflet/leaflet.js', import.meta.url).href;
+const vendor = (p) => new URL(`../../vendor/${p}`, import.meta.url).href;
 
-function loadLeaflet() {
-  if (window.L) return Promise.resolve(window.L);
+function loadScript(src, globalName) {
+  if (window[globalName]) return Promise.resolve(window[globalName]);
   return new Promise((resolve, reject) => {
     const s = document.createElement('script');
-    s.src = LEAFLET_JS;
-    s.onload = () => resolve(window.L);
-    s.onerror = () => reject(new Error('leaflet failed to load'));
+    s.src = src;
+    s.onload = () => resolve(window[globalName]);
+    s.onerror = () => reject(new Error(`failed to load ${src}`));
     document.head.appendChild(s);
   });
 }
+
+const isDark = () => document.documentElement.dataset.themeResolved === 'dark';
 
 export async function render(el, route, { lang, t, stale }) {
   const cityId = await defaultCity();
@@ -27,19 +30,79 @@ export async function render(el, route, { lang, t, stale }) {
 
   el.innerHTML = `
     <h1>${esc(t('map.title'))}</h1>
-    <p class="note">${esc(t('map.tiles_note'))}</p>
     <div id="map" role="application" aria-label="${esc(t('map.title'))}"></div>
-    <p class="foot">${esc(t('map.attribution'))}</p>
+    <p class="foot" id="map-attr">${esc(t('map.attribution'))}</p>
+    <section class="card" aria-labelledby="om-h">
+      <h2 id="om-h" style="margin-top:0">${esc(t('map.offline.title'))}</h2>
+      <p id="om-text">${esc(t('map.offline.desc'))}</p>
+      <progress id="om-progress" max="100" value="0" hidden aria-label="${esc(t('map.offline.title'))}"></progress>
+      <p class="foot" id="om-status" role="status"></p>
+      <div class="actions"><button type="button" class="btn" id="om-btn">${esc(t('map.offline.download'))}</button></div>
+    </section>
+    <p class="note" id="map-note" hidden></p>
     <h2>${esc(t('map.list'))}</h2>
     ${places.map((p) => `<a class="card" href="#/place/${esc(p.id)}"><h3>${esc(loc(p.name, lang))}</h3></a>`).join('')}`;
 
-  let map;
+  const $ = (s) => el.querySelector(s);
+  let map = null;
+  let alive = true;
+
+  // Offline map controls
+  const btn = $('#om-btn');
+  const status = $('#om-status');
+  const bar = $('#om-progress');
+  async function refreshUi(keepMessage = false) {
+    const saved = await offline.isDownloaded();
+    if (!alive) return;
+    btn.textContent = t(saved ? 'map.offline.remove' : 'map.offline.download');
+    btn.classList.toggle('secondary', saved);
+    if (saved) status.textContent = t('map.offline.saved', { size: offline.formatMB(await offline.savedSize(), lang) });
+    else if (!keepMessage) status.textContent = '';
+  }
+  btn.addEventListener('click', async () => {
+    btn.disabled = true;
+    if (await offline.isDownloaded()) { await offline.remove(); btn.disabled = false; refreshUi(); return; }
+    bar.hidden = false;
+    status.textContent = t('map.offline.downloading');
+    let failed = false;
+    try {
+      await offline.download((got, total) => { if (total) bar.value = Math.round((got / total) * 100); else bar.removeAttribute('value'); });
+      status.textContent = t('map.offline.done');
+    } catch (e) {
+      console.warn(e);
+      failed = true;
+      status.textContent = t('map.offline.failed');
+    }
+    bar.hidden = true;
+    btn.disabled = false;
+    if (alive) setTimeout(() => refreshUi(failed), 600);
+  });
+  refreshUi();
+
+
+
   try {
-    const L = await loadLeaflet();
-    map = L.map('map', { zoomControl: true, zoomAnimation: false, fadeAnimation: false, markerZoomAnimation: false }).setView(city.center, 11, { animate: false });
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-    }).addTo(map);
+    const L = await loadScript(vendor('leaflet/leaflet.js'), 'L');
+    if (stale()) { alive = false; return () => {}; }
+    const [min, max] = [city.bounds[0], city.bounds[1]];
+    map = L.map('map', { zoomControl: true, zoomAnimation: false, fadeAnimation: false, markerZoomAnimation: false, minZoom: 8, maxZoom: 18, maxBounds: [[min[0] - 0.3, min[1] - 0.3], [max[0] + 0.3, max[1] + 0.3]] })
+      .setView(city.center, 11, { animate: false });
+
+    let baseOk = false;
+    try {
+      const [pm, pl] = await Promise.all([loadScript(vendor('pmtiles/pmtiles.js'), 'pmtiles'), loadScript(vendor('protomaps-leaflet/protomaps-leaflet.js'), 'protomapsL')]);
+      const archive = (await offline.offlineArchive(pm.PMTiles)) || new pm.PMTiles(offline.MAP_URL);
+      await archive.getHeader(); // fails (404 / network) if the archive is unreachable
+      pl.leafletLayer({ url: archive, flavor: isDark() ? 'dark' : 'light', lang, maxDataZoom: 14, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, <a href="https://protomaps.com">Protomaps</a>' }).addTo(map);
+      baseOk = true;
+    } catch (e) {
+      console.warn('vector map unavailable, using raster tiles', e);
+    }
+    if (!baseOk) {
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' }).addTo(map);
+      const note = $('#map-note'); note.hidden = false; note.textContent = t('map.tiles_note');
+    }
+
     const markers = new Map();
     const mapped = places.filter((p) => p.coords);
     for (const p of mapped) {
@@ -47,18 +110,19 @@ export async function render(el, route, { lang, t, stale }) {
       m.bindPopup(`<a href="#/place/${esc(p.id)}"><strong>${esc(loc(p.name, lang))}</strong></a>`);
       markers.set(p.id, m);
     }
-    const pts = mapped.map((p) => p.coords);
     const mine = showMine ? myRoute().map((id) => mapped.find((p) => p.id === id)).filter(Boolean) : [];
     if (mine.length) {
       L.polyline(mine.map((p) => p.coords), { color: '#b3261e', weight: 4, dashArray: '8 6' }).addTo(map);
       map.fitBounds(mine.map((p) => p.coords), { padding: [30, 30], animate: false, maxZoom: 15 });
     } else if (focusId && markers.has(focusId)) {
-      const f = mapped.find((p) => p.id === focusId);
-      map.setView(f.coords, 15, { animate: false });
+      map.setView(mapped.find((p) => p.id === focusId).coords, 15, { animate: false });
       markers.get(focusId).openPopup();
-    } else map.fitBounds(pts, { padding: [24, 24], animate: false });
+    } else {
+      map.fitBounds(mapped.map((p) => p.coords), { padding: [24, 24], animate: false });
+    }
   } catch (e) {
     console.warn(e);
   }
-  return () => { if (map) { map.stop(); map.remove(); map = null; } };
+
+  return () => { alive = false; if (map) { map.stop(); map.remove(); map = null; } };
 }
