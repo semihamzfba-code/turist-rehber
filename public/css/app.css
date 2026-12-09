@@ -92,6 +92,14 @@ details.acc div{padding:0 14px 12px}
 .tabbar svg{width:24px;height:24px;fill:currentColor}
 .tabbar a[aria-current="page"]{color:var(--primary);font-weight:700}
 .loading,.empty{color:var(--muted)}
+.skeleton{display:grid;gap:12px}
+.sk{background:linear-gradient(90deg,var(--skeleton-a,#e6e2d8) 25%,var(--skeleton-b,#f1eee6) 50%,var(--skeleton-a,#e6e2d8) 75%);background-size:200% 100%;animation:sk-shimmer 1.4s linear infinite;border-radius:8px}
+.sk-hero{height:150px;border-radius:var(--radius)}
+.sk-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sk-tile{height:68px;border-radius:var(--radius)}
+.sk-card{display:grid;gap:8px;padding:14px;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface)}
+html[data-theme-resolved="dark"]{--skeleton-a:#233238;--skeleton-b:#2c3d44}
+@keyframes sk-shimmer{to{background-position:-200% 0}}
 .hero{background:linear-gradient(135deg,#0b6e8a,#2a9bb5);color:#fff;border-radius:var(--radius);padding:20px 16px;margin-bottom:16px}
 .hero h1{margin-top:0}
 .hero p{margin:0;opacity:.95}

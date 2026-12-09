@@ -1,7 +1,7 @@
 # İLERLEME
 
 - **Tarih:** 2026-12-09
-- **Son biten madde:** Faz 10 – 5: uygulama adı 'Türkiye Cep Rehberi' – tek kaynak public/js/config.js (BRAND), 'npm run brand' başlık/manifest/Capacitor/Android/iOS/mağaza başlıklarına yazar, npm test kayma denetler
+- **Son biten madde:** Faz 10 – 6: sayfa geçişlerinde iskelet (skeleton) yükleme, testle doğrulandı
 - **Şu an yapılan:** Faz 10 (düzeltme ve tasarım) maddeleri sırayla
 - **Sıradaki adım:** Faz 10'daki ilk işaretlenmemiş madde (YAPILACAKLAR.md)
 - **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (canlı; son birleşen: Faz 9, PR #9)

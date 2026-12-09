@@ -39,6 +39,19 @@ const tabOf = { home: 'home', places: 'places', place: 'places', map: 'map', rou
   'add-business': 'more', premium: 'more', privacy: 'more', terms: 'more', contact: 'more' };
 
 const main = document.getElementById('main');
+
+// Skeleton shown at once on every navigation, so the screen is never blank while a view loads its data.
+const LIST_VIEWS = new Set(['places', 'routes', 'food', 'search', 'mine', 'nearby', 'more', 'season', 'phrases', 'culture', 'safety', 'practical', 'transport', 'tips', 'emergency', 'map']);
+function skeleton(name) {
+  const bar = (w = '100%', h = '14px') => `<div class="sk" style="width:${w};height:${h}"></div>`;
+  const card = `<div class="sk-card">${bar('55%', '18px')}${bar('90%')}</div>`;
+  let body;
+  if (name === 'home') body = `<div class="sk sk-hero"></div><div class="sk-grid">${'<div class="sk sk-tile"></div>'.repeat(6)}</div>${card}${card}`;
+  else if (name === 'place' || name === 'route') body = `<div class="sk sk-hero"></div>${bar('70%', '26px')}${bar()}${bar('85%')}${bar('60%')}`;
+  else if (LIST_VIEWS.has(name)) body = `${bar('45%', '28px')}${card.repeat(5)}`;
+  else body = `${bar('50%', '28px')}${bar()}${bar('90%')}${bar('75%')}`;
+  return `<div class="skeleton" role="status" aria-busy="true"><span class="sr">${esc(t('common.loading'))}</span><div aria-hidden="true">${body}</div></div>`;
+}
 let current = { name: 'home', params: [] };
 let cleanup = null;
 let renderToken = 0;
@@ -51,11 +64,11 @@ async function render(route, { focus = true } = {}) {
     if (a.dataset.tab === tabOf[route.name]) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   });
   const loader = views[route.name];
+  main.innerHTML = skeleton(route.name);
   try {
     if (!loader) throw Object.assign(new Error('not found'), { notFound: true });
     const mod = await loader();
     if (token !== renderToken) return;
-    main.innerHTML = '';
     const result = await mod.render(main, route, { lang: getLang(), t, stale: () => token !== renderToken });
     if (token !== renderToken) { if (typeof result === 'function') result(); return; }
     cleanup = typeof result === 'function' ? result : null;

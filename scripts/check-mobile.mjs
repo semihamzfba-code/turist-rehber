@@ -233,6 +233,22 @@ for (const lang of LANGS) {
   if (shots) await page.screenshot({ path: path.join(shots, `${lang}-dark-xlarge.png`) });
   await ctx.close();
 }
+// Navigation never shows a blank screen: a skeleton appears at once while slow data loads
+{
+  const c = await browser.newContext({ viewport: { width: 360, height: 740 }, locale: 'en', serviceWorkers: 'block' });
+  await c.route(/\/data\/antalya\/places\.json/, async (r) => { await new Promise((x) => setTimeout(x, 1200)); r.continue(); });
+  const pg = await c.newPage();
+  await pg.goto(`${base}#/more`);
+  await pg.waitForSelector('main h1');
+  await pg.goto(`${base}#/places`);
+  await pg.waitForTimeout(400);
+  const sk = await pg.evaluate(() => ({ has: !!document.querySelector('main .skeleton'), h: document.getElementById('main').getBoundingClientRect().height, busy: document.querySelector('main .skeleton')?.getAttribute('aria-busy') }));
+  if (!sk.has || sk.busy !== 'true' || sk.h < 200) problems.push(`skeleton missing while loading (${JSON.stringify(sk)})`);
+  await pg.waitForSelector('main h1', { timeout: 6000 });
+  if (await pg.evaluate(() => !!document.querySelector('main .skeleton'))) problems.push('skeleton still shown after the page loaded');
+  checked++;
+  await c.close();
+}
 // First launch: the language follows the phone (tr/en/de/ru, else English); Chrome auto-translate is switched off
 for (const [locale, want] of [['tr-TR', 'tr'], ['de-AT', 'de'], ['ru-RU', 'ru'], ['en-GB', 'en'], ['fr-FR', 'en']]) {
   const c = await browser.newContext({ viewport: { width: 360, height: 740 }, locale, serviceWorkers: 'block' });
