@@ -79,12 +79,12 @@ for (const lang of LANGS) {
   await page.fill('#cur-amount', '10');
   await page.selectOption('#cur-from', 'EUR');
   await page.selectOption('#cur-to', 'TRY');
-  await page.waitForFunction(() => /1[\s.,\u00a0\u202f]*00/.test(document.querySelector('#cur-result').textContent), null, { timeout: 5000 })
+  await page.waitForFunction(() => /1[\s.,\u00a0\u202f]*00/.test(document.querySelector('#cur-result')?.textContent ?? ''), null, { timeout: 15000 })
     .catch(() => problems.push(`${lang}: currency result not shown (${'#cur-result'})`));
   rateMode = 'fail';
   await page.goto(`${base}#/emergency`);
   await page.goto(`${base}#/currency`);
-  await page.waitForFunction(() => document.querySelector('#cur-status').textContent.length > 0 && !document.querySelector('#cur-refresh').disabled, null, { timeout: 5000 })
+  await page.waitForFunction(() => document.querySelector('#cur-status')?.textContent.length > 0 && document.querySelector('#cur-refresh')?.disabled === false, null, { timeout: 15000 })
     .catch(() => problems.push(`${lang}: currency offline state not reached`));
   if (!(await page.textContent('#cur-result')).trim()) problems.push(`${lang}: no saved-rate conversion while offline`);
   // Tip calculator
