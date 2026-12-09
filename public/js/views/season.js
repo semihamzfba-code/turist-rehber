@@ -34,9 +34,9 @@ export async function render(el, _route, { lang, t, stale }) {
 async function loadWeather(box, city, lang, t, stale) {
   const cities = await loadCities();
   const center = cities.cities.find((c) => c.id === city)?.center;
-  if (!center) return;
+  if (!center) { box.style.minHeight = '0'; return; }
   const w = await getWeather(city, center);
-  if (!w || stale()) return;
+  if (!w || stale()) { if (box.isConnected) box.style.minHeight = '0'; return; }
   const when = new Date(w.at).toLocaleString(lang, { timeStyle: 'short', dateStyle: 'short' });
   box.innerHTML = `<section class="wx card" aria-label="${esc(t('weather.today'))}"><h2 class="ct">${icon('cloud-sun')} ${esc(t('weather.today'))}</h2>
     <p class="wx-main"><span class="wx-t">${w.temp}°</span><span>${esc(t('weather.code.' + codeGroup(w.code)))}</span></p>

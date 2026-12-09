@@ -79,38 +79,38 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
 
 ## FAZ 10 – Düzeltmeler ve profesyonel tasarım
-- [ ] 1. Chrome otomatik çeviri engeli (html lang dinamik, meta google notranslate, translate="no")
-- [ ] 2. İlk açılışta telefon dili; dil menüsü kendi adlarıyla (bayraklı)
-- [ ] 3. Her yer için "ozet" alanı (≤110 karakter, 4 dil, tüm şehirler); kartlar bunu kullanır
-- [ ] 4. Ana sayfa alt yazıları ("24 yer" vb.), tüm alt yazılar 4 dilde
-- [ ] 5. İsim "Türkiye Cep Rehberi" (tek config); manifest, başlık, mağaza metinleri; şehir kartında kısa tanıtım
-- [ ] 6. Sayfa geçişinde iskelet (skeleton) yükleme
-- [ ] 7. Döviz çevirici: sonuç üstte/büyük, anında hesap, hızlı tutarlar 10/50/100/500
+- [x] 1. Chrome otomatik çeviri engeli (html lang dinamik, meta google notranslate, translate="no")
+- [x] 2. İlk açılışta telefon dili; dil menüsü kendi adlarıyla (bayraklı)
+- [x] 3. Her yer için "ozet" alanı (≤110 karakter, 4 dil, tüm şehirler); kartlar bunu kullanır
+- [x] 4. Ana sayfa alt yazıları ("24 yer" vb.), tüm alt yazılar 4 dilde
+- [x] 5. İsim "Türkiye Cep Rehberi" (tek config); manifest, başlık, mağaza metinleri; şehir kartında kısa tanıtım
+- [x] 6. Sayfa geçişinde iskelet (skeleton) yükleme
+- [x] 7. Döviz çevirici: sonuç üstte/büyük, anında hesap, hızlı tutarlar 10/50/100/500
 - [ ] 8. Fotoğraflar (Pixabay/Wikimedia, WebP), KAYNAKLAR.md
-- [ ] 9. Ana sayfa: hero + arama, Hızlı erişim ızgarası, yatay bölümler
-- [ ] 10. Yer kartları: fotoğraf, başlık, özet, etiket, mesafe
-- [ ] 11. Yer detayı: galeri, Google Haritalar yol tarifi, Kaydet, Paylaş, ikonlu kutucuklar
-- [ ] 12. Cep sözlüğü yeniden tasarımı (okunuş, sesli okuma tr-TR, Göster tam ekran)
-- [ ] 13. "Ne zaman gider" sayfasında bugünün havası (Open-Meteo)
-- [ ] 14. Taksi ücret tahmini, yazı büyütme/karanlık mod "Daha fazla"da, paylaşılabilir rota linki
-- [ ] 15. Tutarlı tasarım: tek palet, tek yazı tipi, Lucide ikon seti
+- [x] 9. Ana sayfa: hero + arama, Hızlı erişim ızgarası, yatay bölümler
+- [x] 10. Yer kartları: fotoğraf, başlık, özet, etiket, mesafe
+- [x] 11. Yer detayı: galeri, Google Haritalar yol tarifi, Kaydet, Paylaş, ikonlu kutucuklar
+- [x] 12. Cep sözlüğü yeniden tasarımı (okunuş, sesli okuma tr-TR, Göster tam ekran)
+- [x] 13. "Ne zaman gider" sayfasında bugünün havası (Open-Meteo)
+- [x] 14. Taksi ücret tahmini, yazı büyütme/karanlık mod "Daha fazla"da, paylaşılabilir rota linki
+- [x] 15. Tutarlı tasarım: tek palet, tek yazı tipi, Lucide ikon seti
 - [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın kontrolü
 
 ## FAZ 11 – Üyelik, yönetim paneli, önerilen restoranlar ve turlar
-- [ ] 1. supabase/kurulum.sql + README telefondan çalıştırma adımları
-- [ ] 2. Tablolar ve RLS (isletmeler, profiller, favoriler, uye_indirimleri, tiklamalar, adminler)
-- [ ] 3. Restoran alanları ve kartları
-- [ ] 4. Tur alanları ve kartları
-- [ ] 5. "Anlaşmalı işletme" etiketi (puan/yorum yok)
-- [ ] 6. WhatsApp rezervasyon formu, Ara, Yol tarifi, Bilgi al
-- [ ] 7. E-posta sihirli link girişi; Google girişi gizli + README
-- [ ] 8. Favoriler/rotalar senkronu, üyelere özel indirim kodu
-- [ ] 9. Profil, hesap silme, gizlilik politikası güncellemesi (4 dil), onay kutusu
-- [ ] 10. /admin: telefona uygun liste, arama, filtre
-- [ ] 11. Admin ekle/düzenle formu (fotoğraf yükleme, harita konum, önizleme, aktif/öne çıkar)
-- [ ] 12. İstatistik + aylık rapor özeti + üye/indirim sayıları
-- [ ] 13. README: ilk admin e-postası
-- [ ] 14. Supabase kapalıyken çökmeme, önbellekli öneriler
+- [x] 1. supabase/kurulum.sql + README telefondan çalıştırma adımları
+- [x] 2. Tablolar ve RLS (isletmeler, profiller, favoriler, uye_indirimleri, tiklamalar, adminler)
+- [x] 3. Restoran alanları ve kartları
+- [x] 4. Tur alanları ve kartları
+- [x] 5. "Anlaşmalı işletme" etiketi (puan/yorum yok)
+- [x] 6. WhatsApp rezervasyon formu, Ara, Yol tarifi, Bilgi al
+- [x] 7. E-posta sihirli link girişi; Google girişi gizli + README
+- [x] 8. Favoriler/rotalar senkronu, üyelere özel indirim kodu (kısa kod; QR görseli yok – karar: ILERLEME.md)
+- [x] 9. Profil, hesap silme, gizlilik politikası güncellemesi (4 dil), onay kutusu
+- [x] 10. /admin: telefona uygun liste, arama, filtre
+- [x] 11. Admin ekle/düzenle formu (fotoğraf yükleme, harita konum, önizleme, aktif/öne çıkar)
+- [x] 12. İstatistik + aylık rapor özeti + üye/indirim sayıları
+- [x] 13. README: ilk admin e-postası
+- [x] 14. Supabase kapalıyken çökmeme, önbellekli öneriler
 - [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın kontrolü
 
 ## FAZ 12 – Son kontrol ve rapor

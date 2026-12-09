@@ -1,10 +1,20 @@
 # İLERLEME
 
 - **Tarih:** 2026-12-09
-- **Son biten madde:** Faz 9 ölçümleri tamam – Lighthouse (mobil, yerel): ana ekranlar performans 98–100, erişilebilirlik 100, en iyi uygulamalar 100, SEO 100; harita ekranı performans 87–91, erişilebilirlik 96. Kırık link/görsel/PWA taraması (1596 ekran, 4 dil × 7 şehir) ve çeviri taraması temiz
-- **Şu an yapılan:** Hiçbiri – Faz 1–9 tamam
-- **Sıradaki adım:** Tüm fazlar bitti; "BENDEN BEKLENEN" maddeleri (hesaplar, anahtarlar, gerçek bilgiler) sizde
-- **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (canlı; son birleşen: Faz 9, PR #9)
+- **Şu an yapılan:** Faz 10 (fotoğraf indirme sürüyor) ve Faz 11 kodu bitti; Faz 12 son kontrol sırada
+- **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (son birleşen: Faz 9)
+
+## Aldığım kararlar
+- **Ad:** "Türkiye Cep Rehberi", `public/js/config.js` → `APP_NAME`; `npm run sync:name` manifest, index.html, Capacitor, Android/iOS adı ve mağaza başlıklarını eşitler. Paket adı (`com.YERTUTUCU.turistrehber`) değişmedi.
+- **Fotoğraflar:** önce Wikimedia Commons (CC lisanslı, yazar `KAYNAKLAR.md`'de), bulunamazsa Pixabay. Otomatik seçim olduğu için yanlış eşleşme olabilir (DOGRULANACAK.md). Her görselin 800 px ve 420 px (kart) WebP sürümü var; fotoğrafı olmayan yerde yer tutucu çıkar. Fotoğraflar çevrimdışı ön yüklemeye alınmaz (yalnızca görüldükçe önbelleğe girer).
+- **Kart özetleri:** `ozet` alanı (≤110 karakter) elle yazıldı; `check:data` uzunluğu ve 4 dili doğrular.
+- **Alt menü:** 6 sekme (Ana sayfa, Yerler, Harita, Restoran, Turlar, Daha fazla). "Rotalar" Ana sayfa bölümüne ve "Daha fazla" listesine taşındı.
+- **Taksi ücreti:** doğrulanmış tarife verisi olmadığından fiyat uydurmadım; `public/data/taxi.json` boş, ekran rakamları kullanıcıdan alıp (mesafe × km ücreti + açılış) hesaplıyor ve resmî tarifeyi aramaya yönlendiriyor. Tarife girilince hazır gelir.
+- **Üyelik altyapısı:** supabase-js yerine küçük bir `fetch` istemcisi (`lib/supa.js`); yalnızca herkese açık publishable anahtar kodda. Tablolar yokken uygulama 404'ü 2 saat hatırlayıp tekrar sormaz, önerilenler son kaydedilen listeden gösterilir.
+- **İndirim kodu:** QR görseli yerine kısa kod (TCR-XXXXXX); admin panelinde kod doğrulanıp "kullanıldı" işaretlenir.
+- **Yönetim paneli** yalnızca Türkçe (site sahibi kullanıyor); uygulamanın geri kalanı 4 dilli.
+- **Google girişi** `GOOGLE_LOGIN_ENABLED=false` ile gizli; `supabase/README.md` adımlarından sonra true yapılacak.
+- **Faz 10 ve 11 tek PR'da** birleştirildi (aynı dalda iç içe geliştirildi).
 
 ## Faz özeti
 - Faz 9: Lighthouse düzeltmeleri (başlık sırası, geç yüklenen Leaflet CSS/kitaplıkları, tek şehirlik yer detayı, CSS harita işaretçileri), `check-translations.mjs` (npm test içinde), `check-links.mjs` (kırık link/görsel/kurulabilirlik; CI'da yalnız İngilizce). Mekan fotoğrafı yok, dış bağlantılar elle kontrol edilmeli (`DOGRULANACAK.md`).

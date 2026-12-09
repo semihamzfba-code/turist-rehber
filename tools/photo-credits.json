@@ -285,5 +285,47 @@
   "license": "CC BY 2.0",
   "author": "l0da_ralta",
   "title": "File:Taksim, Istanbul, Turkey (9603563963).jpg"
+ },
+ "places/bosphorus-cruise": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Golden_Horn_-_Bosphorous_River_cruise_-_Istanbul,_Turkey_(10583127103).jpg",
+  "license": "CC BY 2.0",
+  "author": "David Berkowitz from New York, NY, USA",
+  "title": "File:Golden Horn - Bosphorous River cruise - Istanbul, Turkey (10583127103).jpg"
+ },
+ "places/dolmabahce-palace": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_Dolmabah%C3%A7e_Palace,_Architectural_Panorama.jpg",
+  "license": "CC0",
+  "author": "Julian Lupyan",
+  "title": "File:Entrance to Dolmabahçe Palace, Architectural Panorama.jpg"
+ },
+ "places/kadikoy": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Moda_istanbul_t%C3%BCrkiye_-_panoramio.jpg",
+  "license": "CC BY 3.0",
+  "author": "bynyalcin",
+  "title": "File:Moda istanbul türkiye - panoramio.jpg"
+ },
+ "food/simit": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Simit_in_a_plate.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "E4024",
+  "title": "File:Simit in a plate.jpg"
+ },
+ "food/balik-ekmek": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Bal%C4%B1k-ekmek_boat_(Meral_Imbiss).jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Dr. Thomas Liptak",
+  "title": "File:Frankfurt am Main, Balık-ekmek boat (Meral Imbiss).jpg"
+ },
+ "food/manti": {
+  "site": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Manti_-_oval_plate.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "E4024",
+  "title": "File:Manti - oval plate.jpg"
  }
 }
