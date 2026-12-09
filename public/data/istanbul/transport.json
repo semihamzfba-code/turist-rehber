@@ -1,0 +1,70 @@
+[
+  {
+    "id": "airports",
+    "icon": "✈️",
+    "title": {
+      "en": "Airports to the city",
+      "de": "Von den Flughäfen in die Stadt",
+      "ru": "Из аэропортов в город",
+      "tr": "Havalimanlarından şehre"
+    },
+    "body": {
+      "en": "Istanbul has two main airports: Istanbul Airport (IST) far to the north-west on the European side, and Sabiha Gökçen (SAW) on the Asian side. Options include airport buses, metro or rail links where available, taxis and pre-booked transfers. Journeys take a long time in traffic, so allow plenty of time. Check current routes and fares on the official pages.",
+      "de": "Istanbul hat zwei Hauptflughäfen: den Flughafen Istanbul (IST) weit im Nordwesten auf der europäischen Seite und Sabiha Gökçen (SAW) auf der asiatischen Seite. Möglich sind Flughafenbusse, Metro- oder Bahnverbindungen, soweit vorhanden, Taxis und vorgebuchte Transfers. Die Fahrten dauern im Verkehr lange, planen Sie also reichlich Zeit ein. Aktuelle Linien und Preise auf den offiziellen Seiten prüfen.",
+      "ru": "В Стамбуле два основных аэропорта: Стамбульский (IST) далеко на северо-западе европейской стороны и Сабиха Гёкчен (SAW) на азиатской. Варианты: аэропортные автобусы, метро или железная дорога там, где они есть, такси и заказанные трансферы. В пробках дорога занимает много времени, поэтому закладывайте запас. Актуальные маршруты и тарифы проверяйте на официальных страницах.",
+      "tr": "İstanbul'un iki ana havalimanı vardır: Avrupa yakasının kuzeybatısında uzak bir noktada İstanbul Havalimanı (IST) ve Anadolu yakasında Sabiha Gökçen (SAW). Seçenekler arasında havalimanı otobüsleri, mevcut olduğu yerde metro veya raylı bağlantılar, taksiler ve önceden ayrılmış transferler var. Trafikte yolculuklar uzun sürer, bol zaman ayırın. Güncel hatları ve ücretleri resmî sayfalardan kontrol edin."
+    },
+    "verify": true
+  },
+  {
+    "id": "istanbulkart",
+    "icon": "💳",
+    "title": {
+      "en": "Istanbulkart and public transport",
+      "de": "Istanbulkart und Nahverkehr",
+      "ru": "Istanbulkart и общественный транспорт",
+      "tr": "İstanbulkart ve toplu taşıma"
+    },
+    "body": {
+      "en": "Trams, metro, buses, ferries and the Marmaray rail line use a shared contactless transport card called Istanbulkart; single-use tickets exist but cards are usually easier. Where to buy and top up, and current fares, should be checked on site or on the official transport pages.",
+      "de": "Straßenbahnen, Metro, Busse, Fähren und die Marmaray-Bahn nutzen eine gemeinsame kontaktlose Verkehrskarte, die Istanbulkart; es gibt Einzeltickets, aber die Karte ist meist einfacher. Wo man sie kauft und auflädt und die aktuellen Preise sollten vor Ort oder auf den offiziellen Verkehrsseiten geprüft werden.",
+      "ru": "Трамваи, метро, автобусы, паромы и поезда Marmaray используют общую бесконтактную транспортную карту Istanbulkart; есть и разовые билеты, но с картой обычно проще. Где купить и пополнить карту и каковы текущие тарифы – проверьте на месте или на официальных транспортных страницах.",
+      "tr": "Tramvay, metro, otobüs, vapur ve Marmaray, İstanbulkart adlı ortak temassız ulaşım kartını kullanır; tek kullanımlık biletler de vardır ama kart genellikle daha kolaydır. Nereden alınıp yükleneceği ve güncel ücretler yerinde veya resmî ulaşım sayfalarından kontrol edilmelidir."
+    },
+    "verify": true
+  },
+  {
+    "id": "tram-metro-ferry",
+    "icon": "🚋",
+    "title": {
+      "en": "Tram, metro, funicular and ferry",
+      "de": "Straßenbahn, Metro, Standseilbahn und Fähre",
+      "ru": "Трамвай, метро, фуникулёр и паром",
+      "tr": "Tramvay, metro, füniküler ve vapur"
+    },
+    "body": {
+      "en": "For the old city, tram T1 passes Sultanahmet, Eminönü and Karaköy, and Kabataş. A metro line reaches Şişhane near Galata, and the historic Tünel funicular climbs from Karaköy. Public ferries cross the Bosphorus and are both transport and sightseeing. Line names and routes change, so check a current map.",
+      "de": "Für die Altstadt fährt die Straßenbahn T1 an Sultanahmet, Eminönü, Karaköy und Kabataş vorbei. Eine Metrolinie erreicht Şişhane bei Galata, und die historische Tünel-Standseilbahn steigt von Karaköy an. Öffentliche Fähren queren den Bosporus und sind Verkehrsmittel und Sightseeing zugleich. Liniennamen und Strecken ändern sich, prüfen Sie also einen aktuellen Plan.",
+      "ru": "В Старый город ходит трамвай T1: он проезжает Султанахмет, Эминёню, Каракёй и Кабаташ. Линия метро идёт до Şişhane рядом с Галатой, а исторический фуникулёр Tünel поднимается от Каракёя. Городские паромы пересекают Босфор и служат и транспортом, и экскурсией. Названия и маршруты линий меняются, сверяйтесь с актуальной схемой.",
+      "tr": "Tarihî Yarımada için T1 tramvayı Sultanahmet, Eminönü, Karaköy ve Kabataş'tan geçer. Bir metro hattı Galata yakınındaki Şişhane'ye ulaşır, tarihî Tünel Karaköy'den yukarı çıkar. Şehir hatları vapurları Boğaz'ı geçer; hem ulaşım hem gezidir. Hat adları ve güzergâhlar değişir, güncel bir haritaya bakın."
+    },
+    "verify": true
+  },
+  {
+    "id": "taxis",
+    "icon": "🚕",
+    "title": {
+      "en": "Taxis",
+      "de": "Taxis",
+      "ru": "Такси",
+      "tr": "Taksiler"
+    },
+    "body": {
+      "en": "Yellow taxis should use the meter; agree nothing else. Be wary of drivers who refuse the meter or quote a fixed price near tourist areas. Taxi apps can make fares clearer; check which apps work in your phone's store and compare with the meter. Have the destination written down.",
+      "de": "Gelbe Taxis sollen das Taxameter benutzen; vereinbaren Sie nichts anderes. Seien Sie vorsichtig bei Fahrern, die das Taxameter ablehnen oder in Touristengegenden einen Festpreis nennen. Taxi-Apps können den Fahrpreis klarer machen; prüfen Sie im Store Ihres Telefons, welche Apps funktionieren, und vergleichen Sie mit dem Taxameter. Schreiben Sie sich das Ziel auf.",
+      "ru": "Жёлтые такси должны включать счётчик; ни о чём другом не договаривайтесь. Будьте осторожны с водителями, которые отказываются от счётчика или называют фиксированную цену у туристических мест. Приложения такси могут сделать цену понятнее; проверьте в магазине приложений, какие работают, и сравните со счётчиком. Запишите адрес назначения.",
+      "tr": "Sarı taksiler taksimetre kullanmalıdır; başka bir şey kabul etmeyin. Taksimetreyi reddeden veya turistik bölgelerde sabit fiyat söyleyen şoförlere dikkat edin. Taksi uygulamaları ücreti netleştirebilir; telefonunuzun mağazasında hangi uygulamaların çalıştığına bakın ve taksimetreyle karşılaştırın. Gideceğiniz yeri yazılı olarak yanınızda bulundurun."
+    },
+    "verify": true
+  }
+]

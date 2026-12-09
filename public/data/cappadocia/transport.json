@@ -1,0 +1,53 @@
+[
+  {
+    "id": "airports",
+    "icon": "✈️",
+    "title": {
+      "en": "Airports",
+      "de": "Flughäfen",
+      "ru": "Аэропорты",
+      "tr": "Havalimanları"
+    },
+    "body": {
+      "en": "Two airports serve the region: Nevşehir Kapadokya (NAV) is closest, and Kayseri Erkilet (ASR) is further away. Airport shuttles and transfers to Göreme and Ürgüp are common; many hotels arrange them. Check current services, times and prices.",
+      "de": "Zwei Flughäfen bedienen die Region: Nevşehir Kapadokya (NAV) liegt am nächsten, Kayseri Erkilet (ASR) ist weiter entfernt. Flughafenshuttles und Transfers nach Göreme und Ürgüp sind üblich; viele Hotels organisieren sie. Aktuelle Verbindungen, Zeiten und Preise prüfen.",
+      "ru": "Регион обслуживают два аэропорта: Невшехир Каппадокия (NAV) ближе всего, Кайсери Эркилет (ASR) дальше. Шаттлы и трансферы в Гёреме и Ургюп обычны; многие отели их организуют. Проверьте актуальные рейсы, время и цены.",
+      "tr": "Bölgeye iki havalimanı hizmet verir: Nevşehir Kapadokya (NAV) en yakınıdır, Kayseri Erkilet (ASR) daha uzaktadır. Göreme ve Ürgüp'e havalimanı servisleri ve transferler yaygındır; birçok otel ayarlar. Güncel seferleri, saatleri ve fiyatları kontrol edin."
+    },
+    "verify": true
+  },
+  {
+    "id": "buses",
+    "icon": "🚌",
+    "title": {
+      "en": "Intercity buses",
+      "de": "Fernbusse",
+      "ru": "Междугородние автобусы",
+      "tr": "Şehirlerarası otobüsler"
+    },
+    "body": {
+      "en": "Long-distance buses connect Nevşehir, Göreme and Ürgüp with Istanbul, Ankara, Antalya and other cities. Overnight services are common. Book ahead in busy seasons, and check where the bus actually stops in town.",
+      "de": "Fernbusse verbinden Nevşehir, Göreme und Ürgüp mit Istanbul, Ankara, Antalya und anderen Städten. Nachtverbindungen sind üblich. In der Hochsaison vorab buchen und prüfen, wo der Bus im Ort tatsächlich hält.",
+      "ru": "Междугородние автобусы связывают Невшехир, Гёреме и Ургюп со Стамбулом, Анкарой, Анталией и другими городами. Распространены ночные рейсы. В высокий сезон бронируйте заранее и уточняйте, где автобус действительно останавливается в городе.",
+      "tr": "Şehirlerarası otobüsler Nevşehir, Göreme ve Ürgüp'ü İstanbul, Ankara, Antalya ve diğer şehirlerle bağlar. Gece seferleri yaygındır. Yoğun sezonda önceden ayırtın, otobüsün kasabada gerçekte nerede durduğunu kontrol edin."
+    },
+    "verify": true
+  },
+  {
+    "id": "local",
+    "icon": "🚐",
+    "title": {
+      "en": "Getting around the region",
+      "de": "Fortbewegung in der Region",
+      "ru": "Передвижение по региону",
+      "tr": "Bölgede ulaşım"
+    },
+    "body": {
+      "en": "Local minibuses link the towns but are infrequent, so plan around them. Taxis, hotel shuttles, guided day tours, bicycles, scooters and rental cars are the usual ways to reach viewpoints and valleys. Agree prices before you start and keep the hotel's number handy.",
+      "de": "Minibusse verbinden die Orte, fahren aber selten, planen Sie also darum herum. Taxis, Hotelshuttles, geführte Tagestouren, Fahrräder, Roller und Mietwagen sind die üblichen Wege zu Aussichtspunkten und Tälern. Vereinbaren Sie Preise vor der Fahrt und halten Sie die Nummer des Hotels bereit.",
+      "ru": "Маршрутки соединяют города, но ходят редко, поэтому планируйте с их учётом. Обычные способы добраться до смотровых площадок и долин – такси, шаттлы отелей, однодневные туры с гидом, велосипеды, скутеры и арендованные автомобили. Договаривайтесь о цене заранее и держите под рукой номер отеля.",
+      "tr": "Minibüsler kasabaları birbirine bağlar ama seyrektir; planınızı buna göre yapın. Manzara noktalarına ve vadilere gitmek için olağan yollar taksi, otel servisi, rehberli günübirlik turlar, bisiklet, scooter ve kiralık araçtır. Fiyatı baştan konuşun, otelin numarasını yanınızda tutun."
+    },
+    "verify": true
+  }
+]

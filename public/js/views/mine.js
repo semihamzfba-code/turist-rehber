@@ -1,10 +1,9 @@
 import { esc, loc } from '../util.js';
-import { defaultCity, loadCityFile } from '../data.js';
+import { loadAllPlaces } from '../data.js';
 import { favourites, myRoute, toggleFav, toggleRoute, moveInRoute, prune } from '../lib/store.js';
 
 export async function render(el, _route, { lang, t, stale }) {
-  const city = await defaultCity();
-  const places = await loadCityFile(city, 'places');
+  const places = await loadAllPlaces();
   if (stale()) return;
   prune(places.map((p) => p.id));
   const byId = new Map(places.map((p) => [p.id, p]));

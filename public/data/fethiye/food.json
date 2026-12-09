@@ -1,0 +1,103 @@
+[
+  {
+    "id": "alabalik",
+    "local": true,
+    "vegetarian": false,
+    "allergens": [
+      "fish"
+    ],
+    "name": {
+      "en": "Trout (alabalık)",
+      "de": "Forelle (Alabalık)",
+      "ru": "Форель (алабалык)",
+      "tr": "Alabalık"
+    },
+    "description": {
+      "en": "Grilled or fried river trout, typically eaten at riverside restaurants near Saklıkent and in the valley. Served with salad and bread; ask how it is cooked.",
+      "de": "Gegrillte oder gebratene Flussforelle, typischerweise in Restaurants am Fluss bei Saklıkent und im Tal. Mit Salat und Brot serviert; fragen Sie, wie sie zubereitet wird.",
+      "ru": "Жареная на гриле или во фритюре речная форель, обычно её едят в ресторанах у реки около Саклыкента и в долине. Подаётся с салатом и хлебом; спросите, как она приготовлена.",
+      "tr": "Izgara ya da kızarmış nehir alabalığı; genellikle Saklıkent yakınında ve vadide nehir kıyısındaki restoranlarda yenir. Salata ve ekmekle servis edilir; nasıl pişirildiğini sorun."
+    }
+  },
+  {
+    "id": "fish-market",
+    "local": false,
+    "vegetarian": false,
+    "allergens": [
+      "fish"
+    ],
+    "name": {
+      "en": "Fish market and grill",
+      "de": "Fischmarkt und Grill",
+      "ru": "Рыбный рынок и гриль",
+      "tr": "Balık pazarı ve ızgara"
+    },
+    "description": {
+      "en": "In Fethiye you can pick fish from the stalls at the fish market and have a nearby restaurant cook it for a fee. Agree the fish, the weight and the cooking charge in advance.",
+      "de": "In Fethiye können Sie am Fischmarkt Fisch an den Ständen auswählen und ihn in einem Restaurant in der Nähe gegen Gebühr zubereiten lassen. Vereinbaren Sie Fisch, Gewicht und Zubereitungsgebühr vorab.",
+      "ru": "В Фетхие можно выбрать рыбу на рыбном рынке и за плату приготовить её в ближайшем ресторане. Заранее договоритесь о рыбе, весе и плате за приготовление.",
+      "tr": "Fethiye'de balık pazarındaki tezgâhlardan balık seçip yakındaki bir restoranda ücret karşılığı pişirtebilirsiniz. Balığı, ağırlığı ve pişirme ücretini önceden konuşun."
+    }
+  },
+  {
+    "id": "village-breakfast",
+    "local": true,
+    "vegetarian": true,
+    "allergens": [
+      "egg",
+      "dairy",
+      "gluten"
+    ],
+    "name": {
+      "en": "Village breakfast",
+      "de": "Dorffrühstück",
+      "ru": "Деревенский завтрак",
+      "tr": "Köy kahvaltısı"
+    },
+    "description": {
+      "en": "A spread of cheese, olives, tomatoes, cucumbers, eggs, jams, honey and fresh bread, often with gözleme or menemen. Common in villages around Fethiye and a good, filling way to start a hot day.",
+      "de": "Eine Auswahl aus Käse, Oliven, Tomaten, Gurken, Eiern, Marmeladen, Honig und frischem Brot, oft mit Gözleme oder Menemen. In den Dörfern um Fethiye üblich und ein guter, sättigender Start in einen heißen Tag.",
+      "ru": "Набор из сыра, оливок, помидоров, огурцов, яиц, варенья, мёда и свежего хлеба, часто с гёзлеме или менеменом. Обычен в деревнях вокруг Фетхие и хорошо подкрепляет перед жарким днём.",
+      "tr": "Peynir, zeytin, domates, salatalık, yumurta, reçel, bal ve taze ekmekten oluşan sofra; çoğu kez gözleme veya menemenle. Fethiye çevresindeki köylerde yaygındır; sıcak bir güne doyurucu bir başlangıç."
+    }
+  },
+  {
+    "id": "gozleme",
+    "local": false,
+    "vegetarian": true,
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "name": {
+      "en": "Gözleme",
+      "de": "Gözleme",
+      "ru": "Гёзлеме",
+      "tr": "Gözleme"
+    },
+    "description": {
+      "en": "Thin flatbread folded around cheese, spinach or potato and cooked on a griddle, often in village cafés. A cheap, filling lunch.",
+      "de": "Dünnes Fladenbrot, um Käse, Spinat oder Kartoffeln gefaltet und auf der Platte gebacken, oft in Dorfcafés. Ein günstiges, sättigendes Mittagessen.",
+      "ru": "Тонкая лепёшка с сыром, шпинатом или картофелем, обжаренная на листе, часто в деревенских кафе. Недорогой сытный обед.",
+      "tr": "Peynir, ıspanak veya patatesle katlanıp sacda pişirilen ince yufka; çoğu kez köy kafelerinde. Ucuz ve doyurucu bir öğle yemeği."
+    }
+  },
+  {
+    "id": "pine-honey",
+    "local": true,
+    "vegetarian": true,
+    "allergens": [],
+    "name": {
+      "en": "Pine honey (çam balı)",
+      "de": "Kiefernhonig (Çam balı)",
+      "ru": "Сосновый мёд (чам балы)",
+      "tr": "Çam balı"
+    },
+    "description": {
+      "en": "The Muğla region is known for dark, aromatic pine honey, sold in jars at markets and shops. Buy from a seller you trust and taste first if you can.",
+      "de": "Die Region Muğla ist für dunklen, aromatischen Kiefernhonig bekannt, der in Gläsern auf Märkten und in Läden verkauft wird. Kaufen Sie bei einem vertrauenswürdigen Verkäufer und probieren Sie, wenn möglich, vorher.",
+      "ru": "Регион Мугла известен тёмным ароматным сосновым мёдом, который продают в банках на рынках и в магазинах. Покупайте у надёжного продавца и по возможности сначала пробуйте.",
+      "tr": "Muğla yöresi koyu ve aromatik çam balıyla tanınır; pazarlarda ve dükkânlarda kavanozla satılır. Güvendiğiniz satıcıdan alın, mümkünse önce tadın."
+    }
+  }
+]

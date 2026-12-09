@@ -1,0 +1,458 @@
+[
+  {
+    "id": "bodrum-castle",
+    "category": "museum",
+    "coords": [
+      37.0316,
+      27.43
+    ],
+    "coords_approx": false,
+    "duration": [
+      1.5,
+      3
+    ],
+    "name": {
+      "en": "Bodrum Castle (St Peter's Castle)",
+      "de": "Burg von Bodrum (Sankt-Peter-Burg)",
+      "ru": "Крепость Бодрум (замок Св. Петра)",
+      "tr": "Bodrum Kalesi (St. Peter Kalesi)"
+    },
+    "summary": {
+      "en": "A fifteenth-century castle of the Knights of St John on a headland between two bays. It houses the Museum of Underwater Archaeology, with shipwreck finds and amphorae, and its towers give views over the harbour and marina.",
+      "de": "Eine Burg der Johanniter aus dem 15. Jahrhundert auf einer Landzunge zwischen zwei Buchten. Sie beherbergt das Museum für Unterwasserarchäologie mit Schiffswrackfunden und Amphoren; von den Türmen blickt man über Hafen und Marina.",
+      "ru": "Крепость иоаннитов XV века на мысе между двумя бухтами. В ней размещён Музей подводной археологии с находками с затонувших кораблей и амфорами; с башен открывается вид на гавань и марину.",
+      "tr": "Johannitler Şövalyeleri'nin 15. yüzyılda iki koyun arasındaki burunda yaptığı kale. İçinde batık buluntuları ve amforaların sergilendiği Sualtı Arkeoloji Müzesi bulunur; kulelerinden liman ve marina manzarası görülür."
+    },
+    "best_time": {
+      "en": "Morning, before the midday heat; allow time for the museum sections.",
+      "de": "Vormittags vor der Mittagshitze; Zeit für die Museumsbereiche einplanen.",
+      "ru": "Утром, до полуденной жары; оставьте время на разделы музея.",
+      "tr": "Öğle sıcağından önce sabah; müze bölümleri için zaman ayırın."
+    },
+    "getting_there": {
+      "en": "In the centre of Bodrum between the two harbours; walk from the main promenade.",
+      "de": "Im Zentrum von Bodrum zwischen den beiden Häfen; zu Fuß von der Hauptpromenade.",
+      "ru": "В центре Бодрума между двумя гаванями; пешком от главной набережной.",
+      "tr": "Bodrum merkezinde iki limanın arasında; ana sahil yolundan yürüyerek."
+    },
+    "entry": {
+      "fee": "paid",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
+        "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
+        "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
+      "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
+      "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "ancient-theatre",
+    "category": "history",
+    "coords": [
+      37.0393,
+      27.4272
+    ],
+    "coords_approx": true,
+    "duration": [
+      0.5,
+      1
+    ],
+    "name": {
+      "en": "Ancient Theatre of Halicarnassus",
+      "de": "Antikes Theater von Halikarnassos",
+      "ru": "Античный театр Галикарнаса",
+      "tr": "Halikarnas Antik Tiyatrosu"
+    },
+    "summary": {
+      "en": "The restored ancient theatre set into the hillside above the town, with a clear view across the bay. It is a quiet viewpoint and is sometimes used for events in summer.",
+      "de": "Das restaurierte antike Theater am Hang über der Stadt mit freiem Blick über die Bucht. Ein ruhiger Aussichtspunkt, der im Sommer manchmal für Veranstaltungen genutzt wird.",
+      "ru": "Восстановленный античный театр на склоне над городом с открытым видом на бухту. Тихая смотровая площадка, летом иногда проводятся мероприятия.",
+      "tr": "Kasabanın üzerinde yamaca oturan, koyun geniş manzarasına bakan restore edilmiş antik tiyatro. Sakin bir manzara noktasıdır; yazın bazen etkinliklere ev sahipliği yapar."
+    },
+    "best_time": {
+      "en": "Late afternoon for the light over the bay.",
+      "de": "Später Nachmittag für das Licht über der Bucht.",
+      "ru": "Ближе к вечеру ради света над бухтой.",
+      "tr": "Koy üzerindeki ışık için öğleden sonra geç."
+    },
+    "getting_there": {
+      "en": "A short uphill walk or a taxi from the centre. Opening and entry rules are not confirmed – check locally.",
+      "de": "Ein kurzer Fußweg bergauf oder Taxi ab dem Zentrum. Öffnungs- und Eintrittsregeln sind nicht bestätigt – vor Ort prüfen.",
+      "ru": "Недолгий подъём пешком или такси из центра. Часы работы и условия входа не подтверждены – уточните на месте.",
+      "tr": "Merkezden yokuş yukarı kısa yürüyüş veya taksi. Çalışma ve giriş kuralları doğrulanmadı; yerinde kontrol edin."
+    },
+    "entry": {
+      "fee": "varies",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Access and costs depend on what you choose (entry, tours, activities). Nothing is confirmed here – check locally and compare offers.",
+        "de": "Zugang und Kosten hängen davon ab, was Sie wählen (Eintritt, Touren, Aktivitäten). Nichts ist hier bestätigt – vor Ort prüfen und Angebote vergleichen.",
+        "ru": "Доступ и расходы зависят от выбора (вход, экскурсии, активности). Здесь ничего не подтверждено – уточните на месте и сравните предложения.",
+        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın."
+      }
+    },
+    "accessibility": {
+      "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
+      "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
+      "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "mausoleum-halicarnassus",
+    "category": "history",
+    "coords": [
+      37.038,
+      27.4245
+    ],
+    "coords_approx": true,
+    "duration": [
+      0.5,
+      1
+    ],
+    "name": {
+      "en": "Mausoleum of Halicarnassus (site)",
+      "de": "Mausoleum von Halikarnassos (Stätte)",
+      "ru": "Мавзолей в Галикарнасе (место)",
+      "tr": "Halikarnas Mausoleumu (alan)"
+    },
+    "summary": {
+      "en": "The site of the tomb of the Carian ruler Mausolos, one of the Seven Wonders of the Ancient World. Little remains on the ground: a foundation, a small museum and an exhibition – go for the history, not for spectacle.",
+      "de": "Die Stätte des Grabmals des karischen Herrschers Mausolos, eines der Sieben Weltwunder der Antike. Am Boden ist wenig erhalten: ein Fundament, ein kleines Museum und eine Ausstellung – man kommt wegen der Geschichte, nicht wegen des Spektakels.",
+      "ru": "Место гробницы карийского правителя Мавсола, одного из семи чудес античного мира. На земле сохранилось немного: фундамент, небольшой музей и выставка – приезжайте ради истории, а не зрелища.",
+      "tr": "Karya hükümdarı Mausolos'un mezarının, Antik Dünya'nın Yedi Harikası'ndan birinin bulunduğu yer. Yerde az şey kalmıştır: bir temel, küçük bir müze ve bir sergi; gösteri için değil, tarih için gidin."
+    },
+    "best_time": {
+      "en": "Any time of the day; short visit.",
+      "de": "Zu jeder Tageszeit; kurzer Besuch.",
+      "ru": "В любое время дня; визит недолгий.",
+      "tr": "Günün her saati; kısa bir ziyaret."
+    },
+    "getting_there": {
+      "en": "About 1 km from the centre; walk or short taxi.",
+      "de": "Etwa 1 km vom Zentrum; zu Fuß oder kurze Taxifahrt.",
+      "ru": "Около 1 км от центра; пешком или короткая поездка на такси.",
+      "tr": "Merkezden yaklaşık 1 km; yürüyerek veya kısa taksi."
+    },
+    "entry": {
+      "fee": "paid",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
+        "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
+        "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Mixed surfaces with some steps and slopes. Accessibility varies – check locally before you go.",
+      "de": "Gemischte Untergründe mit einigen Stufen und Steigungen. Die Barrierefreiheit ist unterschiedlich – vorher vor Ort prüfen.",
+      "ru": "Покрытие разное, есть ступени и подъёмы. Доступность различается – уточните на месте перед поездкой.",
+      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "bodrum-town",
+    "category": "town",
+    "coords": [
+      37.0344,
+      27.4305
+    ],
+    "coords_approx": false,
+    "duration": [
+      3,
+      6
+    ],
+    "name": {
+      "en": "Bodrum town, old quarter and marina",
+      "de": "Stadt Bodrum, Altstadt und Marina",
+      "ru": "Город Бодрум, старый квартал и марина",
+      "tr": "Bodrum merkezi, eski çarşı ve marina"
+    },
+    "summary": {
+      "en": "A whitewashed harbour town with a pedestrian bazaar, boutiques, restaurants and a yacht marina. Bougainvillea-covered lanes lead up from the harbour; the nightlife area is lively in summer.",
+      "de": "Eine weiß getünchte Hafenstadt mit Fußgängerbasar, Boutiquen, Restaurants und einer Yachtmarina. Von Bougainvillea überwachsene Gassen führen vom Hafen hinauf; das Nachtleben ist im Sommer lebhaft.",
+      "ru": "Белоснежный портовый город с пешеходным базаром, бутиками, ресторанами и яхтенной маринoй. От гавани вверх ведут улочки, увитые бугенвиллеей; ночная жизнь летом оживлённая.",
+      "tr": "Yaya çarşısı, butikleri, restoranları ve yat limanıyla beyaz badanalı bir liman kasabası. Limandan begonvillerle kaplı sokaklar yukarı çıkar; gece hayatı yazın hareketlidir."
+    },
+    "best_time": {
+      "en": "Morning and evening; the town is hot and crowded at midday in summer.",
+      "de": "Morgens und abends; im Sommer ist die Stadt mittags heiß und voll.",
+      "ru": "Утром и вечером; летом в полдень в городе жарко и многолюдно.",
+      "tr": "Sabah ve akşam; yazın öğle saatlerinde kasaba sıcak ve kalabalıktır."
+    },
+    "getting_there": {
+      "en": "Bodrum is the hub of the peninsula; minibuses (dolmuş) start from the local bus station.",
+      "de": "Bodrum ist das Zentrum der Halbinsel; Minibusse (Dolmuş) fahren vom lokalen Busbahnhof ab.",
+      "ru": "Бодрум – центр полуострова; маршрутки (долмуш) отправляются от местной автостанции.",
+      "tr": "Bodrum yarımadanın merkezidir; dolmuşlar yerel otogardan kalkar."
+    },
+    "entry": {
+      "fee": "free",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
+        "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
+        "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Mostly flat, paved and easy to walk. Check locally for step-free routes and facilities.",
+      "de": "Überwiegend flach, befestigt und leicht begehbar. Stufenlose Wege und Einrichtungen vor Ort prüfen.",
+      "ru": "В основном ровная, мощёная и удобная для прогулок местность. Пути без ступеней и удобства уточните на месте.",
+      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "gumusluk",
+    "category": "town",
+    "coords": [
+      37.0583,
+      27.2333
+    ],
+    "coords_approx": true,
+    "duration": [
+      2,
+      4
+    ],
+    "name": {
+      "en": "Gümüşlük",
+      "de": "Gümüşlük",
+      "ru": "Гюмюшлюк",
+      "tr": "Gümüşlük"
+    },
+    "summary": {
+      "en": "A small, calm fishing village on a bay with seafront fish restaurants and a causeway to a rocky islet. Remains of the ancient city of Myndos lie partly under the water. Famous for sunsets.",
+      "de": "Ein kleines, ruhiges Fischerdorf an einer Bucht mit Fischrestaurants am Wasser und einem Damm zu einer Felseninsel. Reste der antiken Stadt Myndos liegen teilweise unter Wasser. Berühmt für Sonnenuntergänge.",
+      "ru": "Небольшая тихая рыбацкая деревня в бухте с рыбными ресторанами у воды и косой к скалистому островку. Остатки древнего города Миндос частично под водой. Знаменита закатами.",
+      "tr": "Bir koyda sakin küçük bir balıkçı köyü; kıyıda balık restoranları ve kayalık bir adacığa giden bir yol var. Antik Myndos kentinin kalıntıları kısmen suyun altındadır. Gün batımlarıyla ünlüdür."
+    },
+    "best_time": {
+      "en": "Late afternoon to sunset; reserve a seaside table for popular evenings.",
+      "de": "Später Nachmittag bis Sonnenuntergang; für beliebte Abende einen Tisch am Wasser reservieren.",
+      "ru": "С позднего дня до заката; в популярные вечера бронируйте столик у воды.",
+      "tr": "Öğleden sonra geç saatlerden gün batımına kadar; kalabalık akşamlar için kıyıdaki masayı önceden ayırtın."
+    },
+    "getting_there": {
+      "en": "About 18 km west of Bodrum by dolmuş or taxi.",
+      "de": "Etwa 18 km westlich von Bodrum per Dolmuş oder Taxi.",
+      "ru": "Около 18 км к западу от Бодрума на долмуше или такси.",
+      "tr": "Bodrum'un yaklaşık 18 km batısında; dolmuş veya taksiyle."
+    },
+    "entry": {
+      "fee": "free",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
+        "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
+        "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Mostly flat, paved and easy to walk. Check locally for step-free routes and facilities.",
+      "de": "Überwiegend flach, befestigt und leicht begehbar. Stufenlose Wege und Einrichtungen vor Ort prüfen.",
+      "ru": "В основном ровная, мощёная и удобная для прогулок местность. Пути без ступеней и удобства уточните на месте.",
+      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "yalikavak",
+    "category": "town",
+    "coords": [
+      37.105,
+      27.29
+    ],
+    "coords_approx": true,
+    "duration": [
+      2,
+      4
+    ],
+    "name": {
+      "en": "Yalıkavak",
+      "de": "Yalıkavak",
+      "ru": "Ялыкавак",
+      "tr": "Yalıkavak"
+    },
+    "summary": {
+      "en": "A harbour village on the north-west of the peninsula with a large marina, restaurants and a Saturday market. A more upmarket, quieter alternative to central Bodrum.",
+      "de": "Ein Hafendorf im Nordwesten der Halbinsel mit großer Marina, Restaurants und einem Samstagsmarkt. Eine gehobenere, ruhigere Alternative zum Zentrum von Bodrum.",
+      "ru": "Портовая деревня на северо-западе полуострова с большой маринoй, ресторанами и субботним рынком. Более респектабельная и тихая альтернатива центру Бодрума.",
+      "tr": "Yarımadanın kuzeybatısında büyük bir marinası, restoranları ve cumartesi pazarı olan limanlı bir köy. Bodrum merkezine göre daha lüks ve sakin bir seçenek."
+    },
+    "best_time": {
+      "en": "Morning for the market; evening for dinner by the water.",
+      "de": "Vormittags für den Markt; abends zum Essen am Wasser.",
+      "ru": "Утром – рынок; вечером – ужин у воды.",
+      "tr": "Pazar için sabah; suyun kenarında akşam yemeği."
+    },
+    "getting_there": {
+      "en": "About 20 km from Bodrum by dolmuş or taxi. Market days can change – check locally.",
+      "de": "Etwa 20 km von Bodrum per Dolmuş oder Taxi. Markttage können sich ändern – vor Ort prüfen.",
+      "ru": "Около 20 км от Бодрума на долмуше или такси. Дни рынка могут меняться – уточните на месте.",
+      "tr": "Bodrum'dan yaklaşık 20 km; dolmuş veya taksi. Pazar günleri değişebilir; yerinde kontrol edin."
+    },
+    "entry": {
+      "fee": "free",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
+        "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
+        "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Mostly flat, paved and easy to walk. Check locally for step-free routes and facilities.",
+      "de": "Überwiegend flach, befestigt und leicht begehbar. Stufenlose Wege und Einrichtungen vor Ort prüfen.",
+      "ru": "В основном ровная, мощёная и удобная для прогулок местность. Пути без ступеней и удобства уточните на месте.",
+      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "bitez-gumbet",
+    "category": "beach",
+    "coords": [
+      37.0333,
+      27.37
+    ],
+    "coords_approx": true,
+    "duration": [
+      3,
+      6
+    ],
+    "name": {
+      "en": "Bitez and Gümbet beaches",
+      "de": "Strände Bitez und Gümbet",
+      "ru": "Пляжи Битез и Гюмбет",
+      "tr": "Bitez ve Gümbet plajları"
+    },
+    "summary": {
+      "en": "Two sandy bays west of Bodrum. Gümbet is busier with bars and water sports, while Bitez is calmer and popular with windsurfers and families. Sea conditions vary by day.",
+      "de": "Zwei Sandbuchten westlich von Bodrum. Gümbet ist mit Bars und Wassersport belebter, Bitez ruhiger und bei Windsurfern und Familien beliebt. Die Seebedingungen wechseln von Tag zu Tag.",
+      "ru": "Две песчаные бухты к западу от Бодрума. В Гюмбете оживлённее: бары и водные виды спорта; Битез спокойнее и популярен у виндсёрфингистов и семей. Состояние моря меняется изо дня в день.",
+      "tr": "Bodrum'un batısında iki kumlu koy. Gümbet barları ve su sporlarıyla daha hareketlidir; Bitez daha sakindir, rüzgâr sörfçüleri ve ailelerce sevilir. Deniz koşulları günden güne değişir."
+    },
+    "best_time": {
+      "en": "Morning for calm water; afternoon winds can pick up.",
+      "de": "Vormittags ruhiges Wasser; nachmittags kann der Wind auffrischen.",
+      "ru": "Утром вода спокойнее; днём ветер может усилиться.",
+      "tr": "Sabahları su sakindir; öğleden sonra rüzgâr artabilir."
+    },
+    "getting_there": {
+      "en": "Dolmuş from Bodrum bus station, a short ride. Check beach flags before swimming.",
+      "de": "Dolmuş vom Busbahnhof Bodrum, kurze Fahrt. Vor dem Baden die Strandflaggen beachten.",
+      "ru": "Долмуш от автостанции Бодрума, поездка недолгая. Перед купанием проверьте пляжные флаги.",
+      "tr": "Bodrum otogarından kısa dolmuş yolculuğu. Yüzmeden önce plaj bayraklarına bakın."
+    },
+    "entry": {
+      "fee": "free",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
+        "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
+        "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Mostly flat, paved and easy to walk. Check locally for step-free routes and facilities.",
+      "de": "Überwiegend flach, befestigt und leicht begehbar. Stufenlose Wege und Einrichtungen vor Ort prüfen.",
+      "ru": "В основном ровная, мощёная и удобная для прогулок местность. Пути без ступеней и удобства уточните на месте.",
+      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "boat-trip",
+    "category": "activity",
+    "coords": [
+      37.033,
+      27.43
+    ],
+    "coords_approx": true,
+    "duration": [
+      4,
+      8
+    ],
+    "name": {
+      "en": "Boat trip and blue cruise",
+      "de": "Bootsausflug und Blaue Reise",
+      "ru": "Морская прогулка и «голубое плавание»",
+      "tr": "Tekne turu ve mavi yolculuk"
+    },
+    "summary": {
+      "en": "Day boats and gulet cruises visit bays and islands along the coast, with swimming stops and lunch on board. Compare itineraries, group size, what is included, and check that the boat has lifejackets and a licence.",
+      "de": "Tagesboote und Gulet-Kreuzfahrten steuern Buchten und Inseln an der Küste an, mit Badestopps und Mittagessen an Bord. Vergleichen Sie Routen, Gruppengröße und Leistungen und prüfen Sie, ob das Boot Schwimmwesten und eine Lizenz hat.",
+      "ru": "Дневные катера и гулеты заходят в бухты и на острова вдоль побережья, с остановками для купания и обедом на борту. Сравнивайте маршруты, размер группы и что входит в цену, а также проверяйте, есть ли на борту спасательные жилеты и лицензия.",
+      "tr": "Günübirlik tekneler ve gulet gezileri kıyıdaki koylara ve adalara uğrar; yüzme molaları ve teknede öğle yemeği vardır. Güzergâhları, grup büyüklüğünü ve nelerin dahil olduğunu karşılaştırın; teknede can yeleği ve ruhsat olup olmadığına bakın."
+    },
+    "best_time": {
+      "en": "Between late spring and early autumn; calm mornings are best.",
+      "de": "Zwischen Spätfrühling und Frühherbst; ruhige Vormittage sind am besten.",
+      "ru": "С конца весны до начала осени; лучше спокойные утра.",
+      "tr": "Geç ilkbahardan erken sonbahara; sakin sabahlar en iyisidir."
+    },
+    "getting_there": {
+      "en": "Boats leave from the harbour in central Bodrum and from some beach towns. Prices and rules are not confirmed here.",
+      "de": "Boote legen im Hafen im Zentrum von Bodrum und in einigen Strandorten ab. Preise und Regeln sind hier nicht bestätigt.",
+      "ru": "Лодки отходят из гавани в центре Бодрума и из некоторых пляжных городков. Цены и правила здесь не подтверждены.",
+      "tr": "Tekneler Bodrum merkezindeki limandan ve bazı sahil kasabalarından kalkar. Fiyat ve kurallar burada doğrulanmadı."
+    },
+    "entry": {
+      "fee": "varies",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Access and costs depend on what you choose (entry, tours, activities). Nothing is confirmed here – check locally and compare offers.",
+        "de": "Zugang und Kosten hängen davon ab, was Sie wählen (Eintritt, Touren, Aktivitäten). Nichts ist hier bestätigt – vor Ort prüfen und Angebote vergleichen.",
+        "ru": "Доступ и расходы зависят от выбора (вход, экскурсии, активности). Здесь ничего не подтверждено – уточните на месте и сравните предложения.",
+        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın."
+      }
+    },
+    "accessibility": {
+      "en": "Mixed surfaces with some steps and slopes. Accessibility varies – check locally before you go.",
+      "de": "Gemischte Untergründe mit einigen Stufen und Steigungen. Die Barrierefreiheit ist unterschiedlich – vorher vor Ort prüfen.",
+      "ru": "Покрытие разное, есть ступени и подъёмы. Доступность различается – уточните на месте перед поездкой.",
+      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  }
+]

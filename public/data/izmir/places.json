@@ -1,0 +1,572 @@
+[
+  {
+    "id": "ephesus",
+    "category": "history",
+    "coords": [
+      37.9394,
+      27.3419
+    ],
+    "coords_approx": false,
+    "duration": [
+      3,
+      4
+    ],
+    "name": {
+      "en": "Ephesus ancient city",
+      "de": "Antike Stadt Ephesos",
+      "ru": "Древний город Эфес",
+      "tr": "Efes Antik Kenti"
+    },
+    "summary": {
+      "en": "One of the best-preserved ancient cities in the Mediterranean, with the Library of Celsus, the Great Theatre, the marble Curetes Street and terraced houses. Allow at least half a day; there is little shade.",
+      "de": "Eine der am besten erhaltenen antiken Städte des Mittelmeerraums, mit der Celsus-Bibliothek, dem Großen Theater, der Marmorstraße der Kureten und Hanghäusern. Planen Sie mindestens einen halben Tag ein; es gibt wenig Schatten.",
+      "ru": "Один из лучше всего сохранившихся древних городов Средиземноморья: библиотека Цельса, Большой театр, мраморная улица Куретов и террасные дома. Заложите минимум полдня; тени мало.",
+      "tr": "Akdeniz'in en iyi korunmuş antik kentlerinden biri; Celsus Kütüphanesi, Büyük Tiyatro, mermer Kuretler Caddesi ve yamaç evleri. En az yarım gün ayırın; gölge azdır."
+    },
+    "best_time": {
+      "en": "Arrive at opening time or late afternoon to avoid cruise-ship crowds and midday heat.",
+      "de": "Zur Öffnung oder am späten Nachmittag kommen, um Kreuzfahrtgruppen und Mittagshitze zu meiden.",
+      "ru": "Приходите к открытию или ближе к вечеру, чтобы избежать круизных групп и полуденной жары.",
+      "tr": "Gemi turlarının kalabalığından ve öğle sıcağından kaçınmak için açılışta ya da öğleden sonra geç gelin."
+    },
+    "getting_there": {
+      "en": "About 3 km from Selçuk, reachable by taxi, a long walk or a dolmuş towards Pamucak. Ticket and hours are not confirmed – check locally.",
+      "de": "Etwa 3 km von Selçuk, per Taxi, langem Fußweg oder Dolmuş Richtung Pamucak erreichbar. Ticket und Öffnungszeiten sind nicht bestätigt – vor Ort prüfen.",
+      "ru": "Около 3 км от Сельчука, добраться можно на такси, долгой прогулкой или на долмуше в сторону Памуджака. Билет и часы работы не подтверждены – уточните на месте.",
+      "tr": "Selçuk'a yaklaşık 3 km; taksi, uzun bir yürüyüş veya Pamucak yönünde dolmuşla ulaşılır. Bilet ve saatler doğrulanmadı; yerinde kontrol edin."
+    },
+    "entry": {
+      "fee": "paid",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
+        "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
+        "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
+      "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
+      "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "house-of-virgin-mary",
+    "category": "history",
+    "coords": [
+      37.9122,
+      27.3337
+    ],
+    "coords_approx": true,
+    "duration": [
+      0.5,
+      1
+    ],
+    "name": {
+      "en": "House of the Virgin Mary",
+      "de": "Haus der Jungfrau Maria",
+      "ru": "Дом Девы Марии",
+      "tr": "Meryem Ana Evi"
+    },
+    "summary": {
+      "en": "A small stone chapel in a wooded hillside that, according to Christian tradition, was the last home of Mary. It is a pilgrimage site for Christians and also visited by Muslims; behave quietly and respectfully.",
+      "de": "Eine kleine Steinkapelle an einem bewaldeten Hang, die nach christlicher Überlieferung das letzte Zuhause Marias war. Sie ist ein Wallfahrtsort für Christen und wird auch von Muslimen besucht; verhalten Sie sich ruhig und respektvoll.",
+      "ru": "Небольшая каменная часовня на лесистом склоне; по христианскому преданию, последний дом Марии. Место паломничества христиан, его посещают и мусульмане; ведите себя тихо и уважительно.",
+      "tr": "Ormanlık bir yamaçta, Hristiyan geleneğine göre Meryem'in son evi olduğu söylenen küçük bir taş şapel. Hristiyanlar için hac yeridir, Müslümanlar da ziyaret eder; sessiz ve saygılı davranın."
+    },
+    "best_time": {
+      "en": "Morning, when it is quieter and cooler.",
+      "de": "Vormittags, wenn es ruhiger und kühler ist.",
+      "ru": "Утром, когда тише и прохладнее.",
+      "tr": "Daha sessiz ve serin olan sabah saatleri."
+    },
+    "getting_there": {
+      "en": "About 7 km from Selçuk; taxi or a tour combined with Ephesus. Whether it is a historically proven site is debated; it is a place of faith for visitors.",
+      "de": "Etwa 7 km von Selçuk; Taxi oder Tour in Kombination mit Ephesos. Ob es historisch belegt ist, ist umstritten; für Besucher ist es ein Ort des Glaubens.",
+      "ru": "Около 7 км от Сельчука; такси или тур вместе с Эфесом. Подлинность места исторически оспаривается; для посетителей это место веры.",
+      "tr": "Selçuk'tan yaklaşık 7 km; taksi veya Efes ile birleşik tur. Tarihsel olarak kanıtlanıp kanıtlanmadığı tartışmalıdır; ziyaretçiler için bir inanç yeridir."
+    },
+    "entry": {
+      "fee": "varies",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Access and costs depend on what you choose (entry, tours, activities). Nothing is confirmed here – check locally and compare offers.",
+        "de": "Zugang und Kosten hängen davon ab, was Sie wählen (Eintritt, Touren, Aktivitäten). Nichts ist hier bestätigt – vor Ort prüfen und Angebote vergleichen.",
+        "ru": "Доступ и расходы зависят от выбора (вход, экскурсии, активности). Здесь ничего не подтверждено – уточните на месте и сравните предложения.",
+        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın."
+      }
+    },
+    "accessibility": {
+      "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
+      "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
+      "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "basilica-st-john",
+    "category": "history",
+    "coords": [
+      37.9503,
+      27.3669
+    ],
+    "coords_approx": true,
+    "duration": [
+      0.5,
+      1
+    ],
+    "name": {
+      "en": "Basilica of St John and Selçuk",
+      "de": "Johannesbasilika und Selçuk",
+      "ru": "Базилика Св. Иоанна и Сельчук",
+      "tr": "St. Jean Bazilikası ve Selçuk"
+    },
+    "summary": {
+      "en": "The ruins of a large sixth-century basilica on Ayasuluk Hill, traditionally built over the tomb of St John, with the Isabey Mosque and Selçuk castle nearby. Selçuk is a calm town and a good base for Ephesus.",
+      "de": "Die Ruinen einer großen Basilika aus dem 6. Jahrhundert auf dem Ayasuluk-Hügel, der Überlieferung nach über dem Grab des heiligen Johannes errichtet, mit der İsa-Bey-Moschee und der Burg von Selçuk in der Nähe. Selçuk ist eine ruhige Stadt und eine gute Basis für Ephesos.",
+      "ru": "Руины большой базилики VI века на холме Аясулук, по преданию возведённой над гробницей св. Иоанна; рядом мечеть Иса-бея и крепость Сельчука. Сельчук – спокойный городок и удобная база для Эфеса.",
+      "tr": "Ayasuluk Tepesi'nde, geleneğe göre Aziz Yuhanna'nın mezarı üzerine yapılan altıncı yüzyıldan kalma büyük bir bazilikanın kalıntıları; yakında İsa Bey Camii ve Selçuk Kalesi. Selçuk sakin bir kasabadır ve Efes için iyi bir üstür."
+    },
+    "best_time": {
+      "en": "Late afternoon for the view and light over the plain.",
+      "de": "Später Nachmittag für Aussicht und Licht über der Ebene.",
+      "ru": "Ближе к вечеру ради вида и света над равниной.",
+      "tr": "Ova üzerindeki manzara ve ışık için öğleden sonra geç."
+    },
+    "getting_there": {
+      "en": "A walk from the Selçuk centre and station. Fees and hours are not confirmed – check locally.",
+      "de": "Zu Fuß vom Zentrum und Bahnhof von Selçuk. Eintritt und Öffnungszeiten sind nicht bestätigt – vor Ort prüfen.",
+      "ru": "Пешком от центра и вокзала Сельчука. Плата и часы работы не подтверждены – уточните на месте.",
+      "tr": "Selçuk merkezinden ve garından yürüyerek. Ücret ve saatler doğrulanmadı; yerinde kontrol edin."
+    },
+    "entry": {
+      "fee": "paid",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
+        "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
+        "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
+      "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
+      "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "temple-of-artemis",
+    "category": "history",
+    "coords": [
+      37.9497,
+      27.3633
+    ],
+    "coords_approx": true,
+    "duration": [
+      0.25,
+      0.5
+    ],
+    "name": {
+      "en": "Temple of Artemis (site)",
+      "de": "Artemistempel (Stätte)",
+      "ru": "Храм Артемиды (место)",
+      "tr": "Artemis Tapınağı (alan)"
+    },
+    "summary": {
+      "en": "The site of the Temple of Artemis, one of the Seven Wonders of the Ancient World. Only a single re-erected column and foundations remain, but the place is easy to reach and quick to see.",
+      "de": "Die Stätte des Artemistempels, eines der sieben Weltwunder der Antike. Erhalten sind nur eine wieder aufgerichtete Säule und Fundamente, doch der Ort ist leicht erreichbar und schnell besichtigt.",
+      "ru": "Место храма Артемиды – одного из семи чудес света. Сохранились лишь одна заново установленная колонна и фундаменты, но место легко найти и быстро осмотреть.",
+      "tr": "Antik Dünya'nın yedi harikasından biri olan Artemis Tapınağı'nın alanı. Yalnızca yeniden dikilmiş tek bir sütun ve temeller kalmıştır; ancak ulaşımı kolay, görmesi kısadır."
+    },
+    "best_time": {
+      "en": "Any time; a short stop on the way between sites.",
+      "de": "Jederzeit; ein kurzer Halt zwischen den Stätten.",
+      "ru": "В любое время; короткая остановка между объектами.",
+      "tr": "Her zaman; yerler arasında kısa bir mola."
+    },
+    "getting_there": {
+      "en": "A short walk from the centre of Selçuk. Access conditions are not confirmed – check locally.",
+      "de": "Ein kurzer Fußweg vom Zentrum von Selçuk. Zugangsbedingungen sind nicht bestätigt – vor Ort prüfen.",
+      "ru": "Недалеко пешком от центра Сельчука. Условия доступа не подтверждены – уточните на месте.",
+      "tr": "Selçuk merkezinden kısa bir yürüyüş. Giriş koşulları doğrulanmadı; yerinde kontrol edin."
+    },
+    "entry": {
+      "fee": "free",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
+        "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
+        "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Mostly flat, paved and easy to walk. Check locally for step-free routes and facilities.",
+      "de": "Überwiegend flach, befestigt und leicht begehbar. Stufenlose Wege und Einrichtungen vor Ort prüfen.",
+      "ru": "В основном ровная, мощёная и удобная для прогулок местность. Пути без ступеней и удобства уточните на месте.",
+      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "sirince",
+    "category": "town",
+    "coords": [
+      37.9456,
+      27.4372
+    ],
+    "coords_approx": true,
+    "duration": [
+      2,
+      3
+    ],
+    "name": {
+      "en": "Şirince village",
+      "de": "Dorf Şirince",
+      "ru": "Деревня Ширинджe",
+      "tr": "Şirince Köyü"
+    },
+    "summary": {
+      "en": "A hill village of stone and whitewashed houses with fruit wine shops, olive oil, crafts and small restaurants. It is touristy but pleasant on an evening, with views over vines and orchards.",
+      "de": "Ein Bergdorf aus Stein- und weißen Häusern mit Fruchtweinläden, Olivenöl, Kunsthandwerk und kleinen Restaurants. Es ist touristisch, aber an einem Abend angenehm, mit Blick auf Reben und Obstgärten.",
+      "ru": "Деревня на склоне из каменных и побелённых домов с лавками фруктовых вин, оливковым маслом, ремёслами и небольшими ресторанами. Туристическая, но приятная вечером, с видами на виноградники и сады.",
+      "tr": "Taş ve beyaz badanalı evlerden oluşan, meyve şarabı dükkânları, zeytinyağı, el sanatları ve küçük restoranlarıyla bir dağ köyü. Turistik ama akşamları hoştur; bağlara ve bahçelere bakar."
+    },
+    "best_time": {
+      "en": "Late afternoon to evening, after the day-tour groups have left.",
+      "de": "Später Nachmittag bis Abend, nachdem die Tagesgruppen abgereist sind.",
+      "ru": "Ближе к вечеру, после отъезда дневных групп.",
+      "tr": "Günübirlik gruplar gittikten sonra öğleden sonra geç ve akşam."
+    },
+    "getting_there": {
+      "en": "About 8 km from Selçuk by dolmuş or taxi. Prices in shops are not fixed – compare and taste before buying.",
+      "de": "Etwa 8 km von Selçuk per Dolmuş oder Taxi. Die Preise in den Läden sind nicht festgelegt – vergleichen und vor dem Kauf probieren.",
+      "ru": "Около 8 км от Сельчука на долмуше или такси. Цены в магазинах не фиксированы – сравнивайте и пробуйте перед покупкой.",
+      "tr": "Selçuk'tan yaklaşık 8 km; dolmuş veya taksi. Dükkânlardaki fiyatlar sabit değildir; karşılaştırın, almadan önce tadın."
+    },
+    "entry": {
+      "fee": "free",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
+        "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
+        "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
+      "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
+      "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "kemeralti",
+    "category": "neighborhood",
+    "coords": [
+      38.419,
+      27.133
+    ],
+    "coords_approx": true,
+    "duration": [
+      2,
+      4
+    ],
+    "name": {
+      "en": "Kemeraltı Bazaar",
+      "de": "Kemeraltı-Basar",
+      "ru": "Базар Кемералты",
+      "tr": "Kemeraltı Çarşısı"
+    },
+    "summary": {
+      "en": "A sprawling old market district of lanes, caravanserais, mosques and tiny shops, with food stalls, coffee houses and traditional crafts. It is the historic heart of İzmir; expect crowds and a maze of side streets.",
+      "de": "Ein weitläufiges altes Marktviertel aus Gassen, Karawansereien, Moscheen und winzigen Läden mit Imbissständen, Kaffeehäusern und traditionellem Kunsthandwerk. Es ist das historische Herz von İzmir; erwarten Sie Gedränge und ein Gewirr von Seitengassen.",
+      "ru": "Обширный старый рыночный квартал с переулками, караван-сараями, мечетями и крошечными лавками, ларьками с едой, кофейнями и традиционными ремёслами. Это исторический центр Измира; будьте готовы к толпе и лабиринту улочек.",
+      "tr": "Sokaklar, hanlar, camiler ve minik dükkânlardan oluşan geniş eski bir çarşı bölgesi; yemek tezgâhları, kahvehaneler ve geleneksel el sanatları var. İzmir'in tarihi kalbidir; kalabalık ve dolambaçlı ara sokaklar bekleyin."
+    },
+    "best_time": {
+      "en": "Morning to mid-afternoon; many shops close on Sundays and in the evening.",
+      "de": "Vormittag bis zum frühen Nachmittag; viele Läden schließen sonntags und abends.",
+      "ru": "С утра до середины дня; многие лавки закрыты по воскресеньям и вечером.",
+      "tr": "Sabahtan öğleden sonraya; birçok dükkân pazar günleri ve akşamları kapalıdır."
+    },
+    "getting_there": {
+      "en": "Walkable from the Konak waterfront and the Konak metro station. Bargain politely and check prices first.",
+      "de": "Zu Fuß von der Uferpromenade und der Metrostation Konak erreichbar. Handeln Sie höflich und fragen Sie zuerst nach dem Preis.",
+      "ru": "Пешком от набережной Конак и станции метро Конак. Торгуйтесь вежливо и сначала узнавайте цену.",
+      "tr": "Konak sahilinden ve Konak metro istasyonundan yürünür. Kibarca pazarlık edin, önce fiyatı sorun."
+    },
+    "entry": {
+      "fee": "free",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
+        "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
+        "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
+      "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
+      "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "izmir-kordon",
+    "category": "neighborhood",
+    "coords": [
+      38.435,
+      27.138
+    ],
+    "coords_approx": true,
+    "duration": [
+      2,
+      3
+    ],
+    "name": {
+      "en": "Kordon and Alsancak waterfront",
+      "de": "Kordon und Uferpromenade Alsancak",
+      "ru": "Кордон и набережная Алсанджак",
+      "tr": "Kordon ve Alsancak sahili"
+    },
+    "summary": {
+      "en": "A long seafront promenade along the Gulf of İzmir with cafés, ferries, street musicians and sunset views. Behind it, the lanes of Alsancak are lined with restaurants, bars and shops.",
+      "de": "Eine lange Uferpromenade am Golf von İzmir mit Cafés, Fähren, Straßenmusikern und Sonnenuntergangsblick. Dahinter säumen Restaurants, Bars und Läden die Gassen von Alsancak.",
+      "ru": "Длинная набережная вдоль залива Измир с кафе, паромами, уличными музыкантами и видами на закат. За ней улочки Алсанджака, застроенные ресторанами, барами и магазинами.",
+      "tr": "İzmir Körfezi boyunca kafeler, vapurlar, sokak müzisyenleri ve gün batımı manzarasıyla uzanan sahil yolu. Arkasında Alsancak'ın restoranlar, barlar ve dükkânlarla dolu sokakları vardır."
+    },
+    "best_time": {
+      "en": "Late afternoon until sunset, then dinner in Alsancak.",
+      "de": "Später Nachmittag bis Sonnenuntergang, dann Abendessen in Alsancak.",
+      "ru": "С позднего дня до заката, затем ужин в Алсанджаке.",
+      "tr": "Öğleden sonra geç gün batımına kadar; sonra Alsancak'ta akşam yemeği."
+    },
+    "getting_there": {
+      "en": "Flat and mostly step-free. Reach it by metro, tram or ferry; the Alsancak station is nearby.",
+      "de": "Flach und überwiegend stufenlos. Erreichbar mit Metro, Straßenbahn oder Fähre; der Bahnhof Alsancak ist in der Nähe.",
+      "ru": "Ровно и в основном без ступеней. Добраться можно на метро, трамвае или пароме; рядом вокзал Алсанджак.",
+      "tr": "Düz ve çoğunlukla basamaksız. Metro, tramvay veya vapurla ulaşılır; Alsancak garı yakındır."
+    },
+    "entry": {
+      "fee": "free",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
+        "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
+        "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Mostly flat, paved and easy to walk. Check locally for step-free routes and facilities.",
+      "de": "Überwiegend flach, befestigt und leicht begehbar. Stufenlose Wege und Einrichtungen vor Ort prüfen.",
+      "ru": "В основном ровная, мощёная и удобная для прогулок местность. Пути без ступеней и удобства уточните на месте.",
+      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "izmir-agora",
+    "category": "history",
+    "coords": [
+      38.4181,
+      27.1393
+    ],
+    "coords_approx": true,
+    "duration": [
+      0.5,
+      1
+    ],
+    "name": {
+      "en": "Agora of Smyrna",
+      "de": "Agora von Smyrna",
+      "ru": "Агора Смирны",
+      "tr": "Smyrna Agorası"
+    },
+    "summary": {
+      "en": "The remains of the Roman market square of ancient Smyrna, with arcades, columns and underground vaults, set among modern city blocks. A quiet, compact visit away from the bazaar crowds.",
+      "de": "Die Überreste des römischen Marktplatzes des antiken Smyrna mit Arkaden, Säulen und unterirdischen Gewölben, umgeben von modernen Häuserblöcken. Ein ruhiger, kompakter Besuch abseits des Basartrubels.",
+      "ru": "Остатки римской рыночной площади древней Смирны с аркадами, колоннами и подземными сводами среди современных кварталов. Тихий, компактный визит вдали от базарной толпы.",
+      "tr": "Antik Smyrna'nın Roma dönemi pazar meydanından kalan arkadlar, sütunlar ve yeraltı tonozları; modern şehir bloklarının arasında. Çarşı kalabalığından uzak, sakin ve kompakt bir ziyaret."
+    },
+    "best_time": {
+      "en": "Morning or afternoon; short visit.",
+      "de": "Vormittags oder nachmittags; kurzer Besuch.",
+      "ru": "Утром или днём; визит недолгий.",
+      "tr": "Sabah veya öğleden sonra; kısa ziyaret."
+    },
+    "getting_there": {
+      "en": "Uphill from Kemeraltı; a short taxi or a walk. Ticket and hours are not confirmed – check locally.",
+      "de": "Bergauf von Kemeraltı; kurze Taxifahrt oder zu Fuß. Ticket und Öffnungszeiten sind nicht bestätigt – vor Ort prüfen.",
+      "ru": "В гору от Кемералты; недолго на такси или пешком. Билет и часы работы не подтверждены – уточните на месте.",
+      "tr": "Kemeraltı'ndan yokuş yukarı; kısa bir taksi yolculuğu veya yürüyüş. Bilet ve saatler doğrulanmadı; yerinde kontrol edin."
+    },
+    "entry": {
+      "fee": "paid",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
+        "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
+        "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
+      "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
+      "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "asansor-konak",
+    "category": "history",
+    "coords": [
+      38.4097,
+      27.1197
+    ],
+    "coords_approx": true,
+    "duration": [
+      1,
+      2
+    ],
+    "name": {
+      "en": "Asansör tower and Konak Square",
+      "de": "Asansör-Turm und Konak-Platz",
+      "ru": "Башня-лифт Асансёр и площадь Конак",
+      "tr": "Asansör ve Konak Meydanı"
+    },
+    "summary": {
+      "en": "A historic lift tower from the early twentieth century that carries visitors up a steep street to a terrace with a café and a wide view over the gulf. Konak Square below has the clock tower, a symbol of İzmir.",
+      "de": "Ein historischer Aufzugsturm aus dem frühen 20. Jahrhundert, der Besucher eine steile Straße hinauf zu einer Terrasse mit Café und weitem Blick über den Golf bringt. Der Konak-Platz unten hat den Uhrturm, ein Wahrzeichen von İzmir.",
+      "ru": "Исторический лифт-башня начала XX века, поднимающий посетителей по крутой улице на террасу с кафе и широким видом на залив. На площади Конак внизу – часовая башня, символ Измира.",
+      "tr": "Yirminci yüzyıl başından kalma, ziyaretçileri dik bir sokaktan körfeze bakan, kafeli bir terasa çıkaran tarihî asansör kulesi. Aşağıdaki Konak Meydanı'nda İzmir'in simgesi saat kulesi bulunur."
+    },
+    "best_time": {
+      "en": "Late afternoon for the view and sunset.",
+      "de": "Später Nachmittag für Aussicht und Sonnenuntergang.",
+      "ru": "Ближе к вечеру ради вида и заката.",
+      "tr": "Manzara ve gün batımı için öğleden sonra geç."
+    },
+    "getting_there": {
+      "en": "Near the Karataş ferry and tram stops; taxi or metro to Konak. Opening hours and lift fare are not confirmed – check locally.",
+      "de": "In der Nähe der Fähr- und Straßenbahnhaltestellen Karataş; Taxi oder Metro nach Konak. Öffnungszeiten und Fahrpreis sind nicht bestätigt – vor Ort prüfen.",
+      "ru": "Рядом с паромом и трамваем Караташ; такси или метро до Конака. Часы работы и цена лифта не подтверждены – уточните на месте.",
+      "tr": "Karataş vapur ve tramvay duraklarının yakınında; Konak'a taksi veya metro. Çalışma saatleri ve asansör ücreti doğrulanmadı; yerinde kontrol edin."
+    },
+    "entry": {
+      "fee": "varies",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Access and costs depend on what you choose (entry, tours, activities). Nothing is confirmed here – check locally and compare offers.",
+        "de": "Zugang und Kosten hängen davon ab, was Sie wählen (Eintritt, Touren, Aktivitäten). Nichts ist hier bestätigt – vor Ort prüfen und Angebote vergleichen.",
+        "ru": "Доступ и расходы зависят от выбора (вход, экскурсии, активности). Здесь ничего не подтверждено – уточните на месте и сравните предложения.",
+        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın."
+      }
+    },
+    "accessibility": {
+      "en": "Mixed surfaces with some steps and slopes. Accessibility varies – check locally before you go.",
+      "de": "Gemischte Untergründe mit einigen Stufen und Steigungen. Die Barrierefreiheit ist unterschiedlich – vorher vor Ort prüfen.",
+      "ru": "Покрытие разное, есть ступени и подъёмы. Доступность различается – уточните на месте перед поездкой.",
+      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "cesme",
+    "category": "town",
+    "coords": [
+      38.3236,
+      26.3028
+    ],
+    "coords_approx": true,
+    "duration": [
+      3,
+      6
+    ],
+    "name": {
+      "en": "Çeşme and the Alaçatı coast",
+      "de": "Çeşme und die Küste von Alaçatı",
+      "ru": "Чешме и побережье Алачатъ",
+      "tr": "Çeşme ve Alaçatı sahili"
+    },
+    "summary": {
+      "en": "A peninsula resort area west of İzmir with a harbour castle, long beaches and the stone-house town of Alaçatı, known for windsurfing, boutique hotels and cafés. A longer day or overnight trip.",
+      "de": "Eine Halbinsel-Urlaubsregion westlich von İzmir mit Hafenburg, langen Stränden und dem Steinhausstädtchen Alaçatı, bekannt für Windsurfen, Boutiquehotels und Cafés. Ein längerer Tagesausflug oder eine Übernachtung.",
+      "ru": "Курортный полуостров к западу от Измира с портовой крепостью, длинными пляжами и городком каменных домов Алачатъ, известным виндсёрфингом, бутик-отелями и кафе. Длинная однодневная или ночная поездка.",
+      "tr": "İzmir'in batısında, liman kalesi, uzun plajlar ve rüzgâr sörfü, butik oteller ve kafeleriyle bilinen taş evli Alaçatı kasabasına sahip yarımada tatil bölgesi. Uzun bir gün veya konaklamalı gezi."
+    },
+    "best_time": {
+      "en": "Summer for beaches; spring and autumn are calmer and cheaper.",
+      "de": "Sommer für Strände; Frühling und Herbst sind ruhiger und günstiger.",
+      "ru": "Летом для пляжей; весна и осень спокойнее и дешевле.",
+      "tr": "Plajlar için yaz; ilkbahar ve sonbahar daha sakin ve ucuzdur."
+    },
+    "getting_there": {
+      "en": "About 80 km from İzmir by coach or car; allow roughly 1–1.5 hours. Times are approximate.",
+      "de": "Etwa 80 km von İzmir per Bus oder Auto; rechnen Sie mit etwa 1–1,5 Stunden. Zeiten sind ungefähr.",
+      "ru": "Около 80 км от Измира на автобусе или машине; примерно 1–1,5 часа. Время приблизительное.",
+      "tr": "İzmir'den otobüs veya araçla yaklaşık 80 km; yaklaşık 1–1,5 saat sayın. Süreler yaklaşıktır."
+    },
+    "entry": {
+      "fee": "free",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
+        "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
+        "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Mixed surfaces with some steps and slopes. Accessibility varies – check locally before you go.",
+      "de": "Gemischte Untergründe mit einigen Stufen und Steigungen. Die Barrierefreiheit ist unterschiedlich – vorher vor Ort prüfen.",
+      "ru": "Покрытие разное, есть ступени и подъёмы. Доступность различается – уточните на месте перед поездкой.",
+      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  }
+]

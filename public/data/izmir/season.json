@@ -1,0 +1,248 @@
+{
+  "disclaimer": {
+    "en": "Typical ranges from general climate knowledge, not forecasts or official statistics. Check the forecast before you travel.",
+    "de": "Typische Spannen aus allgemeinem Klimawissen, keine Vorhersage und keine amtliche Statistik. Prüfen Sie vor der Reise die Wettervorhersage.",
+    "ru": "Типичные диапазоны по общим климатическим сведениям, а не прогноз и не официальная статистика. Перед поездкой посмотрите прогноз погоды.",
+    "tr": "Genel iklim bilgisine dayanan tipik aralıklardır; tahmin veya resmî istatistik değildir. Yolculuktan önce hava tahminine bakın."
+  },
+  "profiles": {
+    "winter": {
+      "title": {
+        "en": "Winter",
+        "de": "Winter",
+        "ru": "Зима",
+        "tr": "Kış"
+      },
+      "expect": {
+        "en": "Mild and rainy; Ephesus is quiet and cool, good for sightseeing. Beaches and Çeşme resorts are closed. Bring a rain jacket.",
+        "de": "Mild und regnerisch; Ephesos ist ruhig und kühl, gut zum Besichtigen. Strände und Urlaubsorte in Çeşme sind geschlossen. Regenjacke mitnehmen.",
+        "ru": "Мягко и дождливо; Эфес тихий и прохладный, хорош для осмотра. Пляжи и курорты Чешме закрыты. Возьмите дождевик.",
+        "tr": "Ilık ve yağışlı; Efes sakin ve serindir, gezmek için iyi. Plajlar ve Çeşme'deki tatil beldeleri kapalıdır. Yağmurluk alın."
+      },
+      "wear": {
+        "en": "A rain jacket, layers and sturdy shoes.",
+        "de": "Eine Regenjacke, Schichten und feste Schuhe.",
+        "ru": "Дождевик, многослойная одежда и прочная обувь.",
+        "tr": "Yağmurluk, katmanlı giyim ve sağlam ayakkabı."
+      }
+    },
+    "spring": {
+      "title": {
+        "en": "Spring",
+        "de": "Frühling",
+        "ru": "Весна",
+        "tr": "İlkbahar"
+      },
+      "expect": {
+        "en": "The best time for sightseeing: mild, green and not yet crowded. The ruins can be busy at weekends. The sea is still cool.",
+        "de": "Die beste Zeit zum Besichtigen: mild, grün und noch nicht überfüllt. Die Ruinen können am Wochenende voll sein. Das Meer ist noch kühl.",
+        "ru": "Лучшее время для осмотра: мягко, зелено, ещё не людно. Руины могут быть заполнены по выходным. Море ещё прохладное.",
+        "tr": "Gezi için en iyi zaman: ılıman, yeşil ve henüz kalabalık değil. Hafta sonları kalıntılar yoğun olabilir. Deniz hâlâ serindir."
+      },
+      "wear": {
+        "en": "Layers, a light jacket and walking shoes.",
+        "de": "Schichten, eine leichte Jacke und Wanderschuhe.",
+        "ru": "Многослойная одежда, лёгкая куртка и обувь для ходьбы.",
+        "tr": "Katmanlı giyim, hafif ceket ve yürüyüş ayakkabısı."
+      }
+    },
+    "summer": {
+      "title": {
+        "en": "Summer",
+        "de": "Sommer",
+        "ru": "Лето",
+        "tr": "Yaz"
+      },
+      "expect": {
+        "en": "Hot and dry; Ephesus is very exposed. Visit at opening time and keep the beach for the afternoon at Çeşme. İzmir city is hot and humid in the middle of the day.",
+        "de": "Heiß und trocken; Ephesos ist sehr schattenlos. Besuchen Sie es zur Öffnung und heben Sie sich den Strand in Çeşme für den Nachmittag auf. İzmir ist mittags heiß und schwül.",
+        "ru": "Жарко и сухо; Эфес очень открыт солнцу. Приходите к открытию, а пляж в Чешме оставьте на вторую половину дня. В Измире в середине дня жарко и душно.",
+        "tr": "Sıcak ve kuru; Efes çok açıktır. Açılışta gelin, plajı Çeşme'de öğleden sonraya bırakın. İzmir şehri gün ortasında sıcak ve bunaltıcıdır."
+      },
+      "wear": {
+        "en": "Light clothes, hat, sunscreen, water and swimwear.",
+        "de": "Leichte Kleidung, Hut, Sonnencreme, Wasser und Badebekleidung.",
+        "ru": "Лёгкая одежда, шляпа, солнцезащитный крем, вода и купальник.",
+        "tr": "Hafif giysiler, şapka, güneş kremi, su ve mayo."
+      }
+    },
+    "autumn": {
+      "title": {
+        "en": "Autumn",
+        "de": "Herbst",
+        "ru": "Осень",
+        "tr": "Sonbahar"
+      },
+      "expect": {
+        "en": "The heat eases and the sea stays warm into October. A very good time for the ruins and the coast; rain returns from November.",
+        "de": "Die Hitze lässt nach und das Meer bleibt bis Oktober warm. Eine sehr gute Zeit für Ruinen und Küste; ab November kehrt der Regen zurück.",
+        "ru": "Жара спадает, а море остаётся тёплым до октября. Очень хорошее время для руин и побережья; с ноября возвращаются дожди.",
+        "tr": "Sıcak hafifler, deniz Ekim'e kadar ılık kalır. Kalıntılar ve kıyı için çok iyi bir zaman; Kasım'dan itibaren yağmur geri döner."
+      },
+      "wear": {
+        "en": "Light layers, a rain jacket from November and swimwear in early autumn.",
+        "de": "Leichte Schichten, ab November eine Regenjacke und Badebekleidung im Frühherbst.",
+        "ru": "Лёгкая многослойная одежда, с ноября дождевик и купальник в начале осени.",
+        "tr": "Hafif katmanlar, Kasım'dan itibaren yağmurluk ve erken sonbaharda mayo."
+      }
+    }
+  },
+  "months": [
+    {
+      "month": 1,
+      "day_c": [
+        11,
+        13
+      ],
+      "sea_c": [
+        15,
+        16
+      ],
+      "crowds": "low",
+      "profile": "winter"
+    },
+    {
+      "month": 2,
+      "day_c": [
+        12,
+        14
+      ],
+      "sea_c": [
+        14,
+        15
+      ],
+      "crowds": "low",
+      "profile": "winter"
+    },
+    {
+      "month": 3,
+      "day_c": [
+        15,
+        17
+      ],
+      "sea_c": [
+        14,
+        15
+      ],
+      "crowds": "low",
+      "profile": "spring"
+    },
+    {
+      "month": 4,
+      "day_c": [
+        19,
+        22
+      ],
+      "sea_c": [
+        15,
+        16
+      ],
+      "crowds": "medium",
+      "profile": "spring"
+    },
+    {
+      "month": 5,
+      "day_c": [
+        24,
+        27
+      ],
+      "sea_c": [
+        18,
+        20
+      ],
+      "crowds": "high",
+      "profile": "spring"
+    },
+    {
+      "month": 6,
+      "day_c": [
+        29,
+        32
+      ],
+      "sea_c": [
+        22,
+        24
+      ],
+      "crowds": "high",
+      "profile": "summer"
+    },
+    {
+      "month": 7,
+      "day_c": [
+        32,
+        35
+      ],
+      "sea_c": [
+        24,
+        26
+      ],
+      "crowds": "high",
+      "profile": "summer"
+    },
+    {
+      "month": 8,
+      "day_c": [
+        32,
+        35
+      ],
+      "sea_c": [
+        25,
+        27
+      ],
+      "crowds": "high",
+      "profile": "summer"
+    },
+    {
+      "month": 9,
+      "day_c": [
+        28,
+        31
+      ],
+      "sea_c": [
+        24,
+        25
+      ],
+      "crowds": "high",
+      "profile": "autumn"
+    },
+    {
+      "month": 10,
+      "day_c": [
+        23,
+        26
+      ],
+      "sea_c": [
+        21,
+        22
+      ],
+      "crowds": "medium",
+      "profile": "autumn"
+    },
+    {
+      "month": 11,
+      "day_c": [
+        17,
+        20
+      ],
+      "sea_c": [
+        18,
+        20
+      ],
+      "crowds": "low",
+      "profile": "autumn"
+    },
+    {
+      "month": 12,
+      "day_c": [
+        12,
+        15
+      ],
+      "sea_c": [
+        16,
+        17
+      ],
+      "crowds": "low",
+      "profile": "winter"
+    }
+  ]
+}

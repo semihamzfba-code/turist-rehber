@@ -1,8 +1,10 @@
-// Loads city data from /data/<city>/*.json (multi-city ready).
+// Loads city data from /data/<city>/*.json. Files a city lists under "shared" are read from another city's folder.
 import { DEFAULT_LANG } from './util.js';
 export { DEFAULT_LANG };
 
 const cache = new Map();
+const CITY_KEY = 'city';
+const listeners = new Set();
 
 async function getJson(rel) {
   if (!cache.has(rel)) {
@@ -15,9 +17,30 @@ async function getJson(rel) {
 }
 
 export const loadCities = () => getJson('cities.json');
-export const loadCityFile = (city, name) => getJson(`${city}/${name}.json`);
 
+export async function loadCityFile(city, name) {
+  const cities = await loadCities();
+  const src = cities.cities.find((c) => c.id === city)?.shared?.[name] || city;
+  return getJson(`${src}/${name}.json`);
+}
+
+/** The city the user picked (saved on this device), or the default city. */
 export async function defaultCity() {
   const c = await loadCities();
-  return c.default;
+  let saved = null;
+  try { saved = localStorage.getItem(CITY_KEY); } catch { /* storage may be blocked */ }
+  return c.cities.some((x) => x.id === saved) ? saved : c.default;
+}
+
+export function setCity(id, { silent = false } = {}) {
+  try { localStorage.setItem(CITY_KEY, id); } catch { /* ignore */ }
+  if (!silent) listeners.forEach((fn) => fn(id));
+}
+export const onCityChange = (fn) => { listeners.add(fn); return () => listeners.delete(fn); };
+
+/** Places of every city (each with a `city` field): favourites and "my route" can span cities. */
+export async function loadAllPlaces() {
+  const cities = await loadCities();
+  const lists = await Promise.all(cities.cities.map(async (c) => (await loadCityFile(c.id, 'places')).map((p) => ({ ...p, city: c.id }))));
+  return lists.flat();
 }

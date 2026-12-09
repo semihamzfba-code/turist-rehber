@@ -1,12 +1,13 @@
 # İLERLEME
 
 - **Tarih:** 2026-12-09
-- **Son biten madde:** Faz 6 tamam (PR #6 birleşti; Android iş akışı GitHub'da imzasız derlemeyi geçti) – (Capacitor Android, imzalı .aab iş akışı, mağaza metinleri 4 dil, ekran görüntüleri, veri güvenliği taslağı, kapalı test metinleri); önceki: Faz 5 (PR #5) (sponsorlu mekan, işletme formu, ortaklık alanı, premium yer tutucu, gizlilik/şartlar/iletişim; sayaç eklenmedi)
-- **Şu an yapılan:** Faz 7 sonu – PR, birleştirme
-- **Sıradaki adım:** Faz 8 – yeni şehirler (çoklu şehir yapısı zaten hazır)
+- **Son biten madde:** Faz 8 içeriği tamam – çok şehirli yapı + İstanbul, Kapadokya, Bodrum, Fethiye/Ölüdeniz, İzmir/Efes, Pamukkale (her biri: mekan, rota, yemek, mevsim, kültür, güvenlik, pratik, ulaşım, acil durum, adil fiyat)
+- **Şu an yapılan:** Faz 8 sonu – commit, PR, birleştirme
+- **Sıradaki adım:** Faz 9 – kalite kontrol (Lighthouse, kırık link/görsel/çeviri taraması)
 - **Yayın linki:** https://semihamzfba-code.github.io/turist-rehber/ (canlı; son birleşen: Faz 6, PR #6)
 
 ## Faz özeti
+- Faz 8: çok şehirli veri yapısı (`cities.json`, `data.js` şehir seçimi, ortak `shared` dosyaları, anasayfada şehir seçici, mekan kimlikleri tüm şehirlerde tekil); 6 yeni şehir toplam 55 mekan/18 rota. Yerelde `build`, `test`, mobil test (572 ekran, her şehir için ayrı geçiş) ve çevrimdışı harita testi geçti. Antalya dışı şehirlerde harita OSM raster; yayın linki PR birleşince yazılacak.
 - Faz 1 (PR #1): temel uygulama. Faz 2 (PR #2): 24 mekan, 9 rota, mevsim/kültür/güvenlik. Faz 3 (PR #3): döviz, bahşiş, acil durum, ulaşım, eczane.
 - Faz 7: `ios/` Capacitor projesi, ikon/açılış ekranı, konum izni metni, `ios.yml` (imzasız simülatör derlemesi), `ios-release.yml` (hesap gerekli, denenmedi), `IOS.md`.
 - Faz 6: Android projesi (`android/`), `.github/workflows/android.yml` (imzalı .aab, yalnızca GitHub Secrets), ikon/açılış ekranı, `store/` (4 dil metin, 20 ekran görüntüsü, 4 öne çıkan grafik, Veri güvenliği taslağı, test davetleri), `ANDROID.md`.
@@ -14,6 +15,8 @@
 - Faz 4: arama, favori/Benim rotam, konum izni olmadan çalışan "Yakınımdakiler"; kendi barındırdığımız Antalya PMTiles haritası (internetsizde Cache Storage'dan okunur, lisans/atıf `LISANSLAR.md` ve uygulamada); karanlık mod, 3 yazı boyutu, ekran okuyucu denetimi (`#/settings`).
 
 ## BENDEN BEKLENEN
+- **Uygulama/mağaza adı kararı:** Uygulama artık birden çok şehri kapsıyor ama adı hâlâ "Antalya Guide / Antalya Rehberi" (Play/App Store metinleri de buna göre). Daha genel bir ad isterseniz söyleyin; `app.name`, `capacitor.config.json` ve `store/` güncellenir. Paket adını yayından önce değiştirmek kolay, sonra zor.
+- **iOS simülatör derlemesi sonucu yok:** PR #7'deki macOS kontrolü kuyrukta beklediği için iptal oldu. `ios.yml`'yi GitHub → Actions'tan elle çalıştırıp sonucu bildirirseniz hatayı düzeltirim.
 - **iOS için Apple Developer hesabı** (yıllık ücret), sertifika + provisioning profile ve 4 GitHub Secret (`IOS_CERTIFICATE_BASE64`, `IOS_CERTIFICATE_PASSWORD`, `IOS_PROVISIONING_PROFILE_BASE64`, `APPLE_TEAM_ID`). Ayrıntı `IOS.md`. Hesap olmadan iOS tarafında yalnızca imzasız simülatör derlemesi çalışır.
 - **Google Play geliştirici hesabı** (tek seferlik ücret) ve uygulamanın Play Console'da oluşturulması — hesap/para gerektirdiği için ben yapamam.
 - **Gerçek paket adı:** şimdilik `com.YERTUTUCU.turistrehber` (yer tutucu). İlk yüklemeden önce karar verin; değişiklik adımları `ANDROID.md` başında. Bana adı yazarsanız ben değiştiririm.

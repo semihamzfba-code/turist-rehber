@@ -1,0 +1,262 @@
+[
+  {
+    "id": "old-city-day",
+    "kind": "walk",
+    "duration_label": {
+      "en": "One day",
+      "de": "Ein Tag",
+      "ru": "Один день",
+      "tr": "Bir gün"
+    },
+    "title": {
+      "en": "Old City in One Day",
+      "de": "Altstadt an einem Tag",
+      "ru": "Старый город за один день",
+      "tr": "Tek Günde Tarihî Yarımada"
+    },
+    "summary": {
+      "en": "The classic first day: the major sights of Sultanahmet on foot, with a bazaar stop in the afternoon. Pace yourself; two or three main interiors are plenty.",
+      "de": "Der klassische erste Tag: die wichtigsten Sehenswürdigkeiten von Sultanahmet zu Fuß, nachmittags ein Halt im Basar. Teilen Sie Ihre Kräfte ein; zwei oder drei große Innenräume genügen.",
+      "ru": "Классический первый день: главные достопримечательности Султанахмета пешком и остановка на базаре во второй половине дня. Не торопитесь: двух-трёх главных интерьеров вполне достаточно.",
+      "tr": "Klasik ilk gün: Sultanahmet'in önemli yerleri yürüyerek, öğleden sonra çarşıda mola. Acele etmeyin; iki üç ana iç mekân yeter."
+    },
+    "tips": {
+      "en": "Wear comfortable shoes and carry a scarf for mosques. Opening days differ – check before you go.",
+      "de": "Tragen Sie bequeme Schuhe und nehmen Sie ein Tuch für Moscheen mit. Öffnungstage unterscheiden sich – vorher prüfen.",
+      "ru": "Наденьте удобную обувь и возьмите платок для мечетей. Дни работы разные – проверьте заранее.",
+      "tr": "Rahat ayakkabı giyin, camiler için bir eşarp alın. Açık günler farklıdır; gitmeden önce kontrol edin."
+    },
+    "stops": [
+      {
+        "place": "blue-mosque",
+        "note": {
+          "en": "Start early, between prayers, before the crowds.",
+          "de": "Früh beginnen, zwischen den Gebeten, vor dem Andrang.",
+          "ru": "Начните рано, между молитвами, до толп.",
+          "tr": "Erken başlayın, namaz aralarında, kalabalıktan önce."
+        }
+      },
+      {
+        "place": "hagia-sophia",
+        "note": {
+          "en": "The great dome next door; check the visitor rules first.",
+          "de": "Die große Kuppel nebenan; vorher die Besucherregeln prüfen.",
+          "ru": "Огромный купол рядом; сначала проверьте правила для посетителей.",
+          "tr": "Yan taraftaki büyük kubbe; önce ziyaretçi kurallarına bakın."
+        }
+      },
+      {
+        "place": "basilica-cistern",
+        "note": {
+          "en": "A cool underground break from the heat.",
+          "de": "Eine kühle unterirdische Pause von der Hitze.",
+          "ru": "Прохладная подземная передышка от жары.",
+          "tr": "Sıcaktan serin bir yeraltı molası."
+        }
+      },
+      {
+        "place": "topkapi-palace",
+        "note": {
+          "en": "Palace courtyards and Bosphorus views; allow time.",
+          "de": "Palasthöfe und Bosporus-Blicke; Zeit einplanen.",
+          "ru": "Дворцовые дворы и виды на Босфор; заложите время.",
+          "tr": "Saray avluları ve Boğaz manzarası; zaman ayırın."
+        }
+      },
+      {
+        "place": "grand-bazaar",
+        "note": {
+          "en": "Browse in the late afternoon; no need to buy.",
+          "de": "Am späten Nachmittag stöbern; Kaufen ist kein Muss.",
+          "ru": "Погуляйте во второй половине дня; покупать необязательно.",
+          "tr": "Öğleden sonra geç saatte gezin; almak zorunda değilsiniz."
+        }
+      }
+    ]
+  },
+  {
+    "id": "three-days",
+    "kind": "itinerary",
+    "duration_label": {
+      "en": "3 days",
+      "de": "3 Tage",
+      "ru": "3 дня",
+      "tr": "3 gün"
+    },
+    "title": {
+      "en": "Istanbul in Three Days",
+      "de": "Istanbul in drei Tagen",
+      "ru": "Стамбул за три дня",
+      "tr": "Üç Günde İstanbul"
+    },
+    "summary": {
+      "en": "Day one in the Old City, day two across the Golden Horn and along the Bosphorus, day three for the hills, markets and the Asian side.",
+      "de": "Tag eins in der Altstadt, Tag zwei über dem Goldenen Horn und am Bosporus entlang, Tag drei für Hügel, Märkte und die asiatische Seite.",
+      "ru": "День первый – Старый город, второй – по ту сторону Золотого Рога и вдоль Босфора, третий – холмы, рынки и азиатская сторона.",
+      "tr": "Birinci gün Tarihî Yarımada, ikinci gün Haliç'in karşı yakası ve Boğaz boyu, üçüncü gün tepeler, çarşılar ve Anadolu yakası."
+    },
+    "tips": {
+      "en": "Distances are larger than they look and hills are steep; use the tram, metro and ferries.",
+      "de": "Die Entfernungen sind größer, als sie aussehen, und die Hügel steil; nutzen Sie Straßenbahn, Metro und Fähren.",
+      "ru": "Расстояния больше, чем кажется, а холмы крутые: пользуйтесь трамваем, метро и паромами.",
+      "tr": "Mesafeler göründüğünden uzun, tepeler diktir; tramvay, metro ve vapur kullanın."
+    },
+    "stops": [
+      {
+        "place": "hagia-sophia",
+        "note": {
+          "en": "Begin with the dome, then the Blue Mosque if time allows.",
+          "de": "Beginnen Sie mit der Kuppel, danach die Blaue Moschee, wenn die Zeit reicht.",
+          "ru": "Начните с купола, затем Голубая мечеть, если хватит времени.",
+          "tr": "Kubbeyle başlayın, zaman kalırsa Sultanahmet Camii."
+        },
+        "day": 1
+      },
+      {
+        "place": "topkapi-palace",
+        "note": {
+          "en": "Spend the afternoon in the palace.",
+          "de": "Den Nachmittag im Palast verbringen.",
+          "ru": "Проведите вторую половину дня во дворце.",
+          "tr": "Öğleden sonrayı sarayda geçirin."
+        },
+        "day": 1
+      },
+      {
+        "place": "galata-tower",
+        "note": {
+          "en": "Cross to Galata and go up for the sunset view.",
+          "de": "Nach Galata übersetzen und zum Sonnenuntergang hinaufsteigen.",
+          "ru": "Перейдите в Галату и поднимитесь на башню к закату.",
+          "tr": "Galata'ya geçin, gün batımı için kuleye çıkın."
+        },
+        "day": 2
+      },
+      {
+        "place": "bosphorus-cruise",
+        "note": {
+          "en": "Take a ferry up the Bosphorus.",
+          "de": "Mit der Fähre den Bosporus hinauffahren.",
+          "ru": "Прокатитесь на пароме по Босфору.",
+          "tr": "Vapurla Boğaz'da bir tur yapın."
+        },
+        "day": 2
+      },
+      {
+        "place": "dolmabahce-palace",
+        "note": {
+          "en": "A palace visit on the European shore.",
+          "de": "Ein Palastbesuch am europäischen Ufer.",
+          "ru": "Посещение дворца на европейском берегу.",
+          "tr": "Avrupa yakasında bir saray ziyareti."
+        },
+        "day": 2
+      },
+      {
+        "place": "suleymaniye-mosque",
+        "note": {
+          "en": "Quiet courtyard and views over the Golden Horn.",
+          "de": "Ruhiger Hof und Blick auf das Goldene Horn.",
+          "ru": "Тихий двор и виды на Золотой Рог.",
+          "tr": "Sakin avlu ve Haliç manzarası."
+        },
+        "day": 3
+      },
+      {
+        "place": "grand-bazaar",
+        "note": {
+          "en": "Browse the bazaar on a weekday morning.",
+          "de": "Den Basar an einem Werktagvormittag erkunden.",
+          "ru": "Побродите по базару утром в будний день.",
+          "tr": "Hafta içi sabah çarşıyı gezin."
+        },
+        "day": 3
+      },
+      {
+        "place": "kadikoy",
+        "note": {
+          "en": "End with the Asian side: market, fish and a seaside walk.",
+          "de": "Zum Schluss die asiatische Seite: Markt, Fisch und ein Spaziergang am Meer.",
+          "ru": "Завершите азиатской стороной: рынок, рыба и прогулка у моря.",
+          "tr": "Anadolu yakasıyla bitirin: pazar, balık ve deniz kenarında yürüyüş."
+        },
+        "day": 3
+      }
+    ]
+  },
+  {
+    "id": "budget",
+    "kind": "budget",
+    "duration_label": {
+      "en": "1–2 days",
+      "de": "1–2 Tage",
+      "ru": "1–2 дня",
+      "tr": "1–2 gün"
+    },
+    "title": {
+      "en": "Low-Cost Istanbul",
+      "de": "Istanbul günstig",
+      "ru": "Стамбул недорого",
+      "tr": "Ekonomik İstanbul"
+    },
+    "summary": {
+      "en": "Mostly free or cheap highlights: working mosques, the bazaar, a public ferry instead of a private cruise, and a market lunch on the Asian side.",
+      "de": "Überwiegend kostenlose oder günstige Höhepunkte: aktive Moscheen, der Basar, eine öffentliche Fähre statt einer privaten Rundfahrt und ein Marktmittagessen auf der asiatischen Seite.",
+      "ru": "Преимущественно бесплатные или недорогие места: действующие мечети, базар, городской паром вместо частного круиза и обед на рынке на азиатской стороне.",
+      "tr": "Çoğunlukla ücretsiz ya da ucuz yerler: ibadete açık camiler, çarşı, özel gezi yerine şehir hatları vapuru ve Anadolu yakasında pazar yemeği."
+    },
+    "tips": {
+      "en": "Prices and access change; verify fees locally. Carry small notes and compare before you pay.",
+      "de": "Preise und Zugang ändern sich; Gebühren vor Ort prüfen. Kleine Scheine mitnehmen und vor dem Bezahlen vergleichen.",
+      "ru": "Цены и доступ меняются; уточняйте плату на месте. Возьмите мелкие купюры и сравнивайте цены.",
+      "tr": "Fiyatlar ve erişim değişir; ücretleri yerinde kontrol edin. Bozuk para taşıyın, ödemeden önce karşılaştırın."
+    },
+    "stops": [
+      {
+        "place": "blue-mosque",
+        "note": {
+          "en": "Free to enter outside prayer times.",
+          "de": "Außerhalb der Gebetszeiten kostenlos.",
+          "ru": "Вход бесплатный вне времени молитв.",
+          "tr": "İbadet saatleri dışında ücretsiz."
+        }
+      },
+      {
+        "place": "suleymaniye-mosque",
+        "note": {
+          "en": "Another free, calm mosque with a terrace view.",
+          "de": "Eine weitere kostenlose, ruhige Moschee mit Terrassenblick.",
+          "ru": "Ещё одна бесплатная спокойная мечеть с видом с террасы.",
+          "tr": "Terasından manzarası olan, ücretsiz ve sakin bir cami daha."
+        }
+      },
+      {
+        "place": "grand-bazaar",
+        "note": {
+          "en": "Window-shop; entry is free.",
+          "de": "Schaufensterbummel; der Eintritt ist frei.",
+          "ru": "Смотреть витрины; вход свободный.",
+          "tr": "Vitrinlere bakın; giriş ücretsiz."
+        }
+      },
+      {
+        "place": "bosphorus-cruise",
+        "note": {
+          "en": "Ride a regular public ferry for a cheap Bosphorus view.",
+          "de": "Mit einer regulären öffentlichen Fähre günstig den Bosporus sehen.",
+          "ru": "Прокатитесь на обычном городском пароме – недорогой вид на Босфор.",
+          "tr": "Ucuz bir Boğaz manzarası için şehir hatları vapuruna binin."
+        }
+      },
+      {
+        "place": "kadikoy",
+        "note": {
+          "en": "Eat at the market area and walk along Moda.",
+          "de": "Im Marktviertel essen und durch Moda spazieren.",
+          "ru": "Пообедайте у рынка и прогуляйтесь по Моде.",
+          "tr": "Pazar çevresinde yemek yiyin, Moda'da yürüyün."
+        }
+      }
+    ]
+  }
+]

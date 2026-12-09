@@ -1,0 +1,401 @@
+[
+  {
+    "id": "travertines",
+    "category": "nature",
+    "coords": [
+      37.9203,
+      29.1186
+    ],
+    "coords_approx": true,
+    "duration": [
+      2,
+      3
+    ],
+    "name": {
+      "en": "Pamukkale travertine terraces",
+      "de": "Pamukkale-Sinterterrassen",
+      "ru": "Травертиновые террасы Памуккале",
+      "tr": "Pamukkale travertenleri"
+    },
+    "summary": {
+      "en": "White terraces of calcium-rich mineral water that cascade down a hillside, a UNESCO World Heritage site together with Hierapolis. Walking on the terraces is allowed barefoot only in the permitted channels; follow the signs and staff.",
+      "de": "Weiße Terrassen aus kalkreichem Mineralwasser, die einen Hang hinabfließen, zusammen mit Hierapolis UNESCO-Welterbe. Das Betreten der Terrassen ist nur barfuß in den erlaubten Rinnen gestattet; folgen Sie den Schildern und dem Personal.",
+      "ru": "Белые террасы из богатой кальцием минеральной воды, спускающиеся по склону; вместе с Иераполисом входят в список Всемирного наследия ЮНЕСКО. Ходить по террасам можно только босиком по разрешённым каналам; следуйте знакам и указаниям персонала.",
+      "tr": "Yamaçtan aşağı süzülen, kalsiyum bakımından zengin mineralli sudan oluşan beyaz teraslar; Hierapolis ile birlikte UNESCO Dünya Mirası. Terasların üzerinde yalnızca izin verilen kanallarda ve çıplak ayakla yürünür; tabelalara ve görevlilere uyun."
+    },
+    "best_time": {
+      "en": "Early morning or late afternoon for light and fewer crowds; the white surface is very bright at midday.",
+      "de": "Früh am Morgen oder später Nachmittag für Licht und weniger Gedränge; die weiße Fläche ist mittags sehr grell.",
+      "ru": "Рано утром или ближе к вечеру ради света и меньшего количества людей; белая поверхность в полдень очень слепит.",
+      "tr": "Işık ve az kalabalık için sabah erken veya öğleden sonra geç; beyaz yüzey öğlen çok parlaktır."
+    },
+    "getting_there": {
+      "en": "Entrances at the south (Hierapolis, uphill) and the north near the village. Ticket and rules change – check locally. The path can be slippery and wet.",
+      "de": "Eingänge im Süden (Hierapolis, bergauf) und im Norden nahe dem Dorf. Ticket und Regeln ändern sich – vor Ort prüfen. Der Weg kann nass und rutschig sein.",
+      "ru": "Входы на юге (Иераполис, наверху) и на севере у деревни. Билеты и правила меняются – уточняйте на месте. Тропа может быть мокрой и скользкой.",
+      "tr": "Güneyde (Hierapolis, yukarıda) ve kuzeyde köy yakınında girişler vardır. Bilet ve kurallar değişir; yerinde kontrol edin. Yol ıslak ve kaygan olabilir."
+    },
+    "entry": {
+      "fee": "paid",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
+        "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
+        "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Mixed surfaces with some steps and slopes. Accessibility varies – check locally before you go.",
+      "de": "Gemischte Untergründe mit einigen Stufen und Steigungen. Die Barrierefreiheit ist unterschiedlich – vorher vor Ort prüfen.",
+      "ru": "Покрытие разное, есть ступени и подъёмы. Доступность различается – уточните на месте перед поездкой.",
+      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "hierapolis",
+    "category": "history",
+    "coords": [
+      37.9265,
+      29.1263
+    ],
+    "coords_approx": true,
+    "duration": [
+      2,
+      3
+    ],
+    "name": {
+      "en": "Hierapolis ancient city",
+      "de": "Antike Stadt Hierapolis",
+      "ru": "Древний город Иераполис",
+      "tr": "Hierapolis Antik Kenti"
+    },
+    "summary": {
+      "en": "A Greco-Roman spa city above the terraces, with a large theatre, a long colonnaded street, a necropolis with thousands of tombs, and the Martyrium of St Philip. Allow time; the site is wide and has little shade.",
+      "de": "Eine griechisch-römische Kurstadt über den Terrassen mit einem großen Theater, einer langen Säulenstraße, einer Nekropole mit Tausenden Gräbern und dem Martyrion des heiligen Philippus. Planen Sie Zeit ein; die Stätte ist weitläufig und hat wenig Schatten.",
+      "ru": "Греко-римский курортный город над террасами: большой театр, длинная улица с колоннадой, некрополь с тысячами гробниц и мартирион св. Филиппа. Заложите время; территория большая, тени мало.",
+      "tr": "Terasların üzerinde Yunan-Roma dönemi bir kaplıca kenti; büyük bir tiyatro, uzun sütunlu cadde, binlerce mezarlı nekropol ve Aziz Filippus Martyrionu. Zaman ayırın; alan geniştir, gölge azdır."
+    },
+    "best_time": {
+      "en": "Morning in the cooler hours; the theatre is good for late light.",
+      "de": "Vormittags in den kühleren Stunden; das Theater eignet sich für das späte Licht.",
+      "ru": "Утром, пока прохладнее; театр хорош в вечернем свете.",
+      "tr": "Daha serin sabah saatleri; tiyatro akşam ışığı için iyidir."
+    },
+    "getting_there": {
+      "en": "Walk up through the terraces or enter from the south gate by car or taxi. Fees and hours are not confirmed – check locally.",
+      "de": "Zu Fuß über die Terrassen hinauf oder per Auto oder Taxi über das Südtor. Gebühren und Öffnungszeiten sind nicht bestätigt – vor Ort prüfen.",
+      "ru": "Подняться пешком по террасам или заехать на машине или такси через южные ворота. Плата и часы работы не подтверждены – уточните на месте.",
+      "tr": "Terasların arasından yürüyerek çıkın ya da araç veya taksiyle güney kapısından girin. Ücret ve saatler doğrulanmadı; yerinde kontrol edin."
+    },
+    "entry": {
+      "fee": "paid",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
+        "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
+        "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
+      "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
+      "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "cleopatra-pool",
+    "category": "activity",
+    "coords": [
+      37.9265,
+      29.123
+    ],
+    "coords_approx": true,
+    "duration": [
+      1,
+      2
+    ],
+    "name": {
+      "en": "Cleopatra's Antique Pool",
+      "de": "Antiker Pool der Kleopatra",
+      "ru": "Античный бассейн Клеопатры",
+      "tr": "Kleopatra Antik Havuzu"
+    },
+    "summary": {
+      "en": "A thermal pool in the Hierapolis site where you swim among fallen ancient columns. The water is warm and mineral-rich and the setting is unusual, but it is a paid, busy attraction, so judge whether it suits you.",
+      "de": "Ein Thermalbecken in der Stätte von Hierapolis, in dem man zwischen umgestürzten antiken Säulen schwimmt. Das Wasser ist warm und mineralreich, die Umgebung ungewöhnlich, doch es ist eine kostenpflichtige, gut besuchte Attraktion; entscheiden Sie, ob sie zu Ihnen passt.",
+      "ru": "Термальный бассейн на территории Иераполиса, где можно плавать среди упавших античных колонн. Вода тёплая и богата минералами, обстановка необычная, но это платная и людная достопримечательность – решите, подходит ли она вам.",
+      "tr": "Hierapolis alanında, devrilmiş antik sütunların arasında yüzülen bir termal havuz. Su ılık ve mineral açısından zengindir, ortam alışılmadıktır; ancak ücretli ve kalabalık bir mekândır, size uyup uymadığına karar verin."
+    },
+    "best_time": {
+      "en": "Early or late in the day; the pool gets crowded at midday.",
+      "de": "Früh oder spät am Tag; das Becken ist mittags voll.",
+      "ru": "Рано или поздно днём; в полдень бассейн переполнен.",
+      "tr": "Günün erken veya geç saatleri; havuz öğlen kalabalıklaşır."
+    },
+    "getting_there": {
+      "en": "Inside the Hierapolis site, with a separate entry fee that is not confirmed – check locally. Lockers and changing rooms are available; bring swimwear.",
+      "de": "Innerhalb der Stätte von Hierapolis, mit separater Eintrittsgebühr, die nicht bestätigt ist – vor Ort prüfen. Schließfächer und Umkleiden sind vorhanden; Badebekleidung mitbringen.",
+      "ru": "На территории Иераполиса, с отдельной платой за вход, которая не подтверждена – уточните на месте. Есть шкафчики и раздевалки; возьмите купальные принадлежности.",
+      "tr": "Hierapolis alanının içinde; ayrı giriş ücreti doğrulanmadı, yerinde kontrol edin. Dolap ve soyunma odaları vardır; mayo getirin."
+    },
+    "entry": {
+      "fee": "paid",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
+        "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
+        "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Mixed surfaces with some steps and slopes. Accessibility varies – check locally before you go.",
+      "de": "Gemischte Untergründe mit einigen Stufen und Steigungen. Die Barrierefreiheit ist unterschiedlich – vorher vor Ort prüfen.",
+      "ru": "Покрытие разное, есть ступени и подъёмы. Доступность различается – уточните на месте перед поездкой.",
+      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "laodikeia",
+    "category": "history",
+    "coords": [
+      37.8352,
+      29.1086
+    ],
+    "coords_approx": true,
+    "duration": [
+      1,
+      2
+    ],
+    "name": {
+      "en": "Laodikeia ancient city",
+      "de": "Antike Stadt Laodikeia",
+      "ru": "Древний город Лаодикея",
+      "tr": "Laodikeia Antik Kenti"
+    },
+    "summary": {
+      "en": "A large ancient city near Denizli, one of the Seven Churches of Revelation, with a stadium, theatres, a long colonnaded street and an early church. Excavations are ongoing, so some areas may be closed.",
+      "de": "Eine große antike Stadt bei Denizli, eine der sieben Gemeinden der Offenbarung, mit Stadion, Theatern, langer Säulenstraße und einer frühen Kirche. Die Ausgrabungen laufen noch, daher können Bereiche gesperrt sein.",
+      "ru": "Большой древний город близ Денизли, одна из семи церквей Откровения, со стадионом, театрами, длинной улицей с колоннадой и ранней церковью. Раскопки продолжаются, поэтому некоторые зоны могут быть закрыты.",
+      "tr": "Denizli yakınında, Vahiy'in Yedi Kilisesi'nden biri olan geniş bir antik kent; stadyum, tiyatrolar, uzun sütunlu cadde ve erken bir kilise bulunur. Kazılar sürmektedir; bazı bölümler kapalı olabilir."
+    },
+    "best_time": {
+      "en": "Morning or late afternoon; take water as there is little shade.",
+      "de": "Vormittags oder später Nachmittag; Wasser mitnehmen, da es wenig Schatten gibt.",
+      "ru": "Утром или ближе к вечеру; возьмите воду, тени мало.",
+      "tr": "Sabah veya öğleden sonra geç; gölge az olduğu için su alın."
+    },
+    "getting_there": {
+      "en": "About 6 km from Pamukkale; taxi, car or a tour. Fees and hours are not confirmed – check locally.",
+      "de": "Etwa 6 km von Pamukkale; Taxi, Auto oder Tour. Gebühren und Öffnungszeiten sind nicht bestätigt – vor Ort prüfen.",
+      "ru": "Около 6 км от Памуккале; такси, машина или тур. Плата и часы работы не подтверждены – уточните на месте.",
+      "tr": "Pamukkale'ye yaklaşık 6 km; taksi, araç veya tur. Ücret ve saatler doğrulanmadı; yerinde kontrol edin."
+    },
+    "entry": {
+      "fee": "paid",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
+        "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
+        "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
+      "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
+      "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "karahayit",
+    "category": "nature",
+    "coords": [
+      37.9432,
+      29.1331
+    ],
+    "coords_approx": true,
+    "duration": [
+      1,
+      2
+    ],
+    "name": {
+      "en": "Karahayıt red springs",
+      "de": "Karahayıt – rote Quellen",
+      "ru": "Красные источники Карахайыт",
+      "tr": "Karahayıt Kırmızı Su"
+    },
+    "summary": {
+      "en": "A small spa area a few kilometres north of the terraces, known for its reddish, iron-rich water and travertines that stain red. Several hotels and public baths use the springs.",
+      "de": "Ein kleiner Kurbereich einige Kilometer nördlich der Terrassen, bekannt für sein rötliches, eisenreiches Wasser und rot gefärbte Sinterterrassen. Mehrere Hotels und öffentliche Bäder nutzen die Quellen.",
+      "ru": "Небольшой курортный район в нескольких километрах к северу от террас, известный красноватой железистой водой и красными травертинами. Источники используют несколько отелей и общественных бань.",
+      "tr": "Terasların birkaç kilometre kuzeyinde, kırmızımsı, demir bakımından zengin suyu ve kızıla boyanan travertenleriyle bilinen küçük bir kaplıca bölgesi. Birkaç otel ve halk hamamı kaynakları kullanır."
+    },
+    "best_time": {
+      "en": "Evening or cooler months for a soak.",
+      "de": "Abend oder in kühleren Monaten für ein Bad.",
+      "ru": "Вечером или в прохладные месяцы для купания.",
+      "tr": "Kaplıca için akşam veya serin aylar."
+    },
+    "getting_there": {
+      "en": "About 5 km from Pamukkale village by dolmuş or taxi. Springs have different rules and fees – check before use. Hot water is not advisable for everyone; consult a doctor if unsure.",
+      "de": "Etwa 5 km vom Dorf Pamukkale per Dolmuş oder Taxi. Die Quellen haben unterschiedliche Regeln und Gebühren – vor der Nutzung prüfen. Heißes Wasser ist nicht für jeden geeignet; bei Unsicherheit einen Arzt fragen.",
+      "ru": "Около 5 км от деревни Памуккале на долмуше или такси. У источников разные правила и цены – уточняйте перед использованием. Горячая вода подходит не всем; при сомнениях проконсультируйтесь с врачом.",
+      "tr": "Pamukkale köyüne yaklaşık 5 km; dolmuş veya taksi. Kaynakların kuralları ve ücretleri farklıdır; kullanmadan önce sorun. Sıcak su herkes için uygun değildir; emin değilseniz doktora danışın."
+    },
+    "entry": {
+      "fee": "paid",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
+        "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
+        "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Mixed surfaces with some steps and slopes. Accessibility varies – check locally before you go.",
+      "de": "Gemischte Untergründe mit einigen Stufen und Steigungen. Die Barrierefreiheit ist unterschiedlich – vorher vor Ort prüfen.",
+      "ru": "Покрытие разное, есть ступени и подъёмы. Доступность различается – уточните на месте перед поездкой.",
+      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "pamukkale-village",
+    "category": "town",
+    "coords": [
+      37.9217,
+      29.1167
+    ],
+    "coords_approx": false,
+    "duration": [
+      1,
+      3
+    ],
+    "name": {
+      "en": "Pamukkale village",
+      "de": "Dorf Pamukkale",
+      "ru": "Деревня Памуккале",
+      "tr": "Pamukkale köyü"
+    },
+    "summary": {
+      "en": "The small village at the foot of the terraces, with pensions, restaurants and shops. It is the usual overnight base and is quiet in the evening once day-tour groups have left.",
+      "de": "Das kleine Dorf am Fuß der Terrassen mit Pensionen, Restaurants und Läden. Es ist die übliche Übernachtungsbasis und abends ruhig, wenn die Tagesgruppen abgereist sind.",
+      "ru": "Небольшая деревня у подножия террас с пансионами, ресторанами и магазинами. Обычная база для ночёвки; вечером, когда уезжают дневные группы, здесь спокойно.",
+      "tr": "Terasların eteğindeki pansiyonları, restoranları ve dükkânlarıyla küçük köy. Her zamanki konaklama üssüdür ve günübirlik gruplar gidince akşamları sakindir."
+    },
+    "best_time": {
+      "en": "Stay overnight to see the terraces in the early and late light.",
+      "de": "Übernachten Sie, um die Terrassen im frühen und späten Licht zu sehen.",
+      "ru": "Переночуйте, чтобы увидеть террасы в утреннем и вечернем свете.",
+      "tr": "Terasları erken ve geç ışıkta görmek için gecelemek."
+    },
+    "getting_there": {
+      "en": "Dolmuşes run from Denizli and its bus station to the village. Check the last return if you are on a day trip.",
+      "de": "Dolmuşe fahren von Denizli und seinem Busbahnhof ins Dorf. Prüfen Sie bei einem Tagesausflug die letzte Rückfahrt.",
+      "ru": "Долмуши ходят из Денизли и от его автовокзала в деревню. При однодневной поездке уточните последний обратный рейс.",
+      "tr": "Dolmuşlar Denizli'den ve otogarından köye gider. Günübirlik geliyorsanız son dönüşü kontrol edin."
+    },
+    "entry": {
+      "fee": "free",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
+        "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
+        "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Mostly flat, paved and easy to walk. Check locally for step-free routes and facilities.",
+      "de": "Überwiegend flach, befestigt und leicht begehbar. Stufenlose Wege und Einrichtungen vor Ort prüfen.",
+      "ru": "В основном ровная, мощёная и удобная для прогулок местность. Пути без ступеней и удобства уточните на месте.",
+      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "denizli",
+    "category": "town",
+    "coords": [
+      37.7765,
+      29.0864
+    ],
+    "coords_approx": true,
+    "duration": [
+      1,
+      2
+    ],
+    "name": {
+      "en": "Denizli city",
+      "de": "Stadt Denizli",
+      "ru": "Город Денизли",
+      "tr": "Denizli şehri"
+    },
+    "summary": {
+      "en": "The regional city 20 km away, with the main bus station, a railway station and an airport serving Pamukkale. A transport hub rather than a sightseeing stop, with the usual shops, hotels and restaurants.",
+      "de": "Die Regionalstadt in 20 km Entfernung mit dem Hauptbusbahnhof, einem Bahnhof und einem Flughafen, die Pamukkale bedienen. Eher ein Verkehrsknotenpunkt als ein Besichtigungsziel, mit den üblichen Läden, Hotels und Restaurants.",
+      "ru": "Региональный город в 20 км с главным автовокзалом, железнодорожным вокзалом и аэропортом, обслуживающими Памуккале. Скорее транспортный узел, чем место для осмотра, с обычными магазинами, отелями и ресторанами.",
+      "tr": "20 km uzaklıktaki, Pamukkale'ye hizmet veren ana otogarı, tren istasyonu ve havalimanıyla bölge kenti. Gezilecek yerden çok bir ulaşım merkezidir; olağan dükkânlar, oteller ve restoranlar vardır."
+    },
+    "best_time": {
+      "en": "Transit; plan connections to the village before dark.",
+      "de": "Durchreise; planen Sie die Weiterfahrt ins Dorf vor Einbruch der Dunkelheit.",
+      "ru": "Транзит; планируйте дорогу до деревни до наступления темноты.",
+      "tr": "Geçiş yeri; köye bağlantıyı karanlıktan önce planlayın."
+    },
+    "getting_there": {
+      "en": "Dolmuşes to Pamukkale run from the bus station area; check the last departure.",
+      "de": "Dolmuşe nach Pamukkale fahren vom Busbahnhofsbereich ab; prüfen Sie die letzte Abfahrt.",
+      "ru": "Долмуши до Памуккале отправляются от района автовокзала; уточните время последнего рейса.",
+      "tr": "Pamukkale dolmuşları otogar çevresinden kalkar; son seferi kontrol edin."
+    },
+    "entry": {
+      "fee": "free",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
+        "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
+        "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Mostly flat, paved and easy to walk. Check locally for step-free routes and facilities.",
+      "de": "Überwiegend flach, befestigt und leicht begehbar. Stufenlose Wege und Einrichtungen vor Ort prüfen.",
+      "ru": "В основном ровная, мощёная и удобная для прогулок местность. Пути без ступеней и удобства уточните на месте.",
+      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  }
+]

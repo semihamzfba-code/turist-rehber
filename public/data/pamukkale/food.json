@@ -1,0 +1,64 @@
+[
+  {
+    "id": "gozleme",
+    "local": false,
+    "vegetarian": true,
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "name": {
+      "en": "Gözleme",
+      "de": "Gözleme",
+      "ru": "Гёзлеме",
+      "tr": "Gözleme"
+    },
+    "description": {
+      "en": "Thin flatbread folded around cheese, spinach or potato and cooked on a griddle, often prepared in front of you in village restaurants. A cheap, filling lunch.",
+      "de": "Dünnes Fladenbrot, um Käse, Spinat oder Kartoffeln gefaltet und auf der Platte gebacken, oft vor Ihren Augen in Dorfrestaurants zubereitet. Ein günstiges, sättigendes Mittagessen.",
+      "ru": "Тонкая лепёшка с сыром, шпинатом или картофелем, обжаренная на листе, часто её готовят у вас на глазах в деревенских ресторанах. Недорогой сытный обед.",
+      "tr": "Peynir, ıspanak veya patatesle katlanıp sacda pişirilen ince yufka; köy restoranlarında çoğu kez gözünüzün önünde yapılır. Ucuz ve doyurucu bir öğle yemeği."
+    }
+  },
+  {
+    "id": "denizli-kebab",
+    "local": true,
+    "vegetarian": false,
+    "allergens": [
+      "gluten"
+    ],
+    "name": {
+      "en": "Denizli kebab",
+      "de": "Denizli-Kebab",
+      "ru": "Кебаб по-денизлийски",
+      "tr": "Denizli kebabı"
+    },
+    "description": {
+      "en": "A regional meat dish cooked in a clay or wood-fired oven and served with flatbread and salad. Ask about the cut and how it is cooked.",
+      "de": "Ein regionales Fleischgericht aus dem Ton- oder Holzofen, serviert mit Fladenbrot und Salat. Fragen Sie nach dem Fleischstück und der Zubereitung.",
+      "ru": "Региональное мясное блюдо из глиняной или дровяной печи, подаётся с лепёшкой и салатом. Спросите о куске мяса и способе приготовления.",
+      "tr": "Kil veya odun fırınında pişirilen, yufka ve salatayla servis edilen yöresel bir et yemeği. Etin cinsini ve nasıl pişirildiğini sorun."
+    }
+  },
+  {
+    "id": "tirit",
+    "local": true,
+    "vegetarian": false,
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "name": {
+      "en": "Tırit",
+      "de": "Tırit",
+      "ru": "Тирит",
+      "tr": "Tırit"
+    },
+    "description": {
+      "en": "A traditional Aegean dish of bread soaked in broth with meat and yoghurt, common in the Denizli area. Hearty rather than light.",
+      "de": "Ein traditionelles ägäisches Gericht aus in Brühe getränktem Brot mit Fleisch und Joghurt, in der Gegend von Denizli verbreitet. Eher deftig als leicht.",
+      "ru": "Традиционное эгейское блюдо из хлеба, пропитанного бульоном, с мясом и йогуртом, распространённое в районе Денизли. Скорее сытное, чем лёгкое.",
+      "tr": "Et suyuna batırılmış ekmek, et ve yoğurtla yapılan, Denizli çevresinde yaygın geleneksel bir Ege yemeği. Hafif değil, doyurucudur."
+    }
+  }
+]

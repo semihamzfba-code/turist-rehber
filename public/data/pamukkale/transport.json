@@ -1,0 +1,53 @@
+[
+  {
+    "id": "airport",
+    "icon": "✈️",
+    "title": {
+      "en": "Getting to Pamukkale",
+      "de": "Anreise nach Pamukkale",
+      "ru": "Как добраться до Памуккале",
+      "tr": "Pamukkale'ye ulaşım"
+    },
+    "body": {
+      "en": "Denizli Çardak Airport (DNZ) and İzmir (ADB) and Dalaman (DLM) airports are the usual gateways. From Denizli, dolmuşes and taxis go to Pamukkale village. Long-distance coaches also reach Denizli bus station; check timetables and book ahead in season.",
+      "de": "Der Flughafen Denizli Çardak (DNZ) sowie die Flughäfen İzmir (ADB) und Dalaman (DLM) sind die üblichen Zugänge. Ab Denizli fahren Dolmuşe und Taxis ins Dorf Pamukkale. Fernbusse erreichen auch den Busbahnhof Denizli; prüfen Sie die Fahrpläne und buchen Sie in der Saison im Voraus.",
+      "ru": "Обычные точки въезда – аэропорт Денизли Чардак (DNZ), а также аэропорты Измира (ADB) и Даламана (DLM). Из Денизли в деревню Памуккале идут долмуши и такси. Междугородные автобусы идут и к автовокзалу Денизли; проверьте расписание и бронируйте заранее в сезон.",
+      "tr": "Denizli Çardak Havalimanı (DNZ) ile İzmir (ADB) ve Dalaman (DLM) havalimanları olağan kapılardır. Denizli'den Pamukkale köyüne dolmuş ve taksiler gider. Şehirlerarası otobüsler de Denizli otogarına ulaşır; saatleri kontrol edin, sezonda önceden yer ayırın."
+    },
+    "verify": true
+  },
+  {
+    "id": "dolmus",
+    "icon": "🚐",
+    "title": {
+      "en": "Dolmuş and taxis",
+      "de": "Dolmuş und Taxis",
+      "ru": "Долмуши и такси",
+      "tr": "Dolmuş ve taksi"
+    },
+    "body": {
+      "en": "Dolmuşes run between Denizli and Pamukkale village and to Karahayıt, with fewer services in winter and in the evening. Taxis can be shared for the trip to Laodikeia; agree the price and waiting time beforehand.",
+      "de": "Dolmuşe fahren zwischen Denizli und dem Dorf Pamukkale sowie nach Karahayıt, im Winter und abends seltener. Taxis lassen sich für die Fahrt nach Laodikeia teilen; vereinbaren Sie Preis und Wartezeit vorab.",
+      "ru": "Долмуши ходят между Денизли и деревней Памуккале, а также в Карахайыт, зимой и вечером реже. Такси можно разделить для поездки в Лаодикею; заранее договаривайтесь о цене и времени ожидания.",
+      "tr": "Dolmuşlar Denizli ile Pamukkale köyü arasında ve Karahayıt'a çalışır; kışın ve akşamları seferler azdır. Laodikeia gezisi için taksi paylaşılabilir; fiyatı ve bekleme süresini önceden konuşun."
+    },
+    "verify": true
+  },
+  {
+    "id": "terraces-access",
+    "icon": "🚪",
+    "title": {
+      "en": "Entrances and tickets",
+      "de": "Eingänge und Tickets",
+      "ru": "Входы и билеты",
+      "tr": "Girişler ve biletler"
+    },
+    "body": {
+      "en": "There are two main entrances: the south gate near Hierapolis, convenient if you are driving, and the north gate near the village, where you walk up the terraces. Opening hours and ticket details change – check before you go.",
+      "de": "Es gibt zwei Haupteingänge: das Südtor nahe Hierapolis, praktisch mit dem Auto, und das Nordtor nahe dem Dorf, wo Sie die Terrassen hinaufgehen. Öffnungszeiten und Tickets ändern sich – prüfen Sie sie vor dem Besuch.",
+      "ru": "Есть два основных входа: южные ворота у Иераполиса, удобные при поездке на машине, и северные у деревни, откуда нужно подниматься по террасам. Часы работы и билеты меняются – проверьте перед поездкой.",
+      "tr": "İki ana giriş vardır: araçla gelenler için uygun, Hierapolis yakınındaki güney kapı ve terasları yürüyerek çıktığınız, köye yakın kuzey kapı. Saatler ve bilet bilgileri değişir; gitmeden önce kontrol edin."
+    },
+    "verify": true
+  }
+]

@@ -1,0 +1,629 @@
+[
+  {
+    "id": "sultanahmet",
+    "category": "neighborhood",
+    "coords": [
+      41.0054,
+      28.9768
+    ],
+    "coords_approx": true,
+    "duration": [
+      3,
+      6
+    ],
+    "name": {
+      "en": "Sultanahmet (Old City)",
+      "de": "Sultanahmet (Altstadt)",
+      "ru": "Султанахмет (Старый город)",
+      "tr": "Sultanahmet (Tarihî Yarımada)"
+    },
+    "summary": {
+      "en": "The historic heart of Istanbul on a hill between the Bosphorus and the Golden Horn. Hagia Sophia, the Blue Mosque, Topkapı Palace and the Basilica Cistern are all within walking distance, so it is the natural first day.",
+      "de": "Das historische Herz Istanbuls auf einem Hügel zwischen Bosporus und Goldenem Horn. Hagia Sophia, Blaue Moschee, Topkapı-Palast und Basilika-Zisterne liegen in Gehweite – der natürliche Start für den ersten Tag.",
+      "ru": "Исторический центр Стамбула на холме между Босфором и Золотым Рогом. Святая София, Голубая мечеть, дворец Топкапы и цистерна Базилика находятся в пешей доступности – естественное начало первого дня.",
+      "tr": "Boğaz ile Haliç arasındaki bir tepede İstanbul'un tarihî kalbi. Ayasofya, Sultanahmet Camii, Topkapı Sarayı ve Yerebatan Sarnıcı yürüme mesafesindedir; ilk gün için en doğal başlangıçtır."
+    },
+    "best_time": {
+      "en": "Go early; tour groups arrive from mid-morning.",
+      "de": "Früh kommen; Reisegruppen treffen ab dem späten Vormittag ein.",
+      "ru": "Приходите рано: туристические группы приезжают ближе к полудню.",
+      "tr": "Erken gidin; tur grupları sabahın ilerleyen saatlerinde gelir."
+    },
+    "getting_there": {
+      "en": "Tram line T1 to the Sultanahmet stop; the tram runs along the old city.",
+      "de": "Straßenbahnlinie T1 bis zur Haltestelle Sultanahmet.",
+      "ru": "Трамвай T1 до остановки Sultanahmet.",
+      "tr": "T1 tramvayı ile Sultanahmet durağına gidin."
+    },
+    "entry": {
+      "fee": "free",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
+        "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
+        "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
+      "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
+      "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "hagia-sophia",
+    "category": "history",
+    "coords": [
+      41.0086,
+      28.9802
+    ],
+    "coords_approx": false,
+    "duration": [
+      1,
+      2
+    ],
+    "name": {
+      "en": "Hagia Sophia",
+      "de": "Hagia Sophia (Ayasofya)",
+      "ru": "Святая София (Айя-София)",
+      "tr": "Ayasofya"
+    },
+    "summary": {
+      "en": "A sixth-century church that became a mosque and then a museum, and is again a working mosque. The huge dome and the layers of Byzantine and Ottoman decoration are among the most impressive interiors in the world.",
+      "de": "Eine Kirche aus dem 6. Jahrhundert, die zur Moschee, dann zum Museum und heute wieder zur aktiven Moschee wurde. Die riesige Kuppel und die Schichten byzantinischer und osmanischer Ausstattung gehören zu den beeindruckendsten Innenräumen der Welt.",
+      "ru": "Церковь VI века, ставшая мечетью, затем музеем и снова действующей мечетью. Огромный купол и слои византийского и османского убранства – один из самых впечатляющих интерьеров мира.",
+      "tr": "6. yüzyılda yapılan, camiye, sonra müzeye dönüşen ve bugün yeniden ibadete açık olan bir yapı. Dev kubbe ve Bizans ile Osmanlı süslemelerinin katmanları dünyanın en etkileyici iç mekânlarından biridir."
+    },
+    "best_time": {
+      "en": "Early morning; avoid prayer times and Friday midday.",
+      "de": "Früh am Morgen; Gebetszeiten und Freitagmittag meiden.",
+      "ru": "Рано утром; избегайте времени молитв и полудня в пятницу.",
+      "tr": "Sabah erken; ibadet saatlerinden ve cuma öğlesinden kaçının."
+    },
+    "getting_there": {
+      "en": "Walk from the Sultanahmet tram stop (a few minutes). Rules for visitors and fees have changed in recent years – check the official source.",
+      "de": "Zu Fuß von der Haltestelle Sultanahmet (wenige Minuten). Regeln und Gebühren für Besucher haben sich in den letzten Jahren geändert – offizielle Quelle prüfen.",
+      "ru": "Пешком от остановки трамвая Sultanahmet (несколько минут). Правила для посетителей и плата в последние годы менялись – проверьте официальный источник.",
+      "tr": "Sultanahmet tramvay durağından yürüyerek birkaç dakika. Ziyaretçi kuralları ve ücretler son yıllarda değişti; resmî kaynağı kontrol edin."
+    },
+    "entry": {
+      "fee": "varies",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Access and costs depend on what you choose (entry, tours, activities). Nothing is confirmed here – check locally and compare offers.",
+        "de": "Zugang und Kosten hängen davon ab, was Sie wählen (Eintritt, Touren, Aktivitäten). Nichts ist hier bestätigt – vor Ort prüfen und Angebote vergleichen.",
+        "ru": "Доступ и расходы зависят от выбора (вход, экскурсии, активности). Здесь ничего не подтверждено – уточните на месте и сравните предложения.",
+        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın."
+      }
+    },
+    "accessibility": {
+      "en": "Mosques are usually reachable by a few steps; shoes come off at the entrance. Step-free access varies – ask on site.",
+      "de": "Moscheen sind meist über einige Stufen erreichbar; Schuhe werden am Eingang ausgezogen. Stufenloser Zugang ist unterschiedlich – vor Ort fragen.",
+      "ru": "К мечетям обычно ведут несколько ступеней; обувь снимают у входа. Доступ без ступеней различается – спросите на месте.",
+      "tr": "Camilere genellikle birkaç basamakla çıkılır; ayakkabılar girişte çıkarılır. Basamaksız erişim değişir; yerinde sorun."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "blue-mosque",
+    "category": "history",
+    "coords": [
+      41.0054,
+      28.9768
+    ],
+    "coords_approx": false,
+    "duration": [
+      0.5,
+      1
+    ],
+    "name": {
+      "en": "Blue Mosque (Sultanahmet Mosque)",
+      "de": "Blaue Moschee (Sultanahmet-Moschee)",
+      "ru": "Голубая мечеть (мечеть Султанахмет)",
+      "tr": "Sultanahmet Camii (Mavi Cami)"
+    },
+    "summary": {
+      "en": "An early seventeenth-century imperial mosque with six minarets and thousands of blue İznik tiles inside. It is a working mosque, so visitors are welcome outside prayer times and must dress modestly.",
+      "de": "Eine kaiserliche Moschee aus dem frühen 17. Jahrhundert mit sechs Minaretten und Tausenden blauer İznik-Fliesen im Inneren. Es ist eine aktive Moschee: Besucher sind außerhalb der Gebetszeiten willkommen und müssen angemessen gekleidet sein.",
+      "ru": "Императорская мечеть начала XVII века с шестью минаретами и тысячами голубых изникских изразцов внутри. Мечеть действующая: посетители допускаются вне времени молитв и должны быть скромно одеты.",
+      "tr": "17. yüzyıl başından kalma, altı minareli ve içinde binlerce mavi İznik çinisi bulunan bir selatin camisi. İbadete açıktır; ziyaretçiler ibadet saatleri dışında gelebilir ve mütevazı giyinmelidir."
+    },
+    "best_time": {
+      "en": "Between prayers; the mosque closes to visitors at prayer times.",
+      "de": "Zwischen den Gebeten; zu den Gebetszeiten ist sie für Besucher geschlossen.",
+      "ru": "Между молитвами: во время молитв мечеть закрыта для посетителей.",
+      "tr": "Namaz aralarında; ibadet saatlerinde ziyarete kapalıdır."
+    },
+    "getting_there": {
+      "en": "Next to Sultanahmet tram stop; the visitor entrance is on the park side. Parts may be under restoration – check locally.",
+      "de": "Direkt an der Haltestelle Sultanahmet; der Besuchereingang liegt auf der Parkseite. Teile können restauriert werden – vor Ort prüfen.",
+      "ru": "Рядом с остановкой Sultanahmet; вход для посетителей со стороны парка. Часть здания может быть на реставрации – уточните на месте.",
+      "tr": "Sultanahmet durağının hemen yanında; ziyaretçi girişi park tarafındadır. Bazı bölümler restorasyonda olabilir; yerinde kontrol edin."
+    },
+    "entry": {
+      "fee": "free",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
+        "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
+        "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Mosques are usually reachable by a few steps; shoes come off at the entrance. Step-free access varies – ask on site.",
+      "de": "Moscheen sind meist über einige Stufen erreichbar; Schuhe werden am Eingang ausgezogen. Stufenloser Zugang ist unterschiedlich – vor Ort fragen.",
+      "ru": "К мечетям обычно ведут несколько ступеней; обувь снимают у входа. Доступ без ступеней различается – спросите на месте.",
+      "tr": "Camilere genellikle birkaç basamakla çıkılır; ayakkabılar girişte çıkarılır. Basamaksız erişim değişir; yerinde sorun."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "topkapi-palace",
+    "category": "museum",
+    "coords": [
+      41.0115,
+      28.9833
+    ],
+    "coords_approx": false,
+    "duration": [
+      2,
+      4
+    ],
+    "name": {
+      "en": "Topkapı Palace",
+      "de": "Topkapı-Palast",
+      "ru": "Дворец Топкапы",
+      "tr": "Topkapı Sarayı"
+    },
+    "summary": {
+      "en": "The main residence of the Ottoman sultans for about four centuries, built around four courtyards with pavilions, the Harem, treasury rooms and views over the Bosphorus. Allow half a day.",
+      "de": "Hauptresidenz der osmanischen Sultane für rund vier Jahrhunderte, gebaut um vier Höfe mit Pavillons, Harem, Schatzkammern und Blick auf den Bosporus. Planen Sie einen halben Tag ein.",
+      "ru": "Главная резиденция османских султанов примерно на четыре века: четыре двора, павильоны, гарем, сокровищницы и виды на Босфор. Заложите полдня.",
+      "tr": "Yaklaşık dört yüzyıl Osmanlı padişahlarının ana ikametgâhı; dört avlu çevresinde köşkler, Harem, hazine odaları ve Boğaz manzarası. Yarım gün ayırın."
+    },
+    "best_time": {
+      "en": "Right at opening, or late afternoon; weekly closing day – check.",
+      "de": "Gleich zur Öffnung oder am späten Nachmittag; wöchentlicher Ruhetag – prüfen.",
+      "ru": "Сразу к открытию или ближе к вечеру; есть еженедельный выходной – уточните.",
+      "tr": "Açılışta ya da öğleden sonra geç saatlerde; haftalık kapalı gün olabilir, kontrol edin."
+    },
+    "getting_there": {
+      "en": "A few minutes' walk uphill from Hagia Sophia. Separate tickets for the Harem may apply – check the official source.",
+      "de": "Wenige Gehminuten bergauf von der Hagia Sophia. Für den Harem kann ein eigenes Ticket nötig sein – offizielle Quelle prüfen.",
+      "ru": "Несколько минут пешком в гору от Святой Софии. На гарем может требоваться отдельный билет – проверьте официальный источник.",
+      "tr": "Ayasofya'dan yokuş yukarı birkaç dakikalık yürüyüş. Harem için ayrı bilet gerekebilir; resmî kaynağı kontrol edin."
+    },
+    "entry": {
+      "fee": "paid",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
+        "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
+        "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Mixed surfaces with some steps and slopes. Accessibility varies – check locally before you go.",
+      "de": "Gemischte Untergründe mit einigen Stufen und Steigungen. Die Barrierefreiheit ist unterschiedlich – vorher vor Ort prüfen.",
+      "ru": "Покрытие разное, есть ступени и подъёмы. Доступность различается – уточните на месте перед поездкой.",
+      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "basilica-cistern",
+    "category": "history",
+    "coords": [
+      41.0084,
+      28.9778
+    ],
+    "coords_approx": false,
+    "duration": [
+      0.5,
+      1
+    ],
+    "name": {
+      "en": "Basilica Cistern",
+      "de": "Basilika-Zisterne",
+      "ru": "Цистерна Базилика",
+      "tr": "Yerebatan Sarnıcı"
+    },
+    "summary": {
+      "en": "A vast underground Byzantine water reservoir from the sixth century with hundreds of columns, dim lighting and a cool, quiet atmosphere. A good stop in hot or rainy weather.",
+      "de": "Ein riesiges unterirdisches byzantinisches Wasserreservoir aus dem 6. Jahrhundert mit Hunderten Säulen, gedämpftem Licht und kühler, ruhiger Atmosphäre. Ein guter Halt bei Hitze oder Regen.",
+      "ru": "Огромный подземный византийский резервуар VI века с сотнями колонн, приглушённым светом и прохладной тихой атмосферой. Хорошая остановка в жару или дождь.",
+      "tr": "6. yüzyıldan kalma, yüzlerce sütunlu, loş ışıklı, serin ve sakin devasa bir yeraltı Bizans su deposu. Sıcak ya da yağmurlu havada iyi bir durak."
+    },
+    "best_time": {
+      "en": "Early or late in the day to avoid queues.",
+      "de": "Früh oder spät am Tag, um Schlangen zu vermeiden.",
+      "ru": "Рано или поздно днём, чтобы избежать очередей.",
+      "tr": "Kuyruktan kaçınmak için günün erken ya da geç saatleri."
+    },
+    "getting_there": {
+      "en": "Two minutes' walk from Hagia Sophia, Sultanahmet.",
+      "de": "Zwei Gehminuten von der Hagia Sophia in Sultanahmet.",
+      "ru": "Две минуты пешком от Святой Софии, Султанахмет.",
+      "tr": "Sultanahmet'te Ayasofya'dan iki dakikalık yürüyüş."
+    },
+    "entry": {
+      "fee": "paid",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
+        "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
+        "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
+      "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
+      "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "grand-bazaar",
+    "category": "neighborhood",
+    "coords": [
+      41.0107,
+      28.968
+    ],
+    "coords_approx": false,
+    "duration": [
+      1.5,
+      3
+    ],
+    "name": {
+      "en": "Grand Bazaar",
+      "de": "Großer Basar",
+      "ru": "Гранд-базар",
+      "tr": "Kapalıçarşı"
+    },
+    "summary": {
+      "en": "One of the largest covered markets in the world: a maze of vaulted lanes with shops for jewellery, ceramics, leather, textiles and lamps. Expect friendly pressure to buy; browsing is free.",
+      "de": "Einer der größten überdachten Märkte der Welt: ein Labyrinth gewölbter Gassen mit Läden für Schmuck, Keramik, Leder, Textilien und Lampen. Freundlicher Verkaufsdruck gehört dazu; Schauen kostet nichts.",
+      "ru": "Один из крупнейших крытых рынков мира: лабиринт сводчатых проходов с лавками украшений, керамики, кожи, тканей и ламп. Продавцы настойчиво зовут покупать; смотреть можно бесплатно.",
+      "tr": "Dünyanın en büyük kapalı pazarlarından biri: takı, seramik, deri, tekstil ve lamba dükkânlarıyla dolu kubbeli sokaklar labirenti. Alışveriş için nazik bir ısrar olur; gezmek ücretsizdir."
+    },
+    "best_time": {
+      "en": "Morning, on a weekday; closed on Sundays and public holidays – check.",
+      "de": "Vormittags an einem Werktag; sonntags und an Feiertagen geschlossen – prüfen.",
+      "ru": "Утром в будний день; по воскресеньям и праздникам закрыт – уточните.",
+      "tr": "Hafta içi sabah; pazar ve resmî tatillerde kapalıdır, kontrol edin."
+    },
+    "getting_there": {
+      "en": "Tram T1 to Beyazıt–Kapalıçarşı, then a short walk to the gates.",
+      "de": "Straßenbahn T1 bis Beyazıt–Kapalıçarşı, dann ein kurzer Fußweg zu den Toren.",
+      "ru": "Трамвай T1 до остановки Beyazıt–Kapalıçarşı, дальше немного пешком до ворот.",
+      "tr": "T1 tramvayı ile Beyazıt–Kapalıçarşı durağına, oradan kapılara kısa yürüyüş."
+    },
+    "entry": {
+      "fee": "free",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
+        "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
+        "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
+      "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
+      "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "suleymaniye-mosque",
+    "category": "history",
+    "coords": [
+      41.0161,
+      28.9639
+    ],
+    "coords_approx": false,
+    "duration": [
+      1,
+      1.5
+    ],
+    "name": {
+      "en": "Süleymaniye Mosque",
+      "de": "Süleymaniye-Moschee",
+      "ru": "Мечеть Сулеймание",
+      "tr": "Süleymaniye Camii"
+    },
+    "summary": {
+      "en": "The great sixteenth-century mosque by the architect Sinan on one of Istanbul's hills, with a calm courtyard and a terrace overlooking the Golden Horn. Usually less crowded than the Sultanahmet mosques.",
+      "de": "Die große Moschee des Architekten Sinan aus dem 16. Jahrhundert auf einem der Hügel Istanbuls, mit ruhigem Hof und einer Terrasse mit Blick auf das Goldene Horn. Meist weniger überlaufen als die Moscheen in Sultanahmet.",
+      "ru": "Великая мечеть XVI века архитектора Синана на одном из холмов Стамбула со спокойным двором и террасой с видом на Золотой Рог. Обычно здесь меньше людей, чем у мечетей Султанахмета.",
+      "tr": "Mimar Sinan'ın İstanbul'un tepelerinden birinde yaptığı 16. yüzyıl külliyesi; sakin bir avlusu ve Haliç'e bakan bir terası var. Genellikle Sultanahmet camilerinden daha az kalabalıktır."
+    },
+    "best_time": {
+      "en": "Late afternoon for the light over the Golden Horn; avoid prayer times.",
+      "de": "Später Nachmittag für das Licht über dem Goldenen Horn; Gebetszeiten meiden.",
+      "ru": "Ближе к вечеру ради света над Золотым Рогом; избегайте времени молитв.",
+      "tr": "Haliç üzerindeki ışık için öğleden sonra geç saatler; ibadet saatlerinden kaçının."
+    },
+    "getting_there": {
+      "en": "A 15–20 minute walk from the Grand Bazaar, partly uphill; the tram stop Üniversite or Beyazıt is the nearest.",
+      "de": "15–20 Gehminuten vom Großen Basar, teils bergauf; die nächsten Haltestellen sind Üniversite oder Beyazıt.",
+      "ru": "15–20 минут пешком от Гранд-базара, частично в гору; ближайшие остановки – Üniversite или Beyazıt.",
+      "tr": "Kapalıçarşı'dan 15–20 dakikalık, kısmen yokuş bir yürüyüş; en yakın durak Üniversite veya Beyazıt."
+    },
+    "entry": {
+      "fee": "free",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
+        "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
+        "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Mosques are usually reachable by a few steps; shoes come off at the entrance. Step-free access varies – ask on site.",
+      "de": "Moscheen sind meist über einige Stufen erreichbar; Schuhe werden am Eingang ausgezogen. Stufenloser Zugang ist unterschiedlich – vor Ort fragen.",
+      "ru": "К мечетям обычно ведут несколько ступеней; обувь снимают у входа. Доступ без ступеней различается – спросите на месте.",
+      "tr": "Camilere genellikle birkaç basamakla çıkılır; ayakkabılar girişte çıkarılır. Basamaksız erişim değişir; yerinde sorun."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "galata-tower",
+    "category": "history",
+    "coords": [
+      41.0256,
+      28.9741
+    ],
+    "coords_approx": false,
+    "duration": [
+      1,
+      1.5
+    ],
+    "name": {
+      "en": "Galata Tower and Galata district",
+      "de": "Galataturm und Viertel Galata",
+      "ru": "Галатская башня и район Галата",
+      "tr": "Galata Kulesi ve Galata semti"
+    },
+    "summary": {
+      "en": "A medieval stone tower with a viewing gallery above the old Genoese quarter. The surrounding streets have cafés, small shops and street music, and lead down towards the Golden Horn.",
+      "de": "Ein mittelalterlicher Steinturm mit Aussichtsgalerie über dem alten genuesischen Viertel. Die Straßen ringsum haben Cafés, kleine Läden und Straßenmusik und führen hinunter zum Goldenen Horn.",
+      "ru": "Средневековая каменная башня со смотровой галереей над бывшим генуэзским кварталом. На окрестных улицах кафе, небольшие лавки, уличная музыка; они спускаются к Золотому Рогу.",
+      "tr": "Eski Ceneviz mahallesinin üzerinde, seyir galerisi olan ortaçağ taş kulesi. Çevresindeki sokaklarda kafeler, küçük dükkânlar ve sokak müziği var; sokaklar Haliç'e iner."
+    },
+    "best_time": {
+      "en": "Late afternoon to sunset; expect queues at the tower around dusk.",
+      "de": "Später Nachmittag bis Sonnenuntergang; um die Dämmerung ist mit Schlangen am Turm zu rechnen.",
+      "ru": "Ближе к вечеру и на закате; около заката у башни бывают очереди.",
+      "tr": "Öğleden sonra geç saatlerden gün batımına kadar; alacakaranlıkta kulede kuyruk olabilir."
+    },
+    "getting_there": {
+      "en": "Metro M2 to Şişhane, then a short, steep walk; or the historic Tünel funicular from Karaköy.",
+      "de": "Metro M2 bis Şişhane, dann ein kurzer, steiler Fußweg; oder die historische Tünel-Standseilbahn von Karaköy.",
+      "ru": "Метро M2 до Şişhane, затем короткий крутой подъём пешком; или исторический фуникулёр Tünel от Karaköy.",
+      "tr": "M2 metrosu ile Şişhane'ye, oradan kısa ve dik bir yürüyüş; ya da Karaköy'den tarihî Tünel."
+    },
+    "entry": {
+      "fee": "paid",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
+        "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
+        "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Uneven stone paving, slopes and steps are common; wear sturdy shoes. Step-free access is limited – check locally.",
+      "de": "Unebenes Steinpflaster, Steigungen und Stufen sind häufig; festes Schuhwerk tragen. Stufenloser Zugang ist begrenzt – vor Ort prüfen.",
+      "ru": "Часты неровная каменная мостовая, подъёмы и ступени; нужна прочная обувь. Доступ без ступеней ограничен – уточните на месте.",
+      "tr": "Düzensiz taş zemin, yokuş ve basamak yaygındır; sağlam ayakkabı giyin. Basamaksız erişim sınırlıdır; yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "bosphorus-cruise",
+    "category": "activity",
+    "coords": [
+      41.0176,
+      28.9737
+    ],
+    "coords_approx": true,
+    "duration": [
+      1.5,
+      6
+    ],
+    "name": {
+      "en": "Bosphorus ferry or cruise",
+      "de": "Bosporus-Fähre oder -Rundfahrt",
+      "ru": "Паром или круиз по Босфору",
+      "tr": "Boğaz vapuru veya gezisi"
+    },
+    "summary": {
+      "en": "Seeing the city from the water is a highlight: palaces, wooden mansions, fortresses and the two bridges. You can take a short tourist cruise or ride the regular public ferries, which are slower, cheaper and used by locals.",
+      "de": "Die Stadt vom Wasser aus zu sehen, ist ein Höhepunkt: Paläste, hölzerne Villen, Festungen und die beiden Brücken. Sie können eine kurze Touristenfahrt machen oder die regulären öffentlichen Fähren nehmen – langsamer, günstiger und von Einheimischen genutzt.",
+      "ru": "Увидеть город с воды – один из главных моментов: дворцы, деревянные особняки, крепости и два моста. Можно взять короткий туристический круиз или обычные городские паромы: они медленнее, дешевле и ими пользуются местные.",
+      "tr": "Şehri sudan görmek öne çıkan bir deneyimdir: saraylar, ahşap yalılar, kaleler ve iki köprü. Kısa bir turist gezisine çıkabilir ya da yerel halkın kullandığı, daha yavaş ve daha ucuz şehir hatları vapurlarına binebilirsiniz."
+    },
+    "best_time": {
+      "en": "Daytime in clear weather; the evening light is beautiful but it gets cool on deck.",
+      "de": "Tagsüber bei klarem Wetter; das Abendlicht ist schön, an Deck wird es aber kühl.",
+      "ru": "Днём в ясную погоду; вечерний свет красив, но на палубе прохладно.",
+      "tr": "Açık havada gündüz; akşam ışığı güzeldir ama güvertede serinler."
+    },
+    "getting_there": {
+      "en": "Piers at Eminönü and Karaköy are close to the tram T1. Schedules and ticket types change – check locally.",
+      "de": "Die Anleger Eminönü und Karaköy liegen nahe der Straßenbahn T1. Fahrpläne und Tickets ändern sich – vor Ort prüfen.",
+      "ru": "Причалы Eminönü и Karaköy рядом с трамваем T1. Расписание и билеты меняются – уточните на месте.",
+      "tr": "Eminönü ve Karaköy iskeleleri T1 tramvayına yakındır. Seferler ve bilet türleri değişir; yerinde kontrol edin."
+    },
+    "entry": {
+      "fee": "varies",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Access and costs depend on what you choose (entry, tours, activities). Nothing is confirmed here – check locally and compare offers.",
+        "de": "Zugang und Kosten hängen davon ab, was Sie wählen (Eintritt, Touren, Aktivitäten). Nichts ist hier bestätigt – vor Ort prüfen und Angebote vergleichen.",
+        "ru": "Доступ и расходы зависят от выбора (вход, экскурсии, активности). Здесь ничего не подтверждено – уточните на месте и сравните предложения.",
+        "tr": "Erişim ve maliyet seçiminize bağlıdır (giriş, tur, etkinlik). Burada hiçbir şey doğrulanmadı; yerinde kontrol edin ve teklifleri karşılaştırın."
+      }
+    },
+    "accessibility": {
+      "en": "Mixed surfaces with some steps and slopes. Accessibility varies – check locally before you go.",
+      "de": "Gemischte Untergründe mit einigen Stufen und Steigungen. Die Barrierefreiheit ist unterschiedlich – vorher vor Ort prüfen.",
+      "ru": "Покрытие разное, есть ступени и подъёмы. Доступность различается – уточните на месте перед поездкой.",
+      "tr": "Karışık zemin, bazı basamak ve yokuşlar var. Erişilebilirlik değişir; gitmeden önce yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "dolmabahce-palace",
+    "category": "museum",
+    "coords": [
+      41.0392,
+      29.0004
+    ],
+    "coords_approx": false,
+    "duration": [
+      1.5,
+      2.5
+    ],
+    "name": {
+      "en": "Dolmabahçe Palace",
+      "de": "Dolmabahçe-Palast",
+      "ru": "Дворец Долмабахче",
+      "tr": "Dolmabahçe Sarayı"
+    },
+    "summary": {
+      "en": "A nineteenth-century palace on the European shore of the Bosphorus with ornate halls, chandeliers and gardens. Visits are usually in guided groups through set sections.",
+      "de": "Ein Palast des 19. Jahrhunderts am europäischen Bosporusufer mit prunkvollen Sälen, Kronleuchtern und Gärten. Besichtigungen finden meist in geführten Gruppen durch festgelegte Bereiche statt.",
+      "ru": "Дворец XIX века на европейском берегу Босфора с пышными залами, люстрами и садами. Осмотр обычно проходит в составе групп по заданным разделам.",
+      "tr": "Boğaz'ın Avrupa yakasında 19. yüzyıldan kalma; gösterişli salonları, avizeleri ve bahçeleriyle bir saray. Ziyaretler çoğunlukla belirli bölümlerde rehberli gruplarla yapılır."
+    },
+    "best_time": {
+      "en": "Weekday morning; check the weekly closing days.",
+      "de": "Werktags vormittags; wöchentliche Ruhetage prüfen.",
+      "ru": "Утро в будний день; проверьте еженедельные выходные.",
+      "tr": "Hafta içi sabah; haftalık kapalı günleri kontrol edin."
+    },
+    "getting_there": {
+      "en": "Tram T1 to Kabataş, then a short walk along the water.",
+      "de": "Straßenbahn T1 bis Kabataş, dann ein kurzer Spaziergang am Wasser entlang.",
+      "ru": "Трамвай T1 до Kabataş, затем немного пешком вдоль воды.",
+      "tr": "T1 tramvayı ile Kabataş'a, oradan sahil boyunca kısa yürüyüş."
+    },
+    "entry": {
+      "fee": "paid",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "A ticket is required. Price and opening hours are not confirmed here – check the official source before you go.",
+        "de": "Eintrittskarte erforderlich. Preis und Öffnungszeiten sind hier nicht bestätigt – vorher die offizielle Quelle prüfen.",
+        "ru": "Нужен билет. Цена и часы работы здесь не подтверждены – проверьте официальный источник перед поездкой.",
+        "tr": "Bilet gereklidir. Ücret ve çalışma saatleri burada doğrulanmadı; gitmeden önce resmî kaynaktan kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Museums usually offer step-free access to the main areas, but older buildings can have steps or closed sections – check with the venue.",
+      "de": "Museen bieten meist stufenlosen Zugang zu den Hauptbereichen, ältere Gebäude haben aber oft Stufen oder gesperrte Bereiche – beim Haus nachfragen.",
+      "ru": "В музеях обычно есть доступ без ступеней к основным залам, но в старых зданиях бывают ступени и закрытые участки – уточните у музея.",
+      "tr": "Müzelerde ana bölümlere genellikle basamaksız erişim vardır; eski yapılarda basamak veya kapalı bölüm olabilir. Müzeye danışın."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  },
+  {
+    "id": "kadikoy",
+    "category": "neighborhood",
+    "coords": [
+      40.9906,
+      29.0242
+    ],
+    "coords_approx": true,
+    "duration": [
+      2,
+      4
+    ],
+    "name": {
+      "en": "Kadıköy and Moda (Asian side)",
+      "de": "Kadıköy und Moda (asiatische Seite)",
+      "ru": "Кадыкёй и Мода (азиатская сторона)",
+      "tr": "Kadıköy ve Moda (Anadolu Yakası)"
+    },
+    "summary": {
+      "en": "A lively, local-feeling district on the Asian shore: a covered food market, fish restaurants, cafés and bookshops, and a seaside walk in Moda. A relaxed contrast to the old city.",
+      "de": "Ein lebendiger, einheimisch geprägter Stadtteil am asiatischen Ufer: überdachter Lebensmittelmarkt, Fischrestaurants, Cafés, Buchläden und ein Küstenspaziergang in Moda. Ein entspannter Kontrast zur Altstadt.",
+      "ru": "Оживлённый район азиатского берега с местным колоритом: крытый продуктовый рынок, рыбные рестораны, кафе, книжные лавки и прогулка вдоль моря в Моде. Спокойный контраст со Старым городом.",
+      "tr": "Anadolu yakasında canlı, yerel havası olan bir semt: kapalı yiyecek pazarı, balık restoranları, kafeler, kitapçılar ve Moda'da deniz kıyısı yürüyüşü. Eski şehre rahat bir tezat."
+    },
+    "best_time": {
+      "en": "Late morning to evening; the market is busiest at midday and on weekends.",
+      "de": "Spätvormittag bis Abend; der Markt ist mittags und am Wochenende am vollsten.",
+      "ru": "С позднего утра до вечера; рынок многолюднее всего в полдень и по выходным.",
+      "tr": "Öğleye yakın akşama kadar; pazar öğlen ve hafta sonları en kalabalıktır."
+    },
+    "getting_there": {
+      "en": "Public ferry from Eminönü, Karaköy or Beşiktaş to Kadıköy, or the Marmaray rail line. Check current routes.",
+      "de": "Öffentliche Fähre ab Eminönü, Karaköy oder Beşiktaş nach Kadıköy oder die Marmaray-Bahn. Aktuelle Linien prüfen.",
+      "ru": "Городской паром из Eminönü, Karaköy или Beşiktaş в Kadıköy либо поезд Marmaray. Проверьте актуальные маршруты.",
+      "tr": "Eminönü, Karaköy veya Beşiktaş'tan Kadıköy'e şehir hatları vapuru ya da Marmaray. Güncel hatları kontrol edin."
+    },
+    "entry": {
+      "fee": "free",
+      "verified": false,
+      "written": "2026-12",
+      "note": {
+        "en": "Free to visit. Opening hours and any extra fees are not confirmed here – check locally.",
+        "de": "Frei zugänglich. Öffnungszeiten und eventuelle Zusatzkosten sind hier nicht bestätigt – vor Ort prüfen.",
+        "ru": "Вход свободный. Часы работы и возможные дополнительные платежи здесь не подтверждены – уточните на месте.",
+        "tr": "Giriş ücretsizdir. Çalışma saatleri ve olası ek ücretler burada doğrulanmadı; yerinde kontrol edin."
+      }
+    },
+    "accessibility": {
+      "en": "Mostly flat, paved and easy to walk. Check locally for step-free routes and facilities.",
+      "de": "Überwiegend flach, befestigt und leicht begehbar. Stufenlose Wege und Einrichtungen vor Ort prüfen.",
+      "ru": "В основном ровная, мощёная и удобная для прогулок местность. Пути без ступеней и удобства уточните на месте.",
+      "tr": "Çoğunlukla düz, kaplamalı ve yürümesi kolay. Basamaksız güzergâh ve olanakları yerinde kontrol edin."
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
+  }
+]

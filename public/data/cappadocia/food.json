@@ -1,0 +1,103 @@
+[
+  {
+    "id": "testi-kebabi",
+    "local": true,
+    "vegetarian": false,
+    "allergens": [],
+    "name": {
+      "en": "Testi kebab (pottery kebab)",
+      "de": "Testi-Kebab (Krugkebab)",
+      "ru": "Тести-кебаб (кебаб в горшке)",
+      "tr": "Testi kebabı"
+    },
+    "description": {
+      "en": "Meat and vegetables slow-cooked in a sealed clay pot that is cracked open at the table. A Cappadocia speciality; ask whether it needs to be ordered in advance.",
+      "de": "Fleisch und Gemüse, langsam in einem versiegelten Tontopf gegart, der am Tisch aufgeschlagen wird. Eine Spezialität Kappadokiens; fragen Sie, ob man vorbestellen muss.",
+      "ru": "Мясо с овощами, томлёное в запечатанном глиняном горшке, который разбивают у стола. Специалитет Каппадокии; спросите, нужно ли заказывать заранее.",
+      "tr": "Mühürlü bir toprak testide yavaş pişirilen et ve sebze; testi masada kırılır. Kapadokya'ya özgü bir yemek; önceden sipariş gerekip gerekmediğini sorun."
+    }
+  },
+  {
+    "id": "kayseri-manti",
+    "local": true,
+    "vegetarian": false,
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "name": {
+      "en": "Kayseri mantı",
+      "de": "Kayseri-Mantı",
+      "ru": "Кайсери манты",
+      "tr": "Kayseri mantısı"
+    },
+    "description": {
+      "en": "Very small dumplings filled with spiced meat, served with garlic yoghurt and a red pepper sauce. The Kayseri city style is famous across Turkey.",
+      "de": "Sehr kleine Teigtaschen mit gewürzter Fleischfüllung, serviert mit Knoblauchjoghurt und roter Paprikasauce. Die Kayseri-Art ist in der ganzen Türkei berühmt.",
+      "ru": "Очень маленькие пельмени с пряной мясной начинкой, подаются с чесночным йогуртом и соусом из красного перца. Кайсерийский стиль известен по всей Турции.",
+      "tr": "Baharatlı kıymalı çok küçük mantılar; sarımsaklı yoğurt ve kırmızı biber sosuyla servis edilir. Kayseri usulü Türkiye genelinde ünlüdür."
+    }
+  },
+  {
+    "id": "gozleme",
+    "local": false,
+    "vegetarian": true,
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "name": {
+      "en": "Gözleme",
+      "de": "Gözleme",
+      "ru": "Гёзлеме",
+      "tr": "Gözleme"
+    },
+    "description": {
+      "en": "Thin flatbread folded around cheese, spinach or potato and cooked on a griddle, often in village-style cafés. A cheap, filling lunch; choose the filling to suit your diet.",
+      "de": "Dünnes Fladenbrot, um Käse, Spinat oder Kartoffeln gefaltet und auf der Platte gebacken, oft in Cafés im Dorfstil. Ein günstiges, sättigendes Mittagessen; wählen Sie die Füllung passend zu Ihrer Ernährung.",
+      "ru": "Тонкая лепёшка с сыром, шпинатом или картофелем, обжаренная на листе, часто в деревенских кафе. Недорогой сытный обед; выбирайте начинку по своим предпочтениям.",
+      "tr": "Peynir, ıspanak veya patatesle katlanıp sacda pişirilen ince yufka; çoğu kez köy usulü kafelerde. Ucuz ve doyurucu bir öğle yemeği; dolguyu beslenme tarzınıza göre seçin."
+    }
+  },
+  {
+    "id": "mercimek-corbasi",
+    "local": false,
+    "vegetarian": true,
+    "allergens": [
+      "gluten"
+    ],
+    "name": {
+      "en": "Lentil soup (mercimek çorbası)",
+      "de": "Linsensuppe (Mercimek çorbası)",
+      "ru": "Чечевичный суп (мерджимек чорбасы)",
+      "tr": "Mercimek çorbası"
+    },
+    "description": {
+      "en": "A smooth red-lentil soup served with lemon and bread. A warming choice in the cool Cappadocia evenings; many places can make it without meat stock on request.",
+      "de": "Eine cremige Suppe aus roten Linsen mit Zitrone und Brot. Eine wärmende Wahl an den kühlen Abenden in Kappadokien; viele Lokale können sie auf Wunsch ohne Fleischbrühe zubereiten.",
+      "ru": "Нежный суп из красной чечевицы с лимоном и хлебом. Согревающий выбор в прохладные вечера Каппадокии; во многих местах по просьбе готовят без мясного бульона.",
+      "tr": "Limon ve ekmekle servis edilen pürüzsüz kırmızı mercimek çorbası. Kapadokya'nın serin akşamlarında ısıtan bir seçim; birçok yer isteğe göre et suyu olmadan yapabilir."
+    }
+  },
+  {
+    "id": "sutlac",
+    "local": false,
+    "vegetarian": true,
+    "allergens": [
+      "dairy",
+      "gluten"
+    ],
+    "name": {
+      "en": "Sütlaç (rice pudding)",
+      "de": "Sütlaç (Milchreis)",
+      "ru": "Сютлач (рисовый пудинг)",
+      "tr": "Sütlaç"
+    },
+    "description": {
+      "en": "A creamy baked rice pudding with a browned top, served cold. A typical Turkish dessert found in most restaurants; it contains milk.",
+      "de": "Ein cremiger, gebackener Milchreis mit gebräunter Oberfläche, kalt serviert. Ein typisches türkisches Dessert in fast jedem Restaurant; enthält Milch.",
+      "ru": "Сливочный запечённый рисовый пудинг с зарумяненной корочкой, подаётся холодным. Типичный турецкий десерт, есть почти в каждом ресторане; содержит молоко.",
+      "tr": "Üstü kızarmış, kremsi fırın sütlaç; soğuk servis edilir. Hemen her restoranda bulunan tipik bir Türk tatlısı; süt içerir."
+    }
+  }
+]

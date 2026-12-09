@@ -1,0 +1,235 @@
+[
+  {
+    "id": "one-day",
+    "kind": "itinerary",
+    "duration_label": {
+      "en": "One day",
+      "de": "Ein Tag",
+      "ru": "Один день",
+      "tr": "Bir gün"
+    },
+    "title": {
+      "en": "Göreme in One Day",
+      "de": "Göreme an einem Tag",
+      "ru": "Гёреме за один день",
+      "tr": "Bir Günde Göreme"
+    },
+    "summary": {
+      "en": "A compact day around Göreme: dawn viewpoint, rock churches in the morning, a castle view in the afternoon and a valley sunset.",
+      "de": "Ein kompakter Tag rund um Göreme: Aussichtspunkt im Morgengrauen, Felsenkirchen am Vormittag, Burgblick am Nachmittag und Talsonnenuntergang.",
+      "ru": "Компактный день вокруг Гёреме: рассветная смотровая площадка, скальные церкви утром, вид с крепости днём и закат в долине.",
+      "tr": "Göreme çevresinde derli toplu bir gün: şafak manzarası, sabah kaya kiliseleri, öğleden sonra kale manzarası ve vadide gün batımı."
+    },
+    "tips": {
+      "en": "Cappadocia is spread out; a rental car, tour or taxis save time. Sturdy shoes help.",
+      "de": "Kappadokien ist weitläufig; ein Mietwagen, eine Tour oder Taxis sparen Zeit. Festes Schuhwerk hilft.",
+      "ru": "Каппадокия растянута; арендованная машина, тур или такси экономят время. Пригодится прочная обувь.",
+      "tr": "Kapadokya geniş bir alana yayılır; kiralık araç, tur veya taksi zaman kazandırır. Sağlam ayakkabı yardımcı olur."
+    },
+    "stops": [
+      {
+        "place": "goreme-town",
+        "note": {
+          "en": "Watch the sky at dawn, then breakfast in town.",
+          "de": "Beim Morgengrauen den Himmel beobachten, danach Frühstück im Ort.",
+          "ru": "Понаблюдайте за небом на рассвете, затем завтрак в городе.",
+          "tr": "Şafakta gökyüzünü izleyin, sonra kasabada kahvaltı."
+        }
+      },
+      {
+        "place": "goreme-open-air-museum",
+        "note": {
+          "en": "Rock churches before the groups arrive.",
+          "de": "Felsenkirchen, bevor die Gruppen kommen.",
+          "ru": "Скальные церкви до приезда групп.",
+          "tr": "Gruplar gelmeden kaya kiliseleri."
+        }
+      },
+      {
+        "place": "uchisar-castle",
+        "note": {
+          "en": "Climb for wide views in the afternoon.",
+          "de": "Am Nachmittag für weite Ausblicke hinaufsteigen.",
+          "ru": "Поднимитесь во второй половине дня ради широких видов.",
+          "tr": "Öğleden sonra geniş manzara için tırmanın."
+        }
+      },
+      {
+        "place": "rose-valley",
+        "note": {
+          "en": "A short walk at sunset; take water.",
+          "de": "Ein kurzer Spaziergang zum Sonnenuntergang; Wasser mitnehmen.",
+          "ru": "Короткая прогулка на закате; возьмите воду.",
+          "tr": "Gün batımında kısa bir yürüyüş; su alın."
+        }
+      }
+    ]
+  },
+  {
+    "id": "three-days",
+    "kind": "itinerary",
+    "duration_label": {
+      "en": "3 days",
+      "de": "3 Tage",
+      "ru": "3 дня",
+      "tr": "3 gün"
+    },
+    "title": {
+      "en": "Cappadocia in Three Days",
+      "de": "Kappadokien in drei Tagen",
+      "ru": "Каппадокия за три дня",
+      "tr": "Üç Günde Kapadokya"
+    },
+    "summary": {
+      "en": "Day one around Göreme, day two for the underground city and the Ihlara Valley in the south, day three for Zelve, Avanos and a valley hike.",
+      "de": "Tag eins rund um Göreme, Tag zwei für die unterirdische Stadt und das Ihlara-Tal im Süden, Tag drei für Zelve, Avanos und eine Talwanderung.",
+      "ru": "День первый вокруг Гёреме, второй – подземный город и долина Ихлара на юге, третий – Зельве, Аванос и прогулка по долине.",
+      "tr": "Birinci gün Göreme çevresi, ikinci gün güneyde yeraltı şehri ve Ihlara Vadisi, üçüncü gün Zelve, Avanos ve bir vadi yürüyüşü."
+    },
+    "tips": {
+      "en": "Keep a spare morning for a balloon flight in case of cancellation. Day two is long; leave early.",
+      "de": "Halten Sie einen freien Vormittag für eine Ballonfahrt bereit, falls sie abgesagt wird. Tag zwei ist lang; starten Sie früh.",
+      "ru": "Оставьте свободное утро для полёта на шаре на случай отмены. Второй день длинный; выезжайте рано.",
+      "tr": "İptal olursa diye balon uçuşu için boş bir sabah bırakın. İkinci gün uzundur; erken çıkın."
+    },
+    "stops": [
+      {
+        "place": "hot-air-balloon",
+        "note": {
+          "en": "Dawn flight if the weather allows.",
+          "de": "Frühflug, wenn das Wetter es erlaubt.",
+          "ru": "Рассветный полёт, если позволит погода.",
+          "tr": "Hava uygunsa şafak uçuşu."
+        },
+        "day": 1
+      },
+      {
+        "place": "goreme-open-air-museum",
+        "note": {
+          "en": "Rock churches after breakfast.",
+          "de": "Felsenkirchen nach dem Frühstück.",
+          "ru": "Скальные церкви после завтрака.",
+          "tr": "Kahvaltıdan sonra kaya kiliseleri."
+        },
+        "day": 1
+      },
+      {
+        "place": "uchisar-castle",
+        "note": {
+          "en": "Afternoon views from the rock.",
+          "de": "Nachmittagsblick vom Felsen.",
+          "ru": "Виды со скалы днём.",
+          "tr": "Öğleden sonra kayadan manzara."
+        },
+        "day": 1
+      },
+      {
+        "place": "derinkuyu",
+        "note": {
+          "en": "Go underground early.",
+          "de": "Früh in den Untergrund.",
+          "ru": "Спуститесь под землю пораньше.",
+          "tr": "Yeraltına erken inin."
+        },
+        "day": 2
+      },
+      {
+        "place": "ihlara-valley",
+        "note": {
+          "en": "Walk part of the canyon in the shade.",
+          "de": "Einen Teil der Schlucht im Schatten wandern.",
+          "ru": "Пройдите часть каньона в тени.",
+          "tr": "Kanyonun bir bölümünü gölgede yürüyün."
+        },
+        "day": 2
+      },
+      {
+        "place": "zelve-open-air-museum",
+        "note": {
+          "en": "Cave village in three valleys.",
+          "de": "Höhlendorf in drei Tälern.",
+          "ru": "Пещерная деревня в трёх долинах.",
+          "tr": "Üç vadide mağara köyü."
+        },
+        "day": 3
+      },
+      {
+        "place": "pasabagi",
+        "note": {
+          "en": "Fairy chimneys on the way.",
+          "de": "Feenkamine am Weg.",
+          "ru": "«Камины фей» по дороге.",
+          "tr": "Yol üzerinde peribacaları."
+        },
+        "day": 3
+      },
+      {
+        "place": "avanos",
+        "note": {
+          "en": "Pottery workshops by the river.",
+          "de": "Töpferwerkstätten am Fluss.",
+          "ru": "Гончарные мастерские у реки.",
+          "tr": "Nehir kıyısında çömlek atölyeleri."
+        },
+        "day": 3
+      }
+    ]
+  },
+  {
+    "id": "valleys",
+    "kind": "nature",
+    "duration_label": {
+      "en": "Half day",
+      "de": "Halber Tag",
+      "ru": "Полдня",
+      "tr": "Yarım gün"
+    },
+    "title": {
+      "en": "Valley Walks",
+      "de": "Talwanderungen",
+      "ru": "Прогулки по долинам",
+      "tr": "Vadi Yürüyüşleri"
+    },
+    "summary": {
+      "en": "A nature-focused half day on foot through the valleys near Göreme, ending with the sunset light on the rock.",
+      "de": "Ein naturnaher halber Tag zu Fuß durch die Täler bei Göreme, der mit dem Abendlicht auf dem Fels endet.",
+      "ru": "Полдня на природе пешком по долинам близ Гёреме с финалом в закатном свете на скалах.",
+      "tr": "Göreme yakınındaki vadilerde yürüyerek doğa odaklı yarım gün; kayalardaki gün batımı ışığıyla biter."
+    },
+    "tips": {
+      "en": "Carry water, sun protection and a map or offline track. Trails can be steep and slippery after rain.",
+      "de": "Wasser, Sonnenschutz und eine Karte oder einen Offline-Track mitnehmen. Wege können steil und nach Regen rutschig sein.",
+      "ru": "Возьмите воду, защиту от солнца и карту или офлайн-трек. После дождя тропы могут быть крутыми и скользкими.",
+      "tr": "Su, güneş koruması ve harita ya da çevrimdışı iz alın. Yağmurdan sonra yollar dik ve kaygan olabilir."
+    },
+    "stops": [
+      {
+        "place": "rose-valley",
+        "note": {
+          "en": "Walk the trail through rose-coloured rock.",
+          "de": "Den Weg durch rosafarbenes Gestein gehen.",
+          "ru": "Пройдите по тропе среди розовых скал.",
+          "tr": "Pembe kayalar arasında yürüyün."
+        }
+      },
+      {
+        "place": "pasabagi",
+        "note": {
+          "en": "Fairy chimneys and hermit rooms.",
+          "de": "Feenkamine und Eremitenzellen.",
+          "ru": "«Камины фей» и кельи отшельников.",
+          "tr": "Peribacaları ve keşiş odaları."
+        }
+      },
+      {
+        "place": "goreme-town",
+        "note": {
+          "en": "Finish with tea and a sunset view.",
+          "de": "Zum Abschluss Tee und Sonnenuntergangsblick.",
+          "ru": "Завершите чаем и видом на закат.",
+          "tr": "Çay ve gün batımı manzarasıyla bitirin."
+        }
+      }
+    ]
+  }
+]

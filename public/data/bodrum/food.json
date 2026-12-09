@@ -1,0 +1,97 @@
+[
+  {
+    "id": "otlar",
+    "local": true,
+    "vegetarian": true,
+    "allergens": [],
+    "name": {
+      "en": "Aegean wild greens (otlar)",
+      "de": "Wilde Gemüse der Ägäis (Otlar)",
+      "ru": "Эгейская дикая зелень (отлар)",
+      "tr": "Ege otları"
+    },
+    "description": {
+      "en": "Cooked or boiled wild greens dressed with olive oil and lemon, a staple of Aegean cooking. Served warm or cold as a starter; ask which greens are in season.",
+      "de": "Gekochte oder gedünstete Wildkräuter mit Olivenöl und Zitrone, ein Grundnahrungsmittel der ägäischen Küche. Warm oder kalt als Vorspeise; fragen Sie, welche Kräuter gerade Saison haben.",
+      "ru": "Отварная или тушёная дикая зелень с оливковым маслом и лимоном – основа эгейской кухни. Подаётся тёплой или холодной как закуска; спросите, какая зелень сейчас в сезоне.",
+      "tr": "Zeytinyağı ve limonla tatlandırılmış haşlanmış ya da pişmiş yabani otlar; Ege mutfağının temelidir. Meze olarak sıcak ya da soğuk servis edilir; mevsimindeki otları sorun."
+    }
+  },
+  {
+    "id": "grilled-fish",
+    "local": false,
+    "vegetarian": false,
+    "allergens": [
+      "fish"
+    ],
+    "name": {
+      "en": "Grilled sea fish",
+      "de": "Gegrillter Meeresfisch",
+      "ru": "Рыба на гриле",
+      "tr": "Izgara deniz balığı"
+    },
+    "description": {
+      "en": "Sea bass, sea bream and other local fish are grilled and often sold by weight. Ask the price per kilogram and the final weight before ordering, and check the fish looks fresh.",
+      "de": "Wolfsbarsch, Dorade und andere lokale Fische werden gegrillt und oft nach Gewicht verkauft. Fragen Sie vor dem Bestellen nach Kilopreis und Endgewicht und achten Sie auf frisches Aussehen.",
+      "ru": "Сибас, дорада и другая местная рыба жарится на гриле и часто продаётся на вес. Перед заказом спросите цену за килограмм и итоговый вес и убедитесь, что рыба выглядит свежей.",
+      "tr": "Levrek, çipura ve diğer yerel balıklar ızgarada pişirilir ve çoğu kez kiloyla satılır. Sipariş vermeden önce kilo fiyatını ve nihai ağırlığı sorun, balığın taze göründüğünden emin olun."
+    }
+  },
+  {
+    "id": "midye-dolma",
+    "local": false,
+    "vegetarian": false,
+    "allergens": [],
+    "name": {
+      "en": "Stuffed mussels (midye dolma)",
+      "de": "Gefüllte Muscheln (Midye dolma)",
+      "ru": "Фаршированные мидии (мидье долма)",
+      "tr": "Midye dolma"
+    },
+    "description": {
+      "en": "Mussels filled with spiced rice, served with lemon, sold in restaurants and from street vendors. Eat only from busy, clean stands and only fresh ones, as shellfish can cause stomach upsets.",
+      "de": "Muscheln mit gewürztem Reis gefüllt, mit Zitrone serviert, in Restaurants und bei Straßenhändlern erhältlich. Nur an belebten, sauberen Ständen und nur frische essen, da Schalentiere Magenprobleme verursachen können.",
+      "ru": "Мидии с пряным рисом, подаются с лимоном; продаются в ресторанах и у уличных торговцев. Ешьте только в людных чистых местах и только свежие: моллюски могут вызвать расстройство желудка.",
+      "tr": "Baharatlı pilavla doldurulmuş, limonla servis edilen midyeler; restoranlarda ve seyyar satıcılarda satılır. Yalnızca kalabalık ve temiz yerlerde, taze olanları yiyin; deniz ürünleri mide rahatsızlığına yol açabilir."
+    }
+  },
+  {
+    "id": "mandalina",
+    "local": true,
+    "vegetarian": true,
+    "allergens": [],
+    "name": {
+      "en": "Bodrum mandarins",
+      "de": "Bodrum-Mandarinen",
+      "ru": "Мандарины Бодрума",
+      "tr": "Bodrum mandalinası"
+    },
+    "description": {
+      "en": "The peninsula is known for its small, sweet mandarins, sold fresh in autumn and winter. A simple, local snack and an easy souvenir to taste on the spot.",
+      "de": "Die Halbinsel ist für ihre kleinen, süßen Mandarinen bekannt, die im Herbst und Winter frisch verkauft werden. Ein einfacher lokaler Snack, den man am besten gleich vor Ort probiert.",
+      "ru": "Полуостров известен мелкими сладкими мандаринами, их свежими продают осенью и зимой. Простая местная закуска, которую лучше попробовать на месте.",
+      "tr": "Yarımada, sonbahar ve kışın taze satılan küçük, tatlı mandalinalarıyla bilinir. Basit, yerel bir atıştırmalık; yerinde tatmak en iyisidir."
+    }
+  },
+  {
+    "id": "meze",
+    "local": false,
+    "vegetarian": true,
+    "allergens": [
+      "sesame",
+      "dairy"
+    ],
+    "name": {
+      "en": "Meze plate",
+      "de": "Meze-Teller",
+      "ru": "Тарелка мезе",
+      "tr": "Meze tabağı"
+    },
+    "description": {
+      "en": "A selection of small cold dishes such as eggplant, yoghurt with garlic, white cheese and olive-oil vegetables. Many are vegetarian; ask which dishes contain nuts, sesame or dairy.",
+      "de": "Eine Auswahl kleiner kalter Gerichte wie Auberginen, Joghurt mit Knoblauch, Weißkäse und Gemüse in Olivenöl. Viele sind vegetarisch; fragen Sie, welche Gerichte Nüsse, Sesam oder Milchprodukte enthalten.",
+      "ru": "Набор небольших холодных блюд: баклажаны, йогурт с чесноком, белый сыр, овощи в оливковом масле. Многие вегетарианские; спросите, в каких есть орехи, кунжут или молочные продукты.",
+      "tr": "Patlıcan, sarımsaklı yoğurt, beyaz peynir ve zeytinyağlı sebzeler gibi küçük soğuk yemeklerden oluşan bir seçki. Çoğu vejetaryendir; hangilerinde kuruyemiş, susam veya süt ürünü olduğunu sorun."
+    }
+  }
+]

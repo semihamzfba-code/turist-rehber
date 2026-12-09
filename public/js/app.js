@@ -2,6 +2,7 @@ import { initLang, setLang, getLang, applyStatic, t } from './i18n.js';
 import { startRouter } from './router.js';
 import { esc } from './util.js';
 import * as prefs from './lib/prefs.js';
+import { onCityChange } from './data.js';
 
 const views = {
   home: () => import('./views/home.js'),
@@ -79,6 +80,7 @@ async function boot() {
     document.getElementById('announcer').textContent = t('a11y.updated');
     render(current, { focus: false });
   });
+  onCityChange(() => render(current, { focus: false }));
   startRouter((r) => render(r));
   if ('serviceWorker' in navigator && location.protocol !== 'file:' && !window.Capacitor?.isNativePlatform?.()) {
     navigator.serviceWorker.register('sw.js').catch(() => { /* offline support is optional */ });

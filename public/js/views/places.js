@@ -1,5 +1,5 @@
 import { esc, loc, formatDuration, osmLink } from '../util.js';
-import { defaultCity, loadCityFile } from '../data.js';
+import { defaultCity, loadCityFile, loadAllPlaces, setCity } from '../data.js';
 import { isFav, inRoute, toggleFav, toggleRoute } from '../lib/store.js';
 import { isSponsored, sortSponsored, partnerUrl } from '../lib/sponsor.js';
 
@@ -7,9 +7,16 @@ const CATS = ['history', 'nature', 'beach', 'museum', 'neighborhood', 'town', 'a
 
 export async function render(el, route, ctx) {
   const city = await defaultCity();
+  if (route.name === 'place') {
+    // A saved place may belong to another city: switch to that city (quietly) so map links work.
+    const all = await loadAllPlaces();
+    if (ctx.stale()) return;
+    const hit = all.find((x) => x.id === route.params[0]);
+    if (hit && hit.city !== city) setCity(hit.city, { silent: true });
+    return detail(el, all, route.params[0], ctx);
+  }
   const places = await loadCityFile(city, 'places');
   if (ctx.stale()) return;
-  if (route.name === 'place') return detail(el, places, route.params[0], ctx);
   return list(el, places, ctx);
 }
 

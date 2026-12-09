@@ -1,0 +1,64 @@
+[
+  {
+    "id": "before",
+    "icon": "🔎",
+    "verify": true,
+    "title": {
+      "en": "Before you pay",
+      "de": "Bevor Sie zahlen",
+      "ru": "Прежде чем платить",
+      "tr": "Ödemeden önce"
+    },
+    "body": {
+      "en": "• Ask the price first – for drinks, fish, taxis without a meter, boat trips and anything without a price list.\n• Compare two or three places. Prices in main squares, harbours and next to big sights are usually higher than a few streets away.\n• Check a supermarket shelf price for water, soft drinks and snacks; cafés and kiosks always add a margin, but a very large gap is a warning sign.\n• Look at the menu: printed prices with VAT included are normal. Be wary of menus without prices.\n• Fish and some specials are priced by weight – ask for the price per kilo and have it weighed.",
+      "de": "• Fragen Sie zuerst nach dem Preis – bei Getränken, Fisch, Taxis ohne Taxameter, Bootsfahrten und allem ohne Preisliste.\n• Vergleichen Sie zwei oder drei Orte. Die Preise an Hauptplätzen, Häfen und direkt an großen Sehenswürdigkeiten sind meist höher als ein paar Straßen weiter.\n• Prüfen Sie den Regalpreis im Supermarkt für Wasser, Softdrinks und Snacks; Cafés und Kioske schlagen immer etwas auf, aber ein sehr großer Abstand ist ein Warnzeichen.\n• Schauen Sie auf die Karte: gedruckte Preise inklusive Mehrwertsteuer sind normal. Seien Sie bei Karten ohne Preise misstrauisch.\n• Fisch und manche Spezialitäten werden nach Gewicht berechnet – fragen Sie nach dem Kilopreis und lassen Sie wiegen.",
+      "ru": "• Сначала спросите цену – на напитки, рыбу, такси без счётчика, лодочные прогулки и всё, где нет прайса.\n• Сравните два-три места. Цены на главных площадях, в гаванях и рядом с крупными достопримечательностями обычно выше, чем в нескольких улицах оттуда.\n• Посмотрите цену на полке супермаркета на воду, напитки и закуски; кафе и киоски всегда делают наценку, но очень большая разница – тревожный знак.\n• Смотрите меню: печатные цены с НДС – норма. Остерегайтесь меню без цен.\n• Рыбу и некоторые блюда продают на вес – спросите цену за килограмм и попросите взвесить.",
+      "tr": "• Önce fiyatı sorun: içecekler, balık, taksimetresiz taksi, tekne turları ve fiyat listesi olmayan her şey için.\n• İki üç yeri karşılaştırın. Ana meydanlardaki, limanlardaki ve büyük yerlerin yanındaki fiyatlar genelde birkaç sokak ötesinden yüksektir.\n• Su, meşrubat ve atıştırmalıkların market raf fiyatına bakın; kafeler ve büfeler her zaman kâr ekler, ama çok büyük fark uyarı işaretidir.\n• Menüye bakın: KDV dâhil basılı fiyatlar normaldir. Fiyatsız menülerden şüphelenin.\n• Balık ve bazı özel yemekler gramajla fiyatlanır; kilo fiyatını sorun ve tartılmasını isteyin."
+    }
+  },
+  {
+    "id": "flags",
+    "icon": "🚩",
+    "verify": true,
+    "title": {
+      "en": "Warning signs",
+      "de": "Warnzeichen",
+      "ru": "Тревожные признаки",
+      "tr": "Uyarı işaretleri"
+    },
+    "body": {
+      "en": "• A price that changes when you are ready to pay.\n• “Special” or “tourist” prices that are not written down.\n• Pressure to decide quickly, or a bill with items you did not order.\n• Cash-only demands with no receipt for big amounts.\nWhat to do: stay calm, ask for an itemised bill, pay only what you ordered, and walk away if you feel pressured. For serious disputes, ask for help from the tourism police or your hotel.",
+      "de": "• Ein Preis, der sich ändert, wenn Sie zahlen wollen.\n• „Spezial“- oder „Touristen“-Preise, die nirgends angeschrieben sind.\n• Druck, schnell zu entscheiden, oder eine Rechnung mit Posten, die Sie nicht bestellt haben.\n• Forderung nach Barzahlung ohne Beleg bei großen Beträgen.\nWas tun: ruhig bleiben, eine detaillierte Rechnung verlangen, nur Bestelltes zahlen und weggehen, wenn Sie sich bedrängt fühlen. Bei ernsten Streitfällen bitten Sie die Touristenpolizei oder Ihr Hotel um Hilfe.",
+      "ru": "• Цена, которая меняется, когда вы готовы платить.\n• «Особые» или «туристические» цены, которые нигде не написаны.\n• Давление с требованием решить быстро или счёт с позициями, которые вы не заказывали.\n• Требование платить только наличными без чека за крупные суммы.\nЧто делать: сохраняйте спокойствие, попросите подробный счёт, платите только за заказанное и уходите, если на вас давят. При серьёзных спорах обратитесь за помощью в туристическую полицию или в отель.",
+      "tr": "• Ödemeye hazır olduğunuzda değişen fiyat.\n• Yazılı olmayan “özel” veya “turist” fiyatları.\n• Hızlı karar vermeniz için baskı veya sipariş etmediğiniz kalemlerin olduğu hesap.\n• Büyük tutarlarda fişsiz, yalnızca nakit talebi.\nNe yapmalı: sakin kalın, kalem kalem hesap isteyin, yalnızca sipariş ettiğinizi ödeyin, baskı hissederseniz uzaklaşın. Ciddi anlaşmazlıklarda turizm polisinden veya otelinizden yardım isteyin."
+    }
+  },
+  {
+    "id": "fixed",
+    "icon": "🚌",
+    "verify": true,
+    "title": {
+      "en": "Prices that are regulated",
+      "de": "Regulierte Preise",
+      "ru": "Регулируемые цены",
+      "tr": "Düzenlenmiş fiyatlar"
+    },
+    "body": {
+      "en": "Metered taxi fares and public transport fares follow official tariffs, so you can check them rather than haggle: use the city's transport card or app for public transport, and insist on the meter in taxis. Museum and ancient site tickets have posted prices at the ticket office.",
+      "de": "Taxameter- und Nahverkehrstarife folgen amtlichen Tarifen, Sie können sie also prüfen statt zu feilschen: Nutzen Sie für den Nahverkehr die Karte oder App der Stadt und bestehen Sie im Taxi auf dem Taxameter. Eintrittskarten für Museen und antike Stätten haben ausgehängte Preise an der Kasse.",
+      "ru": "Тарифы такси по счётчику и общественного транспорта устанавливаются официально, поэтому их можно проверить, а не торговаться: для транспорта используйте карту или приложение города, а в такси требуйте включить счётчик. Цены на билеты в музеи и на античные объекты указаны у кассы.",
+      "tr": "Taksimetre ve toplu taşıma ücretleri resmî tarifeye bağlıdır; pazarlık etmek yerine kontrol edebilirsiniz: toplu taşıma için şehrin kartını veya uygulamasını kullanın, takside taksimetre açtırın. Müze ve ören yeri biletlerinin fiyatları gişede asılıdır."
+    },
+    "links": [
+      {
+        "label": {
+          "en": "AntalyaKart (official)",
+          "de": "AntalyaKart (offiziell)",
+          "ru": "AntalyaKart (официальный сайт)",
+          "tr": "AntalyaKart (resmî)"
+        },
+        "url": "https://www.antalyakart.com.tr"
+      }
+    ]
+  }
+]

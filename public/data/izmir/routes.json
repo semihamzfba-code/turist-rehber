@@ -1,0 +1,204 @@
+[
+  {
+    "id": "one-day",
+    "kind": "itinerary",
+    "duration_label": {
+      "en": "One day",
+      "de": "Ein Tag",
+      "ru": "Один день",
+      "tr": "Bir gün"
+    },
+    "title": {
+      "en": "Ephesus in One Day",
+      "de": "Ephesos an einem Tag",
+      "ru": "Эфес за один день",
+      "tr": "Bir Günde Efes"
+    },
+    "summary": {
+      "en": "The essential day trip from İzmir or Selçuk: ancient Ephesus early, the House of the Virgin Mary, then Selçuk and the Basilica of St John.",
+      "de": "Der klassische Tagesausflug ab İzmir oder Selçuk: früh das antike Ephesos, das Haus der Jungfrau Maria, dann Selçuk und die Johannesbasilika.",
+      "ru": "Главная однодневная поездка из Измира или Сельчука: древний Эфес рано утром, дом Девы Марии, затем Сельчук и базилика св. Иоанна.",
+      "tr": "İzmir veya Selçuk'tan temel günübirlik gezi: sabah erken antik Efes, Meryem Ana Evi, sonra Selçuk ve St. Jean Bazilikası."
+    },
+    "tips": {
+      "en": "Wear a hat and comfortable shoes; the marble is slippery and there is little shade.",
+      "de": "Hut und bequeme Schuhe tragen; der Marmor ist rutschig und es gibt wenig Schatten.",
+      "ru": "Наденьте шляпу и удобную обувь; мрамор скользкий, тени мало.",
+      "tr": "Şapka ve rahat ayakkabı giyin; mermer kaygandır, gölge azdır."
+    },
+    "stops": [
+      {
+        "place": "ephesus",
+        "note": {
+          "en": "Start at opening to beat the heat and the crowds.",
+          "de": "Zur Öffnung beginnen, um Hitze und Gedränge zu entgehen.",
+          "ru": "Начните к открытию, чтобы избежать жары и толп.",
+          "tr": "Isı ve kalabalıktan kaçınmak için açılışta başlayın."
+        }
+      },
+      {
+        "place": "house-of-virgin-mary",
+        "note": {
+          "en": "A quiet pause in the hills.",
+          "de": "Eine ruhige Pause in den Hügeln.",
+          "ru": "Тихая остановка в холмах.",
+          "tr": "Tepelerde sakin bir mola."
+        }
+      },
+      {
+        "place": "temple-of-artemis",
+        "note": {
+          "en": "A quick look at the column.",
+          "de": "Ein kurzer Blick auf die Säule.",
+          "ru": "Быстрый взгляд на колонну.",
+          "tr": "Sütuna hızlı bir bakış."
+        }
+      },
+      {
+        "place": "basilica-st-john",
+        "note": {
+          "en": "End on the hill with a view of the plain.",
+          "de": "Auf dem Hügel mit Blick auf die Ebene ausklingen lassen.",
+          "ru": "Завершите на холме с видом на равнину.",
+          "tr": "Ovaya bakan tepede bitirin."
+        }
+      }
+    ]
+  },
+  {
+    "id": "izmir-city",
+    "kind": "itinerary",
+    "duration_label": {
+      "en": "1 day",
+      "de": "1 Tag",
+      "ru": "1 день",
+      "tr": "1 gün"
+    },
+    "title": {
+      "en": "İzmir City Day",
+      "de": "Ein Tag in İzmir",
+      "ru": "Один день в Измире",
+      "tr": "İzmir'de Bir Gün"
+    },
+    "summary": {
+      "en": "The bazaar and the Agora in the morning, the Asansör and Konak around midday, then a sunset walk on the Kordon.",
+      "de": "Basar und Agora am Vormittag, Asansör und Konak um die Mittagszeit, dann ein Sonnenuntergangsspaziergang am Kordon.",
+      "ru": "Базар и агора утром, Асансёр и Конак около полудня, затем закатная прогулка по Кордону.",
+      "tr": "Sabah çarşı ve Agora, öğle civarı Asansör ve Konak, sonra Kordon'da gün batımı yürüyüşü."
+    },
+    "tips": {
+      "en": "The city is hilly and hot in summer; use the metro, tram and ferries.",
+      "de": "Die Stadt ist hügelig und im Sommer heiß; nutzen Sie Metro, Straßenbahn und Fähren.",
+      "ru": "Город холмистый и летом жаркий; пользуйтесь метро, трамваем и паромами.",
+      "tr": "Şehir engebelidir ve yazın sıcaktır; metro, tramvay ve vapurları kullanın."
+    },
+    "stops": [
+      {
+        "place": "izmir-agora",
+        "note": {
+          "en": "A quiet start among the arcades.",
+          "de": "Ein ruhiger Start zwischen den Arkaden.",
+          "ru": "Тихое начало среди аркад.",
+          "tr": "Arkadlar arasında sakin bir başlangıç."
+        }
+      },
+      {
+        "place": "kemeralti",
+        "note": {
+          "en": "Wander the bazaar and have a snack.",
+          "de": "Durch den Basar schlendern und etwas essen.",
+          "ru": "Побродите по базару и перекусите.",
+          "tr": "Çarşıda gezin, bir şeyler atıştırın."
+        }
+      },
+      {
+        "place": "asansor-konak",
+        "note": {
+          "en": "Ride up for the view.",
+          "de": "Hinauffahren für die Aussicht.",
+          "ru": "Поднимитесь ради вида.",
+          "tr": "Manzara için yukarı çıkın."
+        }
+      },
+      {
+        "place": "izmir-kordon",
+        "note": {
+          "en": "Finish at the waterfront.",
+          "de": "Am Wasser ausklingen lassen.",
+          "ru": "Завершите на набережной.",
+          "tr": "Sahilde bitirin."
+        }
+      }
+    ]
+  },
+  {
+    "id": "coast-weekend",
+    "kind": "itinerary",
+    "duration_label": {
+      "en": "2 days",
+      "de": "2 Tage",
+      "ru": "2 дня",
+      "tr": "2 gün"
+    },
+    "title": {
+      "en": "Weekend: Ephesus and the Aegean Coast",
+      "de": "Wochenende: Ephesos und die Ägäisküste",
+      "ru": "Выходные: Эфес и эгейское побережье",
+      "tr": "Hafta Sonu: Efes ve Ege Kıyısı"
+    },
+    "summary": {
+      "en": "A day of ancient sites around Selçuk and Şirince, then a day on the Çeşme and Alaçatı coast.",
+      "de": "Ein Tag antike Stätten rund um Selçuk und Şirince, dann ein Tag an der Küste von Çeşme und Alaçatı.",
+      "ru": "День древних памятников вокруг Сельчука и Ширинджe, затем день на побережье Чешме и Алачатъ.",
+      "tr": "Selçuk ve Şirince çevresinde antik yerlerle bir gün, sonra Çeşme ve Alaçatı kıyısında bir gün."
+    },
+    "tips": {
+      "en": "Check coach times between İzmir and Çeşme; the last return can be early.",
+      "de": "Prüfen Sie die Busfahrzeiten zwischen İzmir und Çeşme; die letzte Rückfahrt kann früh sein.",
+      "ru": "Проверьте расписание автобусов между Измиром и Чешме; последний обратный рейс может быть ранним.",
+      "tr": "İzmir–Çeşme otobüs saatlerini kontrol edin; son dönüş erken olabilir."
+    },
+    "stops": [
+      {
+        "place": "ephesus",
+        "note": {
+          "en": "Morning at the ancient city.",
+          "de": "Vormittags in der antiken Stadt.",
+          "ru": "Утро в древнем городе.",
+          "tr": "Sabah antik kentte."
+        },
+        "day": 1
+      },
+      {
+        "place": "basilica-st-john",
+        "note": {
+          "en": "Afternoon in Selçuk.",
+          "de": "Nachmittags in Selçuk.",
+          "ru": "День в Сельчуке.",
+          "tr": "Öğleden sonra Selçuk'ta."
+        },
+        "day": 1
+      },
+      {
+        "place": "sirince",
+        "note": {
+          "en": "Evening in the hill village.",
+          "de": "Abend im Bergdorf.",
+          "ru": "Вечер в горной деревне.",
+          "tr": "Akşam dağ köyünde."
+        },
+        "day": 1
+      },
+      {
+        "place": "cesme",
+        "note": {
+          "en": "A day on the peninsula.",
+          "de": "Ein Tag auf der Halbinsel.",
+          "ru": "День на полуострове.",
+          "tr": "Yarımadada bir gün."
+        },
+        "day": 2
+      }
+    ]
+  }
+]
