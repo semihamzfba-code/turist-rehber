@@ -1,6 +1,7 @@
 import { esc, loc, formatDuration, osmLink } from '../util.js';
 import { defaultCity, loadCityFile } from '../data.js';
 import { isFav, inRoute, toggleFav, toggleRoute } from '../lib/store.js';
+import { isSponsored, sortSponsored, partnerUrl } from '../lib/sponsor.js';
 
 const CATS = ['history', 'nature', 'beach', 'museum', 'neighborhood', 'town', 'activity'];
 
@@ -15,7 +16,7 @@ export async function render(el, route, ctx) {
 function list(el, places, { lang, t }) {
   let cat = 'all';
   const draw = () => {
-    const shown = places.filter((p) => cat === 'all' || p.category === cat);
+    const shown = sortSponsored(places.filter((p) => cat === 'all' || p.category === cat));
     el.innerHTML = `
       <h1>${esc(t('places.title'))}</h1>
       <div class="chips" role="group" aria-label="${esc(t('common.categories'))}">
@@ -23,7 +24,7 @@ function list(el, places, { lang, t }) {
       </div>
       <div>${shown.map((p) => `
         <a class="card" href="#/place/${esc(p.id)}">
-          <span class="badge">${esc(t('category.' + p.category))}</span>
+          ${isSponsored(p) ? `<span class="badge sponsor">${esc(t('sponsor.label'))}</span>` : ''}<span class="badge">${esc(t('category.' + p.category))}</span>
           <span class="badge ${p.entry.fee === 'free' ? '' : 'warn'}">${esc(t('fee.' + p.entry.fee))}</span>
           <h3>${esc(loc(p.name, lang))}</h3>
           <p>${esc(loc(p.summary, lang).split('. ')[0])}.</p>
@@ -40,7 +41,7 @@ function detail(el, places, id, { lang, t }) {
   el.innerHTML = `
     <a class="back" href="#/places">← ${esc(t('places.title'))}</a>
     <h1>${esc(loc(p.name, lang))}</h1>
-    <p><span class="badge">${esc(t('category.' + p.category))}</span><span class="badge ${p.entry.fee === 'free' ? '' : 'warn'}">${esc(t('fee.' + p.entry.fee))}</span></p>
+    <p>${isSponsored(p) ? `<span class="badge sponsor">${esc(t('sponsor.label'))}</span>` : ''}<span class="badge">${esc(t('category.' + p.category))}</span><span class="badge ${p.entry.fee === 'free' ? '' : 'warn'}">${esc(t('fee.' + p.entry.fee))}</span></p>
     <p>${esc(loc(p.summary, lang))}</p>
     <dl class="facts">
       <dt>${esc(t('common.duration'))}</dt><dd>${esc(formatDuration(p.duration, t('common.hours_short'), lang))}</dd>
@@ -54,6 +55,7 @@ function detail(el, places, id, { lang, t }) {
       <button type="button" class="btn secondary" id="fav-btn" aria-pressed="${isFav(p.id)}">${esc(t(isFav(p.id) ? 'place.saved' : 'place.save'))}${isFav(p.id) ? ' ★' : ' ☆'}</button>
       <button type="button" class="btn secondary" id="route-btn" aria-pressed="${inRoute(p.id)}">${esc(t(inRoute(p.id) ? 'place.in_route' : 'place.add_route'))}${inRoute(p.id) ? ' ✓' : ''}</button>
     </div>
+    ${partnerUrl(p) ? `<p><a class="btn secondary" href="${esc(partnerUrl(p))}" target="_blank" rel="sponsored nofollow noopener">${esc(t('partner.cta'))}</a><br><small class="foot">${esc(t('partner.note'))}</small></p>` : ''}
     ${p.coords ? `<div class="actions">
       <a class="btn" href="#/map?place=${esc(p.id)}">${esc(t('common.show_on_map'))}</a>
       <a class="btn secondary" href="${osmLink(p.coords)}" target="_blank" rel="noopener">${esc(t('common.open_osm'))}</a>

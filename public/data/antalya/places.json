@@ -51,7 +51,10 @@
       "ru": "Булыжные, неровные улицы с уклонами – на коляске сложно. Надевайте удобную обувь.",
       "tr": "Arnavut kaldırımlı, düzensiz ve eğimli sokaklar; tekerlekli sandalye ve bebek arabası için zor. Sağlam ayakkabı giyin."
     },
-    "coords_approx": false
+    "coords_approx": false,
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "hadrian-gate",
@@ -105,7 +108,10 @@
       "ru": "Виден с улицы; покрытие вокруг местами старое и неровное.",
       "tr": "Sokaktan görülebilir; çevredeki zemin yer yer eski ve düzensizdir."
     },
-    "coords_approx": false
+    "coords_approx": false,
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "yivli-minare",
@@ -159,7 +165,10 @@
       "ru": "Территория снаружи в основном ровная, но вымощена старым камнем; доступ во двор мечети уточняйте на месте.",
       "tr": "Dış alan çoğunlukla düz ama eski taşla döşelidir; cami avlusuna erişimi yerinde kontrol edin."
     },
-    "coords_approx": false
+    "coords_approx": false,
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "hidirlik-tower",
@@ -213,7 +222,10 @@
       "ru": "Парковые дорожки обычно удобнее улочек старого города, но рядом есть ступени и уклоны.",
       "tr": "Park yolları genelde eski şehir sokaklarından kolaydır; yakınlarda merdiven ve eğimler vardır."
     },
-    "coords_approx": false
+    "coords_approx": false,
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "antalya-museum",
@@ -267,7 +279,10 @@
       "ru": "Современное здание. Безбарьерный доступ и лифты не подтверждены – уточните в музее заранее.",
       "tr": "Modern bir bina. Basamaksız erişim ve asansör doğrulanmadı; gitmeden önce müzeye sorun."
     },
-    "coords_approx": false
+    "coords_approx": false,
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "upper-duden",
@@ -321,7 +336,10 @@
       "ru": "Дорожки и ступени у воды могут быть мокрыми и скользкими; берите обувь с протектором.",
       "tr": "Suyun yanındaki yollar ve basamaklar ıslak ve kaygan olabilir; tabanı tutuşlu ayakkabı giyin."
     },
-    "coords_approx": false
+    "coords_approx": false,
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "perge",
@@ -375,7 +393,10 @@
       "ru": "Неровная античная каменная мостовая и длинные дистанции под солнцем; сложно для колясок и людей с ограниченной подвижностью.",
       "tr": "Düzensiz antik taş zemin ve güneşte uzun mesafeler; tekerlekli sandalye ve hareket kısıtlılığı olanlar için zor."
     },
-    "coords_approx": false
+    "coords_approx": false,
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "aspendos",
@@ -429,7 +450,10 @@
       "ru": "Крутые каменные ряды и неровная земля; сцена доступнее, чем верхние ряды.",
       "tr": "Dik taş basamaklar ve düzensiz zemin; sahne bölümü üst sıralara göre daha kolaydır."
     },
-    "coords_approx": false
+    "coords_approx": false,
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "konyaalti",
@@ -483,7 +507,10 @@
       "ru": "Набережная в основном ровная. Берег галечный, на колёсах пересечь трудно; пригодятся коралловые тапочки.",
       "tr": "Yürüyüş yolu büyük oranda düzdür. Kıyı çakıllıdır ve tekerlekle geçmek zordur; deniz ayakkabısı işe yarar."
     },
-    "coords_approx": false
+    "coords_approx": false,
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "lower-duden",
@@ -537,7 +564,10 @@
       "de": "Aussichtspunkte liegen an den Parkwegen; am Rand gibt es Stufen und nassen Fels. Kinder nah an den Geländern halten.",
       "ru": "Смотровые площадки рядом с парковыми дорожками; у края есть ступени и мокрые скалы. Держите детей у ограждений.",
       "tr": "Manzara noktaları park yollarının yanındadır; kenarda basamaklar ve ıslak kayalar var. Çocukları korkuluklara yakın tutun."
-    }
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "kursunlu",
@@ -588,7 +618,10 @@
       "de": "Naturwege; manche Abschnitte können uneben oder nass sein. Bedingungen vor Ort prüfen.",
       "ru": "Естественные тропы; на некоторых участках может быть неровно или мокро. Уточните условия на месте.",
       "tr": "Doğal patikalar; bazı bölümler düzensiz veya ıslak olabilir. Koşulları yerinde kontrol edin."
-    }
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "manavgat-waterfall",
@@ -642,7 +675,10 @@
       "de": "Aussichtsbereiche liegen nahe Parkplatz und Cafés; am Wasser gibt es einige Stufen und rutschige Flächen.",
       "ru": "Смотровые зоны рядом с парковкой и кафе; у воды есть ступени и скользкие поверхности.",
       "tr": "Seyir alanları otopark ve kafelerin yakınındadır; suyun kenarında bazı basamaklar ve kaygan zeminler var."
-    }
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "side",
@@ -696,7 +732,10 @@
       "de": "Weitgehend flaches Ortszentrum; die Ruinen haben unebenen Stein und Sand. Der Strand ist sandig.",
       "ru": "Центр городка преимущественно ровный; на руинах неровный камень и песок. Пляж песчаный.",
       "tr": "Kasaba merkezi çoğunlukla düzdür; kalıntılarda düzensiz taş ve kum vardır. Plaj kumludur."
-    }
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "termessos",
@@ -750,7 +789,10 @@
       "de": "Steile, felsige und unebene Wege mit langen Anstiegen; nicht rollstuhlgeeignet und bei eingeschränkter Mobilität anstrengend.",
       "ru": "Крутые, каменистые и неровные тропы с долгими подъёмами; не подходит для колясок и сложно при ограниченной подвижности.",
       "tr": "Dik, kayalık ve düzensiz patikalar, uzun yokuşlar; tekerlekli sandalyeye uygun değil, hareket kısıtlılığı olanlara zor."
-    }
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "phaselis",
@@ -804,7 +846,10 @@
       "de": "Waldwege mit unebenem Stein; die Buchten erreicht man zu Fuß. Wenig stufenfreier Zugang.",
       "ru": "Лесные дорожки с неровным камнем; к бухтам идут пешком. Безбарьерный доступ ограничен.",
       "tr": "Düzensiz taşlı orman yolları; koylara yürüyerek ulaşılır. Basamaksız erişim sınırlıdır."
-    }
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "olimpos",
@@ -858,7 +903,10 @@
       "de": "Waldwege und unebene Ruinen; der Weg zur Chimaira ist ein stetiger Anstieg auf rauem Pfad – bei Dunkelheit Taschenlampe mitnehmen.",
       "ru": "Лесные тропы и неровные руины; к Химере ведёт постоянный подъём по грубой тропе – после темноты берите фонарик.",
       "tr": "Orman yolları ve düzensiz kalıntılar; Yanartaş yürüyüşü engebeli bir patikada sürekli yokuştur; karanlıkta gidecekseniz el feneri alın."
-    }
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "myra",
@@ -912,7 +960,10 @@
       "de": "Theater und Gräber erfordern Stufen und unebenen Boden; die Kirche ist leichter, Zugang aber vor Ort prüfen.",
       "ru": "Театр и гробницы – со ступенями и неровной землёй; в церковь попасть проще, но доступ уточняйте на месте.",
       "tr": "Tiyatro ve mezarlar basamaklı ve düzensiz zemindedir; kilise daha kolaydır ama erişimi yerinde kontrol edin."
-    }
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "kekova",
@@ -966,7 +1017,10 @@
       "de": "Das Einsteigen erfolgt über Laufstege und unebene Kais; die Burg in Kaleköy ist ein steiler Aufstieg.",
       "ru": "Посадка по трапам и неровным причалам; подъём к замку в Калекёе крутой.",
       "tr": "Binişte iskele ve düzensiz rıhtımlar vardır; Kaleköy'deki kaleye çıkış diktir."
-    }
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "koprulu-canyon",
@@ -1020,7 +1074,10 @@
       "de": "Aussichtspunkte und Restaurants sind über die Straße erreichbar; Pfade und Rafting sind körperlich anspruchsvoll.",
       "ru": "К смотровым площадкам и ресторанам ведёт дорога; тропы и рафтинг физически требовательны.",
       "tr": "Manzara noktalarına ve restoranlara yoldan ulaşılır; patikalar ve rafting fiziksel olarak zorlayıcıdır."
-    }
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "tunektepe",
@@ -1071,7 +1128,10 @@
       "de": "Seilbahnkabinen und Gipfelterrasse; stufenloser Zugang ist nicht bestätigt – beim Betreiber nachfragen.",
       "ru": "Кабины канатной дороги и верхняя терраса; безбарьерный доступ не подтверждён – уточните у оператора.",
       "tr": "Teleferik kabinleri ve zirve terası; basamaksız erişim doğrulanmadı, işletmeciye sorun."
-    }
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "lara",
@@ -1125,7 +1185,10 @@
       "de": "Sand ist für die meisten Besucher leichter als Kiesel; Zugangsrampen sind je nach Abschnitt verschieden – vor Ort prüfen.",
       "ru": "Песок для большинства удобнее гальки; пандусы различаются по участкам – уточняйте на месте.",
       "tr": "Çoğu ziyaretçi için kum, çakıldan kolaydır; erişim rampaları bölüme göre değişir, yerinde kontrol edin."
-    }
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "kemer",
@@ -1179,7 +1242,10 @@
       "de": "Die Promenaden sind weitgehend eben; die Strände sind kieselig. Zugänglichkeit der Seilbahn beim Betreiber erfragen.",
       "ru": "Набережные в основном ровные; пляжи галечные. Доступность канатной дороги уточняйте у оператора.",
       "tr": "Yürüyüş yolları büyük oranda düzdür; plajlar çakıllıdır. Teleferik erişilebilirliğini işletmeciye sorun."
-    }
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "kas",
@@ -1233,7 +1299,10 @@
       "de": "Hügelige Gassen und Stufen; der Hafenbereich ist flacher.",
       "ru": "Холмистые улочки и ступени; в районе гавани ровнее.",
       "tr": "Tepelik sokaklar ve basamaklar; liman çevresi daha düzdür."
-    }
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   },
   {
     "id": "kaputas",
@@ -1287,6 +1356,9 @@
       "de": "Erreichbar über eine lange, steile Treppe; nicht für Rollstühle oder eingeschränkte Mobilität geeignet. Der Rückweg nach oben ist in der Hitze anstrengend.",
       "ru": "Спуск по длинной крутой лестнице; не подходит для колясок и людей с ограниченной подвижностью. Подъём обратно в жару утомителен.",
       "tr": "Uzun, dik bir merdivenle inilir; tekerlekli sandalye ve hareket kısıtlılığı olanlar için uygun değil. Sıcakta geri çıkmak yorucudur."
-    }
+    },
+    "one_cikan": false,
+    "one_cikan_bitis": null,
+    "ortaklik_linki": ""
   }
 ]
