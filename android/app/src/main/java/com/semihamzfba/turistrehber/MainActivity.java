@@ -1,4 +1,4 @@
-package com.YERTUTUCU.turistrehber;
+package com.semihamzfba.turistrehber;
 
 import com.getcapacitor.BridgeActivity;
 

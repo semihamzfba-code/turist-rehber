@@ -64,7 +64,7 @@ jobs:
             <key>method</key><string>app-store-connect</string>
             <key>teamID</key><string>$TEAM</string>
             <key>signingStyle</key><string>manual</string>
-            <key>provisioningProfiles</key><dict><key>com.YERTUTUCU.turistrehber</key><string>$PROFILE_UUID</string></dict>
+            <key>provisioningProfiles</key><dict><key>com.semihamzfba.turistrehber</key><string>$PROFILE_UUID</string></dict>
           </dict></plist>
           PLIST
           xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/App.xcarchive" -exportOptionsPlist "$RUNNER_TEMP/export.plist" -exportPath "$RUNNER_TEMP/out"

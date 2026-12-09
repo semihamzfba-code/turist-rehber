@@ -106,7 +106,7 @@ Biçim: `- [ ] [alan] bilgi — neden belirsiz — nasıl doğrulanır`. Doğrul
 - [ ] [simülatör derlemesi] `ios.yml` ilk PR çalıştırması (PR #7) macOS koşucusu kuyruğunda uzun süre beklediği ve PR birleşince iptal edildiği için sonuç YOK; iOS derlemesi henüz hiç doğrulanmadı. `ios.yml` elle (workflow_dispatch) çalıştırılıp sonucu buraya yazılmalı
 - [ ] [ios-release.yml] Yazıldı ama hiç çalıştırılmadı; Apple hesabı/sertifika olunca denenmeli (küçük düzeltme gerekebilir)
 - [ ] [gerçek cihaz] iOS uygulaması (WKWebView) denenmedi: konum izni, harita, dış bağlantılar
-- [ ] [paket kimliği] `com.YERTUTUCU.turistrehber` yer tutucu; Apple'da gerçek kimlikle kayıt gerekir
+- [ ] [paket kimliği] `com.semihamzfba.turistrehber` kesinleşti; Apple'da gerçek kimlikle kayıt gerekir
 
 ## Faz 8 – yeni şehirler
 - [ ] [koordinatlar] İstanbul, Kapadokya, Bodrum, Fethiye/Ölüdeniz, İzmir/Efes ve Pamukkale mekan koordinatları yaklaşık değerlerdir (`coords_approx: true`); haritada "yaklaşık" olarak gösterilir. Yayından önce resmî/haritacılık kaynaklarıyla teyit edilmeli

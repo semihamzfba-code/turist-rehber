@@ -59,7 +59,7 @@ Supabase → SQL Editor → New query → dosyanın içeriğini yapıştır → 
 
 **BENDEN BEKLENEN (telefondan)**
 1. Supabase → SQL Editor: önce (çalıştırmadıysan) `supabase/geri_bildirim.sql`, sonra `supabase/guncelleme-001.sql` → Run. Adımlar: `supabase/README.md` bölüm 7–8.
-2. Google Play: geliştirici hesabı (25 $), yeni uygulama, mağaza metinleri `store/<dil>/`, gizlilik politikası adresi `https://semihamzfba-code.github.io/turist-rehber/#/privacy`, Veri güvenliği formu için `store/veri-guvenligi.md`, ekran görüntüleri `store/<dil>/screenshots`. Keystore + 4 GitHub Secret ve paket adı (`com.YERTUTUCU.turistrehber` yerine kendi adın) için `ANDROID.md`. Yeni kişisel hesaplarda 12 test kullanıcısı / 14 gün kapalı test şartı: `store/kapali-test-davet.md`.
+2. Google Play: geliştirici hesabı (25 $), yeni uygulama, mağaza metinleri `store/<dil>/`, gizlilik politikası adresi `https://semihamzfba-code.github.io/turist-rehber/#/privacy`, Veri güvenliği formu için `store/veri-guvenligi.md`, ekran görüntüleri `store/<dil>/screenshots`. Keystore + 4 GitHub Secret ve paket adı (`com.semihamzfba.turistrehber` yerine kendi adın – yapıldı) için `ANDROID.md`. Yeni kişisel hesaplarda 12 test kullanıcısı / 14 gün kapalı test şartı: `store/kapali-test-davet.md`.
 3. Gerçek WhatsApp/telefon/e-posta bilgilerini işletmeleri admin panelinden sen gir (uydurma veri yok).
 
 ## SABAH RAPORU (2026-12-09)
@@ -76,7 +76,7 @@ Supabase → SQL Editor → New query → dosyanın içeriğini yapıştır → 
 3. **Giriş bağlantısı adresi:** Supabase → Authentication → URL Configuration → Site URL ve Redirect URLs'e yayın adresini ekle. Bölüm 3 (bu yapılmazsa e-posta linki çalışmaz).
 4. **Google girişi (isteğe bağlı):** `supabase/README.md` bölüm 4; sonra `public/js/config.js` → `GOOGLE_LOGIN_ENABLED = true`.
 5. **WhatsApp numarası, e-posta, veri sorumlusu adı:** `public/js/config.js` içindeki `YER_TUTUCU` değerleri. İşletme WhatsApp numaralarını panelden girersiniz.
-6. **Paket adı:** `com.YERTUTUCU.turistrehber` yer tutucu; gerçek adı yazarsanız değiştiririm (ANDROID.md).
+6. **Paket adı:** `com.semihamzfba.turistrehber` olarak değiştirildi (kesin).
 7. **Taksi tarifesi:** resmî tarife değerlerini `public/data/taxi.json`'a girmek (doğrulanmış rakamı siz verin).
 8. **Fotoğrafları gözle kontrol:** otomatik seçildi; 8'i genel Pixabay görseli (DOGRULANACAK.md). Yanlışsa dosyayı silin → yer tutucu çıkar.
 9. Play/App Store hesapları, keystore + 4 Secret, iOS Apple hesabı ve Secret'ları, 12 test kullanıcısı (önceki "BENDEN BEKLENEN" maddeleri aşağıda aynen duruyor). Mağaza "Veri güvenliği" cevapları üyelik nedeniyle güncellendi (`store/veri-guvenligi.md`).
@@ -88,7 +88,7 @@ Supabase → SQL Editor → New query → dosyanın içeriğini yapıştır → 
 
 ## Aldığım kararlar
 - **Yer değerlendirmeleri (kullanıcı isteği, 2026-12-09):** yalnızca üyeler 1–5 yıldız verir, yorum isteğe bağlı ve admin onayından sonra isimsiz görünür; ortalama ≥3 oyda gösterilir. SQL: `supabase/geri_bildirim.sql` (sizin çalıştırmanız gerekir). Anlaşmalı restoran/turlarda puan/yorum yine yok. Hiçbir puan uydurulmadı; veri yokken bölüm gizli.
-- **Ad:** "Türkiye Cep Rehberi", `public/js/config.js` → `APP_NAME`; `npm run sync:name` manifest, index.html, Capacitor, Android/iOS adı ve mağaza başlıklarını eşitler. Paket adı (`com.YERTUTUCU.turistrehber`) değişmedi.
+- **Ad:** "Türkiye Cep Rehberi", `public/js/config.js` → `APP_NAME`; `npm run sync:name` manifest, index.html, Capacitor, Android/iOS adı ve mağaza başlıklarını eşitler. Paket adı (`com.semihamzfba.turistrehber`) değişmedi.
 - **Fotoğraflar:** önce Wikimedia Commons (CC lisanslı, yazar `KAYNAKLAR.md`'de), bulunamazsa Pixabay. Otomatik seçim olduğu için yanlış eşleşme olabilir (DOGRULANACAK.md). Her görselin 800 px ve 420 px (kart) WebP sürümü var; fotoğrafı olmayan yerde yer tutucu çıkar. Fotoğraflar çevrimdışı ön yüklemeye alınmaz (yalnızca görüldükçe önbelleğe girer).
 - **Kart özetleri:** `ozet` alanı (≤110 karakter) elle yazıldı; `check:data` uzunluğu ve 4 dili doğrular.
 - **Alt menü:** 6 sekme (Ana sayfa, Yerler, Harita, Restoran, Turlar, Daha fazla). "Rotalar" Ana sayfa bölümüne ve "Daha fazla" listesine taşındı.
@@ -113,7 +113,7 @@ Supabase → SQL Editor → New query → dosyanın içeriğini yapıştır → 
 - **iOS simülatör derlemesi sonucu yok:** PR #7'deki macOS kontrolü kuyrukta beklediği için iptal oldu. `ios.yml`'yi GitHub → Actions'tan elle çalıştırıp sonucu bildirirseniz hatayı düzeltirim.
 - **iOS için Apple Developer hesabı** (yıllık ücret), sertifika + provisioning profile ve 4 GitHub Secret (`IOS_CERTIFICATE_BASE64`, `IOS_CERTIFICATE_PASSWORD`, `IOS_PROVISIONING_PROFILE_BASE64`, `APPLE_TEAM_ID`). Ayrıntı `IOS.md`. Hesap olmadan iOS tarafında yalnızca imzasız simülatör derlemesi çalışır.
 - **Google Play geliştirici hesabı** (tek seferlik ücret) ve uygulamanın Play Console'da oluşturulması — hesap/para gerektirdiği için ben yapamam.
-- **Gerçek paket adı:** şimdilik `com.YERTUTUCU.turistrehber` (yer tutucu). İlk yüklemeden önce karar verin; değişiklik adımları `ANDROID.md` başında. Bana adı yazarsanız ben değiştiririm.
+- **Gerçek paket adı:** şimdilik `com.semihamzfba.turistrehber` (kesinleşti).
 - **İmza anahtarı (keystore) ve 4 GitHub Secret:** `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`. Telefondan adım adım anlatım `ANDROID.md`'de (Termux + GitHub tarayıcı). Anahtar/şifre sohbete yazılmamalı, depoya girmemeli.
 - **12 test kullanıcısı / 14 gün:** davet metinleri `store/kapali-test-davet.md`; Gmail adreslerini toplayıp Play Console test listesine siz ekleyeceksiniz.
 - **WhatsApp numarası, e-posta ve veri sorumlusu adı:** `public/js/config.js` içinde `YER_TUTUCU`. Gerçek değerleri verin (ya da dosyada kendiniz değiştirin); o zamana kadar gönder düğmesi gizli, iletişim sayfası "yakında" diyor.
