@@ -12,9 +12,9 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] 1.6 Pratik bilgi ekranı
 - [x] 1.7 Cep sözlüğü
 - [x] 1.8 Yemek bölümü
-- [x] 1.9 GitHub Pages yayını (CI + dağıtım iş akışı) — iş akışları hazır; Pages kaynağını "GitHub Actions" yapmak BENDEN BEKLENEN
+- [x] 1.9 GitHub Pages yayını (CI + dağıtım iş akışı)
 - [x] 1.10 Telefonda (360px) görünüm testi: taşma ve küçük yazı yok
-- [ ] 1.11 Faz sonu: build + test, PR, main'e birleştirme, yayın linki
+- [x] 1.11 Faz sonu: build + test, PR #1, main'e birleştirme, yayın linki
 
 ## FAZ 2 – Antalya içeriğini derinleştir
 - [ ] Yerler: Kaleiçi, Hadrian Kapısı, Yivli Minare, Hıdırlık Kulesi, Antalya Müzesi, Düden ve Kurşunlu şelaleleri, Manavgat Şelalesi, Perge, Aspendos, Side, Termessos, Phaselis, Olimpos, Myra (Demre), Kekova, Köprülü Kanyon, Tünektepe teleferik, Konyaaltı ve Lara plajları, Kemer, Kaş, Kaputaş — her birinde açıklama, ne kadar sürer, en iyi saat, ulaşım, giriş bilgisi (yaklaşık, tarihli), erişilebilirlik notu
