@@ -1,5 +1,16 @@
 # İLERLEME
 
+## ÇOK BAŞLIKLI PUAN SİSTEMİ (2026-12-09) – ÇALIŞTIRMAN GEREKEN SQL'LER, SIRAYLA
+Supabase → SQL Editor → New query → dosyanın içeriğini yapıştır → Run. Hepsi tekrar çalıştırılabilir ve veri silmez.
+1. `supabase/kurulum.sql` – ilk kurulum: tablolar, güvenlik kuralları, fotoğraf kovası (**zaten çalıştırdın, tekrar gerekmez**).
+2. `supabase/geri_bildirim.sql` – eski tek yıldız tablosunu (`degerlendirmeler`) oluşturur; 3. dosya ona dayandığı için, daha önce çalıştırmadıysan **gerekli**.
+3. `supabase/guncelleme-001.sql` – güvenlik sıkılaştırması: yetkisiz fonksiyon erişimini kapatır, admin kontrolünü e-posta doğrulamasına bağlar, tıklama/fotoğraf/indirim kodu sınırları ekler.
+4. `supabase/guncelleme-002.sql` – **yeni puan sistemi**: `puanlar` tablosunu, herkese açık ortalama fonksiyonunu, admin ortalama/sıfırlama fonksiyonlarını ve hız sınırını kurar; eski yorum verisini silmez ama herkese kapatır.
+(Sıfırdan kurulumda yalnızca `kurulum.sql` yeterli: hepsini içerir.) Telefondan adımlar: `supabase/README.md` bölüm 1, 7, 8. SQL çalışana kadar uygulamada puan bölümü gizli kalır, hata vermez.
+
+**Yapılanlar:** 5 başlık (Manzara, Fiyat/değer – ücretsiz giriş olan yerlerde sorulmaz, Temizlik, Ulaşım, Sakinlik 5=çok sakin); tek ekranlı form, tek "Gönder", en az 1 başlık, sonradan değiştirilebilir, seçili yıldıza tekrar dokununca silinir; yer sayfasında büyük genel ortalama ("★ 4,6 · 23 puan") + başlık çubukları; yer listesinde "En güzel manzara / En iyi fiyat/değer / En temiz / En sakin" sıralaması (≥5 puanlı yerler); admin → Puanlar: başlık bazında ortalama + sayı, onaylı "Puanları sıfırla"; metin yorum kaldırıldı (UI + gizlilik metni 4 dil). RLS: kullanıcı yalnızca kendi satırını görür/değiştirir, herkes yalnızca `yer_puan_ozeti()` ile ortalama ve sayıları görür; aynı yerde 10 sn içinde tekrar değişiklik ve dakikada 20+ yeni puan engellenir.
+**Aldığım kararlar:** genel ortalama = kişilerin kendi doldurduğu başlıklarının ortalamasının ortalaması; genel ve başlık ortalamaları sunucuda ≥5 puan olmadan gizlenir (eşik eski 3'ten 5'e çıktı); sıralama sunucudan gelen bu eşikli değerlerle yapılır.
+
 ## SON KONTROL RAPORU (2026-12-09)
 **Güvenlik – bulunan açıklar ve düzeltmeler** (hepsi `supabase/guncelleme-001.sql`, veri silmez, tekrar çalıştırılabilir)
 - `istatistik / genel_ozet / hesabimi_sil` fonksiyonları anonim kullanıcıya açıktı → `anon` yetkisi kaldırıldı.
@@ -7,7 +18,7 @@
 - İndirim kodunu kullanıcı kendi silebiliyordu (kullanılmış olsa bile) → yalnızca kullanılmamış kodu silebilir.
 - `tiklamalar` tablosuna keyfi/spam ekleme → yalnızca var olan işletme için, işletme+olay başına dakikada 60 sınırı.
 - Fotoğraf deposu: boyut (5 MB) ve tür (webp/jpeg/png) sınırı eklendi.
-- Yorumlar: ham tablo yerine yalnızca onaylı yorumları gösteren `yorumlar` görünümü; kullanıcı başına 300 değerlendirme sınırı; kod/yer_id biçim kısıtları.
+- (Faz 13 öncesi; yorumlar sonradan kaldırıldı) Yorumlar: ham tablo yerine yalnızca onaylı yorumları gösteren `yorumlar` görünümü; kullanıcı başına 300 değerlendirme sınırı; kod/yer_id biçim kısıtları.
 - Gizli anahtar / kişisel veri taraması temiz (repoda yalnızca herkese açık anon anahtar var; PIXABAY_API_KEY yalnızca ortam değişkeni). Admin olmayan biri `/admin`'de yalnızca "yönetici listesinde değil" görür, veri sızmaz (test: `npm run test:biz`).
 
 **Düzeltilen hatalar / iyileştirmeler**
