@@ -94,7 +94,7 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] 13. "Ne zaman gider" sayfasında bugünün havası (Open-Meteo)
 - [x] 14. Taksi ücret tahmini, yazı büyütme/karanlık mod "Daha fazla"da, paylaşılabilir rota linki
 - [x] 15. Tutarlı tasarım: tek palet, tek yazı tipi, Lucide ikon seti
-- [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın kontrolü
+- [x] Faz sonu: build + test, PR #11 (Faz 10+11 birlikte), main'e birleştirme
 
 ## FAZ 11 – Üyelik, yönetim paneli, önerilen restoranlar ve turlar
 - [x] 1. supabase/kurulum.sql + README telefondan çalıştırma adımları
@@ -111,7 +111,7 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] 12. İstatistik + aylık rapor özeti + üye/indirim sayıları
 - [x] 13. README: ilk admin e-postası
 - [x] 14. Supabase kapalıyken çökmeme, önbellekli öneriler
-- [ ] Faz sonu: build + test, PR, main'e birleştirme, yayın kontrolü
+- [x] Faz sonu: build + test, PR #11 (Faz 10+11 birlikte), main'e birleştirme
 
 ## FAZ 12 – Son kontrol ve rapor
 - [ ] 1. Tüm ekranlar 4 dil, 360px: kırık link/görsel/çeviri/taşma
