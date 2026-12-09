@@ -10,7 +10,7 @@ const { chromium } = require('playwright');
 const dir = process.argv[2] || 'public';
 const shots = process.env.SHOTS;
 const LANGS = ['en', 'de', 'ru', 'tr'];
-const ROUTES = ['', 'places', 'place/kaleici', 'place/aspendos', 'map', 'map?place=perge', 'routes', 'route/old-town-walk', 'route/ancient-cities-day', 'more', 'practical', 'phrases', 'food', 'nope'];
+const ROUTES = ['', 'places', 'place/kaleici', 'place/aspendos', 'map', 'map?place=perge', 'routes', 'route/old-town-walk', 'route/ancient-cities-day', 'route/three-days', 'route/five-days', 'route/family', 'route/budget', 'route/nature', 'place/kas', 'place/tunektepe', 'more', 'practical', 'phrases', 'food', 'season', 'culture', 'safety', 'nope'];
 const MIN_FONT = 12;
 
 const server = await serve(dir, 0);

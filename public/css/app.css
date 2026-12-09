@@ -77,3 +77,11 @@ details.acc div{padding:0 14px 12px}
 .hero h1{margin-top:0}
 .hero p{margin:0;opacity:.95}
 .foot{font-size:.875rem;color:var(--muted)}
+h3.day{margin:18px 0 10px;font-size:1.125rem;color:var(--primary)}
+p.multi{white-space:pre-line}
+table.season{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;font-size:.9375rem}
+table.season th,table.season td{padding:8px 6px;text-align:left;border-bottom:1px solid var(--border)}
+table.season thead th{background:#e3f1f5;font-size:.8125rem}
+table.season tbody th{font-weight:600}
+table.season tr.now{background:#fff6dd;font-weight:700}
+.badge.crowd-low{background:#dff3e3;color:#17552b}.badge.crowd-medium{background:#fff1cc;color:#6a4b00}.badge.crowd-high{background:#fbdcd6;color:#7a1f10}

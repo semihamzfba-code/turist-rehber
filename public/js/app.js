@@ -13,9 +13,12 @@ const views = {
   practical: () => import('./views/practical.js'),
   phrases: () => import('./views/phrases.js'),
   food: () => import('./views/food.js'),
+  season: () => import('./views/season.js'),
+  culture: () => import('./views/cards.js'),
+  safety: () => import('./views/cards.js'),
 };
 const tabOf = { home: 'home', places: 'places', place: 'places', map: 'map', routes: 'routes', route: 'routes',
-  more: 'more', practical: 'more', phrases: 'more', food: 'more' };
+  more: 'more', practical: 'more', phrases: 'more', food: 'more', season: 'more', culture: 'more', safety: 'more' };
 
 const main = document.getElementById('main');
 let current = { name: 'home', params: [] };

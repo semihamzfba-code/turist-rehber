@@ -5,9 +5,9 @@ import path from 'node:path';
 
 const LANGS = ['en', 'de', 'ru', 'tr'];
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const CATEGORIES = ['history', 'nature', 'beach', 'museum', 'neighborhood'];
+const CATEGORIES = ['history', 'nature', 'beach', 'museum', 'neighborhood', 'town', 'activity'];
 const FEES = ['free', 'paid', 'varies'];
-const ROUTE_KINDS = ['walk', 'ancient'];
+const ROUTE_KINDS = ['walk', 'ancient', 'itinerary', 'family', 'budget', 'nature'];
 const PHRASE_GROUPS = ['basics', 'food', 'getting_around', 'emergency'];
 const ALLERGENS = ['sesame', 'nuts', 'gluten', 'dairy', 'egg', 'fish'];
 
@@ -34,7 +34,7 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
     const dir = city.id;
     loc(`${dir}: city name`, city.name);
     const [[s, w], [n, e]] = city.bounds;
-    for (const f of ['places', 'routes', 'food', 'phrases', 'practical']) {
+    for (const f of ['places', 'routes', 'food', 'phrases', 'practical', 'season', 'culture', 'safety']) {
       if (!existsSync(path.join(dataDir, dir, `${f}.json`))) err(`${dir}/${f}.json missing`);
     }
     if (errors.length) continue;
@@ -45,14 +45,18 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
       const w0 = `${dir}/places/${p.id}`;
       if (!/^[a-z0-9-]+$/.test(p.id)) err(`${w0}: id must be kebab-case`);
       if (!CATEGORIES.includes(p.category)) err(`${w0}: bad category "${p.category}"`);
-      if (!Array.isArray(p.coords) || p.coords.length !== 2 || p.coords.some((n0) => typeof n0 !== 'number')) err(`${w0}: coords must be [lat,lng]`);
-      else if (p.coords[0] < s || p.coords[0] > n || p.coords[1] < w || p.coords[1] > e) err(`${w0}: coords outside city bounds`);
+      if (p.coords !== null) {
+        if (!Array.isArray(p.coords) || p.coords.length !== 2 || p.coords.some((n0) => typeof n0 !== 'number')) err(`${w0}: coords must be [lat,lng] or null (unknown)`);
+        else if (p.coords[0] < s || p.coords[0] > n || p.coords[1] < w || p.coords[1] > e) err(`${w0}: coords outside city bounds`);
+      }
+      if (typeof p.coords_approx !== 'boolean') err(`${w0}: coords_approx must be boolean`);
       if (!Array.isArray(p.duration) || p.duration.length !== 2 || p.duration[0] > p.duration[1] || p.duration[0] <= 0) err(`${w0}: duration must be [minHours,maxHours]`);
       for (const f of ['name', 'summary', 'best_time', 'getting_there', 'accessibility']) loc(`${w0}.${f}`, p[f]);
       if (!p.entry || !FEES.includes(p.entry.fee)) err(`${w0}: entry.fee must be one of ${FEES}`);
       else {
         loc(`${w0}.entry.note`, p.entry.note);
         if (typeof p.entry.verified !== 'boolean') err(`${w0}: entry.verified must be boolean`);
+        if (!/^\d{4}-\d{2}$/.test(p.entry.written || '')) err(`${w0}: entry.written must be YYYY-MM (when the note was written)`);
         if (p.entry.verified && !/^\d{4}-\d{2}-\d{2}$/.test(p.entry.verified_on || '')) err(`${w0}: verified entry needs verified_on (YYYY-MM-DD)`);
         if ('price_try' in p.entry && p.entry.verified !== true) err(`${w0}: price_try may only be set when verified`);
       }
@@ -69,6 +73,8 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
       for (const [i, st] of (r.stops || []).entries()) {
         if (!placeIds.has(st.place)) err(`${w0}: stop ${i + 1} references unknown place "${st.place}"`);
         loc(`${w0}.stops[${i}].note`, st.note);
+        if ('day' in st && !(Number.isInteger(st.day) && st.day >= 1)) err(`${w0}: stop ${i + 1} has invalid day`);
+        if (i > 0 && (st.day ?? 1) < (r.stops[i - 1].day ?? 1)) err(`${w0}: stop ${i + 1} day goes backwards`);
       }
     }
 
@@ -91,6 +97,21 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
       loc(`${w0}.meaning`, p.meaning, ['en', 'de', 'ru']);
     }
 
+    checkCards(dir, 'culture', read, loc, unique, err);
+    checkCards(dir, 'safety', read, loc, unique, err);
+
+    const season = read(`${dir}/season.json`);
+    loc(`${dir}/season.disclaimer`, season.disclaimer);
+    for (const [id, p] of Object.entries(season.profiles)) for (const f of ['title', 'expect', 'wear']) loc(`${dir}/season/${id}.${f}`, p[f]);
+    if (season.months.length !== 12) err(`${dir}/season: needs 12 months`);
+    for (const m of season.months) {
+      const w0 = `${dir}/season/month ${m.month}`;
+      if (!season.profiles[m.profile]) err(`${w0}: unknown profile "${m.profile}"`);
+      if (!['low', 'medium', 'high'].includes(m.crowds)) err(`${w0}: bad crowds`);
+      for (const k of ['day_c', 'sea_c']) if (!Array.isArray(m[k]) || m[k].length !== 2 || m[k][0] > m[k][1]) err(`${w0}: bad ${k}`);
+    }
+    if (new Set(season.months.map((m) => m.month)).size !== 12) err(`${dir}/season: months must be 1..12 once each`);
+
     const practical = read(`${dir}/practical.json`);
     unique(`${dir}/practical`, practical.map((c) => c.id));
     for (const c of practical) {
@@ -99,6 +120,15 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
     }
   }
   return errors;
+}
+
+function checkCards(dir, name, read, loc, unique, err) {
+  const cards = read(`${dir}/${name}.json`);
+  unique(`${dir}/${name}`, cards.map((c) => c.id));
+  for (const c of cards) {
+    loc(`${dir}/${name}/${c.id}.title`, c.title); loc(`${dir}/${name}/${c.id}.body`, c.body);
+    if (!c.icon) err(`${dir}/${name}/${c.id}: missing icon`);
+  }
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

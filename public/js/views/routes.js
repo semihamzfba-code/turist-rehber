@@ -15,10 +15,7 @@ export async function render(el, route, ctx) {
       <p><span class="badge">${esc(t('routes.kind.' + r.kind))}</span><span class="badge">${esc(loc(r.duration_label, lang))}</span></p>
       <p>${esc(loc(r.summary, lang))}</p>
       <h2>${esc(t('common.stops'))}</h2>
-      <ol class="stops">${r.stops.map((s) => {
-        const p = places.find((x) => x.id === s.place);
-        return `<li><h3><a href="#/place/${esc(p.id)}">${esc(loc(p.name, lang))}</a></h3><p>${esc(loc(s.note, lang))}</p></li>`;
-      }).join('')}</ol>
+      ${renderStops(r, places, lang, t)}
       <h2>${esc(t('common.tips'))}</h2>
       <p class="note">${esc(loc(r.tips, lang))}</p>`;
     return;
@@ -29,4 +26,16 @@ export async function render(el, route, ctx) {
     ${routes.map((r) => `<a class="card" href="#/route/${esc(r.id)}">
       <span class="badge">${esc(t('routes.kind.' + r.kind))}</span><span class="badge">${esc(loc(r.duration_label, lang))}</span>
       <h3>${esc(loc(r.title, lang))}</h3><p>${esc(loc(r.summary, lang))}</p></a>`).join('')}`;
+}
+
+function stopItem(s, places, lang) {
+  const p = places.find((x) => x.id === s.place);
+  return `<li><h3><a href="#/place/${esc(p.id)}">${esc(loc(p.name, lang))}</a></h3><p>${esc(loc(s.note, lang))}</p></li>`;
+}
+
+function renderStops(r, places, lang, t) {
+  const days = [...new Set(r.stops.map((s) => s.day ?? 0))];
+  if (days.length === 1 && days[0] === 0) return `<ol class="stops">${r.stops.map((s) => stopItem(s, places, lang)).join('')}</ol>`;
+  return days.map((d) => `<h3 class="day">${esc(t('routes.day', { n: d || 1 }))}</h3>
+    <ol class="stops">${r.stops.filter((s) => (s.day ?? 0) === d).map((s) => stopItem(s, places, lang)).join('')}</ol>`).join('');
 }
