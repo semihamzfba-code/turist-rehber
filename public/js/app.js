@@ -122,6 +122,12 @@ async function boot() {
   syncAll();
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') syncAll(); });
   if ('serviceWorker' in navigator && location.protocol !== 'file:' && !window.Capacitor?.isNativePlatform?.()) {
+    // Cache-first service worker: after a new release the first visit still shows the old copy. When the new worker takes over,
+    // reload once (only if an old worker was in control, and never while the user is in the admin panel typing) so the update shows at once.
+    if (navigator.serviceWorker.controller) {
+      let done = false;
+      navigator.serviceWorker.addEventListener('controllerchange', () => { if (!done && current.name !== 'admin') { done = true; location.reload(); } });
+    }
     navigator.serviceWorker.register('sw.js').catch(() => { /* offline support is optional */ });
   }
 }

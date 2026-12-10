@@ -1,5 +1,9 @@
 # İLERLEME
 
+## GÜNCELLEME GÖRÜNMEME SORUNU (2026-12-10)
+- Yemek yenilemesi (PR #21) yayındaydı: canlı sitede `data/antalya/food.json` yeni kimlikleri içeriyor, eski yemek fotoğrafları 404. Eski içeriğin görünmesi servis çalışanı (service worker) önbelleğindendi: önbellek-öncelikli çalıştığı için yeni sürümden sonraki ilk açılış eski kopyayı gösteriyordu.
+- Düzeltme: yeni servis çalışanı devreye girince sayfa bir kez otomatik yenilenir (yönetim panelindeyken yenilenmez). Eski sürümü gören kullanıcı: sayfayı bir kez kapatıp açın ya da yenileyin.
+
 ## FAZ 16 – YEMEK VE İÇECEK BÖLÜMÜNÜN YENİLENMESİ (2026-12-10)
 - Yayın: https://semihamzfba-code.github.io/turist-rehber/ (PR #21, birleştirme 579d0b9, Pages yayını başarılı)
 **BENDEN BEKLENEN:** (1) İsterseniz Supabase'te `supabase/kontrol-eski-yemekler.sql` (yalnızca okur): eski yemeklere panelden eklenmiş fotoğraf/metin var mı gösterir; varsa silinmedi, uygulamada gizli. Ham link: https://raw.githubusercontent.com/semihamzfba-code/turist-rehber/main/supabase/kontrol-eski-yemekler.sql (2) Yemek fotoğraflarını panelden yükleyin (İçerik ve fotoğraf → şehir → Yemekler/İçecekler; fotoğrafsızlar en üstte "Fotoğraf yok" etiketiyle). (3) `DOGRULANACAK.md` → "Yemek ve içecek" başlığındaki 16 madde.
