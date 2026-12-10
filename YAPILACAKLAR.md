@@ -167,3 +167,11 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] 15.5 `supabase/guncelleme-005.sql` (39 satır; yalnızca yönetici yazar, veri silmez)
 - [x] 15.6 Testler (`tests/cities.test.mjs`, `scripts/check-cities.mjs`), 360px/4 dil kontrolü, PR, main'e birleştirme
 
+## FAZ 16 – Yemek ve içecek bölümünün yenilenmesi (kullanıcı komutu 2026-12-10)
+- [x] 16.1 Eski yemek/içecekler, çeviriler, fotoğraflar, kaynak kayıtları silindi
+- [x] 16.2 34 yeni kayıt (5 şehir, 8 dil, kalıcı kimlikler); yeni kategori ve alerjenler
+- [x] 16.3 Fotoğraf yerine "Fotoğraf yakında" kartı; panelden yüklenince otomatik yer değiştirir
+- [x] 16.4 Admin listesi: şehir/kategori grupları, fotoğrafsızlar üstte, kimlikle arama
+- [x] 16.5 `DOGRULANACAK.md` maddeleri, `supabase/kontrol-eski-yemekler.sql`
+- [x] 16.6 Testler (`check-food`), 360px/4+ dil kontrolü, PR, main'e birleştirme
+

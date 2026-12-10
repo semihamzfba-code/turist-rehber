@@ -16,9 +16,9 @@ const TNAME = Object.fromEntries(TURLER);
 const LANGS = [['tr', 'Türkçe'], ['en', 'English'], ['de', 'Deutsch'], ['ru', 'Русский'], ['pl', 'Polski'], ['uk', 'Українська'], ['ar', 'العربية'], ['nl', 'Nederlands']];
 const IZIN = [['izinli', 'İzinli'], ['serbest', 'Serbest lisans'], ['kontrol', 'Kontrol edilecek']];
 const PLACE_CATS = [['history', 'Tarih'], ['nature', 'Doğa'], ['beach', 'Plaj'], ['museum', 'Müze'], ['neighborhood', 'Mahalle'], ['town', 'Kasaba'], ['activity', 'Aktivite']];
-const FOOD_CATS = [['main', 'Ana yemek'], ['meze', 'Meze'], ['dessert', 'Tatlı'], ['drink', 'İçecek'], ['breakfast', 'Kahvaltı'], ['street', 'Sokak lezzeti'], ['other', 'Diğer']];
+const FOOD_CATS = [['soup', 'Çorba'], ['main', 'Ana yemek'], ['meze', 'Meze'], ['dessert', 'Tatlı'], ['drink', 'İçecek'], ['breakfast', 'Kahvaltı'], ['street', 'Sokak lezzeti'], ['fruit', 'Meyve'], ['other', 'Diğer']];
 const TAGS = [['vegetarian', 'Vejetaryen'], ['halal', 'Helal'], ['spicy', 'Acı'], ['glutenfree', 'Glütensiz']];
-const ALLERGEN_TR = { sesame: 'Susam', nuts: 'Kuruyemiş', gluten: 'Gluten', dairy: 'Süt ürünleri', egg: 'Yumurta', fish: 'Balık' };
+const ALLERGEN_TR = { sesame: 'Susam', nuts: 'Kuruyemiş', peanuts: 'Yer fıstığı', gluten: 'Gluten', dairy: 'Süt ürünleri', egg: 'Yumurta', fish: 'Balık', molluscs: 'Yumuşakçalar (ahtapot vb.)' };
 const MAX_BYTES = 5 * 1024 * 1024; // per photo, also enforced by the storage bucket
 const H = (title, nav) => `<h1>Yönetim</h1>${nav}${title ? `<h2>${esc(title)}</h2>` : ''}`;
 const crumb = (href, label) => `<p><a class="back" href="${href}">← ${esc(label)}</a></p>`;
@@ -80,11 +80,20 @@ export async function photos(el, params, ctx, nav) {
   if (rows === null) { el.innerHTML = `${H('', nav)}<p class="note">Fotoğraf tablosuna ulaşılamadı. supabase/guncelleme-004.sql çalıştırıldı mı?</p>`; return undefined; }
   if (!id) {
     el.innerHTML = `${crumb(`${p.base}/${city}`, p.cname)}${H(`${p.cname}: ${TNAME[tur]}`, nav)}<input id="q" type="search" placeholder="Ara…" class="bigq"><div id="il" class="bigs"></div>`;
+    const isFood = tur === 'yemek' || tur === 'icecek';
+    const CATN = Object.fromEntries(FOOD_CATS);
     const draw = (q = '') => {
-      el.querySelector('#il').innerHTML = items.filter((x) => nameTr(x).toLowerCase().includes(q.toLowerCase())).map((x) => {
-        const n = adminEntries(tur, x.id, tur === 'rota' ? { src: 'x', thumb: 'x', key: '' } : defPhoto(tur, x.id), rows).filter((e) => !e.hidden).length;
-        return big(`${p.base}/${city}/${tur}/${x.id}`, nameTr(x), `${n} fotoğraf`, n ? '' : '<span class="badge warn">fotoğraf yok</span>');
-      }).join('') || '<p class="empty">Sonuç yok.</p>';
+      const ql = q.toLowerCase();
+      const list = items.filter((x) => nameTr(x).toLowerCase().includes(ql) || x.id.includes(ql)).map((x) => ({
+        x, n: adminEntries(tur, x.id, tur === 'rota' ? { src: 'x', thumb: 'x', key: '' } : defPhoto(tur, x.id), rows).filter((e) => !e.hidden).length }));
+      const card = ({ x, n }) => big(`${p.base}/${city}/${tur}/${x.id}`, nameTr(x), `${isFood ? `${CATN[x.category] || ''} · ` : ''}${x.id} · ${n} fotoğraf`, n ? '' : '<span class="badge warn">Fotoğraf yok</span>');
+      let html;
+      if (isFood) { // foods and drinks: items without a photo first, then grouped by category
+        const none = list.filter((r) => !r.n);
+        const groups = FOOD_CATS.map(([k, label]) => [label, list.filter((r) => r.n && (r.x.category || 'other') === k)]).filter(([, g]) => g.length);
+        html = `${none.length ? `<h3>Fotoğraf yok (${none.length})</h3>${none.map(card).join('')}` : ''}${groups.map(([label, g]) => `<h3>${esc(label)} (${g.length})</h3>${g.map(card).join('')}`).join('')}`;
+      } else html = list.map(card).join('');
+      el.querySelector('#il').innerHTML = html || '<p class="empty">Sonuç yok.</p>';
     };
     el.querySelector('#q').addEventListener('input', (e) => draw(e.target.value));
     draw(); return undefined;

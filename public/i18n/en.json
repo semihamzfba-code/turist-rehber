@@ -532,5 +532,15 @@
   "food.halal": "Halal",
   "food.spicy": "Spicy",
   "food.glutenfree": "Gluten-free",
-  "food.price": "Approx. price: {amount} {cur} ({date}) – check locally"
+  "food.price": "Approx. price: {amount} {cur} ({date}) – check locally",
+  "food.photo_soon": "Photo coming soon",
+  "food.cat.soup": "Soup",
+  "food.cat.main": "Main dish",
+  "food.cat.street": "Street food",
+  "food.cat.meze": "Meze",
+  "food.cat.dessert": "Dessert",
+  "food.cat.breakfast": "Breakfast",
+  "food.cat.drink": "Drink",
+  "food.cat.fruit": "Fruit",
+  "food.cat.other": "Other"
 }

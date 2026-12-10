@@ -9,7 +9,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const CHECK = new Set(['places/boat-trip', 'places/house-of-virgin-mary', 'places/koprulu-canyon', 'places/izmir-kordon', 'places/bitez-gumbet', 'places/gumusluk',
   'places/kekova', 'places/temple-of-artemis', 'places/sultanahmet', 'places/asansor-konak', 'places/aspendos', 'places/lara', 'places/side', 'places/bodrum-town',
   'places/olimpos', 'places/tunektepe', 'places/galata-tower', 'places/rose-valley',
-  'food/mandalina', 'food/ayran-tea', 'food/hibes', 'food/kumru', 'food/aegean-herbs', 'food/otlar', 'food/grilled-fish', 'food/orange-juice']);
+]);
 
 export function parse(md) {
   const out = {};

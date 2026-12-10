@@ -1,142 +1,241 @@
 [
   {
-    "id": "otlar",
+    "id": "bodrum-cokertme-kebabi",
+    "category": "main",
+    "local": true,
+    "vegetarian": false,
+    "allergens": [
+      "dairy"
+    ],
+    "tags": [],
+    "name": {
+      "tr": "Bodrum Çökertme Kebabı",
+      "en": "Bodrum Çökertme Kebab",
+      "de": "Bodrum-Çökertme-Kebab",
+      "ru": "Чёкертме-кебаб из Бодрума",
+      "pl": "Kebab çökertme z Bodrum",
+      "uk": "Чьокертме-кебаб із Бодрума",
+      "ar": "كباب تشوكرتمه من بودروم",
+      "nl": "Bodrum-çökertme-kebab"
+    },
+    "ozet": {
+      "tr": "Kibrit patates üzerinde jülyen et ve sarımsaklı yoğurt.",
+      "en": "Julienne-cut meat on matchstick fries with garlic yoghurt.",
+      "de": "Fleischstreifen auf Streichholz-Pommes mit Knoblauchjoghurt.",
+      "ru": "Мясо соломкой на картофеле фри-соломке с чесночным йогуртом.",
+      "pl": "Mięso w paskach na cienkich frytkach z jogurtem czosnkowym.",
+      "uk": "М'ясо соломкою на картоплі фрі-соломці з часниковим йогуртом.",
+      "ar": "لحم مقطّع شرائح رفيعة فوق بطاطا رقيقة مع لبن بالثوم.",
+      "nl": "Reepjes vlees op luciferfrietjes met knoflookyoghurt."
+    },
+    "description": {
+      "tr": "Çökertme kebabı, kibrit çöpü inceliğinde kızartılmış patateslerin üzerine sarımsaklı yoğurt ve jülyen doğranmış et konularak hazırlanır. Bodrum çevresinin tanınmış bir yemeğidir ve coğrafi işaretlidir. TasteAtlas'ın \"Dünyanın En İyi 100 Yemeği\" listesinde de yer almıştır.",
+      "en": "Çökertme kebab is made by laying julienne-cut meat and garlic yoghurt over thinly cut, matchstick-style fried potatoes. It is a well-known dish of the Bodrum area and has a geographical indication. It has also appeared on TasteAtlas's list of the world's 100 best dishes.",
+      "de": "Für Çökertme kebab werden Fleischstreifen und Knoblauchjoghurt auf dünn geschnittene, frittierte Streichholz-Kartoffeln gegeben. Es ist ein bekanntes Gericht der Gegend um Bodrum und hat eine geografische Angabe. Es stand außerdem auf der Liste der 100 besten Gerichte der Welt von TasteAtlas.",
+      "ru": "Чёкертме-кебаб готовят так: на тонко нарезанный жареный картофель-соломку кладут мясо соломкой и чесночный йогурт. Это известное блюдо округи Бодрума с географическим указанием. Оно также входило в список 100 лучших блюд мира по версии TasteAtlas.",
+      "pl": "Kebab çökertme powstaje z mięsa pokrojonego w paski i jogurtu czosnkowego ułożonych na cienkich, smażonych frytkach. To znane danie okolic Bodrum z oznaczeniem geograficznym. Znalazło się też na liście 100 najlepszych potraw świata TasteAtlas.",
+      "uk": "Чьокертме-кебаб готують так: на тонко нарізану смажену картоплю-соломку кладуть м'ясо соломкою та часниковий йогурт. Це відома страва околиць Бодрума з географічним зазначенням. Вона також потрапила до списку 100 найкращих страв світу за версією TasteAtlas.",
+      "ar": "يُحضَّر كباب تشوكرتمه بوضع لحم مقطّع شرائح رفيعة ولبن بالثوم فوق بطاطا مقلية مقطعة بسماكة عود الثقاب. هو طبق معروف في منطقة بودروم وله مؤشر جغرافي، وقد ورد أيضا في قائمة «أفضل 100 طبق في العالم» لموقع TasteAtlas.",
+      "nl": "Voor çökertme kebab worden reepjes vlees en knoflookyoghurt op dun gesneden gefrituurde luciferfrietjes gelegd. Het is een bekend gerecht uit de omgeving van Bodrum en heeft een geografische aanduiding. Het stond ook op de lijst van de 100 beste gerechten ter wereld van TasteAtlas."
+    }
+  },
+  {
+    "id": "bodrum-kabak-cicegi-dolmasi",
     "category": "meze",
     "local": true,
     "vegetarian": true,
     "allergens": [],
+    "tags": [],
     "name": {
-      "en": "Aegean wild greens (otlar)",
-      "de": "Wilde Gemüse der Ägäis (Otlar)",
-      "ru": "Эгейская дикая зелень (отлар)",
-      "tr": "Ege otları",
-      "pl": "Dzikie zioła egejskie (otlar)",
-      "uk": "Егейська дика зелень (otlar)",
-      "ar": "الأعشاب البرية الإيجية (otlar)",
-      "nl": "Egeïsche wilde groenten (otlar)"
+      "tr": "Kabak Çiçeği Dolması",
+      "en": "Stuffed Courgette Flowers",
+      "de": "Gefüllte Zucchiniblüten",
+      "ru": "Фаршированные цветки кабачка",
+      "pl": "Nadziewane kwiaty cukinii",
+      "uk": "Фаршировані квітки кабачка",
+      "ar": "أزهار الكوسا المحشية",
+      "nl": "Gevulde courgettebloemen"
+    },
+    "ozet": {
+      "tr": "İnce kabak çiçeklerine pirinçli iç; genellikle zeytinyağlı ve soğuk yenir.",
+      "en": "Delicate courgette flowers with a rice filling, usually cooked in olive oil and eaten cold.",
+      "de": "Zarte Zucchiniblüten mit Reisfüllung, meist in Olivenöl gegart und kalt gegessen.",
+      "ru": "Нежные цветки кабачка с рисовой начинкой, обычно на оливковом масле, едят холодными.",
+      "pl": "Delikatne kwiaty cukinii z nadzieniem ryżowym, zwykle na oliwie, jedzone na zimno.",
+      "uk": "Ніжні квітки кабачка з рисовою начинкою, зазвичай на оливковій олії, їдять холодними.",
+      "ar": "أزهار كوسا رقيقة بحشوة أرز، تُطهى عادة بزيت الزيتون وتُؤكل باردة.",
+      "nl": "Fijne courgettebloemen met een rijstvulling, meestal in olijfolie gegaard en koud gegeten."
     },
     "description": {
-      "en": "Cooked or boiled wild greens dressed with olive oil and lemon, a staple of Aegean cooking. Served warm or cold as a starter; ask which greens are in season.",
-      "de": "Gekochte oder gedünstete Wildkräuter mit Olivenöl und Zitrone, ein Grundnahrungsmittel der ägäischen Küche. Warm oder kalt als Vorspeise; fragen Sie, welche Kräuter gerade Saison haben.",
-      "ru": "Отварная или тушёная дикая зелень с оливковым маслом и лимоном – основа эгейской кухни. Подаётся тёплой или холодной как закуска; спросите, какая зелень сейчас в сезоне.",
-      "tr": "Zeytinyağı ve limonla tatlandırılmış haşlanmış ya da pişmiş yabani otlar; Ege mutfağının temelidir. Meze olarak sıcak ya da soğuk servis edilir; mevsimindeki otları sorun.",
-      "pl": "Gotowane lub blanszowane dzikie zioła polane oliwą i cytryną, podstawa kuchni egejskiej. Podawane na ciepło lub na zimno jako przystawka; zapytaj, które zioła są w sezonie.",
-      "uk": "Варена або бланшована дика зелень із оливковою олією та лимоном — основа егейської кухні. Подається теплою чи холодною як закуска; запитайте, яка зелень у сезоні.",
-      "ar": "أعشاب برية مطبوخة أو مسلوقة تُتبَّل بزيت الزيتون والليمون، من أساسيات المطبخ الإيجي. تُقدَّم دافئة أو باردة كمقبلات؛ اسأل عن الأعشاب المتوفرة في الموسم.",
-      "nl": "Gekookte of gestoomde wilde groenten met olijfolie en citroen, een basis van de Egeïsche keuken. Warm of koud geserveerd als voorgerecht; vraag welke groenten in het seizoen zijn."
+      "tr": "Kabak çiçekleri çoğunlukla pirinç, soğan ve otlardan oluşan bir harçla doldurulur ve zeytinyağında pişirilir. Ege mutfağında genellikle soğuk, meze olarak servis edilir. Bazı yerlerde kıymalı yapılabilir; vejetaryenler içini sormalıdır.",
+      "en": "Courgette flowers are filled with a mixture that is usually rice, onion and herbs, and cooked in olive oil. In the Aegean kitchen it is typically served cold as a starter (meze). Some places make it with minced meat, so vegetarians should ask about the filling.",
+      "de": "Zucchiniblüten werden meist mit einer Mischung aus Reis, Zwiebeln und Kräutern gefüllt und in Olivenöl gegart. In der ägäischen Küche serviert man sie typischerweise kalt als Vorspeise (Meze). Manche Lokale füllen sie mit Hackfleisch – Vegetarier sollten nach der Füllung fragen.",
+      "ru": "Цветки кабачка наполняют смесью, как правило из риса, лука и трав, и готовят на оливковом масле. В эгейской кухне их обычно подают холодными как закуску (мезе). В некоторых местах делают вариант с фаршем, поэтому вегетарианцам стоит спросить о начинке.",
+      "pl": "Kwiaty cukinii nadziewa się zwykle mieszanką ryżu, cebuli i ziół i gotuje na oliwie. W kuchni egejskiej podaje się je najczęściej na zimno jako przystawkę (meze). W niektórych miejscach robi się je z mielonym mięsem, więc wegetarianie powinni zapytać o nadzienie.",
+      "uk": "Квітки кабачка наповнюють сумішшю, як правило з рису, цибулі й трав, і готують на оливковій олії. В егейській кухні їх зазвичай подають холодними як закуску (мезе). У деяких місцях роблять варіант із фаршем, тож вегетаріанцям варто спитати про начинку.",
+      "ar": "تُحشى أزهار الكوسا بخليط يكون غالبا من الأرز والبصل والأعشاب وتُطهى بزيت الزيتون. في مطبخ بحر إيجه تُقدَّم عادة باردة كمقبلات (مزة). بعض الأماكن تحضّرها باللحم المفروم، فعلى النباتيين السؤال عن الحشوة.",
+      "nl": "Courgettebloemen worden gevuld met een mengsel dat meestal uit rijst, ui en kruiden bestaat en in olijfolie gegaard. In de Egeïsche keuken wordt het doorgaans koud geserveerd als voorgerecht (meze). Sommige plekken maken het met gehakt, dus vraag als vegetariër naar de vulling."
     }
   },
   {
-    "id": "grilled-fish",
+    "id": "bodrum-lokum-pilavi",
+    "category": "main",
+    "local": true,
+    "vegetarian": false,
+    "allergens": [
+      "gluten"
+    ],
+    "tags": [],
+    "name": {
+      "tr": "Bodrum Lokum Pilavı",
+      "en": "Bodrum Lokum Pilavı (savoury noodle dish)",
+      "de": "Bodrum Lokum Pilavı (herzhaftes Nudelgericht)",
+      "ru": "Бодрум локум пилавы (солёное блюдо с лапшой)",
+      "pl": "Lokum pilavı z Bodrum (wytrawne danie z makaronem)",
+      "uk": "Бодрум локум пілаві (солона страва з локшиною)",
+      "ar": "لوقوم بيلافي من بودروم (طبق مالح بالمعكرونة)",
+      "nl": "Bodrum-lokum pilavı (hartig noedelgerecht)"
+    },
+    "ozet": {
+      "tr": "Tatlı değil: \"lokum\" denen erişteyle yapılan, kıymalı tuzlu yemek.",
+      "en": "Not a sweet: a savoury dish of \"lokum\" noodles with minced meat.",
+      "de": "Kein Süßes: ein herzhaftes Gericht aus „Lokum“-Nudeln mit Hackfleisch.",
+      "ru": "Не сладость: солёное блюдо из лапши «локум» с фаршем.",
+      "pl": "To nie słodycz: wytrawne danie z makaronem „lokum” i mielonym mięsem.",
+      "uk": "Не солодощі: солона страва з локшини «локум» із фаршем.",
+      "ar": "ليس حلوى: طبق مالح من معكرونة «لوقوم» مع اللحم المفروم.",
+      "nl": "Geen zoetigheid: een hartig gerecht van „lokum”-noedels met gehakt."
+    },
+    "description": {
+      "tr": "Adına rağmen lokum pilavı bir tatlı değildir. \"Lokum\" denen küçük, kare kesilmiş erişte kıymayla pişirilerek tuzlu bir yemek hazırlanır. Doyurucudur ve sıcak servis edilir; yöreye göre tarifi değişebilir.",
+      "en": "Despite the name, lokum pilavı is not a dessert. Small, square-cut noodles called \"lokum\" are cooked with minced meat to make a savoury dish. It is filling and served hot; the recipe can vary from place to place.",
+      "de": "Trotz des Namens ist Lokum pilavı kein Dessert. Kleine, quadratisch geschnittene Nudeln, „Lokum“ genannt, werden mit Hackfleisch zu einem herzhaften Gericht gekocht. Es ist sättigend und wird heiß serviert; das Rezept kann je nach Ort variieren.",
+      "ru": "Несмотря на название, локум пилавы – не десерт. Маленькую лапшу квадратиками, называемую «локум», готовят с фаршем, получая солёное блюдо. Оно сытное и подаётся горячим; рецепт может отличаться в разных местах.",
+      "pl": "Mimo nazwy lokum pilavı nie jest deserem. Małe, kwadratowe kawałki makaronu zwane „lokum” gotuje się z mielonym mięsem, co daje wytrawne danie. Jest sycące i podawane na gorąco; przepis może się różnić w zależności od miejsca.",
+      "uk": "Попри назву, локум пілаві – не десерт. Маленьку локшину квадратиками, яку називають «локум», готують із фаршем, і виходить солона страва. Вона ситна й подається гарячою; рецепт може відрізнятися залежно від місця.",
+      "ar": "رغم الاسم، لوقوم بيلافي ليس حلوى. تُطهى معكرونة صغيرة مقطعة مربعات تسمى «لوقوم» مع اللحم المفروم لتصبح طبقا مالحا. هو مشبع ويُقدَّم ساخنا، وقد تختلف الوصفة من مكان إلى آخر.",
+      "nl": "Ondanks de naam is lokum pilavı geen dessert. Kleine, vierkant gesneden noedels, „lokum” genoemd, worden met gehakt gekookt tot een hartig gerecht. Het is machtig en wordt warm geserveerd; het recept kan per plek verschillen."
+    }
+  },
+  {
+    "id": "bodrum-aci-ot-kavurmasi",
+    "category": "meze",
+    "local": true,
+    "vegetarian": true,
+    "allergens": [
+      "egg"
+    ],
+    "tags": [],
+    "name": {
+      "tr": "Acı Ot Kavurması",
+      "en": "Sautéed Bitter Wild Greens",
+      "de": "Gebratene bittere Wildkräuter",
+      "ru": "Обжаренная горькая дикая зелень",
+      "pl": "Smażone gorzkie dzikie zioła",
+      "uk": "Обсмажена гірка дика зелень",
+      "ar": "أعشاب برية مرّة مقلية",
+      "nl": "Gebakken bittere wilde kruiden"
+    },
+    "ozet": {
+      "tr": "Bodrum'un yabani acı otu zeytinyağında kavrulur; çoğu zaman yumurtalıdır.",
+      "en": "Wild bitter greens from the Bodrum area, sautéed in olive oil, often with egg.",
+      "de": "Wilde Bitterkräuter aus der Bodrum-Gegend, in Olivenöl gebraten, oft mit Ei.",
+      "ru": "Дикая горькая зелень из окрестностей Бодрума, обжаренная в оливковом масле, часто с яйцом.",
+      "pl": "Dzikie gorzkie zioła z okolic Bodrum, smażone na oliwie, często z jajkiem.",
+      "uk": "Дика гірка зелень з околиць Бодрума, обсмажена в оливковій олії, часто з яйцем.",
+      "ar": "أعشاب برية مرّة من منطقة بودروم تُقلى بزيت الزيتون، وغالبا مع البيض.",
+      "nl": "Wilde bittere kruiden uit de omgeving van Bodrum, gebakken in olijfolie, vaak met ei."
+    },
+    "description": {
+      "tr": "Bodrum çevresinde toplanan yabani acı ot, zeytinyağında kavrulur ve çoğu zaman yumurtayla pişirilir. Hafif acımsı tadıyla Ege otları mutfağının tipik bir örneğidir ve meze ya da kahvaltıda yenir. Otun adı ve tarifi yere göre değişebilir.",
+      "en": "Wild bitter greens gathered around Bodrum are sautéed in olive oil and often cooked with egg. With its slightly bitter taste it is a typical example of Aegean wild-greens cooking, eaten as a meze or at breakfast. The name of the herb and the recipe can vary from place to place.",
+      "de": "Rund um Bodrum gesammelte wilde Bitterkräuter werden in Olivenöl gebraten und oft mit Ei gegart. Mit ihrem leicht bitteren Geschmack sind sie ein typisches Beispiel der ägäischen Wildkräuterküche und werden als Meze oder zum Frühstück gegessen. Name des Krauts und Rezept können je nach Ort variieren.",
+      "ru": "Дикую горькую зелень, собранную вокруг Бодрума, обжаривают в оливковом масле и часто готовят с яйцом. С лёгкой горчинкой она – типичный пример эгейской кухни из диких трав; её едят как мезе или на завтрак. Название травы и рецепт могут отличаться в разных местах.",
+      "pl": "Dzikie gorzkie zioła zbierane w okolicach Bodrum smaży się na oliwie i często przyrządza z jajkiem. Z lekką goryczką są typowym przykładem egejskiej kuchni dzikich ziół; je się je jako meze lub na śniadanie. Nazwa ziela i przepis mogą się różnić w zależności od miejsca.",
+      "uk": "Дику гірку зелень, зібрану навколо Бодрума, обсмажують в оливковій олії й часто готують із яйцем. З легкою гіркотою вона – типовий приклад егейської кухні з диких трав; її їдять як мезе чи на сніданок. Назва трави й рецепт можуть відрізнятися залежно від місця.",
+      "ar": "تُقلى الأعشاب البرية المرّة التي تُجمع حول بودروم بزيت الزيتون وغالبا تُطهى مع البيض. بمذاقها المائل قليلا إلى المرارة هي مثال نموذجي لمطبخ الأعشاب البرية في بحر إيجه، وتُؤكل مزة أو في الفطور. قد يختلف اسم العشبة والوصفة من مكان إلى آخر.",
+      "nl": "Wilde bittere kruiden die rond Bodrum worden geplukt, worden in olijfolie gebakken en vaak met ei bereid. Met hun licht bittere smaak zijn ze een typisch voorbeeld van de Egeïsche keuken met wilde kruiden, gegeten als meze of bij het ontbijt. De naam van het kruid en het recept kunnen per plek verschillen."
+    }
+  },
+  {
+    "id": "bodrum-ahtapot-pilavi",
     "category": "main",
     "local": false,
     "vegetarian": false,
     "allergens": [
-      "fish"
+      "molluscs"
     ],
+    "tags": [],
     "name": {
-      "en": "Grilled sea fish",
-      "de": "Gegrillter Meeresfisch",
-      "ru": "Рыба на гриле",
-      "tr": "Izgara deniz balığı",
-      "pl": "Grillowane ryby morskie",
-      "uk": "Смажена морська риба",
-      "ar": "السمك البحري المشوي",
-      "nl": "Gegrilde zeevis"
+      "tr": "Bodrum Ahtapot Pilavı",
+      "en": "Octopus Pilaf",
+      "de": "Oktopus-Pilaw",
+      "ru": "Плов с осьминогом",
+      "pl": "Pilaw z ośmiornicą",
+      "uk": "Плов із восьминогом",
+      "ar": "أرز بالأخطبوط",
+      "nl": "Pilav met octopus"
+    },
+    "ozet": {
+      "tr": "Ahtapot parçalarıyla pişen pilav; Ege kıyısında rastlanan bir deniz ürünü lezzeti.",
+      "en": "Rice cooked with pieces of octopus, a seafood flavour found along the Aegean coast.",
+      "de": "Mit Oktopusstücken gegarter Reis, ein Meeresfrüchte-Geschmack der Ägäisküste.",
+      "ru": "Рис, приготовленный с кусочками осьминога, – вкус морепродуктов Эгейского побережья.",
+      "pl": "Ryż gotowany z kawałkami ośmiornicy – smak owoców morza znany z wybrzeża Morza Egejskiego.",
+      "uk": "Рис, приготований зі шматочками восьминога, – смак морепродуктів Егейського узбережжя.",
+      "ar": "أرز مطهو مع قطع الأخطبوط، نكهة مأكولات بحرية على ساحل بحر إيجه.",
+      "nl": "Rijst gegaard met stukjes octopus, een zeevruchtensmaak van de Egeïsche kust."
     },
     "description": {
-      "en": "Sea bass, sea bream and other local fish are grilled and often sold by weight. Ask the price per kilogram and the final weight before ordering, and check the fish looks fresh.",
-      "de": "Wolfsbarsch, Dorade und andere lokale Fische werden gegrillt und oft nach Gewicht verkauft. Fragen Sie vor dem Bestellen nach Kilopreis und Endgewicht und achten Sie auf frisches Aussehen.",
-      "ru": "Сибас, дорада и другая местная рыба жарится на гриле и часто продаётся на вес. Перед заказом спросите цену за килограмм и итоговый вес и убедитесь, что рыба выглядит свежей.",
-      "tr": "Levrek, çipura ve diğer yerel balıklar ızgarada pişirilir ve çoğu kez kiloyla satılır. Sipariş vermeden önce kilo fiyatını ve nihai ağırlığı sorun, balığın taze göründüğünden emin olun.",
-      "pl": "Labraks, dorada i inne lokalne ryby są grillowane i często sprzedawane na wagę. Zapytaj o cenę za kilogram i ostateczną wagę przed zamówieniem oraz sprawdź, czy ryba wygląda na świeżą.",
-      "uk": "Сібас, дорада й інша місцева риба смажаться на грилі й часто продаються на вагу. Запитайте ціну за кілограм і остаточну вагу перед замовленням та перевірте, чи риба виглядає свіжою.",
-      "ar": "يُشوى القاروص والدنيس وأسماك محلية أخرى وغالبا تُباع بالوزن. اسأل عن سعر الكيلو والوزن النهائي قبل الطلب وتحقق من أن السمكة تبدو طازجة.",
-      "nl": "Zeebaars, zeebrasem en andere lokale vis worden gegrild en vaak op gewicht verkocht. Vraag vóór het bestellen naar de prijs per kilo en het uiteindelijke gewicht, en controleer of de vis er vers uitziet."
+      "tr": "Pirinç, ahtapot parçalarıyla birlikte pişirilir. Deniz ürünlerine dayanan bu pilav, Ege kıyısındaki mutfaklarda görülen genel bir lezzettir; tarifi lokantaya göre değişir. Deniz ürünü (yumuşakça) alerjisi olanlar uzak durmalıdır.",
+      "en": "Rice is cooked together with pieces of octopus. This seafood pilaf is a general Aegean flavour rather than something proven to be unique to Bodrum, and the recipe varies from restaurant to restaurant. People allergic to seafood (molluscs) should avoid it.",
+      "de": "Reis wird zusammen mit Oktopusstücken gegart. Dieser Meeresfrüchte-Pilaw ist ein allgemeiner ägäischer Geschmack und nicht nachweislich nur für Bodrum typisch; das Rezept unterscheidet sich von Lokal zu Lokal. Menschen mit Allergie gegen Meeresfrüchte (Weichtiere) sollten ihn meiden.",
+      "ru": "Рис готовят вместе с кусочками осьминога. Этот плов с морепродуктами – общий вкус Эгейского побережья, а не блюдо, о котором точно известно, что оно уникально для Бодрума; рецепт различается в разных ресторанах. Людям с аллергией на морепродукты (моллюсков) его лучше избегать.",
+      "pl": "Ryż gotuje się razem z kawałkami ośmiornicy. Ten pilaw z owocami morza to ogólny smak wybrzeża Morza Egejskiego, a nie danie, o którym wiadomo, że jest unikalne dla Bodrum; przepis różni się w zależności od restauracji. Osoby uczulone na owoce morza (mięczaki) powinny go unikać.",
+      "uk": "Рис готують разом зі шматочками восьминога. Цей плов із морепродуктів – загальний смак Егейського узбережжя, а не страва, про яку точно відомо, що вона унікальна для Бодрума; рецепт різниться залежно від ресторану. Людям з алергією на морепродукти (молюсків) його краще уникати.",
+      "ar": "يُطهى الأرز مع قطع الأخطبوط. هذا الأرز بالمأكولات البحرية نكهة عامة على ساحل بحر إيجه وليس طبقا ثبت أنه خاص ببودروم، وتختلف الوصفة من مطعم إلى آخر. على المصابين بحساسية المأكولات البحرية (الرخويات) تجنبه.",
+      "nl": "Rijst wordt samen met stukjes octopus gegaard. Deze zeevruchtenpilav is een algemene Egeïsche smaak en niet bewezen uniek voor Bodrum; het recept verschilt per restaurant. Mensen met een allergie voor schaal- en weekdieren (weekdieren) moeten hem mijden."
     }
   },
   {
-    "id": "midye-dolma",
-    "category": "street",
-    "local": false,
-    "vegetarian": false,
-    "allergens": [],
-    "name": {
-      "en": "Stuffed mussels (midye dolma)",
-      "de": "Gefüllte Muscheln (Midye dolma)",
-      "ru": "Фаршированные мидии (мидье долма)",
-      "tr": "Midye dolma",
-      "pl": "Faszerowane małże (midye dolma)",
-      "uk": "Фаршировані мідії (midye dolma)",
-      "ar": "بلح البحر المحشي (midye dolma)",
-      "nl": "Gevulde mosselen (midye dolma)"
-    },
-    "description": {
-      "en": "Mussels filled with spiced rice, served with lemon, sold in restaurants and from street vendors. Eat only from busy, clean stands and only fresh ones, as shellfish can cause stomach upsets.",
-      "de": "Muscheln mit gewürztem Reis gefüllt, mit Zitrone serviert, in Restaurants und bei Straßenhändlern erhältlich. Nur an belebten, sauberen Ständen und nur frische essen, da Schalentiere Magenprobleme verursachen können.",
-      "ru": "Мидии с пряным рисом, подаются с лимоном; продаются в ресторанах и у уличных торговцев. Ешьте только в людных чистых местах и только свежие: моллюски могут вызвать расстройство желудка.",
-      "tr": "Baharatlı pilavla doldurulmuş, limonla servis edilen midyeler; restoranlarda ve seyyar satıcılarda satılır. Yalnızca kalabalık ve temiz yerlerde, taze olanları yiyin; deniz ürünleri mide rahatsızlığına yol açabilir.",
-      "pl": "Małże nadziewane przyprawionym ryżem, podawane z cytryną, sprzedawane w restauracjach i przez ulicznych sprzedawców. Jedz tylko ze zatłoczonych, czystych stoisk i tylko świeże, bo skorupiaki mogą powodować dolegliwości żołądkowe.",
-      "uk": "Мідії, фаршировані приправленим рисом, подаються з лимоном, продаються в ресторанах і вуличними торговцями. Їжте лише з людних, чистих кіосків і лише свіжі, бо молюски можуть викликати розлад шлунка.",
-      "ar": "بلح بحر محشو بأرز متبّل يُقدَّم مع الليمون ويُباع في المطاعم ولدى الباعة المتجولين. تناوله فقط من أكشاك مزدحمة ونظيفة وفقط الطازج، فالمحار قد يسبب اضطرابا في المعدة.",
-      "nl": "Mosselen gevuld met gekruide rijst, geserveerd met citroen, verkocht in restaurants en door straatverkopers. Eet alleen bij drukke, schone kraampjes en alleen verse, want schelpdieren kunnen maagklachten veroorzaken."
-    }
-  },
-  {
-    "id": "mandalina",
-    "category": "other",
+    "id": "bodrum-mandalina",
+    "category": "fruit",
     "local": true,
     "vegetarian": true,
     "allergens": [],
-    "name": {
-      "en": "Bodrum mandarins",
-      "de": "Bodrum-Mandarinen",
-      "ru": "Мандарины Бодрума",
-      "tr": "Bodrum mandalinası",
-      "pl": "Mandarynki z Bodrum",
-      "uk": "Мандарини з Бодрума",
-      "ar": "يوسفي بودروم",
-      "nl": "Bodrum-mandarijnen"
-    },
-    "description": {
-      "en": "The peninsula is known for its small, sweet mandarins, sold fresh in autumn and winter. A simple, local snack and an easy souvenir to taste on the spot.",
-      "de": "Die Halbinsel ist für ihre kleinen, süßen Mandarinen bekannt, die im Herbst und Winter frisch verkauft werden. Ein einfacher lokaler Snack, den man am besten gleich vor Ort probiert.",
-      "ru": "Полуостров известен мелкими сладкими мандаринами, их свежими продают осенью и зимой. Простая местная закуска, которую лучше попробовать на месте.",
-      "tr": "Yarımada, sonbahar ve kışın taze satılan küçük, tatlı mandalinalarıyla bilinir. Basit, yerel bir atıştırmalık; yerinde tatmak en iyisidir.",
-      "pl": "Półwysep słynie z małych, słodkich mandarynek, sprzedawanych świeżych jesienią i zimą. Prosta, lokalna przekąska i łatwa pamiątka do skosztowania na miejscu.",
-      "uk": "Півострів славиться дрібними солодкими мандаринами, які продають свіжими восени та взимку. Проста місцева закуска й легкий сувенір, який можна скуштувати на місці.",
-      "ar": "اشتهر شبه الجزيرة باليوسفي الصغير الحلو الذي يُباع طازجا في الخريف والشتاء. وجبة خفيفة محلية بسيطة وتذكار يسهل تذوقه في الحال.",
-      "nl": "Het schiereiland staat bekend om zijn kleine, zoete mandarijnen, die in herfst en winter vers worden verkocht. Een eenvoudige, lokale snack en een makkelijk souvenir om ter plekke te proeven."
-    }
-  },
-  {
-    "id": "meze",
-    "category": "meze",
-    "local": false,
-    "vegetarian": true,
-    "allergens": [
-      "sesame",
-      "dairy"
+    "tags": [
+      "halal",
+      "glutenfree"
     ],
     "name": {
-      "en": "Meze plate",
-      "de": "Meze-Teller",
-      "ru": "Тарелка мезе",
-      "tr": "Meze tabağı",
-      "pl": "Talerz meze",
-      "uk": "Тарілка мезе",
-      "ar": "طبق مزة",
-      "nl": "Mezeschotel"
+      "tr": "Bodrum Mandalinası",
+      "en": "Bodrum Tangerine",
+      "de": "Bodrum-Mandarine",
+      "ru": "Мандарин из Бодрума",
+      "pl": "Mandarynka z Bodrum",
+      "uk": "Мандарин із Бодрума",
+      "ar": "يوسفي بودروم",
+      "nl": "Bodrum-mandarijn"
+    },
+    "ozet": {
+      "tr": "Bodrum'un coğrafi işaretli, tatlı ve aromatik mandalinası.",
+      "en": "Bodrum's geographically indicated, sweet and aromatic tangerine.",
+      "de": "Bodrums Mandarine mit geografischer Angabe, süß und aromatisch.",
+      "ru": "Сладкий ароматный мандарин из Бодрума с географическим указанием.",
+      "pl": "Słodka, aromatyczna mandarynka z Bodrum z oznaczeniem geograficznym.",
+      "uk": "Солодкий ароматний мандарин із Бодрума з географічним зазначенням.",
+      "ar": "يوسفي بودروم حلو وعطري وله مؤشر جغرافي.",
+      "nl": "De zoete, aromatische mandarijn van Bodrum met geografische aanduiding."
     },
     "description": {
-      "en": "A selection of small cold dishes such as eggplant, yoghurt with garlic, white cheese and olive-oil vegetables. Many are vegetarian; ask which dishes contain nuts, sesame or dairy.",
-      "de": "Eine Auswahl kleiner kalter Gerichte wie Auberginen, Joghurt mit Knoblauch, Weißkäse und Gemüse in Olivenöl. Viele sind vegetarisch; fragen Sie, welche Gerichte Nüsse, Sesam oder Milchprodukte enthalten.",
-      "ru": "Набор небольших холодных блюд: баклажаны, йогурт с чесноком, белый сыр, овощи в оливковом масле. Многие вегетарианские; спросите, в каких есть орехи, кунжут или молочные продукты.",
-      "tr": "Patlıcan, sarımsaklı yoğurt, beyaz peynir ve zeytinyağlı sebzeler gibi küçük soğuk yemeklerden oluşan bir seçki. Çoğu vejetaryendir; hangilerinde kuruyemiş, susam veya süt ürünü olduğunu sorun.",
-      "pl": "Zestaw małych zimnych dań, takich jak bakłażan, jogurt z czosnkiem, biały ser i warzywa na oliwie. Wiele jest wegetariańskich; zapytaj, które dania zawierają orzechy, sezam lub nabiał.",
-      "uk": "Добірка невеликих холодних страв: баклажани, йогурт із часником, білий сир і овочі в оливковій олії. Багато з них вегетаріанські; запитайте, які страви містять горіхи, кунжут чи молочне.",
-      "ar": "تشكيلة من الأطباق الباردة الصغيرة مثل الباذنجان واللبن بالثوم والجبن الأبيض والخضار بزيت الزيتون. كثير منها نباتي؛ اسأل أي الأطباق يحتوي على مكسرات أو سمسم أو ألبان.",
-      "nl": "Een selectie kleine koude gerechtjes zoals aubergine, yoghurt met knoflook, witte kaas en groenten in olijfolie. Veel zijn vegetarisch; vraag welke gerechten noten, sesam of zuivel bevatten."
+      "tr": "Bodrum mandalinası, Bodrum yöresinde yetiştirilen ve coğrafi işaretli bir meyvedir. Genellikle sonbahar ve kış aylarında hasat edilir, taze yenir ya da taze sıkılmış suyu içilir. Pazarlarda ve yol kenarı tezgâhlarında bulunur.",
+      "en": "The Bodrum tangerine is a fruit grown in the Bodrum area and has a geographical indication. It is usually harvested in autumn and winter and is eaten fresh or drunk as freshly squeezed juice. You can find it at markets and roadside stalls.",
+      "de": "Die Bodrum-Mandarine wird in der Gegend um Bodrum angebaut und hat eine geografische Angabe. Sie wird meist im Herbst und Winter geerntet und frisch gegessen oder als frisch gepresster Saft getrunken. Man findet sie auf Märkten und an Straßenständen.",
+      "ru": "Мандарин из Бодрума выращивают в окрестностях Бодрума, и он имеет географическое указание. Его обычно собирают осенью и зимой и едят свежим или пьют как свежевыжатый сок. Его можно найти на рынках и в придорожных лавках.",
+      "pl": "Mandarynka z Bodrum jest uprawiana w okolicach Bodrum i ma oznaczenie geograficzne. Zwykle zbiera się ją jesienią i zimą, je na świeżo lub pije jako świeżo wyciskany sok. Można ją kupić na targach i przy drogach.",
+      "uk": "Мандарин із Бодрума вирощують в околицях Бодрума, і він має географічне зазначення. Його зазвичай збирають восени та взимку й їдять свіжим або п'ють як свіжовичавлений сік. Його можна знайти на ринках і в придорожніх крамничках.",
+      "ar": "يوسفي بودروم فاكهة تُزرع في منطقة بودروم وله مؤشر جغرافي. يُحصد عادة في الخريف والشتاء ويُؤكل طازجا أو يُشرب عصيره الطازج. تجده في الأسواق وعلى البسطات على جانب الطريق.",
+      "nl": "De Bodrum-mandarijn wordt in de omgeving van Bodrum geteeld en heeft een geografische aanduiding. Hij wordt meestal in de herfst en winter geoogst en vers gegeten of als vers geperst sap gedronken. Je vindt hem op markten en bij kraampjes langs de weg."
     }
   }
 ]

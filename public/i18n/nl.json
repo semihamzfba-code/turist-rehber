@@ -532,5 +532,15 @@
   "food.halal": "Halal",
   "food.spicy": "Pittig",
   "food.glutenfree": "Glutenvrij",
-  "food.price": "Prijs bij benadering: {amount} {cur} ({date}) – controleer ter plaatse"
+  "food.price": "Prijs bij benadering: {amount} {cur} ({date}) – controleer ter plaatse",
+  "food.photo_soon": "Foto volgt binnenkort",
+  "food.cat.soup": "Soep",
+  "food.cat.main": "Hoofdgerecht",
+  "food.cat.street": "Streetfood",
+  "food.cat.meze": "Meze",
+  "food.cat.dessert": "Dessert",
+  "food.cat.breakfast": "Ontbijt",
+  "food.cat.drink": "Drank",
+  "food.cat.fruit": "Fruit",
+  "food.cat.other": "Overig"
 }

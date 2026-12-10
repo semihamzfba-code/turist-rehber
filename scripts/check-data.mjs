@@ -9,9 +9,9 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CATEGORIES = ['history', 'nature', 'beach', 'museum', 'neighborhood', 'town', 'activity'];
 const FEES = ['free', 'paid', 'varies'];
 const ROUTE_KINDS = ['walk', 'ancient', 'itinerary', 'family', 'budget', 'nature'];
-const FOOD_CATS = ['main', 'meze', 'dessert', 'drink', 'breakfast', 'street', 'other'];
+const FOOD_CATS = ['soup', 'main', 'meze', 'dessert', 'drink', 'breakfast', 'street', 'fruit', 'other'];
 const PHRASE_GROUPS = ['basics', 'food', 'getting_around', 'emergency'];
-const ALLERGENS = ['sesame', 'nuts', 'gluten', 'dairy', 'egg', 'fish'];
+const ALLERGENS = ['sesame', 'nuts', 'peanuts', 'gluten', 'dairy', 'egg', 'fish', 'molluscs'];
 
 export function checkData(dataDir = path.join(root, 'public/data')) {
   const errors = [];
@@ -114,8 +114,16 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
     unique(`${dir}/food`, food.map((f) => f.id));
     for (const f of food) {
       const w0 = `${dir}/food/${f.id}`;
-      const fl = dir === 'antalya' ? [...LANGS, ...NEW_LANGS] : LANGS;
-      loc(`${w0}.name`, f.name, fl); loc(`${w0}.description`, f.description, fl);
+      const fl = [...LANGS, ...NEW_LANGS];
+      loc(`${w0}.name`, f.name, fl); loc(`${w0}.description`, f.description, fl); loc(`${w0}.ozet`, f.ozet, fl);
+      if (!f.id.startsWith(`${dir}-`)) err(`${w0}: food id must start with "${dir}-"`);
+      for (const l of fl) {
+        if ((f.ozet?.[l] || '').length > 110) err(`${w0}.ozet.${l}: longer than 110 characters`);
+        const n = (f.description?.[l] || '').split(/(?<=[.!?。؟])\s+/).filter(Boolean).length;
+        if (n < 2 || n > 5) err(`${w0}.description.${l}: needs 2-4 sentences (has ${n})`);
+      }
+      for (const tg of f.tags || []) if (!['halal', 'spicy', 'glutenfree'].includes(tg)) err(`${w0}: unknown tag "${tg}"`);
+      if (f.price) err(`${w0}: no prices on foods`);
       if (typeof f.vegetarian !== 'boolean' || typeof f.local !== 'boolean') err(`${w0}: vegetarian/local must be boolean`);
       if (!FOOD_CATS.includes(f.category)) err(`${w0}: category must be one of ${FOOD_CATS.join(', ')}`);
       for (const a of f.allergens || []) if (!ALLERGENS.includes(a)) err(`${w0}: unknown allergen "${a}"`);

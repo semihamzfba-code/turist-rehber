@@ -75,7 +75,25 @@ Biçim: `- [ ] [alan] bilgi — neden belirsiz — nasıl doğrulanır`. Doğrul
 
 ## Yemek
 - [ ] [alerjenler] Alerjen listeleri genel tariflere göre yazıldı, garanti değildir; uygulamada uyarı var
-- [ ] [Antalya'ya özgü etiketi] "Antalya favorisi" etiketi (piyaz, hibeş, taze portakal suyu) yerel yemek kültürü bilgisine dayanıyor; kaynakla teyit edilmeli
+
+## Yemek ve içecek (yenilenen bölüm, 34 kayıt)
+- [ ] [alerjenler] Alerjen listeleri genel tariflere göre yazıldı, garanti değildir; uygulamada uyarı var. Gülüklü çorba, Nevşehir tava, ağpakla, testi kebabı, kuru fasulye ve İzmir köftesi için alerjen listesi boş bırakıldı (tarif değişken; gluten/süt/yumurta içerebilir) — restoranda sorulmalı.
+- [ ] [helal etiketi] "Helal" etiketi yalnızca et ve alkol içermeyen kayıtlara (çay, ayran, salep, limonata, mandalina, karadut şerbeti, sübye) konuldu; etli yemeklerde kesim/helal sertifikası bilinmediği için etiket yok.
+- [ ] [Badem kahvesi] Alanya badem kahvesinin hazırlanışı (sıcak/soğuk, süt/şeker, çekirdek kavurma) doğrulanmadı; metin genel yazıldı ("bademle hazırlanır, hazırlanış yere göre değişir"). Yöresel kaynaktan teyit edilmeli.
+- [ ] [Coğrafi işaretler] Antalya piyazı, Alanya gülüklü çorbası, Alanya fıstıklı limonatası, Bodrum çökertme kebabı ve Bodrum mandalinasının coğrafi işaretli olduğu bilgisi komut metninden alındı; Türk Patent ve Marka Kurumu coğrafi işaret kayıtlarından (tescil no/tarih) teyit edilmeli.
+- [ ] [TasteAtlas] Çökertme kebabının TasteAtlas "Dünyanın En İyi 100 Yemeği" listesinde yer aldığı bilgisi komuttan alındı; liste yılı ve sırası bilinmiyor, metinde yıl/sıra yazılmadı. Kaynaktan teyit edilmeli.
+- [ ] [Acı ot (sarmaşık)] Bodrum "acı ot kavurması" için komutta "(sarmaşık)" yazıyordu; sarmaşığın başka bir ot olabileceği için ad "Acı Ot Kavurması" bırakıldı, otun botanik adı yazılmadı. Yerel kaynaktan hangi otun kullanıldığı doğrulanmalı. Yumurtalı olduğu "genellikle" diye yazıldı.
+- [ ] [Bodrum ahtapot pilavı] Bodrum'a özgü olduğu doğrulanmadığı için genel Ege lezzeti olarak anlatıldı.
+- [ ] [Kabak çiçeği dolması] "Genellikle pirinçli, zeytinyağlı, soğuk" tarif genel bilgidir; etli yapan yerler olduğu belirtildi, vejetaryen etiketi bu yüzden "içini sorun" uyarısıyla birlikte. Teyit edilmeli.
+- [ ] [İzmir söğüş] Etin cinsi (dana/kuzu), servis (dürüm/tabak) ve garnitür yerelden doğrulanmalı; metin genel yazıldı.
+- [ ] [İzmir usulü kokoreç] İzmir usulünün İstanbul'dakinden farkı doğrulanamadı; "baharat ve servis satıcıya göre değişir" diye genel yazıldı.
+- [ ] [Sübye] Kavun çekirdeğinden yapıldığı dışında hazırlanış (şekerli mi, süt gibi mi, nerede satıldığı) doğrulanmadı; metin genel.
+- [ ] [İzmir gevreği] Susamlı, halka biçimli, simide benzer ama sert ve gevrek diye yazıldı; yöresel tarif/ekleme (peynir, çay) doğrulanmadı.
+- [ ] [Boyoz] Sefarad Yahudi topluluğuyla ilişkilendirildiği bilgisi genel kültür bilgisidir; kaynakla teyit edilmeli. Kahvaltıda haşlanmış yumurtayla yenmesi geleneksel diye yazıldı.
+- [ ] [Hünkâr beğendi] İçindekiler (tereyağı, süt, peynir; geleneksel olarak kuzu) genel tarife göre yazıldı; yerel tarif farklı olabilir. Salep ve boza için içerik/alkol bilgisi de genel: bozanın "çok az alkol içerebileceği", salepin orkide kökünden yapıldığı yazıldı, bugün hazır karışım kullanan yerler olabilir.
+- [ ] [Üzüm şırası] Mevsim ve tazelik bilgisi genel; taze/fermente olup olmadığı satıcıya sorulmalı. Bodrum mandalinasının hasat mevsimi (sonbahar-kış) yaklaşık.
+- [ ] [Yemek ve içecek fotoğrafları] Yeni yemek/içeceklerde uygulamayla gelen fotoğraf yoktur ("Fotoğraf yakında" kartı). Fotoğrafları admin panelinden (İçerik ve fotoğraf → şehir → Yemekler/İçecekler) yükleyin; kaynak ve izin durumunu girin.
+- [ ] [Çeviriler] 34 kaydın pl, uk, ar, nl çevirileri (diğerleri gibi) tarafımdan yazıldı; anadili konuşan biri tarafından gözden geçirilmeli.
 
 ## Sözlük
 - [ ] [okunuşlar] EN/DE/RU okunuş yazımları el yazımı yaklaşımdır; anadili Türkçe olan biri tarafından gözden geçirilmeli
@@ -158,7 +176,7 @@ Uygulamaya hiçbir gerçek etkinlik elle yazılmadı; etkinlikleri siz admin pan
 - Arapça RTL: haritalar, telefon/koordinat ve Türkçe metinler soldan sağa kalır; gerçek cihazda göz kontrolü önerilir.
 
 ## Fotoğraf kaynakları ve izin durumu (Faz 14)
-- Uygulamayla gelen 93 fotoğrafın kaynağı/yazarı/lisansı `KAYNAKLAR.md`'den `public/img/sources.json` dosyasına aktarıldı (`node scripts/gen-photo-sources.mjs`). CC BY / CC BY-SA fotoğraflarda yazar adı uygulamada fotoğrafın altında küçük yazıyla görünür.
-- 26 fotoğraf **"Kontrol edilecek"** olarak işaretli (konusu şüpheli: ör. Köprülü Kanyon için Antelope Canyon, Meryem Ana Evi için jandarma karakolu, dört yemekte ortak somonlu kanepe). Liste: Yönetim → İçerik ve fotoğraf → Kontrol edilecek fotoğraflar. Yanlış olanları gerçek fotoğrafla değiştirin ya da varsayılanı gizleyin. Ayrıntı: `ICERIK-LISTESI.md` bölüm D.
+- Uygulamayla gelen 68 fotoğrafın kaynağı/yazarı/lisansı `KAYNAKLAR.md`'den `public/img/sources.json` dosyasına aktarıldı (`node scripts/gen-photo-sources.mjs`). CC BY / CC BY-SA fotoğraflarda yazar adı uygulamada fotoğrafın altında küçük yazıyla görünür.
+- 18 fotoğraf **"Kontrol edilecek"** olarak işaretli (konusu şüpheli: ör. Köprülü Kanyon için Antelope Canyon, Meryem Ana Evi için jandarma karakolu). Liste: Yönetim → İçerik ve fotoğraf → Kontrol edilecek fotoğraflar. Yanlış olanları gerçek fotoğrafla değiştirin ya da varsayılanı gizleyin. Ayrıntı: `ICERIK-LISTESI.md` bölüm D.
 - "Yapay zekâ" kaynaklı fotoğraflarda uygulama otomatik "Temsili görsel" etiketi gösterir; yine de gerçek yerler için yanıltıcı olabilir, dikkatli kullanın.
 
