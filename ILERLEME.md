@@ -1,6 +1,7 @@
 # İLERLEME
 
 ## FAZ 15 – İKİ ŞEHRİN KALDIRILMASI + ADMİN "ŞEHİR YÖNETİMİ" (2026-12-10)
+- Yayın: https://semihamzfba-code.github.io/turist-rehber/ (PR #19, birleştirme 0c9f859, Pages yayını başarılı)
 **BENDEN BEKLENEN – Supabase'te sırayla çalıştırılacak (ikisi de veri SİLMEZ):**
 1. `supabase/guncelleme-005.sql` – şehir yönetimi tablosu (39 satır, tek dosya). Ham link: https://raw.githubusercontent.com/semihamzfba-code/turist-rehber/main/supabase/guncelleme-005.sql
 2. `supabase/kontrol-sehir-kaldirma.sql` – yalnızca OKUR; kaldırılan iki şehre ait kayıt veritabanında kaldı mı gösterir. Ham link: https://raw.githubusercontent.com/semihamzfba-code/turist-rehber/main/supabase/kontrol-sehir-kaldirma.sql
