@@ -5,6 +5,7 @@ import { fillDistances } from '../lib/where.js';
 import { fillRatings, loadSummary, mount as mountReviews } from '../lib/reviews.js';
 import { defaultCity, loadCityFile, loadAllPlaces, setCity } from '../data.js';
 import { isFav, inRoute, toggleFav, toggleRoute } from '../lib/store.js';
+import { loadBusinesses } from '../lib/biz.js';
 import { isSponsored, sortSponsored, partnerUrl } from '../lib/sponsor.js';
 
 const CATS = ['history', 'nature', 'beach', 'museum', 'neighborhood', 'town', 'activity'];
@@ -18,12 +19,12 @@ export async function render(el, route, ctx) {
     const id = route.params[0];
     const here = await loadCityFile(city, 'places');
     if (ctx.stale()) return;
-    if (here.some((x) => x.id === id)) return detail(el, here, id, ctx);
+    if (here.some((x) => x.id === id)) return detail(el, here, id, ctx, city);
     const all = await loadAllPlaces();
     if (ctx.stale()) return;
     const hit = all.find((x) => x.id === id);
     if (hit && hit.city !== city) setCity(hit.city, { silent: true });
-    return detail(el, all, id, ctx);
+    return detail(el, all, id, ctx, hit?.city || city);
   }
   const places = await loadCityFile(city, 'places');
   if (ctx.stale()) return;
@@ -56,7 +57,7 @@ async function list(el, places, { lang, t }) {
   draw();
 }
 
-function detail(el, places, id, { lang, t }) {
+function detail(el, places, id, { lang, t }, city) {
   const p = places.find((x) => x.id === id);
   if (!p) throw Object.assign(new Error('place not found'), { notFound: true });
   const approx = p.entry.verified ? '' : `<span class="badge warn">${esc(t('common.verify'))}</span>`;
@@ -74,13 +75,16 @@ function detail(el, places, id, { lang, t }) {
       <button type="button" class="btn secondary" id="fav-btn" aria-pressed="${isFav(p.id)}"></button>
       <button type="button" class="btn secondary" id="share-btn">${icon('share-2')}${esc(t('place.share'))}</button>
     </div>
+    ${p.sections ? `<h2>${esc(t('place.sections'))}</h2><div class="acc-list">${p.sections.map((s) => `<details class="acc"><summary>${esc(loc(s.title, lang))}</summary><div><p>${esc(loc(s.body, lang))}</p></div></details>`).join('')}</div>` : ''}
     <div class="infos">
+      ${p.tips ? tile('shield-alert', t('place.tips'), esc(loc(p.tips, lang))) : ''}
       ${tile('clock', t('common.duration'), esc(formatDuration(p.duration, t('common.hours_short'), lang)))}
       ${tile('sun', t('common.best_time'), esc(loc(p.best_time, lang)))}
       ${tile('bus', t('common.getting_there'), esc(loc(p.getting_there, lang)), approx)}
       ${tile('ticket', t('common.entry'), `${esc(loc(p.entry.note, lang))}<br><small class="foot">${esc(t('common.written', { date: p.entry.written }))}</small>`, approx)}
       ${tile('accessibility', t('common.accessibility'), esc(loc(p.accessibility, lang)), approx)}
     </div>
+    <div id="tours"></div>
     <div id="rev"></div>
     <p class="note">${esc(t('common.approx'))}${p.coords && p.coords_approx ? ' ' + esc(t('common.coords_approx')) + '.' : ''}</p>
     ${partnerUrl(p) ? `<p><a class="btn secondary" href="${esc(partnerUrl(p))}" target="_blank" rel="sponsored nofollow noopener">${esc(t('partner.cta'))}</a><br><small class="foot">${esc(t('partner.note'))}</small></p>` : ''}
@@ -91,6 +95,7 @@ function detail(el, places, id, { lang, t }) {
     </div>`;
 
   mountReviews(el.querySelector("#rev"), p, { lang, t });
+  if (p.category === 'activity') tours(el.querySelector('#tours'), city, { lang, t });
   const fav = el.querySelector('#fav-btn');
   const rt = el.querySelector('#route-btn');
   const refresh = () => {
@@ -114,4 +119,15 @@ function toast(msg) {
   d.className = 'toast'; d.setAttribute('role', 'status'); d.textContent = msg;
   document.body.appendChild(d);
   setTimeout(() => d.remove(), 2200);
+}
+
+/** "Recommended tours": the partner tour businesses of this city, shown on activity pages. Nothing is shown when there are none. */
+async function tours(box, city, { lang, t }) {
+  if (!box) return;
+  try {
+    const [{ list }, { bizCard }] = await Promise.all([loadBusinesses(), import('./biz.js')]);
+    const mine = list.filter((b) => b.tur === 'tur' && b.sehir === city).sort((a, b) => (b.one_cikan - a.one_cikan) || (a.sira - b.sira));
+    if (!mine.length || !box.isConnected) return;
+    box.innerHTML = `<section class="tours"><h2>${esc(t('tours.recommended'))}</h2><div class="plist">${mine.map((b) => bizCard(b, lang, t, 3)).join('')}</div><p class="note">${esc(t('tours.note'))}</p></section>`;
+  } catch { /* optional */ }
 }

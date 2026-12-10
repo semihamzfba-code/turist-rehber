@@ -28,12 +28,14 @@ export async function render(el, route, ctx) {
   if (sub === 'photos') return (await import('./admin-content.js')).photos(el, route.params.slice(1), ctx, nav('content'));
   if (sub === 'texts') return (await import('./admin-content.js')).texts(el, route.params.slice(1), ctx, nav('content'));
   if (sub === 'cities') return (await import('./admin-cities.js')).view(el, ctx, nav('cities'));
+  if (sub === 'health') return (await import('./admin-health.js')).list(el, ctx, nav('health'));
+  if (sub === 'healthedit') return (await import('./admin-health.js')).edit(el, id, ctx, nav('health'));
   if (sub === 'events') return (await import('./admin-events.js')).list(el, ctx, nav('events'));
   if (sub === 'event') return (await import('./admin-events.js')).edit(el, id, ctx, nav('events'));
   return list(el, ctx);
 }
 
-const nav = (active) => `<div class="chips admin-nav"><a class="chip" href="#/admin" aria-pressed="${active === 'list'}">İşletmeler</a><a class="chip" href="#/admin/stats" aria-pressed="${active === 'stats'}">İstatistik</a><a class="chip" href="#/admin/reviews" aria-pressed="${active === 'reviews'}">Puanlar</a><a class="chip" href="#/admin/events" aria-pressed="${active === 'events'}">Etkinlikler</a><a class="chip" href="#/admin/content" aria-pressed="${active === 'content'}">İçerik ve fotoğraf</a><a class="chip" href="#/admin/cities" aria-pressed="${active === 'cities'}">Şehirler</a><a class="chip" href="#/admin/edit/new">+ Yeni ekle</a></div>`;
+const nav = (active) => `<div class="chips admin-nav"><a class="chip" href="#/admin" aria-pressed="${active === 'list'}">İşletmeler</a><a class="chip" href="#/admin/stats" aria-pressed="${active === 'stats'}">İstatistik</a><a class="chip" href="#/admin/reviews" aria-pressed="${active === 'reviews'}">Puanlar</a><a class="chip" href="#/admin/events" aria-pressed="${active === 'events'}">Etkinlikler</a><a class="chip" href="#/admin/content" aria-pressed="${active === 'content'}">İçerik ve fotoğraf</a><a class="chip" href="#/admin/cities" aria-pressed="${active === 'cities'}">Şehirler</a><a class="chip" href="#/admin/health" aria-pressed="${active === 'health'}">Sağlık</a><a class="chip" href="#/admin/edit/new">+ Yeni ekle</a></div>`;
 
 async function list(el, { stale }) {
   const [all, cities] = await Promise.all([rest('isletmeler?select=*&order=tur.asc,sehir.asc,sira.asc,ad.asc'), loadCities()]);
