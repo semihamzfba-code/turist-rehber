@@ -1,5 +1,15 @@
 # İLERLEME
 
+## FAZ 14 – ADMİN: İÇERİK VE FOTOĞRAF YÖNETİMİ (2026-12-10)
+**BENDEN BEKLENEN – çalıştırılacak SQL (yalnızca bu bir dosya kaldı; öncekilerin hepsi uygulandı):**
+1. `supabase/guncelleme-004.sql` – tek dosya, 82 satır (150 satırı geçmediği için 004a/004b'ye bölünmedi). Ham link: https://raw.githubusercontent.com/semihamzfba-code/turist-rehber/main/supabase/guncelleme-004.sql
+SQL çalışmadan panel "tablolara ulaşılamadı" der, uygulama bundan etkilenmez (yerleşik fotoğraf ve metinler görünür).
+**Panelin kullanımı (5 adım):** (1) Uygulamada Daha fazla → Üyelik → yönetici e-postasıyla giriş → Yönetim → "İçerik ve fotoğraf". (2) Fotoğraf: Fotoğraflar → şehir → tür (yer/yemek/içecek/rota) → öğe; "+ Fotoğraf ekle" ile kamera/galeriden yükle (otomatik küçülür, WebP, en çok 5 MB). (3) Her fotoğrafa Türkçe+İngilizce açıklama (zorunlu), kaynak türü ve izin durumu (zorunlu) gir; sırayı ↑ ↓ ya da tutaçtan sürükleyerek değiştir (ilk fotoğraf kapak); sil ya da varsayılanı gizle/geri getir. (4) Yeni yemek/içecek/yer: Yemek, içecek ve yer metinleri → şehir → tür → "+ Yeni ekle"; mevcut öğeye dokunarak metnini düzenle; "Önizle" ile telefon görünümünü gör, "Varsayılana dön" ile eskiye dön. (5) "Kontrol edilecek fotoğraflar" ekranı telif/konu şüphesi olan fotoğrafları tek listede toplar; düzeltince izin durumunu "İzinli" ya da "Serbest lisans" yap.
+- Fotoğraflar: öğe başına çok fotoğraf, galeride kaydırınca her fotoğrafın kendi açıklaması (okuyucunun dilinde, yoksa İngilizce), "Yapay zekâ" kaynağında köşede otomatik "Temsili görsel" etiketi (8 dilde), fotoğrafçı adı küçük yazıyla (yerleşik Wikimedia fotoğraflarında da).
+- Yeni/düzenlenmiş içerik: `icerik_ogeleri`; yalnızca değişen alanlar saklanır, silinince varsayılana döner; yeni öğeler `x-` önekli kimlik alır ve asla "doğrulandı" sayılmaz. Çevrimdışıyken son kaydedilen hal gösterilir (önbellek), Supabase kapalıyken uygulama yerleşik içerikle çalışır.
+- Teknik: yeni dosyalar `public/js/lib/content.js`, `public/js/views/admin-content.js`, `scripts/check-admin.mjs` (sahte Supabase ile tarayıcı testi, `npm run check:admin`), `scripts/gen-photo-sources.mjs`; yemeklere `category` alanı eklendi (check-data doğrular).
+- Kararlar: admin paneli Türkçe kalır (mevcut yönetim ekranları gibi); yeni yemek/yer metinlerini 8 dilde ben yazmadım, yalnızca TR+EN zorunlu, boş diller İngilizceye düşer; fotoğraf başına en çok 5 MB hem istemcide hem depolama kovasında zorunlu.
+
 ## FAZ 13c – PAKET ADI VE YENİ DİLLERDE İÇERİK (2026-12-09)
 - Yayın: https://semihamzfba-code.github.io/turist-rehber/ (PR #16, birleştirme ff6e469, Pages yayını başarılı)
 - Paket adı **com.semihamzfba.turistrehber** (kesin); YERTUTUCU her yerden kalktı, Android klasörü `com/semihamzfba` oldu.

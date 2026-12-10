@@ -1,6 +1,7 @@
 [
   {
     "id": "piyaz",
+    "category": "meze",
     "local": true,
     "vegetarian": true,
     "allergens": [
@@ -29,6 +30,7 @@
   },
   {
     "id": "hibes",
+    "category": "meze",
     "local": true,
     "vegetarian": true,
     "allergens": [
@@ -57,6 +59,7 @@
   },
   {
     "id": "sis-kofte",
+    "category": "main",
     "local": false,
     "vegetarian": false,
     "allergens": [
@@ -85,6 +88,7 @@
   },
   {
     "id": "meze",
+    "category": "meze",
     "local": false,
     "vegetarian": true,
     "allergens": [
@@ -115,6 +119,7 @@
   },
   {
     "id": "grilled-fish",
+    "category": "main",
     "local": false,
     "vegetarian": false,
     "allergens": [
@@ -143,6 +148,7 @@
   },
   {
     "id": "gozleme",
+    "category": "street",
     "local": false,
     "vegetarian": true,
     "allergens": [
@@ -172,6 +178,7 @@
   },
   {
     "id": "menemen",
+    "category": "breakfast",
     "local": false,
     "vegetarian": true,
     "allergens": [
@@ -200,6 +207,7 @@
   },
   {
     "id": "baklava",
+    "category": "dessert",
     "local": false,
     "vegetarian": true,
     "allergens": [
@@ -230,6 +238,7 @@
   },
   {
     "id": "orange-juice",
+    "category": "drink",
     "local": true,
     "vegetarian": true,
     "allergens": [],
@@ -256,6 +265,7 @@
   },
   {
     "id": "ayran-tea",
+    "category": "drink",
     "local": false,
     "vegetarian": true,
     "allergens": [

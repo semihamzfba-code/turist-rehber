@@ -1,6 +1,7 @@
 [
   {
     "id": "testi-kebabi",
+    "category": "main",
     "local": true,
     "vegetarian": false,
     "allergens": [],
@@ -27,6 +28,7 @@
   },
   {
     "id": "kayseri-manti",
+    "category": "main",
     "local": true,
     "vegetarian": false,
     "allergens": [
@@ -56,6 +58,7 @@
   },
   {
     "id": "gozleme",
+    "category": "street",
     "local": false,
     "vegetarian": true,
     "allergens": [
@@ -81,6 +84,7 @@
   },
   {
     "id": "mercimek-corbasi",
+    "category": "main",
     "local": false,
     "vegetarian": true,
     "allergens": [
@@ -109,6 +113,7 @@
   },
   {
     "id": "sutlac",
+    "category": "dessert",
     "local": false,
     "vegetarian": true,
     "allergens": [

@@ -526,5 +526,11 @@
   "events.share": "Paylaş",
   "events.copied": "Bağlantı kopyalandı.",
   "events.official": "Resmî bilgi",
-  "events.tickets": "Biletler"
+  "events.tickets": "Biletler",
+  "photo.ai": "Temsili görsel",
+  "photo.credit": "Fotoğraf: {name}",
+  "food.halal": "Helal",
+  "food.spicy": "Acı",
+  "food.glutenfree": "Glütensiz",
+  "food.price": "Yaklaşık fiyat: {amount} {cur} ({date}) – yerinde kontrol edin"
 }

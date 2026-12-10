@@ -24,12 +24,15 @@ export async function render(el, route, ctx) {
   if (sub === 'edit') return edit(el, id, ctx);
   if (sub === 'stats') return stats(el, ctx);
   if (sub === 'reviews') return reviews(el, ctx);
+  if (sub === 'content') return (await import('./admin-content.js')).hub(el, ctx, nav('content'));
+  if (sub === 'photos') return (await import('./admin-content.js')).photos(el, route.params.slice(1), ctx, nav('content'));
+  if (sub === 'texts') return (await import('./admin-content.js')).texts(el, route.params.slice(1), ctx, nav('content'));
   if (sub === 'events') return (await import('./admin-events.js')).list(el, ctx, nav('events'));
   if (sub === 'event') return (await import('./admin-events.js')).edit(el, id, ctx, nav('events'));
   return list(el, ctx);
 }
 
-const nav = (active) => `<div class="chips admin-nav"><a class="chip" href="#/admin" aria-pressed="${active === 'list'}">İşletmeler</a><a class="chip" href="#/admin/stats" aria-pressed="${active === 'stats'}">İstatistik</a><a class="chip" href="#/admin/reviews" aria-pressed="${active === 'reviews'}">Puanlar</a><a class="chip" href="#/admin/events" aria-pressed="${active === 'events'}">Etkinlikler</a><a class="chip" href="#/admin/edit/new">+ Yeni ekle</a></div>`;
+const nav = (active) => `<div class="chips admin-nav"><a class="chip" href="#/admin" aria-pressed="${active === 'list'}">İşletmeler</a><a class="chip" href="#/admin/stats" aria-pressed="${active === 'stats'}">İstatistik</a><a class="chip" href="#/admin/reviews" aria-pressed="${active === 'reviews'}">Puanlar</a><a class="chip" href="#/admin/events" aria-pressed="${active === 'events'}">Etkinlikler</a><a class="chip" href="#/admin/content" aria-pressed="${active === 'content'}">İçerik ve fotoğraf</a><a class="chip" href="#/admin/edit/new">+ Yeni ekle</a></div>`;
 
 async function list(el, { stale }) {
   const [rows, cities] = await Promise.all([rest('isletmeler?select=*&order=tur.asc,sehir.asc,sira.asc,ad.asc'), loadCities()]);

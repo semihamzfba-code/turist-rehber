@@ -1,6 +1,7 @@
 [
   {
     "id": "gozleme",
+    "category": "street",
     "local": false,
     "vegetarian": true,
     "allergens": [
@@ -26,6 +27,7 @@
   },
   {
     "id": "denizli-kebab",
+    "category": "main",
     "local": true,
     "vegetarian": false,
     "allergens": [
@@ -54,6 +56,7 @@
   },
   {
     "id": "tirit",
+    "category": "main",
     "local": true,
     "vegetarian": false,
     "allergens": [

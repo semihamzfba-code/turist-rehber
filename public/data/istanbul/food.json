@@ -1,6 +1,7 @@
 [
   {
     "id": "simit",
+    "category": "street",
     "local": true,
     "vegetarian": true,
     "allergens": [
@@ -26,6 +27,7 @@
   },
   {
     "id": "balik-ekmek",
+    "category": "street",
     "local": true,
     "vegetarian": false,
     "allergens": [
@@ -55,6 +57,7 @@
   },
   {
     "id": "menemen",
+    "category": "breakfast",
     "local": false,
     "vegetarian": true,
     "allergens": [
@@ -79,6 +82,7 @@
   },
   {
     "id": "manti",
+    "category": "main",
     "local": false,
     "vegetarian": false,
     "allergens": [
@@ -104,6 +108,7 @@
   },
   {
     "id": "borek",
+    "category": "main",
     "local": false,
     "vegetarian": true,
     "allergens": [
@@ -130,6 +135,7 @@
   },
   {
     "id": "baklava",
+    "category": "dessert",
     "local": true,
     "vegetarian": true,
     "allergens": [
@@ -156,6 +162,7 @@
   },
   {
     "id": "lokum",
+    "category": "dessert",
     "local": false,
     "vegetarian": true,
     "allergens": [

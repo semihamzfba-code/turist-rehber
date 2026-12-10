@@ -64,3 +64,10 @@ Veri **silmez**; tekrar çalıştırmak güvenlidir. Sıra: önce (henüz çalı
 - Çalıştırılacak dosya: **`supabase/guncelleme-003.sql`** (tekrar çalıştırmak güvenli; veri silmez). Yeni kurulumlarda `kurulum.sql` bunu zaten içerir.
 - Herkes yalnızca **aktif** etkinlikleri okur; yalnızca admin yazar. Panel → **Etkinlikler** → Yeni etkinlik (ad, şehir, mekan, tarih/saat, kategori, 4 dilde açıklama, fotoğraf, resmî bilgi/bilet linki, aktif/pasif). Telefondan fotoğraf seçilince otomatik küçültülür.
 - İki "örnek" kayıt pasif gelir (2099 tarihli); gerçek etkinlikleri kendin ekle, tarihleri resmî siteden doğrula.
+
+## 8c. Güncelleme 004 – İçerik ve fotoğraf yönetimi (tek dosya, 82 satır)
+1. Supabase → SQL Editor → New query.
+2. `supabase/guncelleme-004.sql` içeriğini yapıştır → Run ("Success" yazmalı). Tekrar çalıştırmak güvenlidir; veri silmez.
+3. İki tablo kurar: `icerik_fotograflari` (fotoğraf, açıklama, kaynak, izin durumu, sıra) ve `icerik_ogeleri` (panelden eklenen yeni yemek/içecek/yerler ve değiştirilen metinler). Herkes yalnızca yayındaki satırları okur; yazma yalnızca `ben_admin()` (yönetici) içindir. Fotoğraflar mevcut `isletme-fotograflari` kovasına yüklenir (yalnızca yönetici, en çok 5 MB).
+4. Panel: uygulamada Daha fazla → Üyelik → giriş → Yönetim → "İçerik ve fotoğraf".
+

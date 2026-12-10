@@ -1,5 +1,6 @@
 // Loads city data from /data/<city>/*.json. Files a city lists under "shared" are read from another city's folder.
 import { DEFAULT_LANG } from './util.js';
+import { applyItems } from './lib/content.js';
 export { DEFAULT_LANG };
 
 const cache = new Map();
@@ -18,10 +19,16 @@ async function getJson(rel) {
 
 export const loadCities = () => getJson('cities.json');
 
-export async function loadCityFile(city, name) {
+/** Raw bundled file, without the admin-managed content merged in (the admin panel needs it to show defaults). */
+export async function loadBaseFile(city, name) {
   const cities = await loadCities();
   const src = cities.cities.find((c) => c.id === city)?.shared?.[name] || city;
   return getJson(`${src}/${name}.json`);
+}
+
+/** City file with published admin content (new places/foods, edited texts) merged into places and food. */
+export async function loadCityFile(city, name) {
+  return applyItems(city, name, await loadBaseFile(city, name));
 }
 
 /** The city the user picked (saved on this device), or the default city. */

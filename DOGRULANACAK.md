@@ -156,3 +156,9 @@ Uygulamaya hiçbir gerçek etkinlik elle yazılmadı; etkinlikleri siz admin pan
 - Lehçe, Ukraynaca, Arapça ve Felemenkçe çevirileri (arayüz ~530 metin, sözlük 23 ifade, 10 yemek, menü sözlüğü) tarafımdan yazıldı; **her dil için anadili konuşan biri tarafından gözden geçirilmeli** (özellikle Arapça cümle düzeni ve sağlık/acil durum ifadeleri). Şehir içeriği (yerler, rotalar, pratik bilgi, kültür, güvenlik, yemekler), sözlük okunuşları ve mağaza metinleri de bu dillerde tarafımdan yazıldı; okunuşlar yaklaşık yazımdır (özellikle Arapça harfli okunuş). Mağaza metinleri yayından önce anadili konuşan biri tarafından okunmalı.
 - Uzun şehir içeriği (yer açıklamaları, rotalar, kültür, güvenlik, yasal metinler) bu dillerde **İngilizce** görünür; çevirisi ayrı bir iş.
 - Arapça RTL: haritalar, telefon/koordinat ve Türkçe metinler soldan sağa kalır; gerçek cihazda göz kontrolü önerilir.
+
+## Fotoğraf kaynakları ve izin durumu (Faz 14)
+- Uygulamayla gelen 117 fotoğrafın kaynağı/yazarı/lisansı `KAYNAKLAR.md`'den `public/img/sources.json` dosyasına aktarıldı (`node scripts/gen-photo-sources.mjs`). CC BY / CC BY-SA fotoğraflarda yazar adı uygulamada fotoğrafın altında küçük yazıyla görünür.
+- 35 fotoğraf **"Kontrol edilecek"** olarak işaretli (konusu şüpheli: ör. Köprülü Kanyon için Antelope Canyon, Meryem Ana Evi için jandarma karakolu, dört yemekte ortak somonlu kanepe). Liste: Yönetim → İçerik ve fotoğraf → Kontrol edilecek fotoğraflar. Yanlış olanları gerçek fotoğrafla değiştirin ya da varsayılanı gizleyin. Ayrıntı: `ICERIK-LISTESI.md` bölüm D.
+- "Yapay zekâ" kaynaklı fotoğraflarda uygulama otomatik "Temsili görsel" etiketi gösterir; yine de gerçek yerler için yanıltıcı olabilir, dikkatli kullanın.
+

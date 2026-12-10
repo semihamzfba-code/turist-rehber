@@ -1,4 +1,4 @@
-import { photo, foodThumb } from '../lib/ui.js';
+import { gallery } from '../lib/ui.js';
 import { esc, loc } from '../util.js';
 import { defaultCity, loadCityFile } from '../data.js';
 
@@ -14,12 +14,25 @@ export async function render(el, _route, { lang, t, stale }) {
     <a class="back" href="#/more">← ${esc(t('more.title'))}</a>
     <h1>${esc(t('food.title'))}</h1>
     <p class="note">${esc(t('food.intro'))}</p>
-    ${food.map((f) => `<article class="card fcard">
-      ${photo(foodThumb(f.id), '', 'food', 'fph')}
+    ${food.map((f) => foodCardHtml(f, lang, t)).join('')}`;
+}
+
+const TAGS = ['halal', 'spicy', 'glutenfree'];
+export const ALLERGENS = Object.keys(ALLERGEN_KEYS);
+
+/** One food/drink card. Also used by the admin preview, so it must not depend on the page. */
+export function foodCardHtml(f, lang, t) {
+  const price = f.price?.amount ? `<p class="foot">${esc(t('food.price', { amount: f.price.amount, cur: f.price.currency || '₺', date: f.price.date || '' }))}</p>` : '';
+  const allergens = (f.allergens || []).filter((a) => ALLERGEN_KEYS[a]);
+  return `<article class="card fcard">
+      <div class="gallery fgal">${gallery('yemek', f.id, { alt: loc(f.name, lang), cat: 'food', cls: 'fph', thumb: true })}</div>
       ${f.local ? `<span class="badge local">${esc(t('food.local'))}</span>` : ''}
       ${f.vegetarian ? `<span class="badge">${esc(t('food.vegetarian'))}</span>` : ''}
+      ${TAGS.filter((x) => (f.tags || []).includes(x)).map((x) => `<span class="badge">${esc(t('food.' + x))}</span>`).join('')}
       <h2 class="ct">${esc(loc(f.name, lang))}</h2>
+      ${f.ozet && loc(f.ozet, lang) ? `<p><strong>${esc(loc(f.ozet, lang))}</strong></p>` : ''}
       <p>${esc(loc(f.description, lang))}</p>
-      ${f.allergens.length ? `<p><strong>${esc(t('food.allergens'))}:</strong> ${esc(f.allergens.map((a) => loc(ALLERGEN_KEYS[a], lang)).join(', '))}</p>` : ''}
-    </article>`).join('')}`;
+      ${allergens.length ? `<p><strong>${esc(t('food.allergens'))}:</strong> ${esc(allergens.map((a) => loc(ALLERGEN_KEYS[a], lang)).join(', '))}</p>` : ''}
+      ${price}
+    </article>`;
 }

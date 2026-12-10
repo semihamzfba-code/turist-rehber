@@ -1,6 +1,7 @@
 [
   {
     "id": "otlar",
+    "category": "meze",
     "local": true,
     "vegetarian": true,
     "allergens": [],
@@ -27,6 +28,7 @@
   },
   {
     "id": "grilled-fish",
+    "category": "main",
     "local": false,
     "vegetarian": false,
     "allergens": [
@@ -55,6 +57,7 @@
   },
   {
     "id": "midye-dolma",
+    "category": "street",
     "local": false,
     "vegetarian": false,
     "allergens": [],
@@ -81,6 +84,7 @@
   },
   {
     "id": "mandalina",
+    "category": "other",
     "local": true,
     "vegetarian": true,
     "allergens": [],
@@ -107,6 +111,7 @@
   },
   {
     "id": "meze",
+    "category": "meze",
     "local": false,
     "vegetarian": true,
     "allergens": [

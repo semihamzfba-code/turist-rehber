@@ -2,6 +2,8 @@
 import { esc, loc } from '../util.js';
 import { icon } from './icons.js';
 import { isSponsored } from './sponsor.js';
+import { photosFor, defaultPaths, metaFor, setSources } from './content.js';
+import { t as tr, getLang } from '../i18n.js';
 
 export const SECTIONS = [
   ['account', 'user', 'section.account', 'section.account.desc'],
@@ -37,18 +39,47 @@ const CAT_ICON = { history: 'landmark', nature: 'trees', beach: 'umbrella', muse
 export function photo(src, alt = '', cat = 'city', cls = '', eager = false) {
   const m = /^img\/(\w+)\/(?:s\/)?(.+)\.webp$/.exec(src);
   const have = !m || !HAVE || (HAVE[m[1]] || []).includes(m[2]);
-  return `<span class="ph ${cls}">${icon(CAT_ICON[cat] || 'image')}${have ? `<img src="${esc(src)}" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">` : ''}</span>`;
+  const ai = metaFor(src)?.ai ? `<span class="ai-tag">${esc(tr('photo.ai'))}</span>` : '';
+  return `<span class="ph ${cls}">${icon(CAT_ICON[cat] || 'image')}${have ? `<img src="${esc(src)}" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">` : ''}${ai}</span>`;
 }
 let HAVE = null;
 /** Load the list of existing photos (img/manifest.json). Without it every photo is tried and a missing one is removed. */
 export async function loadImageManifest() {
   try { const r = await fetch(new URL('../../img/manifest.json', import.meta.url)); if (r.ok) HAVE = await r.json(); } catch { /* optional */ }
+  try { const r = await fetch(new URL('../../img/sources.json', import.meta.url)); if (r.ok) setSources(await r.json()); } catch { /* optional */ }
 }
-export const placeImg = (id) => `img/places/${id}.webp`;
-export const foodImg = (id) => `img/food/${id}.webp`;
+/** The bundled default photo of an item, or null when the manifest says the file does not exist. */
+export function defPhoto(tur, id) {
+  const group = tur === 'yer' ? 'places' : 'food';
+  return HAVE && !(HAVE[group] || []).includes(id) ? null : defaultPaths(tur, id);
+}
+const NONE = 'img/places/_none.webp'; // not in the manifest: the tinted placeholder with an icon is shown
+const cover = (tur, id) => photosFor(tur, id, defPhoto(tur, id))[0];
+export const placeImg = (id) => cover('yer', id)?.src || NONE;
+export const foodImg = (id) => cover('yemek', id)?.src || NONE;
 /** Small versions (420 px) for cards and strips; the large ones are used on detail screens. */
-export const placeThumb = (id) => `img/places/s/${id}.webp`;
-export const foodThumb = (id) => `img/food/s/${id}.webp`;
+export const placeThumb = (id) => cover('yer', id)?.thumb || NONE;
+export const foodThumb = (id) => cover('yemek', id)?.thumb || NONE;
+/** Cover of a route: its own first photo if the admin added one, else the photo of its first stop. */
+export function routeCover(r, small = false) {
+  const own = photosFor('rota', r.id, null)[0];
+  if (own) return small ? own.thumb : own.src;
+  return small ? placeThumb(r.stops[0]?.place) : placeImg(r.stops[0]?.place);
+}
+
+const creditHtml = (c) => (c ? `<span class="credit">${esc(tr('photo.credit', { name: c.name }))}${c.lic ? ` · ${esc(c.lic)}` : ''}</span>` : '');
+/** Swipeable photos of one item. Each photo has its own caption (in the reader's language, else English) and credit. */
+export function gallery(tur, id, { alt = '', cat = 'city', cls = 'g-item', thumb = false, def } = {}) {
+  const lang = getLang();
+  const list = photosFor(tur, id, def === undefined ? defPhoto(tur, id) : def);
+  const one = (e) => {
+    const cap = e.caption?.[lang] || e.caption?.en || e.caption?.tr || '';
+    const cr = creditHtml(e.credit);
+    return `<figure class="g-fig">${photo(thumb ? e.thumb : e.src, cap || alt, cat, cls)}${cap || cr ? `<figcaption>${cap ? `<span class="cap">${esc(cap)}</span>` : ''}${cr}</figcaption>` : ''}</figure>`;
+  };
+  if (!list.length) return `<figure class="g-fig">${photo(NONE, alt, cat, cls)}</figure>`;
+  return list.map(one).join('');
+}
 export const cityImg = (id) => `img/cities/${id}.webp`;
 
 /** Remove broken images (placeholder underneath stays visible). Call once at start. */

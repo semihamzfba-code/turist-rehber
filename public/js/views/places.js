@@ -1,6 +1,6 @@
 import { esc, loc, formatDuration, osmLink } from '../util.js';
 import { icon } from '../lib/icons.js';
-import { photo, placeImg, placeCard, skeleton } from '../lib/ui.js';
+import { gallery, placeCard, skeleton } from '../lib/ui.js';
 import { fillDistances } from '../lib/where.js';
 import { fillRatings, loadSummary, mount as mountReviews } from '../lib/reviews.js';
 import { defaultCity, loadCityFile, loadAllPlaces, setCity } from '../data.js';
@@ -65,7 +65,7 @@ function detail(el, places, id, { lang, t }) {
   const dir = p.coords ? `https://www.google.com/maps/dir/?api=1&destination=${p.coords[0]},${p.coords[1]}` : '';
   el.innerHTML = `
     <a class="back" href="#/places">${icon('arrow-left')} ${esc(t('places.title'))}</a>
-    <div class="gallery" role="group" aria-label="${esc(name)}">${photo(placeImg(p.id), name, p.category, 'g-item')}</div>
+    <div class="gallery" role="group" aria-label="${esc(name)}">${gallery('yer', p.id, { alt: name, cat: p.category })}</div>
     <h1>${esc(name)}</h1>
     <p>${isSponsored(p) ? `<span class="badge sponsor">${esc(t('sponsor.label'))}</span>` : ''}<span class="badge">${esc(t('category.' + p.category))}</span><span class="badge ${p.entry.fee === 'free' ? '' : 'warn'}">${esc(t('fee.' + p.entry.fee))}</span></p>
     <p>${esc(loc(p.summary, lang))}</p>

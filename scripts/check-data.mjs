@@ -9,6 +9,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CATEGORIES = ['history', 'nature', 'beach', 'museum', 'neighborhood', 'town', 'activity'];
 const FEES = ['free', 'paid', 'varies'];
 const ROUTE_KINDS = ['walk', 'ancient', 'itinerary', 'family', 'budget', 'nature'];
+const FOOD_CATS = ['main', 'meze', 'dessert', 'drink', 'breakfast', 'street', 'other'];
 const PHRASE_GROUPS = ['basics', 'food', 'getting_around', 'emergency'];
 const ALLERGENS = ['sesame', 'nuts', 'gluten', 'dairy', 'egg', 'fish'];
 
@@ -116,6 +117,7 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
       const fl = dir === 'antalya' ? [...LANGS, ...NEW_LANGS] : LANGS;
       loc(`${w0}.name`, f.name, fl); loc(`${w0}.description`, f.description, fl);
       if (typeof f.vegetarian !== 'boolean' || typeof f.local !== 'boolean') err(`${w0}: vegetarian/local must be boolean`);
+      if (!FOOD_CATS.includes(f.category)) err(`${w0}: category must be one of ${FOOD_CATS.join(', ')}`);
       for (const a of f.allergens || []) if (!ALLERGENS.includes(a)) err(`${w0}: unknown allergen "${a}"`);
     }
 
