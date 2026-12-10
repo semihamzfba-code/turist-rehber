@@ -175,3 +175,10 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] 16.5 `DOGRULANACAK.md` maddeleri, `supabase/kontrol-eski-yemekler.sql`
 - [x] 16.6 Testler (`check-food`), 360px/4+ dil kontrolü, PR, main'e birleştirme
 
+## FAZ 17 – Yerler ve rotalardaki fotoğrafların kaldırılması (kullanıcı komutu 2026-12-10)
+- [x] 17.1 63 yer fotoğrafı + küçük sürümleri silindi; KAYNAKLAR.md, manifest, kaynak dosyaları temizlendi (şehir kapakları kaldı)
+- [x] 17.2 "Fotoğraf yakında" kartı: liste, detay, rota kartı/detayı, anasayfa, harita önizlemesi, arama
+- [x] 17.3 Admin: yer ve rota için yükleme/sıralama/kapak/açıklama/kaynak; yüklenen fotoğraf kartın yerine geçer
+- [x] 17.4 "Fotoğraf yok" filtresi (yer/rota/yemek/içecek × şehir)
+- [x] 17.5 Rota kapağı: kendi fotoğrafı → ilk durak → yer tutucu
+- [x] 17.6 Testler (`check-places`), 360px, PR, main'e birleştirme

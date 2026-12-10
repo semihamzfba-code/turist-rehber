@@ -12,7 +12,7 @@ const allLangs = (obj) => LANGS.map((l) => obj?.[l] ?? '').join(' ');
 export function buildIndex({ places = [], food = [], phrases = [] }, lang) {
   const items = [];
   for (const p of places) {
-    items.push({ type: 'place', id: p.id, title: p.name[lang] ?? p.name.en, titleKey: normalize(allLangs(p.name)), text: normalize(p.summary[lang] ?? p.summary.en), href: `#/place/${p.id}` });
+    items.push({ type: 'place', id: p.id, title: p.name[lang] ?? p.name.en, titleKey: normalize(allLangs(p.name)), text: normalize(p.summary[lang] ?? p.summary.en), href: `#/place/${p.id}`, cat: p.category });
   }
   for (const f of food) {
     items.push({ type: 'food', id: f.id, title: f.name[lang] ?? f.name.en, titleKey: normalize(allLangs(f.name)), text: normalize(f.description[lang] ?? f.description.en), href: '#/food' });

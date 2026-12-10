@@ -4,6 +4,15 @@
 - Yemek yenilemesi (PR #21) yayındaydı: canlı sitede `data/antalya/food.json` yeni kimlikleri içeriyor, eski yemek fotoğrafları 404. Eski içeriğin görünmesi servis çalışanı (service worker) önbelleğindendi: önbellek-öncelikli çalıştığı için yeni sürümden sonraki ilk açılış eski kopyayı gösteriyordu.
 - Düzeltme: yeni servis çalışanı devreye girince sayfa bir kez otomatik yenilenir (yönetim panelindeyken yenilenmez). Eski sürümü gören kullanıcı: sayfayı bir kez kapatıp açın ya da yenileyin.
 
+## FAZ 17 – YERLER VE ROTALARDAKİ FOTOĞRAFLARIN KALDIRILMASI (2026-12-10)
+- Silinen: **63 yer fotoğrafı + 63 küçük sürümü = 126 dosya** (`public/img/places/` klasörü tamamen gitti). Rotalar kendi fotoğrafı olmadığı için ilk durağın yer fotoğrafını kullanıyordu; onlar da gitti. `KAYNAKLAR.md` "Yerler (0)", `tools/photo-credits.json`, `manifest.json` (`places: []`) temizlendi. **Şehir kapak fotoğrafları (5) olduğu gibi kaldı.**
+- Her yerde "Fotoğraf yakında" kartı (konu ikonu + yazı, 4+ dil): yer listesi, yer detayı (galeri), rota kartı/detayı, anasayfa "Öne çıkan yerler" ve "Hazır rotalar", haritadaki yer önizlemesi (yeni küçük kart), arama sonuçları (yeni küçük kart). Kırık görsel görünmez.
+- Admin → İçerik ve fotoğraf: her yer ve her rota için yükleme/sıralama/kapak/açıklama/kaynak (yemeklerdeki gibi). Yüklenen fotoğraf yer tutucunun yerine geçer. Yeni büyük düğme **"Fotoğraf yok"**: yer/rota/yemek/içecek, şehir ve tür filtreli (`#/admin/photos/missing/<şehir>/<tür>`).
+- Rota kapağı: rotanın kendi fotoğrafı → ilk durağın (yüklenmiş) fotoğrafı → yer tutucu.
+- **Rota fotoğraf kimliği:** rota kimlikleri şehirler arasında tekrarlandığından (`one-day` gibi) rota fotoğrafları `şehir-rotakimliği` (örn. `antalya-one-day`) ile saklanır. Yeni SQL gerekmedi (`icerik_fotograflari` zaten `yer` ve `rota` türünü destekliyor).
+- Testler: `npm test` 71/71, check-biz/flows/rtl/cities/food/admin/**places** (yeni, 4 dil, 360px)/offline/links OK; CI'ya `check-places` eklendi.
+- Boyut: `dist` 38224 KB → 33040 KB (**−5184 KB, ≈%13,6**); dosya sayısı 350 → 174.
+
 ## FAZ 16 – YEMEK VE İÇECEK BÖLÜMÜNÜN YENİLENMESİ (2026-12-10)
 - Yayın: https://semihamzfba-code.github.io/turist-rehber/ (PR #21, birleştirme 579d0b9, Pages yayını başarılı)
 **BENDEN BEKLENEN:** (1) İsterseniz Supabase'te `supabase/kontrol-eski-yemekler.sql` (yalnızca okur): eski yemeklere panelden eklenmiş fotoğraf/metin var mı gösterir; varsa silinmedi, uygulamada gizli. Ham link: https://raw.githubusercontent.com/semihamzfba-code/turist-rehber/main/supabase/kontrol-eski-yemekler.sql (2) Yemek fotoğraflarını panelden yükleyin (İçerik ve fotoğraf → şehir → Yemekler/İçecekler; fotoğrafsızlar en üstte "Fotoğraf yok" etiketiyle). (3) `DOGRULANACAK.md` → "Yemek ve içecek" başlığındaki 16 madde.
@@ -167,7 +176,7 @@ Supabase → SQL Editor → New query → dosyanın içeriğini yapıştır → 
 
 ## Bilinen sorunlar
 - (Çözüldü 2026-12-09) Yerler listesi ve anasayfa kartlarında özetin ilk cümlesi "6. yüzyıl" gibi sıra sayılarında kesiliyordu (kartta yalnızca "6" görünüyordu); `firstSentence` yardımcısı + birim testi + mobil testte kart metni denetimi eklendi.
-- Mekan fotoğrafı yok (telifsiz/kendi görsellerimiz olmadığı için); kendi/lisanslı fotoğraf sağlanırsa eklenir.
+- Yerler ve rotalarda uygulamayla gelen fotoğraf yok (Faz 17); fotoğraflar admin panelinden yüklenir, o zamana kadar "Fotoğraf yakında" kartı görünür.
 - Harita ekranı Lighthouse performansı 87–91 (vektör harita motoru); Eski Şehir'de üst üste binen işaretçiler erişilebilirlikte 96'ya düşürüyor.
 - iOS simülatör derlemesi hiç doğrulanmadı (BENDEN BEKLENEN'e bakın).
 - Kurşunlu Şelalesi ve Tünektepe için koordinat bilinmediğinden haritada işaretli değil.

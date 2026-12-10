@@ -6,10 +6,7 @@ import path from 'node:path';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // Photos whose subject is doubtful (see ICERIK-LISTESI.md section D): permission status "kontrol" until a person has looked at them.
-export const CHECK = new Set(['places/boat-trip', 'places/house-of-virgin-mary', 'places/koprulu-canyon', 'places/izmir-kordon', 'places/bitez-gumbet', 'places/gumusluk',
-  'places/kekova', 'places/temple-of-artemis', 'places/sultanahmet', 'places/asansor-konak', 'places/aspendos', 'places/lara', 'places/side', 'places/bodrum-town',
-  'places/olimpos', 'places/tunektepe', 'places/galata-tower', 'places/rose-valley',
-]);
+export const CHECK = new Set([]);
 
 export function parse(md) {
   const out = {};

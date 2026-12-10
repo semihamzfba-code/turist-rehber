@@ -1,5 +1,6 @@
 import { esc, loc } from '../util.js';
 import { photo, gallery, placeImg, routeCover } from '../lib/ui.js';
+import { photosFor } from '../lib/content.js';
 import { defaultCity, loadCityFile } from '../data.js';
 
 export async function render(el, route, ctx) {
@@ -12,7 +13,7 @@ export async function render(el, route, ctx) {
     if (!r) throw Object.assign(new Error('route not found'), { notFound: true });
     el.innerHTML = `
       <a class="back" href="#/routes">← ${esc(t('routes.title'))}</a>
-      <div class="gallery" role="group" aria-label="${esc(loc(r.title, lang))}">${gallery('rota', r.id, { alt: loc(r.title, lang), cat: 'route', cls: 'g-item', def: routeDef(r) })}</div>
+      <div class="gallery" role="group" aria-label="${esc(loc(r.title, lang))}">${gallery('rota', r.pid || r.id, { alt: loc(r.title, lang), cat: 'route', cls: 'g-item', def: photosFor('rota', r.pid || r.id, null).length ? null : routeDef(r) })}</div>
       <h1>${esc(loc(r.title, lang))}</h1>
       <p><span class="badge">${esc(t('routes.kind.' + r.kind))}</span><span class="badge">${esc(loc(r.duration_label, lang))}</span></p>
       <p>${esc(loc(r.summary, lang))}</p>
@@ -34,6 +35,7 @@ export async function render(el, route, ctx) {
 /** Default photo of a route: the cover of its first stop (credit comes from the bundled sources only for bundled photos). */
 function routeDef(r) {
   const src = placeImg(r.stops[0]?.place);
+  if (!src.startsWith('img/places/') || src.endsWith('/_none.webp')) return null; // no photo for the first stop: the placeholder card shows
   return { src, thumb: src, key: src.startsWith('img/') ? `places/${r.stops[0]?.place}` : '' };
 }
 

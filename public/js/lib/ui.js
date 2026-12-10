@@ -40,7 +40,9 @@ export function photo(src, alt = '', cat = 'city', cls = '', eager = false) {
   const m = /^img\/(\w+)\/(?:s\/)?(.+)\.webp$/.exec(src);
   const have = !m || !HAVE || (HAVE[m[1]] || []).includes(m[2]);
   const ai = metaFor(src)?.ai ? `<span class="ai-tag">${esc(tr('photo.ai'))}</span>` : '';
-  return `<span class="ph ${cls}">${icon(CAT_ICON[cat] || 'image')}${have ? `<img src="${esc(src)}" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">` : ''}${ai}</span>`;
+  // Under the <img> there is always the neutral placeholder text; a real photo covers it, a missing or broken one leaves it visible.
+  const soon = cat === 'city' ? '' : `<span class="soon-t" aria-hidden="true">${esc(tr('food.photo_soon'))}</span>`;
+  return `<span class="ph ${cls}${have ? '' : ' soon'}">${icon(CAT_ICON[cat] || 'image')}${soon}${have ? `<img src="${esc(src)}" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">` : ''}${ai}</span>`;
 }
 let HAVE = null;
 /** Load the list of existing photos (img/manifest.json). Without it every photo is tried and a missing one is removed. */
@@ -62,7 +64,7 @@ export const placeThumb = (id) => cover('yer', id)?.thumb || NONE;
 export const foodThumb = (id) => cover('yemek', id)?.thumb || NONE;
 /** Cover of a route: its own first photo if the admin added one, else the photo of its first stop. */
 export function routeCover(r, small = false) {
-  const own = photosFor('rota', r.id, null)[0];
+  const own = photosFor('rota', r.pid || r.id, null)[0];
   if (own) return small ? own.thumb : own.src;
   return small ? placeThumb(r.stops[0]?.place) : placeImg(r.stops[0]?.place);
 }
@@ -77,7 +79,6 @@ export function gallery(tur, id, { alt = '', cat = 'city', cls = 'g-item', thumb
     const cr = creditHtml(e.credit);
     return `<figure class="g-fig">${photo(thumb ? e.thumb : e.src, cap || alt, cat, cls)}${cap || cr ? `<figcaption>${cap ? `<span class="cap">${esc(cap)}</span>` : ''}${cr}</figcaption>` : ''}</figure>`;
   };
-  if (!list.length && cat === 'food') return `<figure class="g-fig"><span class="ph ${cls} soon">${icon('utensils')}<span class="soon-t">${esc(tr('food.photo_soon'))}</span></span></figure>`;
   if (!list.length) return `<figure class="g-fig">${photo(NONE, alt, cat, cls)}</figure>`;
   return list.map(one).join('');
 }
@@ -85,7 +86,7 @@ export const cityImg = (id) => `img/cities/${id}.webp`;
 
 /** Remove broken images (placeholder underneath stays visible). Call once at start. */
 export function watchImages() {
-  document.addEventListener('error', (e) => { if (e.target?.tagName === 'IMG' && e.target.closest('.ph')) e.target.remove(); }, true);
+  document.addEventListener('error', (e) => { if (e.target?.tagName === 'IMG' && e.target.closest('.ph')) { e.target.closest('.ph').classList.add('soon'); e.target.remove(); } }, true);
 }
 
 export function placeCard(p, lang, t, { compact = false, level = 3 } = {}) {

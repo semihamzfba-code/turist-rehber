@@ -17,8 +17,8 @@ test('removed cities are gone from the bundle: list, data folders, photos', () =
   const m = JSON.parse(readFileSync(new URL('../public/img/manifest.json', import.meta.url), 'utf8'));
   for (const f of m.places) assert.ok(existsSync(new URL(`../public/img/places/${f}.webp`, import.meta.url)), `place photo ${f}`);
   for (const f of m.food) assert.ok(existsSync(new URL(`../public/img/food/${f}.webp`, import.meta.url)), `food photo ${f}`);
-  const onDisk = readdirSync(new URL('../public/img/places', import.meta.url)).filter((x) => x.endsWith('.webp')).length;
-  assert.equal(onDisk, m.places.length, 'no orphan place photos');
+  assert.equal(m.places.length, 0, 'no bundled place photos');
+  assert.ok(!existsSync(new URL('../public/img/places', import.meta.url)), 'place photo folder is gone');
 });
 
 test('without settings every bundled city is listed in the bundled order', () => {

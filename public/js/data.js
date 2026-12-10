@@ -35,7 +35,9 @@ export async function loadBaseFile(city, name) {
 
 /** City file with published admin content (new places/foods, edited texts) merged into places and food. */
 export async function loadCityFile(city, name) {
-  return applyItems(city, name, await loadBaseFile(city, name));
+  const list = applyItems(city, name, await loadBaseFile(city, name));
+  // Route ids repeat across cities ("one-day"), so a route's photos are stored under a city-prefixed id (pid), e.g. "antalya-one-day".
+  return name === 'routes' && Array.isArray(list) ? list.map((r) => ({ ...r, pid: `${city}-${r.id}` })) : list;
 }
 
 /** The city the user picked (saved on this device), or the default city. */
