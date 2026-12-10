@@ -532,5 +532,15 @@
   "food.halal": "حلال",
   "food.spicy": "حار",
   "food.glutenfree": "خالٍ من الغلوتين",
-  "food.price": "السعر التقريبي: {amount} {cur} ({date}) – تحقق محليًا"
+  "food.price": "السعر التقريبي: {amount} {cur} ({date}) – تحقق محليًا",
+  "food.photo_soon": "الصورة قريبا",
+  "food.cat.soup": "شوربة",
+  "food.cat.main": "طبق رئيسي",
+  "food.cat.street": "طعام شارع",
+  "food.cat.meze": "مزة",
+  "food.cat.dessert": "حلوى",
+  "food.cat.breakfast": "فطور",
+  "food.cat.drink": "مشروب",
+  "food.cat.fruit": "فاكهة",
+  "food.cat.other": "أخرى"
 }

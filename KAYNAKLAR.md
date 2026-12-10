@@ -85,32 +85,6 @@ CC BY / CC BY-SA görselleri için uygulama içinde de bu dosyaya bağlantı ver
 | places/yivli-minare | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yivli_Minaret_Mosque_Antalya.jpg) | Saffron Blaze | CC BY 3.0 |
 | places/zelve-open-air-museum | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Zelve_Cappadocia.JPG) | Noumenon | CC BY-SA 3.0 |
 
-## Yemekler (25)
+## Yemekler (0)
 
-| Görsel | Kaynak | Yazar | Lisans |
-|---|---|---|---|
-| food/aegean-herbs | [Pixabay](https://pixabay.com/photos/canape-salmon-appetizer-crackers-2802/) | PublicDomainPictures | Pixabay Content License |
-| food/ayran-tea | [Pixabay](https://pixabay.com/photos/pastry-tartar-cooking-cast-iron-10485938/) | FernandoZ | Pixabay Content License |
-| food/baklava | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Baklava_kymi_greece.jpg) | Mari Beika | CC BY-SA 4.0 |
-| food/balik-ekmek | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Bal%C4%B1k-ekmek_boat_(Meral_Imbiss).jpg) | Dr. Thomas Liptak | CC BY-SA 4.0 |
-| food/borek | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Su_b%C3%B6re%C4%9Fi_and_tea.jpg) | E4024 | CC BY-SA 4.0 |
-| food/boyoz | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Boyoz_in_Ankara.jpg) | E4024 | CC BY-SA 4.0 |
-| food/grilled-fish | [Pixabay](https://pixabay.com/photos/canape-salmon-appetizer-crackers-2802/) | PublicDomainPictures | Pixabay Content License |
-| food/hibes | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hybe_-_zemianska_k%C3%BAria_na_n%C3%A1mest%C3%AD.jpg) | Patrik Kunec | CC BY-SA 4.0 |
-| food/kayseri-manti | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Manti_in_a_metal_plate.jpg) | E4024 | CC BY-SA 4.0 |
-| food/kumru | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Radika_yeme%C4%9Fi.jpg) | E4024 | CC BY-SA 4.0 |
-| food/lokma | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C4%B0zmir_lokmas%C4%B1.jpg) | The original uploader was Atacameño at Turkish Wikipedia. | CC BY-SA 3.0 |
-| food/lokum | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Confiserie_orientale_berlin_lokum_minze.jpg) | c.berlin | CC BY-SA 4.0 |
-| food/mandalina | [Pixabay](https://pixabay.com/photos/basement-the-house-gate-blue-1686734/) | yeshimss | Pixabay Content License |
-| food/manti | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Manti_-_oval_plate.jpg) | E4024 | CC BY-SA 4.0 |
-| food/menemen | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Menemen_in_pan.jpg) | FakirNL | CC BY-SA 4.0 |
-| food/mercimek-corbasi | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mercimek_%C3%A7orbas%C4%B1_in_Ankara,_Turkey.jpg) | E4024 | CC BY-SA 4.0 |
-| food/meze | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Meze,_Wiesbaden.jpg) | Gerda Arendt | CC BY-SA 4.0 |
-| food/midye-dolma | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_plate_of_%22midye_dolma%22.jpg) | E4024 | CC BY-SA 4.0 |
-| food/orange-juice | [Pixabay](https://pixabay.com/photos/canape-salmon-appetizer-crackers-2802/) | PublicDomainPictures | Pixabay Content License |
-| food/otlar | [Pixabay](https://pixabay.com/photos/canape-salmon-appetizer-crackers-2802/) | PublicDomainPictures | Pixabay Content License |
-| food/piyaz | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Piyaz_(details).jpg) | E4024 | CC BY-SA 4.0 |
-| food/simit | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Simit_in_a_plate.jpg) | E4024 | CC BY-SA 4.0 |
-| food/sis-kofte | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C5%9Ei%C5%9F_k%C3%B6fte_platter.jpg) | E4024 | CC BY-SA 4.0 |
-| food/sutlac | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:S%C3%BCtla%C3%A7_in_Istanbul.jpg) | E4024 | CC BY-SA 4.0 |
-| food/testi-kebabi | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:TestiKebabGoreme.jpg) | Niels Elgaard Larsen | CC BY-SA 3.0 |
+Yemek ve içeceklerde uygulamayla gelen fotoğraf yoktur (yer tutucu kart gösterilir). Fotoğraflar admin panelinden yüklenir; kaynakları panelde kaydedilir.

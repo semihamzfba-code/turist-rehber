@@ -532,5 +532,15 @@
   "food.halal": "Халяль",
   "food.spicy": "Гостре",
   "food.glutenfree": "Без глютену",
-  "food.price": "Орієнтовна ціна: {amount} {cur} ({date}) – уточніть на місці"
+  "food.price": "Орієнтовна ціна: {amount} {cur} ({date}) – уточніть на місці",
+  "food.photo_soon": "Фото незабаром",
+  "food.cat.soup": "Суп",
+  "food.cat.main": "Основна страва",
+  "food.cat.street": "Вулична їжа",
+  "food.cat.meze": "Мезе",
+  "food.cat.dessert": "Десерт",
+  "food.cat.breakfast": "Сніданок",
+  "food.cat.drink": "Напій",
+  "food.cat.fruit": "Фрукт",
+  "food.cat.other": "Інше"
 }

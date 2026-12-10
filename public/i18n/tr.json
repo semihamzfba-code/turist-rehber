@@ -532,5 +532,15 @@
   "food.halal": "Helal",
   "food.spicy": "Acı",
   "food.glutenfree": "Glütensiz",
-  "food.price": "Yaklaşık fiyat: {amount} {cur} ({date}) – yerinde kontrol edin"
+  "food.price": "Yaklaşık fiyat: {amount} {cur} ({date}) – yerinde kontrol edin",
+  "food.photo_soon": "Fotoğraf yakında",
+  "food.cat.soup": "Çorba",
+  "food.cat.main": "Ana yemek",
+  "food.cat.street": "Sokak lezzeti",
+  "food.cat.meze": "Meze",
+  "food.cat.dessert": "Tatlı",
+  "food.cat.breakfast": "Kahvaltı",
+  "food.cat.drink": "İçecek",
+  "food.cat.fruit": "Meyve",
+  "food.cat.other": "Diğer"
 }

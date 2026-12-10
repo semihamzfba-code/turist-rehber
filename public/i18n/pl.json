@@ -532,5 +532,15 @@
   "food.halal": "Halal",
   "food.spicy": "Ostre",
   "food.glutenfree": "Bez glutenu",
-  "food.price": "Cena orientacyjna: {amount} {cur} ({date}) – sprawdź na miejscu"
+  "food.price": "Cena orientacyjna: {amount} {cur} ({date}) – sprawdź na miejscu",
+  "food.photo_soon": "Zdjęcie wkrótce",
+  "food.cat.soup": "Zupa",
+  "food.cat.main": "Danie główne",
+  "food.cat.street": "Street food",
+  "food.cat.meze": "Meze",
+  "food.cat.dessert": "Deser",
+  "food.cat.breakfast": "Śniadanie",
+  "food.cat.drink": "Napój",
+  "food.cat.fruit": "Owoc",
+  "food.cat.other": "Inne"
 }

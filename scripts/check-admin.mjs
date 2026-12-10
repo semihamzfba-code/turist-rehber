@@ -151,7 +151,7 @@ db.icerik_fotograflari = []; db.icerik_ogeleri = [];
 }
 { // "check" filter lists doubtful bundled photos
   const { p } = await open(actx, '#/admin/photos/check', { admin: true }); await p.waitForSelector('.bigbtn');
-  ok(await p.locator('.bigbtn').count() > 20, 'check filter lists the bundled photos marked "Kontrol edilecek"'); await noOverflow(p, 'check list'); await p.close();
+  ok(await p.locator('.bigbtn').count() > 10, 'check filter lists the bundled photos marked "Kontrol edilecek"'); await noOverflow(p, 'check list'); await p.close();
 }
 { // texts: new food with preview, edit existing place, revert
   const { p, errs } = await open(actx, '#/admin/texts/izmir/yemek/new', { admin: true }); await p.waitForSelector('#tf');

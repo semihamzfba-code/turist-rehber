@@ -1,153 +1,47 @@
 [
   {
-    "id": "piyaz",
+    "id": "antalya-piyaz",
     "category": "meze",
     "local": true,
-    "vegetarian": true,
-    "allergens": [
-      "sesame"
-    ],
-    "name": {
-      "en": "Piyaz",
-      "de": "Piyaz",
-      "ru": "Пияз",
-      "tr": "Piyaz",
-      "pl": "Piyaz",
-      "uk": "П'яз",
-      "ar": "بياز",
-      "nl": "Piyaz"
-    },
-    "description": {
-      "en": "A white-bean salad with onion and parsley. The Antalya style is dressed with a thick tahini sauce, and it is often served alongside grilled meatballs.",
-      "de": "Ein Salat aus weißen Bohnen mit Zwiebeln und Petersilie. Die Antalya-Variante wird mit einer dicken Tahin-Sauce angemacht und oft zu gegrillten Hackbällchen serviert.",
-      "ru": "Салат из белой фасоли с луком и петрушкой. Анталийский вариант заправляют густым соусом из тахини; часто подаётся к жареным котлетам.",
-      "tr": "Soğan ve maydanozlu kuru fasulye salatası. Antalya usulünde yoğun tahin sosla servis edilir ve genellikle ızgara köfteyle yenir.",
-      "pl": "Sałatka z białej fasoli z cebulą i pietruszką. Wersja z Antalyi jest polana gęstym sosem tahini i często podawana do grillowanych klopsików.",
-      "uk": "Салат із білої квасолі з цибулею та петрушкою. Анталійський варіант заправляють густим соусом тахіні; часто подається до смажених котлет.",
-      "ar": "سلطة فاصولياء بيضاء مع البصل والبقدونس. تُتبَّل في أنطاليا بصلصة الطحينة الكثيفة وتُقدَّم غالبا مع الكفتة المشوية.",
-      "nl": "Een salade van witte bonen met ui en peterselie. De Antalya-variant wordt aangemaakt met een dikke tahinisaus en vaak bij gegrilde gehaktballetjes geserveerd."
-    }
-  },
-  {
-    "id": "hibes",
-    "category": "meze",
-    "local": true,
-    "vegetarian": true,
-    "allergens": [
-      "sesame"
-    ],
-    "name": {
-      "en": "Hibeş",
-      "de": "Hibeş",
-      "ru": "Хибеш",
-      "tr": "Hibeş",
-      "pl": "Hibeş",
-      "uk": "Хібеш",
-      "ar": "هيبيش",
-      "nl": "Hibeş"
-    },
-    "description": {
-      "en": "A spread or dip based on tahini, often eaten with bread as a starter. Ask how it is made if you avoid sesame.",
-      "de": "Ein Aufstrich oder Dip auf Tahin-Basis, oft mit Brot als Vorspeise. Fragen Sie nach der Zubereitung, wenn Sie Sesam meiden.",
-      "ru": "Паста или дип на основе тахини, часто подаётся с хлебом как закуска. Если избегаете кунжут, спросите о составе.",
-      "tr": "Tahin bazlı bir ezme; genellikle ekmekle meze olarak yenir. Susamdan kaçınıyorsanız nasıl yapıldığını sorun.",
-      "pl": "Pasta lub dip na bazie tahini, często jedzony z chlebem jako przystawka. Jeśli unikasz sezamu, zapytaj, jak jest zrobiony.",
-      "uk": "Паста або дип на основі тахіні, часто подається з хлібом як закуска. Якщо уникаєте кунжуту, запитайте, з чого він зроблений.",
-      "ar": "معجون أو غموس أساسه الطحينة، يؤكل غالبا مع الخبز كمقبلات. اسأل عن طريقة تحضيره إذا كنت تتجنب السمسم.",
-      "nl": "Een spread of dip op basis van tahini, vaak met brood als voorgerecht gegeten. Vraag hoe hij is gemaakt als je sesam vermijdt."
-    }
-  },
-  {
-    "id": "sis-kofte",
-    "category": "main",
-    "local": false,
-    "vegetarian": false,
-    "allergens": [
-      "gluten"
-    ],
-    "name": {
-      "en": "Şiş köfte",
-      "de": "Şiş köfte",
-      "ru": "Шиш кёфте",
-      "tr": "Şiş köfte",
-      "pl": "Şiş köfte",
-      "uk": "Шиш кьофте",
-      "ar": "شيش كفتة",
-      "nl": "Şiş köfte"
-    },
-    "description": {
-      "en": "Seasoned minced meat shaped around a skewer and grilled. Usually served with salad, rice or bread. Some versions contain breadcrumbs.",
-      "de": "Gewürztes Hackfleisch, um einen Spieß geformt und gegrillt. Meist mit Salat, Reis oder Brot. Manche Varianten enthalten Paniermehl.",
-      "ru": "Приправленный фарш, насаженный на шампур и обжаренный на гриле. Обычно подаётся с салатом, рисом или хлебом. В некоторых рецептах есть панировочные сухари.",
-      "tr": "Baharatlı kıyma, şişe sarılıp ızgarada pişirilir. Genelde salata, pilav veya ekmekle servis edilir. Bazı tariflerde galeta unu bulunur.",
-      "pl": "Przyprawione mięso mielone uformowane na szpadzie i grillowane. Zwykle podawane z sałatką, ryżem lub chlebem. Niektóre wersje zawierają bułkę tartą.",
-      "uk": "Приправлений фарш, сформований навколо шампура й засмажений на грилі. Зазвичай подається із салатом, рисом або хлібом. У деяких варіантах є панірувальні сухарі.",
-      "ar": "لحم مفروم متبَّل يُشكَّل حول سيخ ويُشوى. يُقدَّم عادة مع السلطة أو الأرز أو الخبز. بعض الأنواع تحتوي على فتات الخبز.",
-      "nl": "Gekruid gehakt dat rond een spies wordt gevormd en gegrild. Meestal geserveerd met salade, rijst of brood. Sommige versies bevatten paneermeel."
-    }
-  },
-  {
-    "id": "meze",
-    "category": "meze",
-    "local": false,
     "vegetarian": true,
     "allergens": [
       "sesame",
-      "nuts",
-      "gluten"
+      "egg"
     ],
+    "tags": [],
     "name": {
-      "en": "Meze",
-      "de": "Meze",
-      "ru": "Мезе",
-      "tr": "Meze",
-      "pl": "Meze",
-      "uk": "Мезе",
-      "ar": "مزة",
-      "nl": "Meze"
+      "tr": "Antalya Piyazı",
+      "en": "Antalya Piyaz",
+      "de": "Antalya-Piyaz",
+      "ru": "Анталийский пияз",
+      "pl": "Piyaz z Antalyi",
+      "uk": "Анталійський п'яз",
+      "ar": "بياز أنطاليا",
+      "nl": "Antalya-piyaz"
+    },
+    "ozet": {
+      "tr": "Haşlanmış kuru fasulye üzerine tahinli, limonlu, sarımsaklı koyu sos.",
+      "en": "Boiled white beans under a thick tahini, lemon and garlic sauce – a starter of Antalya.",
+      "de": "Weiße Bohnen unter dicker Sauce aus Tahin, Zitrone und Knoblauch – eine Vorspeise Antalyas.",
+      "ru": "Варёная белая фасоль под густым соусом из тахини, лимона и чеснока – закуска Антальи.",
+      "pl": "Gotowana biała fasola pod gęstym sosem z tahini, cytryny i czosnku – przystawka z Antalyi.",
+      "uk": "Варена біла квасоля під густим соусом із тахіні, лимона й часнику – закуска Анталії.",
+      "ar": "فاصولياء بيضاء مسلوقة تحت صلصة سميكة من الطحينة والليمون والثوم – مقبلات أنطاليا.",
+      "nl": "Gekookte witte bonen onder een dikke saus van tahini, citroen en knoflook – voorgerecht uit Antalya."
     },
     "description": {
-      "en": "A selection of small cold dishes such as stuffed vine leaves, aubergine, yoghurt dips and salads. Many are vegetarian, but check each one.",
-      "de": "Eine Auswahl kleiner kalter Gerichte wie gefüllte Weinblätter, Auberginen, Joghurt-Dips und Salate. Viele sind vegetarisch, aber fragen Sie bei jedem nach.",
-      "ru": "Набор маленьких холодных блюд: фаршированные виноградные листья, баклажаны, йогуртовые соусы, салаты. Многие вегетарианские, но уточняйте по каждому.",
-      "tr": "Yaprak sarma, patlıcan, yoğurtlu ezmeler ve salatalar gibi küçük soğuk yemeklerden oluşan seçki. Çoğu vejetaryendir, ama her birini sorun.",
-      "pl": "Zestaw małych zimnych dań, takich jak faszerowane liście winogron, bakłażan, dipy jogurtowe i sałatki. Wiele jest wegetariańskich, ale sprawdź każde z osobna.",
-      "uk": "Добірка невеликих холодних страв: фаршировані виноградні листки, баклажани, йогуртові дипи та салати. Багато з них вегетаріанські, але перевіряйте кожну окремо.",
-      "ar": "تشكيلة من الأطباق الباردة الصغيرة مثل ورق العنب المحشي والباذنجان وغموس اللبن والسلطات. كثير منها نباتي لكن تحقق من كل طبق.",
-      "nl": "Een selectie kleine koude gerechtjes zoals gevulde wijnbladeren, aubergine, yoghurtdips en salades. Veel zijn vegetarisch, maar controleer elk gerecht."
+      "tr": "Haşlanmış kuru fasulyenin üzerine tahin, limon, sirke ve sarımsaklı koyu bir sos dökülür. Üstüne haşlanmış yumurta, domates, soğan ve maydanoz konur. Ekmekle başlangıç ya da yan yemek olarak yenir; Antalya piyazı coğrafi işaretlidir.",
+      "en": "Boiled white beans are covered with a thick sauce of tahini, lemon, vinegar and garlic. It is topped with boiled egg, tomato, onion and parsley. Eat it with bread as a starter or side dish; Antalya piyazı has a geographical indication.",
+      "de": "Gekochte weiße Bohnen werden mit einer dicken Sauce aus Tahin, Zitrone, Essig und Knoblauch übergossen. Obendrauf kommen gekochtes Ei, Tomate, Zwiebel und Petersilie. Man isst es mit Brot als Vorspeise oder Beilage; Antalya piyazı hat eine geografische Angabe.",
+      "ru": "Варёную белую фасоль поливают густым соусом из тахини, лимона, уксуса и чеснока. Сверху кладут варёное яйцо, помидор, лук и петрушку. Её едят с хлебом как закуску или гарнир; «анталийский пияз» имеет географическое указание.",
+      "pl": "Gotowana biała fasola jest polana gęstym sosem z tahini, cytryny, octu i czosnku. Na wierzchu leżą jajko na twardo, pomidor, cebula i pietruszka. Podaje się ją z chlebem jako przystawkę lub dodatek; „Antalya piyazı” ma oznaczenie geograficzne.",
+      "uk": "Варену білу квасолю поливають густим соусом із тахіні, лимона, оцту й часнику. Зверху кладуть варене яйце, помідор, цибулю та петрушку. Її їдять із хлібом як закуску чи гарнір; «анталійський п'яз» має географічне зазначення.",
+      "ar": "تُسكب على الفاصولياء البيضاء المسلوقة صلصة سميكة من الطحينة والليمون والخل والثوم، ثم تُزيَّن ببيض مسلوق وطماطم وبصل وبقدونس. تُؤكل مع الخبز كمقبلات أو طبق جانبي، وبياز أنطاليا منتج ذو مؤشر جغرافي.",
+      "nl": "Gekookte witte bonen worden overgoten met een dikke saus van tahini, citroen, azijn en knoflook. Erbovenop komen gekookt ei, tomaat, ui en peterselie. Je eet het met brood als voorgerecht of bijgerecht; Antalya piyazı heeft een geografische aanduiding."
     }
   },
   {
-    "id": "grilled-fish",
-    "category": "main",
-    "local": false,
-    "vegetarian": false,
-    "allergens": [
-      "fish"
-    ],
-    "name": {
-      "en": "Grilled sea bream or sea bass",
-      "de": "Gegrillte Dorade oder Wolfsbarsch",
-      "ru": "Дорада или сибас на гриле",
-      "tr": "Izgara çipura veya levrek",
-      "pl": "Grillowana dorada lub labraks",
-      "uk": "Смажена дорада або сібас",
-      "ar": "سمك الدنيس أو القاروص المشوي",
-      "nl": "Gegrilde zeebrasem of zeebaars"
-    },
-    "description": {
-      "en": "Common on the coast. Fish is often priced by weight – ask the price per kilo and have the fish weighed before it is cooked.",
-      "de": "An der Küste verbreitet. Fisch wird oft nach Gewicht berechnet – fragen Sie nach dem Kilopreis und lassen Sie den Fisch vor dem Garen wiegen.",
-      "ru": "Распространено на побережье. Рыбу часто продают на вес – узнайте цену за килограмм и попросите взвесить рыбу до приготовления.",
-      "tr": "Kıyıda yaygındır. Balık çoğunlukla kiloyla fiyatlandırılır; kilo fiyatını sorun ve pişirmeden önce tartılmasını isteyin.",
-      "pl": "Częste na wybrzeżu. Ryby wycenia się zwykle na wagę – zapytaj o cenę za kilogram i poproś o zważenie ryby przed przyrządzeniem.",
-      "uk": "Поширена страва на узбережжі. Рибу часто продають на вагу — запитайте ціну за кілограм і попросіть зважити рибу до приготування.",
-      "ar": "شائع على الساحل. يُسعَّر السمك غالبا بالوزن – اسأل عن سعر الكيلو واطلب وزن السمكة قبل الطهي.",
-      "nl": "Gebruikelijk aan de kust. Vis wordt vaak op gewicht geprijsd – vraag naar de prijs per kilo en laat de vis wegen voordat hij wordt bereid."
-    }
-  },
-  {
-    "id": "gozleme",
+    "id": "antalya-gozleme",
     "category": "street",
     "local": false,
     "vegetarian": true,
@@ -155,141 +49,196 @@
       "gluten",
       "dairy"
     ],
+    "tags": [],
     "name": {
+      "tr": "Gözleme",
       "en": "Gözleme",
       "de": "Gözleme",
       "ru": "Гёзлеме",
-      "tr": "Gözleme",
       "pl": "Gözleme",
       "uk": "Гьозлеме",
       "ar": "غوزليمه",
       "nl": "Gözleme"
     },
-    "description": {
-      "en": "Thin hand-rolled flatbread filled with cheese, spinach or potato and cooked on a griddle. A cheap, filling snack, often vegetarian.",
-      "de": "Dünnes, handgerolltes Fladenbrot mit Käse, Spinat oder Kartoffeln, auf der Platte gebacken. Günstiger, sättigender Snack, oft vegetarisch.",
-      "ru": "Тонкая раскатанная вручную лепёшка с сыром, шпинатом или картофелем, испечённая на плите. Недорогая сытная закуска, часто вегетарианская.",
-      "tr": "Peynir, ıspanak veya patatesle doldurulup saçta pişirilen, elde açılmış ince hamur. Ucuz ve doyurucu, çoğunlukla vejetaryen bir atıştırmalık.",
-      "pl": "Cienki, ręcznie rozwałkowany placek nadziewany serem, szpinakiem lub ziemniakami i smażony na blasze. Tania, sycąca przekąska, często wegetariańska.",
-      "uk": "Тонкий розкатаний вручну корж із начинкою із сиру, шпинату або картоплі, спечений на пательні. Дешева ситна закуска, часто вегетаріанська.",
-      "ar": "خبز رقيق مفرود يدويا محشو بالجبن أو السبانخ أو البطاطا ويُطهى على صاج. وجبة خفيفة رخيصة ومشبعة، وغالبا نباتية.",
-      "nl": "Dun met de hand uitgerold platbrood gevuld met kaas, spinazie of aardappel en gebakken op een plaat. Een goedkope, vullende snack, vaak vegetarisch."
-    }
-  },
-  {
-    "id": "menemen",
-    "category": "breakfast",
-    "local": false,
-    "vegetarian": true,
-    "allergens": [
-      "egg"
-    ],
-    "name": {
-      "en": "Menemen",
-      "de": "Menemen",
-      "ru": "Менемен",
-      "tr": "Menemen",
-      "pl": "Menemen",
-      "uk": "Менемен",
-      "ar": "منمن",
-      "nl": "Menemen"
+    "ozet": {
+      "tr": "Elde açılan ince hamur, peynir, ıspanak ya da patatesle sacda pişer.",
+      "en": "Thin hand-rolled dough filled with cheese, spinach or potato and cooked on a griddle.",
+      "de": "Dünn ausgerollter Teig mit Käse, Spinat oder Kartoffel, auf der Platte gebacken.",
+      "ru": "Тонкое раскатанное тесто с сыром, шпинатом или картофелем, испечённое на сае.",
+      "pl": "Cienkie ręcznie rozwałkowane ciasto z serem, szpinakiem lub ziemniakami, pieczone na blasze.",
+      "uk": "Тонке розкачане тісто з сиром, шпинатом або картоплею, випечене на сажі.",
+      "ar": "عجينة رقيقة مفرودة يدويا تُحشى بالجبن أو السبانخ أو البطاطا وتُخبز على صاج.",
+      "nl": "Dun handgerold deeg met kaas, spinazie of aardappel, gebakken op een bakplaat."
     },
     "description": {
-      "en": "Scrambled eggs cooked with tomato and peppers, usually eaten for breakfast straight from the pan with bread.",
-      "de": "Rührei mit Tomaten und Paprika, meist zum Frühstück direkt aus der Pfanne mit Brot gegessen.",
-      "ru": "Яичница-болтунья с помидорами и перцем, обычно на завтрак, прямо со сковороды, с хлебом.",
-      "tr": "Domates ve biberle pişirilen çırpılmış yumurta; genellikle kahvaltıda tavadan ekmekle yenir.",
-      "pl": "Jajecznica z pomidorami i papryką, zwykle jedzona na śniadanie prosto z patelni z chlebem.",
-      "uk": "Яєчня-болтанка з помідорами та перцем, зазвичай на сніданок, прямо з пательні з хлібом.",
-      "ar": "بيض مخفوق مطبوخ مع الطماطم والفلفل، يؤكل عادة في الفطور مباشرة من المقلاة مع الخبز.",
-      "nl": "Roerei gebakken met tomaat en paprika, meestal als ontbijt rechtstreeks uit de pan met brood gegeten."
+      "tr": "Elde ince açılan hamur peynir, ıspanak veya patates gibi bir iç harçla katlanır ve sacda pişirilir. Kıymalı çeşitleri de vardır; vejetaryen isterseniz içini sorun. Sıcak sıcak, çayla ya da ayranla yenir.",
+      "en": "Dough is rolled out thin by hand, folded around a filling such as cheese, spinach or potato, and cooked on a griddle. Versions with minced meat exist too, so ask about the filling if you are vegetarian. It is eaten hot, with tea or ayran.",
+      "de": "Der Teig wird von Hand dünn ausgerollt, mit Käse, Spinat oder Kartoffeln gefüllt und auf einer Platte gebacken. Es gibt auch Varianten mit Hackfleisch – fragen Sie als Vegetarier nach der Füllung. Man isst es heiß, mit Tee oder Ayran.",
+      "ru": "Тесто тонко раскатывают вручную, заворачивают с начинкой из сыра, шпината или картофеля и пекут на сае. Бывают и варианты с фаршем, поэтому вегетарианцам стоит спросить о начинке. Едят горячим, с чаем или айраном.",
+      "pl": "Ciasto rozwałkowuje się ręcznie na cienko, składa z nadzieniem, np. serem, szpinakiem lub ziemniakami, i piecze na blasze. Są też wersje z mielonym mięsem, więc wegetarianie powinni zapytać o nadzienie. Je się je na gorąco, z herbatą lub ayranem.",
+      "uk": "Тісто тонко розкачують вручну, складають із начинкою, наприклад із сиру, шпинату чи картоплі, і випікають на сажі. Бувають і варіанти з фаршем, тож вегетаріанцям варто спитати про начинку. Їдять гарячим, із чаєм або айраном.",
+      "ar": "تُفرد العجينة رقيقة باليد وتُطوى على حشوة مثل الجبن أو السبانخ أو البطاطا وتُخبز على صاج. توجد أيضا أنواع باللحم المفروم، فاسأل عن الحشوة إن كنت نباتيا. تُؤكل ساخنة مع الشاي أو العيران.",
+      "nl": "Het deeg wordt met de hand dun uitgerold, gevouwen om een vulling van bijvoorbeeld kaas, spinazie of aardappel en gebakken op een bakplaat. Er bestaan ook varianten met gehakt, dus vraag als vegetariër naar de vulling. Je eet het warm, met thee of ayran."
     }
   },
   {
-    "id": "baklava",
+    "id": "antalya-alanya-gulukli-corba",
+    "category": "soup",
+    "local": true,
+    "vegetarian": false,
+    "allergens": [],
+    "tags": [],
+    "name": {
+      "tr": "Alanya Gülüklü Çorbası",
+      "en": "Alanya Gülüklü Soup",
+      "de": "Alanya-Gülüklü-Suppe",
+      "ru": "Суп гюлюклю из Аланьи",
+      "pl": "Zupa gülüklü z Alanyi",
+      "uk": "Суп гюлюклю з Аланії",
+      "ar": "شوربة غولوكلو من ألانيا",
+      "nl": "Gülüklü-soep uit Alanya"
+    },
+    "ozet": {
+      "tr": "Tavuk, minik köfte, nohut ve pirinçli Alanya düğün çorbası.",
+      "en": "Alanya wedding soup with chicken, tiny meatballs, chickpeas and rice.",
+      "de": "Alanyas Hochzeitssuppe mit Hähnchen, Mini-Köfte, Kichererbsen und Reis.",
+      "ru": "Свадебный суп Аланьи с курицей, мини-фрикадельками, нутом и рисом.",
+      "pl": "Weselna zupa z Alanyi z kurczakiem, mini klopsikami, ciecierzycą i ryżem.",
+      "uk": "Весільний суп Аланії з куркою, міні-фрикадельками, нутом і рисом.",
+      "ar": "شوربة أعراس ألانيا بالدجاج وكرات لحم صغيرة والحمص والأرز.",
+      "nl": "Bruiloftssoep uit Alanya met kip, minigehaktballetjes, kikkererwten en rijst."
+    },
+    "description": {
+      "tr": "Alanya düğün çorbası olarak bilinen bu çorba tavuk eti, minik köfteler, nohut ve pirinçle yapılır. Doyurucudur; ana yemekten önce ya da tek başına öğün olarak yenebilir. Alanya gülüklü çorbası coğrafi işaretlidir.",
+      "en": "Known as the wedding soup of Alanya, it is made with chicken, tiny meatballs, chickpeas and rice. It is filling and can be a starter or a light meal on its own. Alanya gülüklü soup has a geographical indication.",
+      "de": "Die Suppe gilt als Hochzeitssuppe von Alanya und wird mit Hähnchenfleisch, winzigen Fleischbällchen, Kichererbsen und Reis gekocht. Sie ist sättigend und passt als Vorspeise oder kleine Mahlzeit. Alanya gülüklü hat eine geografische Angabe.",
+      "ru": "Этот суп известен как свадебный суп Аланьи: его варят с курицей, крошечными фрикадельками, нутом и рисом. Он сытный и подойдёт как первое блюдо или лёгкий обед. «Гюлюклю из Аланьи» имеет географическое указание.",
+      "pl": "Zupa znana jako weselna zupa z Alanyi powstaje z kurczaka, maleńkich klopsików, ciecierzycy i ryżu. Jest sycąca i nadaje się na przystawkę albo lekki posiłek. Alanya gülüklü ma oznaczenie geograficzne.",
+      "uk": "Цей суп відомий як весільний суп Аланії: його варять із куркою, крихітними фрикадельками, нутом і рисом. Він ситний і годиться як перша страва чи легкий обід. «Гюлюклю з Аланії» має географічне зазначення.",
+      "ar": "تُعرف بأنها شوربة أعراس ألانيا، وتُطهى بلحم الدجاج وكرات لحم صغيرة والحمص والأرز. هي مشبعة وتصلح مقبلات أو وجبة خفيفة. شوربة غولوكلو ألانيا منتج ذو مؤشر جغرافي.",
+      "nl": "De soep staat bekend als de bruiloftssoep van Alanya en wordt gemaakt met kip, piepkleine gehaktballetjes, kikkererwten en rijst. Ze is voedzaam en past als voorgerecht of lichte maaltijd. Alanya gülüklü heeft een geografische aanduiding."
+    }
+  },
+  {
+    "id": "antalya-tahinli-kabak-tatlisi",
     "category": "dessert",
-    "local": false,
+    "local": true,
     "vegetarian": true,
     "allergens": [
-      "nuts",
-      "gluten",
-      "dairy"
+      "sesame"
     ],
+    "tags": [],
     "name": {
-      "en": "Baklava",
-      "de": "Baklava",
-      "ru": "Пахлава",
-      "tr": "Baklava",
-      "pl": "Baklava",
-      "uk": "Пахлава",
-      "ar": "بقلاوة",
-      "nl": "Baklava"
+      "tr": "Tahinli Kabak Tatlısı",
+      "en": "Pumpkin Dessert with Tahini",
+      "de": "Kürbisdessert mit Tahin",
+      "ru": "Тыквенный десерт с тахини",
+      "pl": "Deser z dyni z tahini",
+      "uk": "Гарбузовий десерт із тахіні",
+      "ar": "حلوى القرع بالطحينة",
+      "nl": "Pompoendessert met tahini"
+    },
+    "ozet": {
+      "tr": "Şekerle pişen balkabağı, üzerine tahin dökülerek servis edilir.",
+      "en": "Pumpkin cooked with sugar and served with tahini poured over it.",
+      "de": "Mit Zucker gekochter Kürbis, mit Tahin übergossen serviert.",
+      "ru": "Тыква, сваренная с сахаром и поданная с тахини сверху.",
+      "pl": "Dynia gotowana z cukrem, podawana polana tahini.",
+      "uk": "Гарбуз, зварений із цукром і поданий з тахіні зверху.",
+      "ar": "قرع مطبوخ بالسكر يُقدَّم مع الطحينة فوقه.",
+      "nl": "Met suiker gekookte pompoen, geserveerd met tahini erover."
     },
     "description": {
-      "en": "Layered thin pastry with nuts and syrup. Contains nuts and gluten, and usually butter.",
-      "de": "Geschichtetes dünnes Gebäck mit Nüssen und Sirup. Enthält Nüsse und Gluten, meist auch Butter.",
-      "ru": "Слоёная тонкая выпечка с орехами и сиропом. Содержит орехи и глютен, обычно и масло.",
-      "tr": "Fındık veya fıstıkla, şerbetle hazırlanan katmanlı ince hamur tatlısı. Kuruyemiş ve gluten, genellikle tereyağı içerir.",
-      "pl": "Warstwowe cienkie ciasto z orzechami i syropem. Zawiera orzechy i gluten, zwykle także masło.",
-      "uk": "Шарувате тонке тісто з горіхами та сиропом. Містить горіхи та глютен, зазвичай і вершкове масло.",
-      "ar": "عجين رقيق مطبَّق مع المكسرات والقطر. يحتوي على مكسرات وغلوتين وعادة زبدة.",
-      "nl": "Gelaagd dun deeg met noten en siroop. Bevat noten en gluten, en meestal boter."
+      "tr": "Kabak dilimleri şekerle yavaşça pişirilir ve soğuyunca üzerine tahin gezdirilir. Tatlı ile tahinin hafif acımsı tadı birbirini dengeler. Genellikle tatlı olarak, kahve ya da çayla yenir.",
+      "en": "Slices of pumpkin are cooked slowly with sugar, and tahini is drizzled over them once they are cool. The sweetness of the pumpkin is balanced by the slightly bitter taste of the tahini. It is usually eaten as a dessert with coffee or tea.",
+      "de": "Kürbisstücke werden langsam mit Zucker gegart und nach dem Abkühlen mit Tahin beträufelt. Die Süße des Kürbisses wird vom leicht bitteren Tahin ausgeglichen. Meist isst man es als Dessert zu Kaffee oder Tee.",
+      "ru": "Ломтики тыквы медленно варят с сахаром, а когда они остынут, поливают тахини. Сладость тыквы уравновешивается слегка горьковатым вкусом тахини. Обычно её едят как десерт с кофе или чаем.",
+      "pl": "Plastry dyni gotuje się powoli z cukrem, a po ostygnięciu polewa tahini. Słodycz dyni równoważy lekko gorzki smak tahini. Zwykle je się je jako deser do kawy lub herbaty.",
+      "uk": "Скибки гарбуза повільно варять із цукром, а коли вони охолонуть, поливають тахіні. Солодкість гарбуза врівноважує злегка гіркуватий смак тахіні. Зазвичай це десерт до кави чи чаю.",
+      "ar": "تُطهى شرائح القرع ببطء مع السكر ثم تُسكب عليها الطحينة بعد أن تبرد. تتوازن حلاوة القرع مع طعم الطحينة المائل قليلا إلى المرارة. تُؤكل عادة حلوى مع القهوة أو الشاي.",
+      "nl": "Schijven pompoen worden langzaam met suiker gekookt en na afkoelen met tahini besprenkeld. De zoetheid van de pompoen wordt gebalanceerd door de licht bittere tahini. Meestal eet je het als dessert bij koffie of thee."
     }
   },
   {
-    "id": "orange-juice",
+    "id": "antalya-alanya-fistikli-limonata",
     "category": "drink",
     "local": true,
     "vegetarian": true,
-    "allergens": [],
+    "allergens": [
+      "peanuts"
+    ],
+    "tags": [
+      "halal"
+    ],
     "name": {
-      "en": "Fresh orange juice",
-      "de": "Frisch gepresster Orangensaft",
-      "ru": "Свежевыжатый апельсиновый сок",
-      "tr": "Taze portakal suyu",
-      "pl": "Świeży sok pomarańczowy",
-      "uk": "Свіжовичавлений апельсиновий сік",
-      "ar": "عصير برتقال طازج",
-      "nl": "Vers sinaasappelsap"
+      "tr": "Alanya Fıstıklı Limonata",
+      "en": "Alanya Peanut Lemonade",
+      "de": "Alanya-Erdnuss-Limonade",
+      "ru": "Лимонад с арахисом из Аланьи",
+      "pl": "Lemoniada z orzeszkami z Alanyi",
+      "uk": "Лимонад з арахісом з Аланії",
+      "ar": "ليموناضة ألانيا بالفول السوداني",
+      "nl": "Alanya-limonade met pinda's"
+    },
+    "ozet": {
+      "tr": "Üzerine kavrulmuş tuzsuz yer fıstığı konan Alanya limonatası.",
+      "en": "Alanya lemonade topped with roasted, unsalted peanuts (not pistachios).",
+      "de": "Alanya-Limonade mit gerösteten, ungesalzenen Erdnüssen (keine Pistazien).",
+      "ru": "Лимонад из Аланьи с жареным несолёным арахисом (не фисташками).",
+      "pl": "Lemoniada z Alanyi z prażonymi niesolonymi orzeszkami ziemnymi (nie pistacjami).",
+      "uk": "Лимонад з Аланії з смаженим несолоним арахісом (не фісташками).",
+      "ar": "ليموناضة ألانيا يُضاف إليها فول سوداني محمص غير مملح (وليس فستقا).",
+      "nl": "Limonade uit Alanya met geroosterde, ongezouten pinda's (geen pistachenoten)."
     },
     "description": {
-      "en": "Antalya is a citrus-growing region and stands selling freshly squeezed juice are common. Ask for no added sugar.",
-      "de": "Antalya ist ein Zitrusanbaugebiet; Stände mit frisch gepresstem Saft sind verbreitet. Bitten Sie um Saft ohne Zuckerzusatz.",
-      "ru": "Анталья – регион выращивания цитрусовых, ларьки со свежевыжатым соком встречаются повсюду. Просите без добавления сахара.",
-      "tr": "Antalya bir narenciye bölgesidir ve taze sıkılmış meyve suyu satan tezgâhlar yaygındır. Şeker eklenmemesini isteyin.",
-      "pl": "Antalya to region upraw cytrusów, a stragany ze świeżo wyciskanym sokiem są powszechne. Poproś o sok bez dodatku cukru.",
-      "uk": "Анталія — регіон вирощування цитрусових, тож кіоски зі свіжовичавленим соком трапляються скрізь. Просіть сік без додавання цукру.",
-      "ar": "أنطاليا منطقة لزراعة الحمضيات، والأكشاك التي تبيع العصير الطازج شائعة. اطلب بدون سكر مضاف.",
-      "nl": "Antalya is een citrusstreek en kraampjes met vers geperst sap zijn er overal. Vraag om geen toegevoegde suiker."
+      "tr": "Alanya limonatasının üzerine kavrulmuş, tuzsuz yer fıstığı serpilir. Adındaki \"fıstık\" yer fıstığıdır; Antep fıstığı değildir. Soğuk içilir, sıcak havada ferahlatır; fıstık alerjisi olanlar kaçınmalıdır. Fıstıklı limonata coğrafi işaretlidir.",
+      "en": "Roasted, unsalted peanuts are added on top of Alanya lemonade. The \"fıstık\" in the name means peanut, not pistachio (which is Antep fıstığı). It is drunk cold and is refreshing in hot weather; people with a peanut allergy should avoid it. Alanya peanut lemonade has a geographical indication.",
+      "de": "Auf die Alanya-Limonade werden geröstete, ungesalzene Erdnüsse gegeben. „Fıstık“ im Namen bedeutet Erdnuss, nicht Pistazie (die heißt Antep fıstığı). Sie wird kalt getrunken und erfrischt bei Hitze; Menschen mit Erdnussallergie sollten sie meiden. Die Fıstıklı limonata hat eine geografische Angabe.",
+      "ru": "В лимонад из Аланьи добавляют жареный несолёный арахис. «Фыстык» в названии означает арахис, а не фисташки (их называют «антеп фыстыгы»). Его пьют холодным, он освежает в жару; людям с аллергией на арахис он не подходит. «Фыстыклы лимонад» имеет географическое указание.",
+      "pl": "Do lemoniady z Alanyi dodaje się prażone, niesolone orzeszki ziemne. „Fıstık” w nazwie oznacza orzeszki ziemne, a nie pistacje (te to Antep fıstığı). Pije się ją na zimno, orzeźwia w upał; osoby uczulone na orzeszki ziemne powinny jej unikać. Ma oznaczenie geograficzne.",
+      "uk": "До лимонаду з Аланії додають смажений несолоний арахіс. «Фистик» у назві означає арахіс, а не фісташки (їх називають «антеп фистигі»). Його п'ють холодним, він освіжає в спеку; людям з алергією на арахіс його слід уникати. Має географічне зазначення.",
+      "ar": "يُضاف فول سوداني محمص غير مملح فوق ليموناضة ألانيا. كلمة «فستق» في الاسم تعني هنا الفول السوداني وليس الفستق الحلبي (أنتيب فستيغي). تُشرب باردة وتنعش في الحر، ويجب أن يتجنبها المصابون بحساسية الفول السوداني. وهي منتج ذو مؤشر جغرافي.",
+      "nl": "Op de limonade uit Alanya worden geroosterde, ongezouten pinda's gestrooid. „Fıstık” in de naam betekent pinda, niet pistache (dat is Antep fıstığı). Je drinkt hem koud; hij verfrist bij warm weer. Mensen met een pinda-allergie moeten hem mijden. Hij heeft een geografische aanduiding."
     }
   },
   {
-    "id": "ayran-tea",
+    "id": "antalya-alanya-badem-kahvesi",
     "category": "drink",
-    "local": false,
+    "local": true,
     "vegetarian": true,
     "allergens": [
-      "dairy"
+      "nuts"
     ],
+    "tags": [],
     "name": {
-      "en": "Ayran and Turkish tea (çay)",
-      "de": "Ayran und türkischer Tee (Çay)",
-      "ru": "Айран и турецкий чай (чай)",
-      "tr": "Ayran ve çay",
-      "pl": "Ayran i turecka herbata (çay)",
-      "uk": "Айран і турецький чай (чай)",
-      "ar": "عيران والشاي التركي (çay)",
-      "nl": "Ayran en Turkse thee (çay)"
+      "tr": "Alanya Badem Kahvesi",
+      "en": "Alanya Almond Coffee",
+      "de": "Alanya-Mandelkaffee",
+      "ru": "Миндальный «кофе» из Аланьи",
+      "pl": "Migdałowa „kawa” z Alanyi",
+      "uk": "Мигдалева «кава» з Аланії",
+      "ar": "قهوة اللوز من ألانيا",
+      "nl": "Amandelkoffie uit Alanya"
+    },
+    "ozet": {
+      "tr": "Kahve çekirdeği kullanılmadan bademle hazırlanan yöresel içecek.",
+      "en": "A local drink made from almonds, without coffee beans.",
+      "de": "Ein regionales Getränk aus Mandeln, ganz ohne Kaffeebohnen.",
+      "ru": "Местный напиток из миндаля, без кофейных зёрен.",
+      "pl": "Lokalny napój z migdałów, bez ziaren kawy.",
+      "uk": "Місцевий напій із мигдалю, без кавових зерен.",
+      "ar": "مشروب محلي يُحضَّر من اللوز دون استخدام حبوب القهوة.",
+      "nl": "Een lokaal drankje van amandelen, zonder koffiebonen."
     },
     "description": {
-      "en": "Ayran is a salty yoghurt drink that goes well with grilled food. Tea is served in small tulip glasses all day; a refill is usual.",
-      "de": "Ayran ist ein salziges Joghurtgetränk, das gut zu Gegrilltem passt. Tee wird den ganzen Tag in kleinen Tulpengläsern serviert; Nachschenken ist üblich.",
-      "ru": "Айран – солёный йогуртовый напиток, хорошо сочетается с жареной едой. Чай подают весь день в маленьких стаканчиках-тюльпанах; обычно предлагают добавку.",
-      "tr": "Ayran, ızgara yemeklerle iyi giden tuzlu bir yoğurt içeceğidir. Çay gün boyu küçük ince belli bardaklarda servis edilir; ikinci bardak yaygındır.",
-      "pl": "Ayran to słony napój jogurtowy pasujący do potraw z grilla. Herbatę podaje się w małych szklaneczkach tulipanach przez cały dzień; dolewka jest zwyczajem.",
-      "uk": "Айран — солоний йогуртовий напій, що добре пасує до страв на грилі. Чай подають у маленьких склянках-тюльпанах цілий день; доливання — звичайна річ.",
-      "ar": "العيران مشروب لبن مالح يناسب المشويات. يُقدَّم الشاي في أكواب صغيرة على شكل التوليب طوال اليوم، وإعادة التعبئة أمر معتاد.",
-      "nl": "Ayran is een zoute yoghurtdrank die goed past bij gegrild eten. Thee wordt de hele dag in kleine tulpglaasjes geserveerd; bijschenken is gebruikelijk."
+      "tr": "Adına rağmen kahve çekirdeği kullanılmaz; içecek bademle hazırlanır. Hazırlanışı ve servisi yere göre değişebilir. Badem içerdiği için kuruyemiş alerjisi olanlar sormadan içmemelidir.",
+      "en": "Despite the name, no coffee beans are used; the drink is made from almonds. Preparation and serving can differ from place to place. Because it contains almonds, people with a nut allergy should ask before drinking it.",
+      "de": "Trotz des Namens werden keine Kaffeebohnen verwendet; das Getränk wird aus Mandeln zubereitet. Zubereitung und Servieren können sich von Ort zu Ort unterscheiden. Da es Mandeln enthält, sollten Menschen mit Nussallergie vorher fragen.",
+      "ru": "Несмотря на название, кофейные зёрна не используются: напиток готовят из миндаля. Способ приготовления и подачи может отличаться в разных местах. Он содержит миндаль, поэтому людям с аллергией на орехи лучше сначала спросить.",
+      "pl": "Mimo nazwy nie używa się ziaren kawy; napój przygotowuje się z migdałów. Sposób przyrządzania i podawania może się różnić w zależności od miejsca. Zawiera migdały, więc osoby uczulone na orzechy powinny najpierw zapytać.",
+      "uk": "Попри назву, кавові зерна не використовують: напій готують із мигдалю. Спосіб приготування й подачі може відрізнятися залежно від місця. Він містить мигдаль, тож людям з алергією на горіхи краще спершу спитати.",
+      "ar": "رغم الاسم لا تُستخدم حبوب القهوة، بل يُحضَّر المشروب من اللوز. قد تختلف طريقة التحضير والتقديم من مكان إلى آخر. ولأنه يحتوي على اللوز، على المصابين بحساسية المكسرات أن يسألوا قبل شربه.",
+      "nl": "Ondanks de naam worden er geen koffiebonen gebruikt; de drank wordt van amandelen gemaakt. Bereiding en serveerwijze kunnen per plek verschillen. Omdat er amandelen in zitten, moeten mensen met een notenallergie eerst vragen."
     }
   }
 ]

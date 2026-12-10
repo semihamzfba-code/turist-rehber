@@ -1,144 +1,156 @@
 [
   {
-    "id": "testi-kebabi",
+    "id": "cappadocia-testi-kebabi",
     "category": "main",
     "local": true,
     "vegetarian": false,
     "allergens": [],
+    "tags": [],
     "name": {
-      "en": "Testi kebab (pottery kebab)",
-      "de": "Testi-Kebab (Krugkebab)",
-      "ru": "Тести-кебаб (кебаб в горшке)",
-      "tr": "Testi kebabı",
-      "pl": "Testi kebab (kebab w glinianym garnku)",
-      "uk": "Тесті кебаб (кебаб у глиняному горщику)",
-      "ar": "تستي كباب (كباب في إناء فخاري)",
-      "nl": "Testi kebab (kebab in een aarden pot)"
+      "tr": "Testi Kebabı",
+      "en": "Testi Kebab (clay-jug kebab)",
+      "de": "Testi Kebab (Tonkrug-Kebab)",
+      "ru": "Тести-кебаб (кебаб в глиняном кувшине)",
+      "pl": "Testi kebab (kebab w glinianym dzbanie)",
+      "uk": "Тесті-кебаб (кебаб у глиняному глечику)",
+      "ar": "تيستي كباب (كباب في جرّة طينية)",
+      "nl": "Testi kebab (kebab in een kleikruik)"
+    },
+    "ozet": {
+      "tr": "Kuşbaşı et ve sebzeler testide pişer; test masada kırılarak servis edilir.",
+      "en": "Diced meat and vegetables cooked in a clay jug, which is broken open at the table.",
+      "de": "Fleischwürfel und Gemüse im Tonkrug gegart; der Krug wird am Tisch aufgeschlagen.",
+      "ru": "Мясо кубиками и овощи, приготовленные в глиняном кувшине, который разбивают за столом.",
+      "pl": "Mięso w kostkę i warzywa pieczone w glinianym dzbanie, rozbijanym przy stole.",
+      "uk": "М'ясо кубиками й овочі, приготовані в глиняному глечику, який розбивають за столом.",
+      "ar": "مكعبات لحم وخضار تُطهى في جرّة طينية تُكسر على الطاولة.",
+      "nl": "Vleesblokjes en groenten gegaard in een kleikruik, die aan tafel wordt stukgeslagen."
     },
     "description": {
-      "en": "Meat and vegetables slow-cooked in a sealed clay pot that is cracked open at the table. A Cappadocia speciality; ask whether it needs to be ordered in advance.",
-      "de": "Fleisch und Gemüse, langsam in einem versiegelten Tontopf gegart, der am Tisch aufgeschlagen wird. Eine Spezialität Kappadokiens; fragen Sie, ob man vorbestellen muss.",
-      "ru": "Мясо с овощами, томлёное в запечатанном глиняном горшке, который разбивают у стола. Специалитет Каппадокии; спросите, нужно ли заказывать заранее.",
-      "tr": "Mühürlü bir toprak testide yavaş pişirilen et ve sebze; testi masada kırılır. Kapadokya'ya özgü bir yemek; önceden sipariş gerekip gerekmediğini sorun.",
-      "pl": "Mięso i warzywa duszone powoli w zamkniętym glinianym garnku, który rozbija się przy stole. Specjalność Kapadocji; zapytaj, czy trzeba zamawiać z wyprzedzeniem.",
-      "uk": "М'ясо й овочі, повільно тушковані в запечатаному глиняному горщику, який розбивають за столом. Каппадокійська спеціальність; запитайте, чи потрібно замовляти заздалегідь.",
-      "ar": "لحم وخضار مطبوخة ببطء في إناء فخاري مغلق يُكسر على الطاولة. تخصص كابادوكي؛ اسأل إن كان يجب طلبه مسبقا.",
-      "nl": "Vlees en groenten langzaam gegaard in een verzegelde aarden pot die aan tafel wordt gebroken. Een specialiteit van Cappadocië; vraag of je vooraf moet bestellen."
+      "tr": "Kuşbaşı et ve sebzeler ağzı kapatılmış bir toprak testide uzun süre pişirilir. Servis sırasında test masada kırılır ve yemek tabağa boşaltılır. Avanos'ta meşhurdur, ancak yalnızca Kapadokya'ya özgü değildir.",
+      "en": "Diced meat and vegetables are cooked for a long time in a sealed clay jug (testi). At serving the jug is broken at the table and the stew is tipped onto the plate. It is famous in Avanos, but it is not found only in Cappadocia.",
+      "de": "Fleischwürfel und Gemüse garen lange in einem verschlossenen Tonkrug (Testi). Beim Servieren wird der Krug am Tisch aufgeschlagen und das Gericht auf den Teller gegeben. Berühmt ist es in Avanos, kommt aber nicht nur in Kappadokien vor.",
+      "ru": "Мясо кубиками и овощи долго готовят в закрытом глиняном кувшине (тести). При подаче кувшин разбивают за столом и выкладывают блюдо на тарелку. Оно знаменито в Аваносе, но встречается не только в Каппадокии.",
+      "pl": "Mięso w kostkę i warzywa gotuje się długo w zamkniętym glinianym dzbanie (testi). Przy podaniu dzban rozbija się przy stole, a danie wykłada na talerz. Jest słynne w Avanos, ale nie występuje wyłącznie w Kapadocji.",
+      "uk": "М'ясо кубиками й овочі довго готують у закритому глиняному глечику (тесті). Під час подачі глечик розбивають за столом, а страву викладають на тарілку. Вона славиться в Аваносі, але зустрічається не лише в Каппадокії.",
+      "ar": "تُطهى مكعبات اللحم والخضار طويلا في جرّة طينية مغلقة (تيستي). عند التقديم تُكسر الجرّة على الطاولة ويُسكب الطبق في الصحن. اشتهر في أفانوس، لكنه لا يقتصر على كبادوكيا وحدها.",
+      "nl": "Vleesblokjes en groenten worden lang gegaard in een afgesloten kleikruik (testi). Bij het serveren wordt de kruik aan tafel stukgeslagen en de inhoud op het bord gelegd. Het is beroemd in Avanos, maar komt niet alleen in Cappadocië voor."
     }
   },
   {
-    "id": "kayseri-manti",
+    "id": "cappadocia-nevsehir-tava",
     "category": "main",
     "local": true,
     "vegetarian": false,
-    "allergens": [
-      "gluten",
-      "dairy"
-    ],
+    "allergens": [],
+    "tags": [],
     "name": {
-      "en": "Kayseri mantı",
-      "de": "Kayseri-Mantı",
-      "ru": "Кайсери манты",
-      "tr": "Kayseri mantısı",
-      "pl": "Mantı z Kayseri",
-      "uk": "Манти з Кайсері",
-      "ar": "مانتي قيصري",
-      "nl": "Kayseri mantı"
+      "tr": "Nevşehir Tava",
+      "en": "Nevşehir Tava",
+      "de": "Nevşehir Tava",
+      "ru": "Невшехир тава",
+      "pl": "Nevşehir tava",
+      "uk": "Невшехір тава",
+      "ar": "نيفشهير تافا",
+      "nl": "Nevşehir tava"
+    },
+    "ozet": {
+      "tr": "Kuşbaşı et ve sebzeler fırında kendi suyunda pişer.",
+      "en": "Diced meat and vegetables baked in the oven in their own juices.",
+      "de": "Fleischwürfel und Gemüse, im Ofen im eigenen Saft gegart.",
+      "ru": "Мясо кубиками и овощи, запечённые в духовке в собственном соку.",
+      "pl": "Mięso w kostkę i warzywa pieczone w piekarniku we własnym soku.",
+      "uk": "М'ясо кубиками й овочі, запечені в духовці у власному соку.",
+      "ar": "مكعبات لحم وخضار تُخبز في الفرن في عصارتها.",
+      "nl": "Vleesblokjes en groenten in de oven gegaard in hun eigen sap."
     },
     "description": {
-      "en": "Very small dumplings filled with spiced meat, served with garlic yoghurt and a red pepper sauce. The Kayseri city style is famous across Turkey.",
-      "de": "Sehr kleine Teigtaschen mit gewürzter Fleischfüllung, serviert mit Knoblauchjoghurt und roter Paprikasauce. Die Kayseri-Art ist in der ganzen Türkei berühmt.",
-      "ru": "Очень маленькие пельмени с пряной мясной начинкой, подаются с чесночным йогуртом и соусом из красного перца. Кайсерийский стиль известен по всей Турции.",
-      "tr": "Baharatlı kıymalı çok küçük mantılar; sarımsaklı yoğurt ve kırmızı biber sosuyla servis edilir. Kayseri usulü Türkiye genelinde ünlüdür.",
-      "pl": "Bardzo małe pierożki nadziewane przyprawionym mięsem, podawane z jogurtem z czosnkiem i sosem z czerwonej papryki. Styl z miasta Kayseri jest znany w całej Turcji.",
-      "uk": "Дуже маленькі пельмені з приправленим м'ясом, подаються з часниковим йогуртом і соусом із червоного перцю. Стиль міста Кайсері відомий по всій Туреччині.",
-      "ar": "زلابية صغيرة جدا محشوة بلحم متبّل تُقدَّم مع لبن بالثوم وصلصة فلفل أحمر. اشتهر أسلوب مدينة قيصري في أنحاء تركيا.",
-      "nl": "Heel kleine dumplings gevuld met gekruid vlees, geserveerd met knoflookyoghurt en een saus van rode peper. De stijl van de stad Kayseri is door heel Turkije beroemd."
+      "tr": "Nevşehir tavası, kuşbaşı et ve sebzelerin fırında kendi suyunda pişirilmesiyle yapılan bir yemektir. Sıcak, tavada ya da kapta servis edilir ve ekmekle yenir. Nevşehir ve Kapadokya yöresindeki lokantalarda bulunur.",
+      "en": "Nevşehir tava is a dish of diced meat and vegetables baked in the oven in their own juices. It is served hot in the pan or dish it was cooked in, and eaten with bread. You find it in restaurants in Nevşehir and around Cappadocia.",
+      "de": "Nevşehir tava ist ein Gericht aus Fleischwürfeln und Gemüse, das im Ofen im eigenen Saft gegart wird. Es wird heiß in der Pfanne oder Schale serviert, in der es gegart wurde, und mit Brot gegessen. Man findet es in Restaurants in Nevşehir und rund um Kappadokien.",
+      "ru": "Невшехир тава – блюдо из мяса кубиками и овощей, запечённых в духовке в собственном соку. Его подают горячим в той же сковороде или посуде и едят с хлебом. Блюдо можно найти в ресторанах Невшехира и всей Каппадокии.",
+      "pl": "Nevşehir tava to danie z mięsa w kostkę i warzyw pieczonych w piekarniku we własnym soku. Podaje się je na gorąco w naczyniu, w którym było pieczone, i je z chlebem. Można je znaleźć w restauracjach w Nevşehir i w całej Kapadocji.",
+      "uk": "Невшехір тава – страва з м'яса кубиками та овочів, запечених у духовці у власному соку. Її подають гарячою в тій самій сковороді чи посуді й їдять із хлібом. Страву можна знайти в ресторанах Невшехіра та всієї Каппадокії.",
+      "ar": "نيفشهير تافا طبق من مكعبات اللحم والخضار تُخبز في الفرن في عصارتها. يُقدَّم ساخنا في الوعاء الذي طُهي فيه ويُؤكل مع الخبز. تجده في مطاعم نيفشهير وحول كبادوكيا.",
+      "nl": "Nevşehir tava is een gerecht van vleesblokjes en groenten die in de oven in hun eigen sap gaar worden. Het wordt heet geserveerd in de pan of schaal waarin het is bereid en met brood gegeten. Je vindt het in restaurants in Nevşehir en rond Cappadocië."
     }
   },
   {
-    "id": "gozleme",
-    "category": "street",
-    "local": false,
-    "vegetarian": true,
-    "allergens": [
-      "gluten",
-      "dairy"
-    ],
-    "name": {
-      "en": "Gözleme",
-      "de": "Gözleme",
-      "ru": "Гёзлеме",
-      "tr": "Gözleme"
-    },
-    "description": {
-      "en": "Thin flatbread folded around cheese, spinach or potato and cooked on a griddle, often in village-style cafés. A cheap, filling lunch; choose the filling to suit your diet.",
-      "de": "Dünnes Fladenbrot, um Käse, Spinat oder Kartoffeln gefaltet und auf der Platte gebacken, oft in Cafés im Dorfstil. Ein günstiges, sättigendes Mittagessen; wählen Sie die Füllung passend zu Ihrer Ernährung.",
-      "ru": "Тонкая лепёшка с сыром, шпинатом или картофелем, обжаренная на листе, часто в деревенских кафе. Недорогой сытный обед; выбирайте начинку по своим предпочтениям.",
-      "tr": "Peynir, ıspanak veya patatesle katlanıp sacda pişirilen ince yufka; çoğu kez köy usulü kafelerde. Ucuz ve doyurucu bir öğle yemeği; dolguyu beslenme tarzınıza göre seçin.",
-      "pl": "Cienki placek składany wokół sera, szpinaku lub ziemniaków i smażony na blasze, często w kawiarniach w wiejskim stylu. Tani, sycący lunch; wybierz nadzienie pasujące do Twojej diety.",
-      "uk": "Тонкий корж, складений навколо сиру, шпинату чи картоплі й спечений на пательні, часто в кафе сільського стилю. Дешевий ситний обід; оберіть начинку відповідно до вашої дієти.",
-      "ar": "خبز رقيق مطوي حول الجبن أو السبانخ أو البطاطا ويُطهى على صاج، غالبا في مقاهٍ بأسلوب ريفي. غداء رخيص ومشبع؛ اختر الحشوة المناسبة لنظامك الغذائي.",
-      "nl": "Dun platbrood gevouwen om kaas, spinazie of aardappel en gebakken op een plaat, vaak in cafés in dorpsstijl. Een goedkope, vullende lunch; kies de vulling die bij je dieet past."
-    }
-  },
-  {
-    "id": "mercimek-corbasi",
+    "id": "cappadocia-agpakla",
     "category": "main",
-    "local": false,
-    "vegetarian": true,
-    "allergens": [
-      "gluten"
-    ],
+    "local": true,
+    "vegetarian": false,
+    "allergens": [],
+    "tags": [],
     "name": {
-      "en": "Lentil soup (mercimek çorbası)",
-      "de": "Linsensuppe (Mercimek çorbası)",
-      "ru": "Чечевичный суп (мерджимек чорбасы)",
-      "tr": "Mercimek çorbası",
-      "pl": "Zupa z soczewicy (mercimek çorbası)",
-      "uk": "Суп із сочевиці (mercimek çorbası)",
-      "ar": "شوربة العدس (mercimek çorbası)",
-      "nl": "Linzensoep (mercimek çorbası)"
+      "tr": "Ağpakla",
+      "en": "Ağpakla",
+      "de": "Ağpakla",
+      "ru": "Агпакла",
+      "pl": "Ağpakla",
+      "uk": "Агпакла",
+      "ar": "آغباكلا",
+      "nl": "Ağpakla"
+    },
+    "ozet": {
+      "tr": "Beyaz fasulye ve et, çömlekte saatlerce pişen Kapadokya yemeği.",
+      "en": "A Cappadocian dish of white beans and meat cooked for hours in a clay pot.",
+      "de": "Kappadokisches Gericht aus weißen Bohnen und Fleisch, stundenlang im Tontopf gegart.",
+      "ru": "Каппадокийское блюдо из белой фасоли и мяса, часами томящееся в глиняном горшке.",
+      "pl": "Kapadocka potrawa z białej fasoli i mięsa, godzinami gotowana w glinianym garnku.",
+      "uk": "Каппадокійська страва з білої квасолі й м'яса, що годинами томиться в глиняному горщику.",
+      "ar": "طبق كبادوكي من الفاصولياء البيضاء واللحم يُطهى ساعات في قدر فخاري.",
+      "nl": "Cappadocisch gerecht van witte bonen en vlees, urenlang gegaard in een aarden pot."
     },
     "description": {
-      "en": "A smooth red-lentil soup served with lemon and bread. A warming choice in the cool Cappadocia evenings; many places can make it without meat stock on request.",
-      "de": "Eine cremige Suppe aus roten Linsen mit Zitrone und Brot. Eine wärmende Wahl an den kühlen Abenden in Kappadokien; viele Lokale können sie auf Wunsch ohne Fleischbrühe zubereiten.",
-      "ru": "Нежный суп из красной чечевицы с лимоном и хлебом. Согревающий выбор в прохладные вечера Каппадокии; во многих местах по просьбе готовят без мясного бульона.",
-      "tr": "Limon ve ekmekle servis edilen pürüzsüz kırmızı mercimek çorbası. Kapadokya'nın serin akşamlarında ısıtan bir seçim; birçok yer isteğe göre et suyu olmadan yapabilir.",
-      "pl": "Gładka zupa z czerwonej soczewicy podawana z cytryną i chlebem. Rozgrzewający wybór w chłodne wieczory w Kapadocji; wiele miejsc może ją przygotować bez wywaru mięsnego na życzenie.",
-      "uk": "Однорідний суп із червоної сочевиці, подається з лимоном і хлібом. Зігріваючий вибір прохолодними каппадокійськими вечорами; у багатьох закладах за проханням можуть приготувати без м'ясного бульйону.",
-      "ar": "شوربة عدس أحمر ناعمة تُقدَّم مع الليمون والخبز. خيار مدفئ في أمسيات كابادوكيا الباردة؛ تستطيع أماكن كثيرة تحضيرها بلا مرق لحم عند الطلب.",
-      "nl": "Een gladde soep van rode linzen geserveerd met citroen en brood. Een verwarmende keuze op de koele avonden in Cappadocië; veel zaken kunnen hem op verzoek zonder vleesbouillon maken."
+      "tr": "Ağpakla, beyaz fasulye ve etin çömlekte saatlerce kısık ateşte pişirilmesiyle hazırlanan bir Kapadokya yemeğidir. Yavaş pişme sayesinde fasulye ve et çok yumuşar. Sıcak, ekmekle servis edilir.",
+      "en": "Ağpakla is a Cappadocian dish in which white beans and meat are cooked for hours over low heat in a clay pot. The slow cooking makes the beans and meat very tender. It is served hot, with bread.",
+      "de": "Ağpakla ist ein kappadokisches Gericht, bei dem weiße Bohnen und Fleisch stundenlang bei niedriger Hitze im Tontopf garen. Durch das langsame Garen werden Bohnen und Fleisch sehr zart. Es wird heiß mit Brot serviert.",
+      "ru": "Агпакла – каппадокийское блюдо, в котором белую фасоль и мясо часами томят на слабом огне в глиняном горшке. Благодаря медленному приготовлению фасоль и мясо становятся очень мягкими. Подаётся горячим, с хлебом.",
+      "pl": "Ağpakla to kapadocka potrawa, w której biała fasola i mięso gotują się godzinami na małym ogniu w glinianym garnku. Dzięki powolnemu gotowaniu fasola i mięso stają się bardzo miękkie. Podaje się ją na gorąco, z chlebem.",
+      "uk": "Агпакла – каппадокійська страва, у якій білу квасолю та м'ясо годинами томлять на слабкому вогні в глиняному горщику. Завдяки повільному приготуванню квасоля й м'ясо стають дуже м'якими. Подається гарячою, з хлібом.",
+      "ar": "آغباكلا طبق كبادوكي تُطهى فيه الفاصولياء البيضاء واللحم ساعات على نار هادئة في قدر فخاري. يجعل الطهي البطيء الفاصولياء واللحم طريّين جدا. يُقدَّم ساخنا مع الخبز.",
+      "nl": "Ağpakla is een Cappadocisch gerecht waarbij witte bonen en vlees urenlang op laag vuur in een aarden pot sudderen. Door het langzame garen worden bonen en vlees erg mals. Het wordt heet geserveerd, met brood."
     }
   },
   {
-    "id": "sutlac",
-    "category": "dessert",
-    "local": false,
+    "id": "cappadocia-uzum-sirasi",
+    "category": "drink",
+    "local": true,
     "vegetarian": true,
-    "allergens": [
-      "dairy",
-      "gluten"
+    "allergens": [],
+    "tags": [
+      "glutenfree"
     ],
     "name": {
-      "en": "Sütlaç (rice pudding)",
-      "de": "Sütlaç (Milchreis)",
-      "ru": "Сютлач (рисовый пудинг)",
-      "tr": "Sütlaç",
-      "pl": "Sütlaç (pudding ryżowy)",
-      "uk": "Сютлач (рисовий пудинг)",
-      "ar": "سوتلاج (أرز بالحليب)",
-      "nl": "Sütlaç (rijstpudding)"
+      "tr": "Üzüm Şırası",
+      "en": "Grape Juice (Şıra)",
+      "de": "Traubensaft (Şıra)",
+      "ru": "Виноградный сок (шыра)",
+      "pl": "Sok winogronowy (şıra)",
+      "uk": "Виноградний сік (шира)",
+      "ar": "عصير العنب (شيرا)",
+      "nl": "Druivensap (şıra)"
+    },
+    "ozet": {
+      "tr": "Taze sıkılmış üzüm suyu; üzüm mevsiminde içilen tatlı, serinletici içecek.",
+      "en": "Freshly pressed grape juice, a sweet, refreshing drink of the grape season.",
+      "de": "Frisch gepresster Traubensaft, ein süßes, erfrischendes Getränk der Traubenzeit.",
+      "ru": "Свежевыжатый виноградный сок – сладкий освежающий напиток сезона винограда.",
+      "pl": "Świeżo wyciskany sok z winogron – słodki, orzeźwiający napój sezonu winogronowego.",
+      "uk": "Свіжовичавлений виноградний сік – солодкий освіжаючий напій сезону винограду.",
+      "ar": "عصير عنب طازج، مشروب حلو منعش في موسم العنب.",
+      "nl": "Vers geperst druivensap, een zoete, verfrissende drank van het druivenseizoen."
     },
     "description": {
-      "en": "A creamy baked rice pudding with a browned top, served cold. A typical Turkish dessert found in most restaurants; it contains milk.",
-      "de": "Ein cremiger, gebackener Milchreis mit gebräunter Oberfläche, kalt serviert. Ein typisches türkisches Dessert in fast jedem Restaurant; enthält Milch.",
-      "ru": "Сливочный запечённый рисовый пудинг с зарумяненной корочкой, подаётся холодным. Типичный турецкий десерт, есть почти в каждом ресторане; содержит молоко.",
-      "tr": "Üstü kızarmış, kremsi fırın sütlaç; soğuk servis edilir. Hemen her restoranda bulunan tipik bir Türk tatlısı; süt içerir.",
-      "pl": "Kremowy pieczony pudding ryżowy z zarumienioną wierzchnią warstwą, podawany na zimno. Typowy turecki deser dostępny w większości restauracji; zawiera mleko.",
-      "uk": "Кремовий запечений рисовий пудинг із підрум'яненою скоринкою, подається холодним. Типовий турецький десерт, який є в більшості ресторанів; містить молоко.",
-      "ar": "أرز بالحليب مخبوز كريمي بسطح مُحمَّر يُقدَّم باردا. حلوى تركية نموذجية في معظم المطاعم؛ يحتوي على حليب.",
-      "nl": "Een romige gebakken rijstpudding met een gebruinde bovenkant, koud geserveerd. Een typisch Turks dessert dat in de meeste restaurants te vinden is; bevat melk."
+      "tr": "Üzüm şırası, üzümün sıkılmasıyla elde edilen tatlı, taze üzüm suyudur. Kapadokya'da bağcılık yaygındır; şıra genellikle üzüm mevsiminde bulunur ve soğuk içilir. Satıldığı yer ve mevsime göre değişebilir; taze olup olmadığını sormak iyi olur.",
+      "en": "Üzüm şırası is the sweet juice you get by pressing grapes. Vineyards are common in Cappadocia, and şıra is usually available during the grape season and drunk cold. Availability depends on the place and the season, so it is worth asking whether it is fresh.",
+      "de": "Üzüm şırası ist der süße Saft, der durch das Pressen von Trauben entsteht. In Kappadokien gibt es viele Weinberge; Şıra gibt es meist in der Traubensaison, und man trinkt sie kalt. Das Angebot hängt von Ort und Jahreszeit ab – fragen Sie, ob sie frisch ist.",
+      "ru": "Узюм шырасы – сладкий сок, который получают отжимом винограда. В Каппадокии много виноградников; шыру обычно можно найти в сезон винограда, и пьют её холодной. Наличие зависит от места и времени года, так что стоит спросить, свежая ли она.",
+      "pl": "Üzüm şırası to słodki sok uzyskiwany z wyciskania winogron. W Kapadocji jest wiele winnic; şıra jest zwykle dostępna w sezonie winogronowym i pije się ją na zimno. Dostępność zależy od miejsca i pory roku, warto więc zapytać, czy jest świeża.",
+      "uk": "Узюм шира – солодкий сік, який отримують віджимом винограду. У Каппадокії багато виноградників; ширу зазвичай можна знайти в сезон винограду, і п'ють її холодною. Наявність залежить від місця й пори року, тож варто спитати, чи вона свіжа.",
+      "ar": "عصير العنب (شيرا) هو العصير الحلو الناتج عن عصر العنب. تنتشر الكروم في كبادوكيا، وغالبا يتوفر العصير في موسم العنب ويُشرب باردا. يعتمد توفره على المكان والموسم، فيحسن أن تسأل إن كان طازجا.",
+      "nl": "Üzüm şırası is het zoete sap dat je krijgt door druiven te persen. In Cappadocië zijn veel wijngaarden; şıra is meestal in het druivenseizoen te krijgen en wordt koud gedronken. De beschikbaarheid hangt af van plek en seizoen, dus vraag of het vers is."
     }
   }
 ]

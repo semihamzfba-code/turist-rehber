@@ -1,5 +1,17 @@
 # İLERLEME
 
+## FAZ 16 – YEMEK VE İÇECEK BÖLÜMÜNÜN YENİLENMESİ (2026-12-10)
+**BENDEN BEKLENEN:** (1) İsterseniz Supabase'te `supabase/kontrol-eski-yemekler.sql` (yalnızca okur): eski yemeklere panelden eklenmiş fotoğraf/metin var mı gösterir; varsa silinmedi, uygulamada gizli. Ham link: https://raw.githubusercontent.com/semihamzfba-code/turist-rehber/main/supabase/kontrol-eski-yemekler.sql (2) Yemek fotoğraflarını panelden yükleyin (İçerik ve fotoğraf → şehir → Yemekler/İçecekler; fotoğrafsızlar en üstte "Fotoğraf yok" etiketiyle). (3) `DOGRULANACAK.md` → "Yemek ve içecek" başlığındaki 16 madde.
+**Yapılanlar**
+- Eski tüm şehir yemekleri/içecekleri (26 kayıt) silindi: metinler, çeviriler, 50 fotoğraf dosyası (25 fotoğraf + küçük sürümleri), `KAYNAKLAR.md` kayıtları, araç dosyalarındaki kayıtlar. Menü çevirisi sözlüğü, "Garsona göster" kartları, anlaşmalı restoranlar ve işletme kayıtları değişmedi.
+- Yalnızca istenen liste eklendi: 34 kayıt (Antalya 6, İstanbul 10, Bodrum 6, Kapadokya 4, İzmir 8), her biri 8 dilde ad + özet (≤110 karakter) + 2–4 cümle açıklama, kategori, etiket, alerjen. Kimlikler kalıcı ve okunaklı: `antalya-piyaz`, `istanbul-hunkar-begendi`, … Fiyat yok.
+- Yeni kategoriler: çorba, meyve (diğerleri: ana yemek, sokak lezzeti, meze, tatlı, kahvaltı, içecek); yemek kartında kategori etiketi; yeni alerjenler: yer fıstığı, yumuşakçalar.
+- Fotoğraf yok: kırık görsel yerine nötr yer tutucu kart (yemek ikonu + "Fotoğraf yakında", 8 dilde). Panelden fotoğraf yüklenince otomatik yerine geçer.
+- Admin → İçerik ve fotoğraf → Fotoğraflar → şehir → Yemekler/İçecekler: önce "Fotoğraf yok" grubu, sonra kategoriye göre gruplar; kimlik gösterilir ve kimlikle aranabilir.
+- Eski yemek kimlikleriyle panelden girilmiş içerik/fotoğraf uygulamada görünmez (kimlik artık yok), silinmez. Panelden eklenmiş YENİ yemekler (`x-…`) görünmeye devam eder; sorgu 3. sonuç tablosunda listeler.
+- Eski yemek referansı: rotalarda, yerlerde, "Şu an ne yapsam?" ve aramada yoktu (tarandı); puanlar ve favoriler yalnızca gezi yerleri içindir.
+- Testler: `check:data` (8 dil zorunlu, özet ≤110, 2–4 cümle, kimlik öneki, fiyat yok), `scripts/check-food.mjs` (`npm run check:food`; 5 dil × 5 şehir, 360px, yer tutucu, panel listesi).
+
 ## FAZ 15 – İKİ ŞEHRİN KALDIRILMASI + ADMİN "ŞEHİR YÖNETİMİ" (2026-12-10)
 - Yayın: https://semihamzfba-code.github.io/turist-rehber/ (PR #19, birleştirme 0c9f859, Pages yayını başarılı)
 **BENDEN BEKLENEN – Supabase'te sırayla çalıştırılacak (ikisi de veri SİLMEZ):**

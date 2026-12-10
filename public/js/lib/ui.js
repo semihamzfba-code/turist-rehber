@@ -77,6 +77,7 @@ export function gallery(tur, id, { alt = '', cat = 'city', cls = 'g-item', thumb
     const cr = creditHtml(e.credit);
     return `<figure class="g-fig">${photo(thumb ? e.thumb : e.src, cap || alt, cat, cls)}${cap || cr ? `<figcaption>${cap ? `<span class="cap">${esc(cap)}</span>` : ''}${cr}</figcaption>` : ''}</figure>`;
   };
+  if (!list.length && cat === 'food') return `<figure class="g-fig"><span class="ph ${cls} soon">${icon('utensils')}<span class="soon-t">${esc(tr('food.photo_soon'))}</span></span></figure>`;
   if (!list.length) return `<figure class="g-fig">${photo(NONE, alt, cat, cls)}</figure>`;
   return list.map(one).join('');
 }

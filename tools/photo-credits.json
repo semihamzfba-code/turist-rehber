@@ -160,69 +160,6 @@
   "author": "Alexander van Loon",
   "title": "File:Kaputaş Plajı (with D5100).jpg"
  },
- "food/piyaz": {
-  "site": "Wikimedia Commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Piyaz_(details).jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "E4024",
-  "title": "File:Piyaz (details).jpg"
- },
- "food/hibes": {
-  "site": "Wikimedia Commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Hybe_-_zemianska_k%C3%BAria_na_n%C3%A1mest%C3%AD.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Patrik Kunec",
-  "title": "File:Hybe - zemianska kúria na námestí.jpg"
- },
- "food/sis-kofte": {
-  "site": "Wikimedia Commons",
-  "page": "https://commons.wikimedia.org/wiki/File:%C5%9Ei%C5%9F_k%C3%B6fte_platter.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "E4024",
-  "title": "File:Şiş köfte platter.jpg"
- },
- "food/meze": {
-  "site": "Wikimedia Commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Meze,_Wiesbaden.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Gerda Arendt",
-  "title": "File:Meze, Wiesbaden.jpg"
- },
- "food/grilled-fish": {
-  "site": "Pixabay",
-  "page": "https://pixabay.com/photos/canape-salmon-appetizer-crackers-2802/",
-  "license": "Pixabay Content License",
-  "author": "PublicDomainPictures",
-  "title": "2802"
- },
- "food/menemen": {
-  "site": "Wikimedia Commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Menemen_in_pan.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "FakirNL",
-  "title": "File:Menemen in pan.jpg"
- },
- "food/baklava": {
-  "site": "Wikimedia Commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Baklava_kymi_greece.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Mari Beika",
-  "title": "File:Baklava kymi greece.jpg"
- },
- "food/orange-juice": {
-  "site": "Pixabay",
-  "page": "https://pixabay.com/photos/canape-salmon-appetizer-crackers-2802/",
-  "license": "Pixabay Content License",
-  "author": "PublicDomainPictures",
-  "title": "2802"
- },
- "food/ayran-tea": {
-  "site": "Pixabay",
-  "page": "https://pixabay.com/photos/pastry-tartar-cooking-cast-iron-10485938/",
-  "license": "Pixabay Content License",
-  "author": "FernandoZ",
-  "title": "10485938"
- },
  "cities/istanbul": {
   "site": "Wikimedia Commons",
   "page": "https://commons.wikimedia.org/wiki/File:Skyline_-_Istanbul,_Turkey_-_October_11,_2025.jpg",
@@ -307,41 +244,6 @@
   "author": "bynyalcin",
   "title": "File:Moda istanbul türkiye - panoramio.jpg"
  },
- "food/simit": {
-  "site": "Wikimedia Commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Simit_in_a_plate.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "E4024",
-  "title": "File:Simit in a plate.jpg"
- },
- "food/balik-ekmek": {
-  "site": "Wikimedia Commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Bal%C4%B1k-ekmek_boat_(Meral_Imbiss).jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "Dr. Thomas Liptak",
-  "title": "File:Frankfurt am Main, Balık-ekmek boat (Meral Imbiss).jpg"
- },
- "food/manti": {
-  "site": "Wikimedia Commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Manti_-_oval_plate.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "E4024",
-  "title": "File:Manti - oval plate.jpg"
- },
- "food/borek": {
-  "site": "Wikimedia Commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Su_b%C3%B6re%C4%9Fi_and_tea.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "E4024",
-  "title": "File:Su böreği and tea.jpg"
- },
- "food/lokum": {
-  "site": "Wikimedia Commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Confiserie_orientale_berlin_lokum_minze.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "c.berlin",
-  "title": "File:Confiserie orientale berlin lokum minze.jpg"
- },
  "cities/cappadocia": {
   "site": "Wikimedia Commons",
   "page": "https://commons.wikimedia.org/wiki/File:Extensive_rock_skylines_in_Cappadocia.jpg",
@@ -412,27 +314,6 @@
   "author": "Benh LIEU SONG",
   "title": "File:Ihlara valley canyon.jpg"
  },
- "food/testi-kebabi": {
-  "site": "Wikimedia Commons",
-  "page": "https://commons.wikimedia.org/wiki/File:TestiKebabGoreme.jpg",
-  "license": "CC BY-SA 3.0",
-  "author": "Niels Elgaard Larsen",
-  "title": "File:TestiKebabGoreme.jpg"
- },
- "food/mercimek-corbasi": {
-  "site": "Wikimedia Commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Mercimek_%C3%A7orbas%C4%B1_in_Ankara,_Turkey.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "E4024",
-  "title": "File:Mercimek çorbası in Ankara, Turkey.jpg"
- },
- "food/sutlac": {
-  "site": "Wikimedia Commons",
-  "page": "https://commons.wikimedia.org/wiki/File:S%C3%BCtla%C3%A7_in_Istanbul.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "E4024",
-  "title": "File:Sütlaç in Istanbul.jpg"
- },
  "cities/bodrum": {
   "site": "Wikimedia Commons",
   "page": "https://commons.wikimedia.org/wiki/File:Port_Atami-Bodrum_Marina-panorama-big.jpg",
@@ -481,27 +362,6 @@
   "license": "CC BY 4.0",
   "author": "Michael Gaylard from Horsham, UK",
   "title": "File:A River Cruise Through Porto Iconic Bridge and Riverside Charm (55242349610).jpg"
- },
- "food/otlar": {
-  "site": "Pixabay",
-  "page": "https://pixabay.com/photos/canape-salmon-appetizer-crackers-2802/",
-  "license": "Pixabay Content License",
-  "author": "PublicDomainPictures",
-  "title": "2802"
- },
- "food/midye-dolma": {
-  "site": "Wikimedia Commons",
-  "page": "https://commons.wikimedia.org/wiki/File:A_plate_of_%22midye_dolma%22.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "E4024",
-  "title": "File:A plate of \"midye dolma\".jpg"
- },
- "food/mandalina": {
-  "site": "Pixabay",
-  "page": "https://pixabay.com/photos/basement-the-house-gate-blue-1686734/",
-  "license": "Pixabay Content License",
-  "author": "yeshimss",
-  "title": "1686734"
  },
  "cities/izmir": {
   "site": "Wikimedia Commons",
@@ -565,41 +425,6 @@
   "license": "CC BY 3.0",
   "author": "Bir_Ege_Hikayesi ©",
   "title": "File:Unnamed Road, 35930 Alaçatı-Çeşme-İzmir, Turkey - panoramio.jpg"
- },
- "food/boyoz": {
-  "site": "Wikimedia Commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Boyoz_in_Ankara.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "E4024",
-  "title": "File:Boyoz in Ankara.jpg"
- },
- "food/lokma": {
-  "site": "Wikimedia Commons",
-  "page": "https://commons.wikimedia.org/wiki/File:%C4%B0zmir_lokmas%C4%B1.jpg",
-  "license": "CC BY-SA 3.0",
-  "author": "The original uploader was Atacameño at Turkish Wikipedia.",
-  "title": "File:İzmir lokması.jpg"
- },
- "food/kumru": {
-  "site": "Wikimedia Commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Radika_yeme%C4%9Fi.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "E4024",
-  "title": "File:Radika yemeği.jpg"
- },
- "food/aegean-herbs": {
-  "site": "Pixabay",
-  "page": "https://pixabay.com/photos/canape-salmon-appetizer-crackers-2802/",
-  "license": "Pixabay Content License",
-  "author": "PublicDomainPictures",
-  "title": "2802"
- },
- "food/kayseri-manti": {
-  "site": "Wikimedia Commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Manti_in_a_metal_plate.jpg",
-  "license": "CC BY-SA 4.0",
-  "author": "E4024",
-  "title": "File:Manti in a metal plate.jpg"
  },
  "places/ancient-theatre": {
   "site": "Wikimedia Commons",

@@ -1,32 +1,6 @@
 [
   {
-    "id": "simit",
-    "category": "street",
-    "local": true,
-    "vegetarian": true,
-    "allergens": [
-      "sesame",
-      "gluten"
-    ],
-    "name": {
-      "en": "Simit",
-      "de": "Simit",
-      "ru": "Симит",
-      "tr": "Simit"
-    },
-    "description": {
-      "en": "A ring of bread covered in sesame seeds, sold by street vendors across the city. A cheap, quick breakfast, often with tea.",
-      "de": "Ein mit Sesam bedeckter Brotring, den Straßenhändler in der ganzen Stadt verkaufen. Ein günstiges, schnelles Frühstück, oft mit Tee.",
-      "ru": "Бубликообразный хлеб, обсыпанный кунжутом, который продают уличные торговцы по всему городу. Недорогой быстрый завтрак, часто с чаем.",
-      "tr": "Susamla kaplı, şehrin her yerinde seyyar satıcıların sattığı halka biçimli ekmek. Çayla birlikte ucuz ve hızlı bir kahvaltı.",
-      "pl": "Pierścień chleba obsypany sezamem, sprzedawany przez ulicznych sprzedawców w całym mieście. Tanie, szybkie śniadanie, często z herbatą.",
-      "uk": "Кільце хліба, обсипане кунжутом, яке продають вуличні торговці по всьому місту. Дешевий швидкий сніданок, часто з чаєм.",
-      "ar": "حلقة خبز مغطاة بالسمسم يبيعها الباعة المتجولون في أنحاء المدينة. فطور رخيص وسريع غالبا مع الشاي.",
-      "nl": "Een ring van brood bedekt met sesamzaadjes, verkocht door straatverkopers door de hele stad. Een goedkoop, snel ontbijt, vaak met thee."
-    }
-  },
-  {
-    "id": "balik-ekmek",
+    "id": "istanbul-balik-ekmek",
     "category": "street",
     "local": true,
     "vegetarian": false,
@@ -34,54 +8,80 @@
       "fish",
       "gluten"
     ],
+    "tags": [],
     "name": {
-      "en": "Balık ekmek (fish sandwich)",
-      "de": "Balık ekmek (Fischbrötchen)",
+      "tr": "Balık Ekmek",
+      "en": "Balık Ekmek (fish sandwich)",
+      "de": "Balık Ekmek (Fischbrötchen)",
       "ru": "Балык экмек (рыбный сэндвич)",
-      "tr": "Balık ekmek",
       "pl": "Balık ekmek (kanapka z rybą)",
-      "uk": "Балик екмек (бутерброд із рибою)",
-      "ar": "بالك إكمك (ساندويتش السمك)",
+      "uk": "Балик екмек (рибний сендвіч)",
+      "ar": "بالق إكميك (ساندويتش سمك)",
       "nl": "Balık ekmek (visbroodje)"
     },
-    "description": {
-      "en": "Grilled fish in a roll with salad, traditionally eaten near the Eminönü waterfront. Ask where the fish is from and check that it looks and smells fresh.",
-      "de": "Gegrillter Fisch im Brötchen mit Salat, traditionell am Ufer bei Eminönü gegessen. Fragen Sie nach der Herkunft des Fisches und achten Sie darauf, dass er frisch aussieht und riecht.",
-      "ru": "Жареная рыба в булке с салатом; традиционно её едят на набережной Эминёню. Спросите, откуда рыба, и убедитесь, что она выглядит и пахнет свежей.",
-      "tr": "Salatayla birlikte ekmek arasında ızgara balık; geleneksel olarak Eminönü sahilinde yenir. Balığın nereden geldiğini sorun, taze görünüp kokmadığına dikkat edin.",
-      "pl": "Grillowana ryba w bułce z sałatką, tradycyjnie jadana w pobliżu nabrzeża Eminönü. Zapytaj, skąd pochodzi ryba, i sprawdź, czy wygląda i pachnie świeżo.",
-      "uk": "Смажена на грилі риба в булці з салатом, традиційно їсть поблизу набережної Еміньоню. Запитайте, звідки риба, і перевірте, чи вона виглядає та пахне свіжою.",
-      "ar": "سمك مشوي في رغيف مع السلطة يؤكل تقليديا قرب واجهة إمينونو البحرية. اسأل من أين السمك وتحقق أنه يبدو ويفوح طازجا.",
-      "nl": "Gegrilde vis in een broodje met salade, traditioneel gegeten bij de waterkant van Eminönü. Vraag waar de vis vandaan komt en controleer of hij er vers uitziet en ruikt."
-    }
-  },
-  {
-    "id": "menemen",
-    "category": "breakfast",
-    "local": false,
-    "vegetarian": true,
-    "allergens": [
-      "egg"
-    ],
-    "name": {
-      "en": "Menemen",
-      "de": "Menemen",
-      "ru": "Менемен",
-      "tr": "Menemen"
+    "ozet": {
+      "tr": "Izgara balık filetosu, ekmek arası; salata ve soğanla, rıhtımda yenir.",
+      "en": "Grilled fish fillet in bread with salad and onion, eaten by the waterfront.",
+      "de": "Gegrilltes Fischfilet im Brot mit Salat und Zwiebeln, direkt am Wasser gegessen.",
+      "ru": "Филе жареной рыбы в хлебе с салатом и луком; едят на набережной.",
+      "pl": "Grillowany filet rybny w chlebie z sałatą i cebulą, jedzony nad wodą.",
+      "uk": "Філе смаженої риби в хлібі із салатом і цибулею; їдять на набережній.",
+      "ar": "شريحة سمك مشوي داخل الخبز مع السلطة والبصل، تُؤكل على الواجهة البحرية.",
+      "nl": "Gegrild visfilet in brood met sla en ui, gegeten aan het water."
     },
     "description": {
-      "en": "Scrambled eggs cooked with tomatoes and green peppers, served in the pan with bread. A classic breakfast; ask for it with or without onion.",
-      "de": "Rührei mit Tomaten und grüner Paprika, in der Pfanne mit Brot serviert. Ein klassisches Frühstück; fragen Sie nach der Variante mit oder ohne Zwiebeln.",
-      "ru": "Яичница-болтунья с помидорами и зелёным перцем, подаётся на сковороде с хлебом. Классический завтрак; спросите вариант с луком или без.",
-      "tr": "Domates ve yeşil biberle pişirilen, tavada ekmekle servis edilen karışık yumurta. Klasik bir kahvaltı; soğanlı ya da soğansız isteyebilirsiniz.",
-      "pl": "Jajecznica z pomidorami i zieloną papryką, podawana na patelni z chlebem. Klasyczne śniadanie; poproś o wersję z cebulą lub bez.",
-      "uk": "Яєчня-болтанка з помідорами та зеленим перцем, подається на пательні з хлібом. Класичний сніданок; просіть із цибулею чи без.",
-      "ar": "بيض مخفوق مطبوخ مع الطماطم والفلفل الأخضر يُقدَّم في المقلاة مع الخبز. فطور كلاسيكي؛ اطلبه بالبصل أو بدونه.",
-      "nl": "Roerei gebakken met tomaten en groene paprika, in de pan geserveerd met brood. Een klassiek ontbijt; vraag het met of zonder ui."
+      "tr": "Izgara ya da kızarmış balık filetosu, ekmeğin arasına salata ve soğanla konur. İstanbul'da özellikle Boğaz kıyısındaki rıhtımlarda, çoğunlukla bir bardak turşu suyu ya da ayranla yenir. Kılçık kalabilir; ilk lokmada dikkatli olun.",
+      "en": "A fillet of grilled or fried fish is put into bread with salad and onion. In Istanbul it is a classic snack by the waterfront, often with a glass of pickle juice or ayran. Small bones can remain, so take the first bites carefully.",
+      "de": "Ein gegrilltes oder gebratenes Fischfilet kommt mit Salat und Zwiebeln ins Brot. In Istanbul ist es ein Klassiker am Wasser, oft mit einem Glas Gurkensaft oder Ayran. Kleine Gräten können übrig sein – vorsichtig beißen.",
+      "ru": "Филе жареной или обжаренной рыбы кладут в хлеб с салатом и луком. В Стамбуле это классический перекус у воды, часто со стаканом рассола или айраном. Мелкие кости могут встретиться, поэтому откусывайте осторожно.",
+      "pl": "Filet z grillowanej lub smażonej ryby wkłada się do chleba z sałatą i cebulą. W Stambule to klasyczna przekąska nad wodą, często z szklanką soku z kiszonek lub ayranem. Mogą zostać drobne ości, więc gryź ostrożnie.",
+      "uk": "Філе смаженої чи обсмаженої риби кладуть у хліб із салатом і цибулею. У Стамбулі це класична закуска біля води, часто зі склянкою розсолу або айраном. Можуть траплятися дрібні кістки, тож кусайте обережно.",
+      "ar": "تُوضع شريحة سمك مشوي أو مقلي داخل الخبز مع السلطة والبصل. في إسطنبول هي وجبة خفيفة تقليدية على الواجهة البحرية، وغالبا مع كوب من عصير المخلل أو العيران. قد تبقى عظام صغيرة فاحذر في اللقمات الأولى.",
+      "nl": "Een filet van gegrilde of gebakken vis gaat met sla en ui in het brood. In Istanbul is het een klassieke snack aan het water, vaak met een glas augurkensap of ayran. Er kunnen kleine graten in zitten, dus bijt voorzichtig."
     }
   },
   {
-    "id": "manti",
+    "id": "istanbul-sultanahmet-koftesi",
+    "category": "main",
+    "local": true,
+    "vegetarian": false,
+    "allergens": [
+      "gluten"
+    ],
+    "tags": [],
+    "name": {
+      "tr": "Sultanahmet Köftesi",
+      "en": "Sultanahmet Köfte",
+      "de": "Sultanahmet-Köfte",
+      "ru": "Султанахмет кёфтеси",
+      "pl": "Köfte Sultanahmet",
+      "uk": "Султанахмет кефтесі",
+      "ar": "كفتة السلطان أحمد",
+      "nl": "Sultanahmet-köfte"
+    },
+    "ozet": {
+      "tr": "Izgara köfte; yanında tahinsiz, zeytinyağlı piyaz ve ekmek gelir.",
+      "en": "Grilled meatballs served with olive-oil piyaz (no tahini) and bread.",
+      "de": "Gegrillte Köfte, serviert mit Piyaz in Olivenöl (ohne Tahin) und Brot.",
+      "ru": "Köfte на гриле; подаётся с пиязом на оливковом масле (без тахини) и хлебом.",
+      "pl": "Grillowane köfte podawane z piyaz na oliwie (bez tahini) i chlebem.",
+      "uk": "Köfte на грилі; подається з п'язом на оливковій олії (без тахіні) і хлібом.",
+      "ar": "كفتة مشوية تُقدَّم مع بياز بزيت الزيتون (دون طحينة) والخبز.",
+      "nl": "Gegrilde köfte met piyaz in olijfolie (zonder tahini) en brood."
+    },
+    "description": {
+      "tr": "Sultanahmet köftesi ızgarada pişen kıyma köftesidir. Yanında tahinsiz, zeytinyağlı ve sirkeli piyaz (fasulye salatası) ve ekmek servis edilir. Sultanahmet çevresindeki köfteci lokantalarında yaygın bir öğle yemeğidir.",
+      "en": "Sultanahmet köfte is a grilled minced-meat patty. It is served with piyaz – a white-bean salad dressed with olive oil and vinegar, without tahini – and bread. It is a common lunch in the köfte restaurants around Sultanahmet.",
+      "de": "Sultanahmet köfte ist ein gegrilltes Hackfleischbällchen bzw. -frikadelle. Dazu gibt es Piyaz – einen Weiße-Bohnen-Salat mit Olivenöl und Essig, ohne Tahin – und Brot. Es ist ein verbreitetes Mittagessen in den Köfte-Lokalen rund um Sultanahmet.",
+      "ru": "Султанахмет кёфте – это котлеты из рубленого мяса, приготовленные на гриле. К ним подают пияз – салат из белой фасоли с оливковым маслом и уксусом, без тахини, – и хлеб. Это обычный обед в кёфте-ресторанах вокруг Султанахмета.",
+      "pl": "Sultanahmet köfte to grillowane kotleciki z mielonego mięsa. Podaje się je z piyaz – sałatką z białej fasoli z oliwą i octem, bez tahini – oraz chlebem. To popularny obiad w restauracjach köfte wokół Sultanahmetu.",
+      "uk": "Султанахмет кефте – це смажені на грилі котлети з рубаного м'яса. До них подають п'яз – салат із білої квасолі з оливковою олією й оцтом, без тахіні, – та хліб. Це поширений обід у кефте-ресторанах навколо Султанахмета.",
+      "ar": "كفتة السلطان أحمد أقراص لحم مفروم مشوية. تُقدَّم مع البياز، وهو سلطة فاصولياء بيضاء بزيت الزيتون والخل دون طحينة، ومع الخبز. وهي غداء شائع في مطاعم الكفتة حول السلطان أحمد.",
+      "nl": "Sultanahmet-köfte is een gegrild gehaktbal- of burgertje. Het wordt geserveerd met piyaz – een salade van witte bonen met olijfolie en azijn, zonder tahini – en brood. Het is een gewone lunch in de köfte-restaurants rond Sultanahmet."
+    }
+  },
+  {
+    "id": "istanbul-iskender-kebap",
     "category": "main",
     "local": false,
     "vegetarian": false,
@@ -89,104 +89,318 @@
       "gluten",
       "dairy"
     ],
+    "tags": [],
     "name": {
-      "en": "Mantı",
-      "de": "Mantı",
-      "ru": "Манты",
-      "tr": "Mantı"
+      "tr": "İskender Kebap",
+      "en": "İskender Kebab",
+      "de": "İskender Kebab",
+      "ru": "Искендер-кебаб",
+      "pl": "İskender kebab",
+      "uk": "Іскендер-кебаб",
+      "ar": "إسكندر كباب",
+      "nl": "İskender kebab"
+    },
+    "ozet": {
+      "tr": "Dönerin ince dilimleri pide üstünde; sıcak domates sosu, tereyağı ve yoğurtla.",
+      "en": "Thin döner slices on pide with hot tomato sauce, melted butter and yoghurt.",
+      "de": "Dünne Dönerscheiben auf Pide mit heißer Tomatensauce, Butter und Joghurt.",
+      "ru": "Тонкие ломтики дёнера на пиде с горячим томатным соусом, маслом и йогуртом.",
+      "pl": "Cienkie plastry döner na pide z gorącym sosem pomidorowym, masłem i jogurtem.",
+      "uk": "Тонкі скибки дьонера на піде з гарячим томатним соусом, маслом і йогуртом.",
+      "ar": "شرائح دونر رقيقة فوق خبز البيدة مع صلصة طماطم ساخنة وزبدة ولبن.",
+      "nl": "Dunne döner-plakjes op pide met hete tomatensaus, boter en yoghurt."
     },
     "description": {
-      "en": "Small dumplings with spiced minced meat, served with garlic yoghurt and melted butter with chilli. A filling dish found in many old-city restaurants.",
-      "de": "Kleine Teigtaschen mit gewürztem Hackfleisch, serviert mit Knoblauchjoghurt und zerlassener Chilibutter. Ein sättigendes Gericht in vielen Restaurants der Altstadt.",
-      "ru": "Маленькие пельмени с пряным фаршем, подаются с чесночным йогуртом и топлёным маслом с перцем. Сытное блюдо во многих ресторанах Старого города.",
-      "tr": "Baharatlı kıymalı küçük mantılar; sarımsaklı yoğurt ve pul biberli tereyağıyla servis edilir. Eski şehirdeki birçok restoranda bulunan doyurucu bir yemek.",
-      "pl": "Małe pierożki z przyprawionym mielonym mięsem, podawane z jogurtem czosnkowym i roztopionym masłem z chili. Sycące danie w wielu restauracjach starego miasta.",
-      "uk": "Маленькі пельмені з приправленим фаршем, подаються з часниковим йогуртом і розтопленим маслом із чилі. Ситна страва в багатьох ресторанах старого міста.",
-      "ar": "زلابية صغيرة محشوة بلحم مفروم متبّل تُقدَّم مع لبن بالثوم وزبدة مذابة بالفلفل الحار. طبق مشبع في كثير من مطاعم المدينة القديمة.",
-      "nl": "Kleine dumplings met gekruid gehakt, geserveerd met knoflookyoghurt en gesmolten boter met chili. Een vullend gerecht in veel restaurants in de oude stad."
+      "tr": "İskender kebap, ince dilimlenmiş döner etinin pide parçaları üzerine konması, üstüne sıcak domates sosu ve eritilmiş tereyağı dökülmesiyle hazırlanır; yanında yoğurt gelir. Bursa kökenlidir, İstanbul'da da çok sevilir ve birçok lokantada bulunur. Doyurucudur ve sıcak servis edilir.",
+      "en": "İskender kebab is made of thinly sliced döner meat laid over pieces of pide bread, with hot tomato sauce and melted butter poured on top and yoghurt on the side. It originated in Bursa and is also very popular in Istanbul, where many restaurants serve it. It is filling and served hot.",
+      "de": "Für İskender kebab werden dünn geschnittene Dönerscheiben auf Pide-Stücke gelegt und mit heißer Tomatensauce und zerlassener Butter übergossen; dazu gibt es Joghurt. Das Gericht stammt aus Bursa und ist auch in Istanbul sehr beliebt, in vielen Restaurants steht es auf der Karte. Es ist sättigend und wird heiß serviert.",
+      "ru": "Для искендер-кебаба тонко нарезанное мясо дёнера кладут на кусочки пиде, поливают горячим томатным соусом и растопленным маслом; рядом подают йогурт. Блюдо родом из Бурсы, но очень любимо и в Стамбуле, где его подают во многих ресторанах. Оно сытное и подаётся горячим.",
+      "pl": "İskender kebab to cienko pokrojone mięso z döner ułożone na kawałkach pide, polane gorącym sosem pomidorowym i roztopionym masłem; obok podaje się jogurt. Pochodzi z Bursy, ale jest też bardzo popularny w Stambule, gdzie serwuje go wiele restauracji. Jest sycący i podawany na gorąco.",
+      "uk": "Для іскендер-кебабу тонко нарізане м'ясо дьонера кладуть на шматочки піде, поливають гарячим томатним соусом і розтопленим маслом; поруч подають йогурт. Страва походить із Бурси, але дуже улюблена й у Стамбулі, де її подають у багатьох ресторанах. Вона ситна й подається гарячою.",
+      "ar": "يُحضَّر إسكندر كباب بوضع شرائح رقيقة من لحم الدونر فوق قطع خبز البيدة، ثم تُسكب فوقها صلصة طماطم ساخنة وزبدة مذابة، ويُقدَّم معه اللبن. أصله من بورصة وهو محبوب جدا في إسطنبول أيضا وتقدمه مطاعم كثيرة. هو طبق مشبع يُقدَّم ساخنا.",
+      "nl": "Voor İskender kebab worden dunne plakjes döner op stukjes pide gelegd en overgoten met hete tomatensaus en gesmolten boter; yoghurt staat ernaast. Het gerecht komt oorspronkelijk uit Bursa en is ook in Istanbul erg geliefd, in veel restaurants staat het op de kaart. Het is machtig en wordt heet geserveerd."
     }
   },
   {
-    "id": "borek",
+    "id": "istanbul-hunkar-begendi",
     "category": "main",
+    "local": true,
+    "vegetarian": false,
+    "allergens": [
+      "dairy"
+    ],
+    "tags": [],
+    "name": {
+      "tr": "Hünkâr Beğendi",
+      "en": "Hünkâr Beğendi (Sultan's Delight)",
+      "de": "Hünkâr Beğendi (Sultansgenuss)",
+      "ru": "Хюнкяр бейенди («Султану понравилось»)",
+      "pl": "Hünkâr beğendi („sułtanowi smakowało”)",
+      "uk": "Хюнкяр беєнді («Султанові сподобалось»)",
+      "ar": "هنكار بيغندي («أعجب السلطان»)",
+      "nl": "Hünkâr beğendi („de sultan vond het lekker”)"
+    },
+    "ozet": {
+      "tr": "Közlenmiş patlıcan püresi üzerinde yumuşak pişmiş et.",
+      "en": "Tender stewed meat on a creamy purée of smoked aubergine.",
+      "de": "Zart geschmortes Fleisch auf einem cremigen Püree aus gerösteter Aubergine.",
+      "ru": "Тушёное мясо на кремовом пюре из печёных баклажанов.",
+      "pl": "Duszone mięso na kremowym puree z wędzonego bakłażana.",
+      "uk": "Тушковане м'ясо на кремовому пюре з печених баклажанів.",
+      "ar": "لحم مطهو حتى النضج فوق هريس كريمي من الباذنجان المشوي.",
+      "nl": "Mals gestoofd vlees op een romige puree van gegrilde aubergine."
+    },
+    "description": {
+      "tr": "Adı \"Hünkâr beğendi\", yani \"padişah beğendi\" anlamına gelir. Közlenmiş patlıcan; tereyağı, süt ve peynirle kremamsı bir püre haline getirilir, üzerine yumuşak pişmiş et yemeği (geleneksel olarak kuzu) konur. Sıcak servis edilir ve pilavla yenebilir.",
+      "en": "The name means \"the sultan liked it\". Smoked aubergine is blended into a creamy purée with butter, milk and cheese, and topped with a tender meat stew, traditionally lamb. It is served hot and can be eaten with rice.",
+      "de": "Der Name bedeutet „der Sultan mochte es“. Geröstete Aubergine wird mit Butter, Milch und Käse zu einem cremigen Püree verarbeitet und mit zart geschmortem Fleisch, traditionell Lamm, belegt. Das Gericht wird heiß serviert und kann mit Reis gegessen werden.",
+      "ru": "Название означает «султану понравилось». Печёные баклажаны превращают в кремовое пюре с маслом, молоком и сыром и кладут сверху нежное тушёное мясо, по традиции баранину. Блюдо подают горячим, к нему можно взять рис.",
+      "pl": "Nazwa oznacza „sułtanowi smakowało”. Wędzony bakłażan miksuje się z masłem, mlekiem i serem w kremowe puree, a na wierzchu układa się delikatnie duszone mięso, tradycyjnie jagnięcinę. Podaje się je na gorąco, można je jeść z ryżem.",
+      "uk": "Назва означає «султанові сподобалось». Печені баклажани перетворюють на кремове пюре з маслом, молоком і сиром, а зверху кладуть ніжно тушковане м'ясо, традиційно баранину. Страву подають гарячою, до неї можна взяти рис.",
+      "ar": "يعني الاسم «أعجب السلطان». يُهرس الباذنجان المشوي مع الزبدة والحليب والجبن ليصبح هريسا كريميا، وتُوضع فوقه قطع لحم مطهوة حتى النضج، تقليديا لحم الضأن. يُقدَّم ساخنا ويمكن تناوله مع الأرز.",
+      "nl": "De naam betekent „de sultan vond het lekker”. Gegrilde aubergine wordt met boter, melk en kaas tot een romige puree gemaakt en belegd met mals gestoofd vlees, traditioneel lamsvlees. Het wordt warm geserveerd en kan met rijst gegeten worden."
+    }
+  },
+  {
+    "id": "istanbul-kokorec",
+    "category": "street",
+    "local": true,
+    "vegetarian": false,
+    "allergens": [
+      "gluten"
+    ],
+    "tags": [],
+    "name": {
+      "tr": "Kokoreç",
+      "en": "Kokoreç (grilled lamb intestines)",
+      "de": "Kokoreç (gegrillter Lammdarm)",
+      "ru": "Кокореч (жареные бараньи кишки)",
+      "pl": "Kokoreç (grillowane jagnięce jelita)",
+      "uk": "Кокореч (смажені баранячі кишки)",
+      "ar": "كوكوريتش (أمعاء ضأن مشوية)",
+      "nl": "Kokoreç (gegrilde lamsdarmen)"
+    },
+    "ozet": {
+      "tr": "Kuzu bağırsağından yapılan, şişte pişen baharatlı sokak lezzeti.",
+      "en": "Spiced street food made from lamb intestines, cooked on a skewer.",
+      "de": "Gewürzter Streetfood-Klassiker aus Lammdarm, am Spieß gegart.",
+      "ru": "Пряная уличная еда из бараньих кишок, приготовленная на вертеле.",
+      "pl": "Przyprawiona przekąska uliczna z jagnięcych jelit, pieczona na szpikulcu.",
+      "uk": "Пряна вулична їжа з баранячих кишок, приготована на рожні.",
+      "ar": "طعام شارع متبّل من أمعاء الضأن يُشوى على سيخ.",
+      "nl": "Gekruid straatvoer van lamsdarmen, gegaard aan een spit."
+    },
+    "description": {
+      "tr": "Kokoreç, kuzu bağırsağından yapılır; bağırsak şişe sarılarak ızgarada pişirilir. Pişince doğranır, genellikle kekik ve pul biberle baharatlanır ve ekmek arasında ya da tabakta servis edilir. İşkembe ve sakatat sevmeyenler için uygun değildir; ne olduğunu bilerek sipariş edin.",
+      "en": "Kokoreç is made from lamb intestines, wound onto a skewer and grilled. Once cooked it is chopped, usually seasoned with thyme and chilli flakes, and served in bread or on a plate. It is offal, so order it knowing what it is.",
+      "de": "Kokoreç wird aus Lammdarm hergestellt, der auf einen Spieß gewickelt und gegrillt wird. Danach wird er gehackt, meist mit Thymian und Chiliflocken gewürzt und im Brot oder auf dem Teller serviert. Es ist Innereien-Streetfood – bestellen Sie es bewusst.",
+      "ru": "Кокореч делают из бараньих кишок: их наматывают на вертел и жарят на гриле. Готовое блюдо рубят, обычно приправляют тимьяном и хлопьями чили и подают в хлебе или на тарелке. Это субпродукты, поэтому заказывайте, зная, что это такое.",
+      "pl": "Kokoreç robi się z jagnięcych jelit, które nawija się na szpikulec i grilluje. Po upieczeniu sieka się je, zwykle przyprawia tymiankiem i płatkami chili i podaje w chlebie lub na talerzu. To podroby, więc zamawiaj świadomie.",
+      "uk": "Кокореч роблять із баранячих кишок: їх намотують на рожен і смажать на грилі. Готову страву рубають, зазвичай приправляють чебрецем і пластівцями чилі та подають у хлібі чи на тарілці. Це субпродукти, тож замовляйте, знаючи, що це таке.",
+      "ar": "يُصنع الكوكوريتش من أمعاء الضأن، تُلفّ على سيخ وتُشوى. بعد النضج تُقطَّع وتُتبَّل عادة بالزعتر وفلفل الرقائق، وتُقدَّم داخل الخبز أو في صحن. هو من الأحشاء، فاطلبه وأنت تعرف ما هو.",
+      "nl": "Kokoreç wordt gemaakt van lamsdarmen, die om een spit gewikkeld en gegrild worden. Na het garen wordt het gehakt, meestal gekruid met tijm en chilivlokken en geserveerd in brood of op een bord. Het is orgaanvlees, dus bestel het bewust."
+    }
+  },
+  {
+    "id": "istanbul-kuru-fasulye-pilav",
+    "category": "main",
+    "local": false,
+    "vegetarian": false,
+    "allergens": [],
+    "tags": [],
+    "name": {
+      "tr": "Kuru Fasulye Pilav",
+      "en": "Kuru Fasulye with Rice",
+      "de": "Kuru Fasulye mit Reis",
+      "ru": "Куру фасулье с рисом",
+      "pl": "Kuru fasulye z ryżem",
+      "uk": "Куру фасулье з рисом",
+      "ar": "كورو فاصوليا مع الأرز",
+      "nl": "Kuru fasulye met rijst"
+    },
+    "ozet": {
+      "tr": "Domates soslu, yavaş pişmiş beyaz fasulye; yanında pilav ve turşu.",
+      "en": "White beans slowly stewed in tomato sauce, served with rice and pickles.",
+      "de": "Langsam in Tomatensauce geschmorte weiße Bohnen, serviert mit Reis und Eingelegtem.",
+      "ru": "Белая фасоль, медленно тушённая в томатном соусе; с рисом и соленьями.",
+      "pl": "Biała fasola długo duszona w sosie pomidorowym, podawana z ryżem i kiszonkami.",
+      "uk": "Біла квасоля, повільно тушкована в томатному соусі; з рисом і соліннями.",
+      "ar": "فاصولياء بيضاء مطهوة ببطء في صلصة الطماطم تُقدَّم مع الأرز والمخلل.",
+      "nl": "Witte bonen langzaam gestoofd in tomatensaus, geserveerd met rijst en pickles."
+    },
+    "description": {
+      "tr": "Kuru fasulye, domates ve biber salçalı bir sosta uzun süre pişirilen beyaz fasulyedir; yanında pilav ve turşu servis edilir. Geleneksel olarak çoğu zaman et ya da yağla pişirilir, bu yüzden vejetaryenler et içermeyen bir versiyon olup olmadığını sormalıdır. Türkiye genelinde sevilen, doyurucu bir öğle yemeğidir.",
+      "en": "Kuru fasulye is white beans cooked for a long time in a sauce of tomato and pepper paste, served with rice and pickles. It is often cooked with meat or fat, so vegetarians should ask whether a meat-free version is available. It is a filling lunch loved all over Turkey.",
+      "de": "Kuru fasulye sind weiße Bohnen, die lange in einer Sauce aus Tomaten- und Paprikamark garen; dazu gibt es Reis und Eingelegtes. Oft wird es mit Fleisch oder Fett gekocht, Vegetarier sollten daher nach einer fleischlosen Version fragen. Es ist ein sättigendes Mittagessen, das in der ganzen Türkei beliebt ist.",
+      "ru": "Куру фасулье – белая фасоль, которую долго варят в соусе из томатной и перечной пасты; к ней подают рис и соленья. Часто её готовят с мясом или жиром, поэтому вегетарианцам стоит спросить, есть ли вариант без мяса. Это сытный обед, любимый по всей Турции.",
+      "pl": "Kuru fasulye to biała fasola długo gotowana w sosie z koncentratu pomidorowego i paprykowego, podawana z ryżem i kiszonkami. Często gotuje się ją z mięsem lub tłuszczem, więc wegetarianie powinni zapytać o wersję bez mięsa. To sycący obiad lubiany w całej Turcji.",
+      "uk": "Куру фасулье – біла квасоля, яку довго тушкують у соусі з томатної та перцевої пасти; до неї подають рис і солоні овочі. Часто її готують із м'ясом чи жиром, тож вегетаріанцям варто спитати про варіант без м'яса. Це ситний обід, улюблений по всій Туреччині.",
+      "ar": "الكورو فاصوليا فاصولياء بيضاء تُطهى طويلا في صلصة من معجون الطماطم والفلفل، وتُقدَّم مع الأرز والمخلل. غالبا تُطبخ مع اللحم أو الدهن، فعلى النباتيين أن يسألوا عن نسخة بلا لحم. هي غداء مشبع محبوب في أنحاء تركيا.",
+      "nl": "Kuru fasulye zijn witte bonen die lang sudderen in een saus van tomaten- en paprikapuree, geserveerd met rijst en pickles. Vaak wordt het met vlees of vet bereid, dus vraag als vegetariër naar een vleesloze versie. Het is een machtige lunch die in heel Turkije geliefd is."
+    }
+  },
+  {
+    "id": "istanbul-turk-cayi",
+    "category": "drink",
+    "local": false,
+    "vegetarian": true,
+    "allergens": [],
+    "tags": [
+      "halal",
+      "glutenfree"
+    ],
+    "name": {
+      "tr": "Türk Çayı",
+      "en": "Turkish Tea",
+      "de": "Türkischer Tee",
+      "ru": "Турецкий чай",
+      "pl": "Turecka herbata",
+      "uk": "Турецький чай",
+      "ar": "الشاي التركي",
+      "nl": "Turkse thee"
+    },
+    "ozet": {
+      "tr": "Demlikte demlenen siyah çay; ince belli bardakta, sütsüz içilir.",
+      "en": "Black tea brewed in a double teapot and drunk from a small tulip glass, without milk.",
+      "de": "Schwarzer Tee aus der Doppelkanne, aus kleinen Tulpengläsern und ohne Milch getrunken.",
+      "ru": "Чёрный чай из двойного чайника, пьют из маленьких стаканов-«тюльпанов» без молока.",
+      "pl": "Czarna herbata parzona w podwójnym czajniku, pita z małych szklaneczek, bez mleka.",
+      "uk": "Чорний чай із подвійного чайника, п'ють із маленьких склянок-«тюльпанів» без молока.",
+      "ar": "شاي أسود يُحضَّر في إبريقين متراكبين ويُشرب في كوب صغير دون حليب.",
+      "nl": "Zwarte thee uit een dubbele theepot, gedronken uit een klein tulpglas, zonder melk."
+    },
+    "description": {
+      "tr": "Çay, iki katlı çaydanlıkta demlenir ve ince belli küçük bardaklarda servis edilir. Sütsüz içilir, yanında şeker (küp şeker) verilir. Esnafın, otellerin ve evlerin ikram ettiği çay, Türkiye'de misafirperverliğin simgesidir; bardak boşalınca yenisi gelir.",
+      "en": "Tea is brewed in a two-tier teapot and served in small tulip-shaped glasses. It is drunk without milk, with sugar cubes on the side. Offered by shopkeepers, hotels and homes alike, it is a symbol of hospitality in Turkey, and a new glass often arrives when yours is empty.",
+      "de": "Der Tee wird in einer zweistöckigen Kanne aufgebrüht und in kleinen Tulpengläsern serviert. Man trinkt ihn ohne Milch, dazu gibt es Würfelzucker. Händler, Hotels und Familien bieten ihn an – er steht für Gastfreundschaft in der Türkei, und ist das Glas leer, kommt oft ein neues.",
+      "ru": "Чай заваривают в двухъярусном чайнике и подают в маленьких стаканах в форме тюльпана. Его пьют без молока, рядом кладут кусковой сахар. Чаем угощают торговцы, отели и семьи – он символ гостеприимства в Турции, и когда стакан пустеет, часто приносят новый.",
+      "pl": "Herbatę parzy się w dwupoziomowym czajniku i podaje w małych szklaneczkach w kształcie tulipana. Pije się ją bez mleka, z kostkami cukru obok. Częstują nią sklepikarze, hotele i rodziny – to symbol gościnności w Turcji, a gdy szklanka jest pusta, często pojawia się nowa.",
+      "uk": "Чай заварюють у дворівневому чайнику й подають у маленьких склянках у формі тюльпана. Його п'ють без молока, поруч кладуть цукор-рафінад. Чаєм пригощають торговці, готелі та родини – це символ гостинності в Туреччині, а коли склянка порожня, часто приносять нову.",
+      "ar": "يُحضَّر الشاي في إبريق من طابقين ويُقدَّم في أكواب صغيرة على شكل التوليب. يُشرب دون حليب ويُقدَّم معه سكر مكعبات. يقدمه التجار والفنادق والبيوت، وهو رمز الضيافة في تركيا، وغالبا يأتي كوب جديد عندما يفرغ كوبك.",
+      "nl": "De thee wordt in een tweelaagse theepot gezet en geserveerd in kleine tulpvormige glaasjes. Je drinkt hem zonder melk, met suikerklontjes erbij. Winkeliers, hotels en families bieden hem aan – hij is een symbool van gastvrijheid in Turkije, en als je glas leeg is, komt er vaak een nieuw."
+    }
+  },
+  {
+    "id": "istanbul-ayran",
+    "category": "drink",
     "local": false,
     "vegetarian": true,
     "allergens": [
-      "gluten",
-      "dairy",
-      "egg"
+      "dairy"
+    ],
+    "tags": [
+      "halal",
+      "glutenfree"
     ],
     "name": {
-      "en": "Börek",
-      "de": "Börek",
-      "ru": "Бёрек",
-      "tr": "Börek"
+      "tr": "Ayran",
+      "en": "Ayran",
+      "de": "Ayran",
+      "ru": "Айран",
+      "pl": "Ayran",
+      "uk": "Айран",
+      "ar": "عيران",
+      "nl": "Ayran"
+    },
+    "ozet": {
+      "tr": "Yoğurt, su ve tuzla yapılan soğuk, ekşimsi içecek; kebapla çok yenir.",
+      "en": "A cold, tangy drink of yoghurt, water and salt, often served with kebab.",
+      "de": "Kaltes, leicht saures Getränk aus Joghurt, Wasser und Salz, oft zu Kebab.",
+      "ru": "Холодный кисловатый напиток из йогурта, воды и соли; часто к кебабу.",
+      "pl": "Zimny, lekko kwaśny napój z jogurtu, wody i soli, często do kebabu.",
+      "uk": "Холодний кисловатий напій із йогурту, води й солі; часто до кебабу.",
+      "ar": "مشروب بارد منعش من اللبن والماء والملح، يُقدَّم كثيرا مع الكباب.",
+      "nl": "Koude, frisse drank van yoghurt, water en zout, vaak bij kebab."
     },
     "description": {
-      "en": "Layers of thin pastry baked or fried with cheese, spinach or meat. Sold in bakeries and börek shops as a snack; check the filling if you avoid meat.",
-      "de": "Dünne Teigschichten, gebacken oder frittiert, mit Käse, Spinat oder Fleisch gefüllt. In Bäckereien und Börek-Läden als Snack erhältlich; bei vegetarischer Ernährung die Füllung erfragen.",
-      "ru": "Слои тонкого теста, запечённые или жареные, с сыром, шпинатом или мясом. Продают в пекарнях и бёречных как закуску; если не едите мясо, уточняйте начинку.",
-      "tr": "İnce yufkadan peynirli, ıspanaklı veya kıymalı, fırında ya da kızartılarak yapılan börek. Fırın ve börekçilerde atıştırmalık olarak satılır; et yemiyorsanız içine bakın.",
-      "pl": "Warstwy cienkiego ciasta pieczone lub smażone z serem, szpinakiem lub mięsem. Sprzedawane w piekarniach i sklepach z borekami jako przekąska; sprawdź nadzienie, jeśli unikasz mięsa.",
-      "uk": "Шари тонкого тіста, запечені чи смажені із сиром, шпинатом чи м'ясом. Продають у пекарнях і крамницях бореків як перекус; перевірте начинку, якщо уникаєте м'яса.",
-      "ar": "طبقات من العجين الرقيق مخبوزة أو مقلية بالجبن أو السبانخ أو اللحم. تُباع في المخابز ومحال البوريك كوجبة خفيفة؛ تحقق من الحشوة إن كنت تتجنب اللحم.",
-      "nl": "Lagen dun deeg, gebakken of gefrituurd met kaas, spinazie of vlees. Verkocht in bakkerijen en börekzaken als snack; controleer de vulling als je vlees vermijdt."
+      "tr": "Ayran, yoğurdun su ve tuzla çırpılmasıyla yapılır; soğuk içilir. Ekşimsi ve tuzlu tadı kebap, pide ve diğer yağlı yemeklerle iyi gider. Çoğu lokantada ve büfede bulunur; şekersizdir, bu yüzden tatlı bir içecek bekleyenlere şaşırtıcı gelebilir.",
+      "en": "Ayran is made by whisking yoghurt with water and salt, and is drunk cold. Its tangy, salty taste goes well with kebab, pide and other rich dishes. It is found in most restaurants and snack bars; it is not sweet, which can surprise visitors expecting a sweet drink.",
+      "de": "Ayran entsteht, indem Joghurt mit Wasser und Salz verquirlt wird; er wird kalt getrunken. Der säuerliche, salzige Geschmack passt gut zu Kebab, Pide und anderen deftigen Gerichten. Man bekommt ihn fast überall; er ist nicht süß, was manche Gäste überrascht.",
+      "ru": "Айран делают, взбивая йогурт с водой и солью; его пьют холодным. Кисловато-солёный вкус хорошо сочетается с кебабом, пиде и другими жирными блюдами. Его подают почти везде; он не сладкий, что может удивить тех, кто ждёт сладкий напиток.",
+      "pl": "Ayran powstaje ze zmiksowanego jogurtu z wodą i solą; pije się go na zimno. Kwaskowy, słony smak dobrze pasuje do kebabu, pide i innych tłustych dań. Jest dostępny w większości restauracji i barów; nie jest słodki, co może zaskoczyć osoby oczekujące słodkiego napoju.",
+      "uk": "Айран роблять, збиваючи йогурт із водою та сіллю; його п'ють холодним. Кисло-солоний смак добре пасує до кебабу, піде й інших жирних страв. Його подають майже скрізь; він не солодкий, що може здивувати тих, хто чекає солодкого напою.",
+      "ar": "يُصنع العيران بخفق اللبن مع الماء والملح ويُشرب باردا. طعمه الحامض المالح يناسب الكباب والبيدة والأطباق الدسمة. يتوفر في معظم المطاعم والمقاصف، وهو غير محلّى، وقد يفاجئ من يتوقع مشروبا حلوا.",
+      "nl": "Ayran wordt gemaakt door yoghurt met water en zout te kloppen en wordt koud gedronken. De frisse, zoute smaak past goed bij kebab, pide en andere machtige gerechten. Je vindt hem in de meeste restaurants en snackbars; hij is niet zoet, wat bezoekers kan verrassen."
     }
   },
   {
-    "id": "baklava",
-    "category": "dessert",
+    "id": "istanbul-salep",
+    "category": "drink",
     "local": true,
     "vegetarian": true,
     "allergens": [
-      "nuts",
-      "gluten",
       "dairy"
     ],
+    "tags": [
+      "halal"
+    ],
     "name": {
-      "en": "Baklava",
-      "de": "Baklava",
-      "ru": "Пахлава",
-      "tr": "Baklava"
+      "tr": "Salep",
+      "en": "Salep",
+      "de": "Salep",
+      "ru": "Салеп",
+      "pl": "Salep",
+      "uk": "Салеп",
+      "ar": "سحلب",
+      "nl": "Salep"
+    },
+    "ozet": {
+      "tr": "Orkide kökünden yapılan, sütlü, kıvamlı sıcak kış içeceği; tarçınla.",
+      "en": "A thick, hot winter drink of milk and orchid-root flour, topped with cinnamon.",
+      "de": "Dickes, heißes Wintergetränk aus Milch und Orchideenwurzelmehl mit Zimt.",
+      "ru": "Густой горячий зимний напиток из молока и муки орхидных клубней, с корицей.",
+      "pl": "Gęsty, gorący zimowy napój z mleka i mąki z bulw storczyków, z cynamonem.",
+      "uk": "Густий гарячий зимовий напій із молока та борошна з бульб орхідей, з корицею.",
+      "ar": "مشروب شتوي ساخن كثيف من الحليب ودقيق جذور الأوركيد مع القرفة.",
+      "nl": "Dikke, hete winterdrank van melk en orchideeënwortelmeel met kaneel."
     },
     "description": {
-      "en": "Thin layers of pastry with chopped pistachio or walnut, soaked in syrup. Buy a small portion from a specialist shop and eat it fresh with tea.",
-      "de": "Dünne Teigschichten mit gehackten Pistazien oder Walnüssen, in Sirup getränkt. Kaufen Sie eine kleine Portion in einem Fachgeschäft und essen Sie sie frisch mit Tee.",
-      "ru": "Тонкие слои теста с рублёными фисташками или грецкими орехами, пропитанные сиропом. Купите небольшую порцию в специализированной лавке и съешьте свежей с чаем.",
-      "tr": "Fıstık ya da cevizli, şerbete batırılmış ince yufka katmanları. Uzman bir dükkândan küçük bir porsiyon alın, çayla taze yiyin.",
-      "pl": "Cienkie warstwy ciasta z posiekanymi pistacjami lub orzechami włoskimi, nasączone syropem. Kup małą porcję w wyspecjalizowanym sklepie i jedz świeżą z herbatą.",
-      "uk": "Тонкі шари тіста з подрібненими фісташками чи волоськими горіхами, просочені сиропом. Купуйте невелику порцію в спеціалізованій крамниці й їжте свіжою з чаєм.",
-      "ar": "طبقات رقيقة من العجين مع الفستق المفروم أو الجوز منقوعة بالقطر. اشترِ حصة صغيرة من محل متخصص وكلها طازجة مع الشاي.",
-      "nl": "Dunne lagen deeg met gehakte pistache of walnoot, gedrenkt in siroop. Koop een kleine portie bij een speciaalzaak en eet hem vers bij de thee."
+      "tr": "Salep, orkide yumrularından elde edilen un ile sütün kaynatılmasıyla yapılan, koyu kıvamlı sıcak bir içecektir. Üzerine tarçın serpilir. Özellikle soğuk kış günlerinde sokakta ve kafelerde içilir; süt içerdiği için süt alerjisi olanlar kaçınmalıdır.",
+      "en": "Salep is a thick hot drink made by cooking milk with flour from orchid tubers, with cinnamon sprinkled on top. It is drunk on cold winter days in the street and in cafés. It contains milk, so people with a milk allergy should avoid it.",
+      "de": "Salep ist ein dickes, heißes Getränk, das aus Milch und Mehl von Orchideenknollen gekocht wird; obenauf kommt Zimt. Man trinkt es an kalten Wintertagen auf der Straße und in Cafés. Es enthält Milch und ist für Menschen mit Milchallergie nicht geeignet.",
+      "ru": "Салеп – густой горячий напиток: молоко варят с мукой из клубней орхидей, сверху посыпают корицей. Его пьют в холодные зимние дни на улице и в кафе. В нём есть молоко, поэтому людям с аллергией на молочное он не подходит.",
+      "pl": "Salep to gęsty, gorący napój z mleka gotowanego z mąką z bulw storczyków, posypany cynamonem. Pije się go w zimne zimowe dni na ulicy i w kawiarniach. Zawiera mleko, więc osoby uczulone na nabiał powinny go unikać.",
+      "uk": "Салеп – густий гарячий напій: молоко варять із борошном із бульб орхідей, зверху посипають корицею. Його п'ють у холодні зимові дні на вулиці й у кафе. У ньому є молоко, тож людям з алергією на молочне він не підходить.",
+      "ar": "السحلب مشروب ساخن كثيف يُصنع بطبخ الحليب مع دقيق درنات الأوركيد، وتُرش القرفة فوقه. يُشرب في أيام الشتاء الباردة في الشارع والمقاهي. يحتوي على الحليب فيجب أن يتجنبه المصابون بحساسية الحليب.",
+      "nl": "Salep is een dikke hete drank die wordt gemaakt door melk te koken met meel van orchideeënknollen, met kaneel erover. Je drinkt hem op koude winterdagen op straat en in cafés. Er zit melk in, dus mensen met een melkallergie moeten hem mijden."
     }
   },
   {
-    "id": "lokum",
-    "category": "dessert",
-    "local": false,
+    "id": "istanbul-boza",
+    "category": "drink",
+    "local": true,
     "vegetarian": true,
-    "allergens": [
-      "nuts"
-    ],
+    "allergens": [],
+    "tags": [],
     "name": {
-      "en": "Turkish delight (lokum)",
-      "de": "Türkischer Honig (Lokum)",
-      "ru": "Рахат-лукум (локум)",
-      "tr": "Lokum",
-      "pl": "Rahat lokum",
-      "uk": "Рахат-лукум",
-      "ar": "راحة الحلقوم",
-      "nl": "Turks fruit (lokum)"
+      "tr": "Boza",
+      "en": "Boza",
+      "de": "Boza",
+      "ru": "Боза",
+      "pl": "Boza",
+      "uk": "Боза",
+      "ar": "بوظة (بوزا)",
+      "nl": "Boza"
+    },
+    "ozet": {
+      "tr": "Mayalı, ekşi-tatlı, koyu kıvamlı bir içecek; tarçın ve leblebiyle.",
+      "en": "A thick, fermented, sweet-sour drink, served with cinnamon and roasted chickpeas.",
+      "de": "Dickes, vergorenes, süßsaures Getränk, serviert mit Zimt und gerösteten Kichererbsen.",
+      "ru": "Густой ферментированный кисло-сладкий напиток с корицей и жареным нутом.",
+      "pl": "Gęsty, sfermentowany, słodko-kwaśny napój z cynamonem i prażoną ciecierzycą.",
+      "uk": "Густий ферментований кисло-солодкий напій із корицею та смаженим нутом.",
+      "ar": "مشروب مخمّر كثيف حلو وحامض يُقدَّم مع القرفة والحمص المحمص.",
+      "nl": "Dikke, gefermenteerde zoetzure drank met kaneel en geroosterde kikkererwten."
     },
     "description": {
-      "en": "A soft, chewy sweet flavoured with rose, lemon or nuts. Choose a shop where you may taste first; packaged pieces can contain nuts.",
-      "de": "Eine weiche, zähe Süßigkeit mit Rose, Zitrone oder Nüssen. Wählen Sie ein Geschäft, in dem Sie vorher probieren dürfen; abgepackte Stücke können Nüsse enthalten.",
-      "ru": "Мягкая тягучая сладость со вкусом розы, лимона или орехов. Выбирайте лавку, где можно сначала попробовать; в упакованных кусочках могут быть орехи.",
-      "tr": "Gül, limon veya fındık aromalı yumuşak ve çiğnenebilir bir tatlı. Önce tadabileceğiniz bir dükkân seçin; paketlenmiş parçalarda kuruyemiş olabilir.",
-      "pl": "Miękki, ciągnący się przysmak o smaku róży, cytryny lub orzechów. Wybierz sklep, w którym można najpierw spróbować; paczkowane kawałki mogą zawierać orzechy.",
-      "uk": "М'який тягучий солодощ зі смаком троянди, лимона чи горіхів. Обирайте крамницю, де можна спершу спробувати; фасовані шматочки можуть містити горіхи.",
-      "ar": "حلوى طرية مطاطية بنكهة الورد أو الليمون أو المكسرات. اختر محلا تستطيع فيه التذوق أولا؛ وقد تحتوي القطع المعبأة على مكسرات.",
-      "nl": "Een zacht, taai snoepje met de smaak van roos, citroen of noten. Kies een winkel waar je eerst mag proeven; verpakte stukjes kunnen noten bevatten."
+      "tr": "Boza, genellikle darıdan yapılan, mayalanmış, koyu kıvamlı ve ekşi-tatlı bir içecektir. Üzerine tarçın serpilir, yanında leblebi verilir; en çok kış aylarında içilir. Mayalandığı için çok az alkol içerebilir; alkolden kaçınanlar sormalıdır.",
+      "en": "Boza is a thick, fermented, sweet-sour drink, usually made from millet. Cinnamon is sprinkled on top and roasted chickpeas (leblebi) are served with it; it is mostly drunk in winter. Because it is fermented it can contain a very small amount of alcohol, so ask if you avoid alcohol.",
+      "de": "Boza ist ein dickes, vergorenes, süßsaures Getränk, meist aus Hirse. Obenauf kommt Zimt, dazu gibt es geröstete Kichererbsen (Leblebi); man trinkt es vor allem im Winter. Da es vergoren ist, kann es sehr wenig Alkohol enthalten – wer Alkohol meidet, sollte fragen.",
+      "ru": "Боза – густой ферментированный кисло-сладкий напиток, обычно из проса. Сверху посыпают корицей и подают с жареным нутом (леблебы); пьют его в основном зимой. Поскольку он ферментирован, в нём может быть очень мало алкоголя, так что тем, кто избегает алкоголя, стоит спросить.",
+      "pl": "Boza to gęsty, sfermentowany, słodko-kwaśny napój, zwykle z prosa. Posypuje się go cynamonem i podaje z prażoną ciecierzycą (leblebi); pije się go głównie zimą. Ponieważ jest sfermentowany, może zawierać bardzo mało alkoholu, więc osoby unikające alkoholu powinny zapytać.",
+      "uk": "Боза – густий ферментований кисло-солодкий напій, зазвичай із проса. Зверху посипають корицею й подають зі смаженим нутом (леблебі); п'ють його переважно взимку. Оскільки він ферментований, у ньому може бути дуже мало алкоголю, тож тим, хто його уникає, варто спитати.",
+      "ar": "البوظة (بوزا) مشروب مخمّر كثيف حلو وحامض، يُصنع عادة من الدخن. تُرش القرفة فوقه ويُقدَّم معه الحمص المحمص (ليبلبي)، ويُشرب غالبا في الشتاء. لأنه مخمّر قد يحتوي على كمية ضئيلة جدا من الكحول، فاسأل إن كنت تتجنب الكحول.",
+      "nl": "Boza is een dikke, gefermenteerde zoetzure drank, meestal van gierst. Er wordt kaneel overheen gestrooid en er worden geroosterde kikkererwten (leblebi) bij geserveerd; hij wordt vooral in de winter gedronken. Doordat hij gefermenteerd is, kan hij een heel klein beetje alcohol bevatten, dus vraag het als je alcohol vermijdt."
     }
   }
 ]

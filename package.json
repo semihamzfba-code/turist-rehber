@@ -21,7 +21,8 @@
     "check:translations": "node scripts/check-translations.mjs",
     "check:links": "node scripts/check-links.mjs",
     "check:admin": "node scripts/check-admin.mjs dist",
-    "check:cities": "node scripts/check-cities.mjs dist"
+    "check:cities": "node scripts/check-cities.mjs dist",
+    "check:food": "node scripts/check-food.mjs dist"
   },
   "devDependencies": {
     "@capacitor/android": "^8.6.3",

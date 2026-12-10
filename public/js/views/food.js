@@ -4,6 +4,7 @@ import { defaultCity, loadCityFile } from '../data.js';
 
 const ALLERGEN_KEYS = { sesame: { en: 'sesame', de: 'Sesam', ru: 'кунжут', tr: 'susam', pl: 'sezam', uk: 'кунжут', ar: 'السمسم', nl: 'sesam' }, nuts: { en: 'nuts', de: 'Nüsse', ru: 'орехи', tr: 'kuruyemiş', pl: 'orzechy', uk: 'горіхи', ar: 'المكسرات', nl: 'noten' },
   gluten: { en: 'gluten', de: 'Gluten', ru: 'глютен', tr: 'gluten', pl: 'gluten', uk: 'глютен', ar: 'الغلوتين', nl: 'gluten' }, dairy: { en: 'dairy', de: 'Milchprodukte', ru: 'молочные продукты', tr: 'süt ürünleri', pl: 'nabiał', uk: 'молочні продукти', ar: 'منتجات الألبان', nl: 'zuivel' },
+  peanuts: { en: 'peanuts', de: 'Erdnüsse', ru: 'арахис', tr: 'yer fıstığı', pl: 'orzeszki ziemne', uk: 'арахіс', ar: 'الفول السوداني', nl: 'pinda\'s' }, molluscs: { en: 'molluscs (e.g. octopus)', de: 'Weichtiere (z. B. Oktopus)', ru: 'моллюски (например, осьминог)', tr: 'yumuşakçalar (örn. ahtapot)', pl: 'mięczaki (np. ośmiornica)', uk: 'молюски (наприклад, восьминіг)', ar: 'الرخويات (مثل الأخطبوط)', nl: 'weekdieren (bijv. octopus)' },
   egg: { en: 'egg', de: 'Ei', ru: 'яйцо', tr: 'yumurta', pl: 'jajko', uk: 'яйце', ar: 'البيض', nl: 'ei' }, fish: { en: 'fish', de: 'Fisch', ru: 'рыба', tr: 'balık', pl: 'ryby', uk: 'риба', ar: 'السمك', nl: 'vis' } };
 
 export async function render(el, _route, { lang, t, stale }) {
@@ -29,6 +30,7 @@ export function foodCardHtml(f, lang, t) {
       ${f.local ? `<span class="badge local">${esc(t('food.local'))}</span>` : ''}
       ${f.vegetarian ? `<span class="badge">${esc(t('food.vegetarian'))}</span>` : ''}
       ${TAGS.filter((x) => (f.tags || []).includes(x)).map((x) => `<span class="badge">${esc(t('food.' + x))}</span>`).join('')}
+      ${f.category ? `<span class="badge cat">${esc(t('food.cat.' + f.category))}</span>` : ''}
       <h2 class="ct">${esc(loc(f.name, lang))}</h2>
       ${f.ozet && loc(f.ozet, lang) ? `<p><strong>${esc(loc(f.ozet, lang))}</strong></p>` : ''}
       <p>${esc(loc(f.description, lang))}</p>
