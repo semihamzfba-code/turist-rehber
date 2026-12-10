@@ -1,5 +1,5 @@
 import { esc, loc } from '../util.js';
-import { photo, placeImg, placeThumb } from '../lib/ui.js';
+import { photo, gallery, placeImg, routeCover } from '../lib/ui.js';
 import { defaultCity, loadCityFile } from '../data.js';
 
 export async function render(el, route, ctx) {
@@ -12,7 +12,7 @@ export async function render(el, route, ctx) {
     if (!r) throw Object.assign(new Error('route not found'), { notFound: true });
     el.innerHTML = `
       <a class="back" href="#/routes">← ${esc(t('routes.title'))}</a>
-      ${photo(placeImg(r.stops[0]?.place), '', 'route', 'rhero')}
+      <div class="gallery" role="group" aria-label="${esc(loc(r.title, lang))}">${gallery('rota', r.id, { alt: loc(r.title, lang), cat: 'route', cls: 'g-item', def: routeDef(r) })}</div>
       <h1>${esc(loc(r.title, lang))}</h1>
       <p><span class="badge">${esc(t('routes.kind.' + r.kind))}</span><span class="badge">${esc(loc(r.duration_label, lang))}</span></p>
       <p>${esc(loc(r.summary, lang))}</p>
@@ -26,9 +26,15 @@ export async function render(el, route, ctx) {
     <h1>${esc(t('routes.title'))}</h1>
     <p class="lead">${esc(t('routes.desc'))}</p>
     ${routes.map((r) => `<a class="card fcard" href="#/route/${esc(r.id)}">
-      ${photo(placeThumb(r.stops[0]?.place), '', 'route', 'fph')}
+      ${photo(routeCover(r, true), '', 'route', 'fph')}
       <span class="badge">${esc(t('routes.kind.' + r.kind))}</span><span class="badge">${esc(loc(r.duration_label, lang))}</span>
       <h2 class="ct">${esc(loc(r.title, lang))}</h2><p>${esc(loc(r.summary, lang))}</p></a>`).join('')}`;
+}
+
+/** Default photo of a route: the cover of its first stop (credit comes from the bundled sources only for bundled photos). */
+function routeDef(r) {
+  const src = placeImg(r.stops[0]?.place);
+  return { src, thumb: src, key: src.startsWith('img/') ? `places/${r.stops[0]?.place}` : '' };
 }
 
 function stopItem(s, places, lang) {

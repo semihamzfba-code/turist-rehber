@@ -526,5 +526,11 @@
   "events.share": "Teilen",
   "events.copied": "Link kopiert.",
   "events.official": "Offizielle Informationen",
-  "events.tickets": "Tickets"
+  "events.tickets": "Tickets",
+  "photo.ai": "Symbolbild",
+  "photo.credit": "Foto: {name}",
+  "food.halal": "Halal",
+  "food.spicy": "Scharf",
+  "food.glutenfree": "Glutenfrei",
+  "food.price": "Ca.-Preis: {amount} {cur} ({date}) – vor Ort prüfen"
 }

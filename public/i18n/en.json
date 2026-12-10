@@ -526,5 +526,11 @@
   "events.share": "Share",
   "events.copied": "Link copied.",
   "events.official": "Official information",
-  "events.tickets": "Tickets"
+  "events.tickets": "Tickets",
+  "photo.ai": "Representative image",
+  "photo.credit": "Photo: {name}",
+  "food.halal": "Halal",
+  "food.spicy": "Spicy",
+  "food.glutenfree": "Gluten-free",
+  "food.price": "Approx. price: {amount} {cur} ({date}) – check locally"
 }

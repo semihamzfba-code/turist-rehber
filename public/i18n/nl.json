@@ -526,5 +526,11 @@
   "events.share": "Delen",
   "events.copied": "Link gekopieerd.",
   "events.official": "Officiële informatie",
-  "events.tickets": "Tickets"
+  "events.tickets": "Tickets",
+  "photo.ai": "Illustratieve afbeelding",
+  "photo.credit": "Foto: {name}",
+  "food.halal": "Halal",
+  "food.spicy": "Pittig",
+  "food.glutenfree": "Glutenvrij",
+  "food.price": "Prijs bij benadering: {amount} {cur} ({date}) – controleer ter plaatse"
 }

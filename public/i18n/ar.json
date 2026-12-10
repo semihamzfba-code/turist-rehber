@@ -526,5 +526,11 @@
   "events.share": "مشاركة",
   "events.copied": "تم نسخ الرابط.",
   "events.official": "معلومات رسمية",
-  "events.tickets": "التذاكر"
+  "events.tickets": "التذاكر",
+  "photo.ai": "صورة تمثيلية",
+  "photo.credit": "الصورة: {name}",
+  "food.halal": "حلال",
+  "food.spicy": "حار",
+  "food.glutenfree": "خالٍ من الغلوتين",
+  "food.price": "السعر التقريبي: {amount} {cur} ({date}) – تحقق محليًا"
 }

@@ -19,7 +19,8 @@
     "check:store": "node scripts/check-store.mjs",
     "check:rtl": "node scripts/check-rtl.mjs dist",
     "check:translations": "node scripts/check-translations.mjs",
-    "check:links": "node scripts/check-links.mjs"
+    "check:links": "node scripts/check-links.mjs",
+    "check:admin": "node scripts/check-admin.mjs dist"
   },
   "devDependencies": {
     "@capacitor/android": "^8.6.3",

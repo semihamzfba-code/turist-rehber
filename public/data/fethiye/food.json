@@ -1,6 +1,7 @@
 [
   {
     "id": "alabalik",
+    "category": "main",
     "local": true,
     "vegetarian": false,
     "allergens": [
@@ -29,6 +30,7 @@
   },
   {
     "id": "fish-market",
+    "category": "main",
     "local": false,
     "vegetarian": false,
     "allergens": [
@@ -57,6 +59,7 @@
   },
   {
     "id": "village-breakfast",
+    "category": "breakfast",
     "local": true,
     "vegetarian": true,
     "allergens": [
@@ -87,6 +90,7 @@
   },
   {
     "id": "gozleme",
+    "category": "street",
     "local": false,
     "vegetarian": true,
     "allergens": [
@@ -112,6 +116,7 @@
   },
   {
     "id": "pine-honey",
+    "category": "other",
     "local": true,
     "vegetarian": true,
     "allergens": [],

@@ -526,5 +526,11 @@
   "events.share": "Поделиться",
   "events.copied": "Ссылка скопирована.",
   "events.official": "Официальная информация",
-  "events.tickets": "Билеты"
+  "events.tickets": "Билеты",
+  "photo.ai": "Иллюстративное изображение",
+  "photo.credit": "Фото: {name}",
+  "food.halal": "Халяль",
+  "food.spicy": "Острое",
+  "food.glutenfree": "Без глютена",
+  "food.price": "Примерная цена: {amount} {cur} ({date}) – уточняйте на месте"
 }

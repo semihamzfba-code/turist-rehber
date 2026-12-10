@@ -153,3 +153,10 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] 4. Etkinlik takvimi (Supabase + admin formu, .ics, 2 "örnek" kayıt, guncelleme-003.sql)
 - [x] 5. Yeni diller pl, uk, ar (RTL), nl (menü, sözlük, garsona göster, lazy yükleme)
 - [x] Faz sonu: build + test, Lighthouse, PR, main'e birleştirme
+
+## FAZ 14 – Admin: içerik ve fotoğraf yönetimi
+- [x] 14.1 SQL: `guncelleme-004.sql` (85 satır, tek dosya: fotoğraf tablosu + yeni/düzenlenmiş öğe tablosu + RLS)
+- [x] 14.2 Uygulama tarafı: içerik katmanı (önbellekli, çevrimdışı güvenli), galeri + alt yazı + kaynak/telif + "Temsili görsel" etiketi
+- [x] 14.3 Admin: fotoğraf yönetimi (şehir → tür → öğe, yükle, sırala, sil, varsayılanı gizle, açıklama, kaynak, "Kontrol edilecek" filtresi)
+- [x] 14.4 Admin: yeni yemek/içecek/yer ekleme, mevcut metni düzenleme, önizleme, varsayılana dön
+- [ ] 14.5 Testler, 360px/4 dil kontrolü, PR, main'e birleştirme

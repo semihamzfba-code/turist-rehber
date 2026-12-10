@@ -526,5 +526,11 @@
   "events.share": "Поділитися",
   "events.copied": "Посилання скопійовано.",
   "events.official": "Офіційна інформація",
-  "events.tickets": "Квитки"
+  "events.tickets": "Квитки",
+  "photo.ai": "Ілюстративне зображення",
+  "photo.credit": "Фото: {name}",
+  "food.halal": "Халяль",
+  "food.spicy": "Гостре",
+  "food.glutenfree": "Без глютену",
+  "food.price": "Орієнтовна ціна: {amount} {cur} ({date}) – уточніть на місці"
 }
