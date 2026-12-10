@@ -292,3 +292,6 @@ details.acc summary .ic{margin-inline-end:6px;color:var(--primary)}
 .checks{display:flex;flex-direction:column;gap:6px}
 .phone{max-width:360px;border:2px solid var(--primary);border-radius:18px;padding:10px;margin:12px 0;background:var(--bg)}
 .pv-lang{display:flex;gap:6px;align-items:center;margin-bottom:8px}
+.checks label.check{display:flex;flex-direction:row;align-items:center;gap:10px;min-height:44px;margin:0}
+.checks label.check input{width:22px;height:22px;flex:none;margin:0}
+.pv-lang .chip{white-space:nowrap;flex:none;min-width:48px;justify-content:center}
