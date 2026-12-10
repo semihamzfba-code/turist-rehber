@@ -11,6 +11,7 @@
 - Rota kapağı: rotanın kendi fotoğrafı → ilk durağın (yüklenmiş) fotoğrafı → yer tutucu.
 - **Rota fotoğraf kimliği:** rota kimlikleri şehirler arasında tekrarlandığından (`one-day` gibi) rota fotoğrafları `şehir-rotakimliği` (örn. `antalya-one-day`) ile saklanır. Yeni SQL gerekmedi (`icerik_fotograflari` zaten `yer` ve `rota` türünü destekliyor).
 - Testler: `npm test` 71/71, check-biz/flows/rtl/cities/food/admin/**places** (yeni, 4 dil, 360px)/offline/links OK; CI'ya `check-places` eklendi.
+- Yayın (PR #24, doğrulandı): https://semihamzfba-code.github.io/turist-rehber/ — `img/places/*` 404, `manifest.json` `places: []`, şehir kapakları 200, sw sürümü 2792e9b2a94a.
 - Boyut: `dist` 38224 KB → 33040 KB (**−5184 KB, ≈%13,6**); dosya sayısı 350 → 174.
 
 ## FAZ 16 – YEMEK VE İÇECEK BÖLÜMÜNÜN YENİLENMESİ (2026-12-10)
