@@ -21,6 +21,8 @@ jobs:
           npx playwright install --with-deps chromium
       - name: 360px layout test (built site)
         run: node scripts/check-mobile.mjs dist
+      - name: City management + removed cities test (mock database, 360px)
+        run: node scripts/check-cities.mjs dist
       - name: Offline test
         run: node scripts/check-offline.mjs
       - name: Broken link / image / installability scan (English; full run is local)

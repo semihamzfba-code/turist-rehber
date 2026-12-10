@@ -71,3 +71,12 @@ Veri **silmez**; tekrar çalıştırmak güvenlidir. Sıra: önce (henüz çalı
 3. İki tablo kurar: `icerik_fotograflari` (fotoğraf, açıklama, kaynak, izin durumu, sıra) ve `icerik_ogeleri` (panelden eklenen yeni yemek/içecek/yerler ve değiştirilen metinler). Herkes yalnızca yayındaki satırları okur; yazma yalnızca `ben_admin()` (yönetici) içindir. Fotoğraflar mevcut `isletme-fotograflari` kovasına yüklenir (yalnızca yönetici, en çok 5 MB).
 4. Panel: uygulamada Daha fazla → Üyelik → giriş → Yönetim → "İçerik ve fotoğraf".
 
+## 8d. Güncelleme 005 – Şehir yönetimi (tek dosya, 39 satır)
+1. Supabase → SQL Editor → New query.
+2. `supabase/guncelleme-005.sql` içeriğini yapıştır → Run ("Success" yazmalı). Tekrar çalıştırmak güvenlidir; veri silmez.
+3. `sehir_ayarlari` tablosunu kurar (şehir, yayında mı, sıra). Herkes okur (uygulama şehir listesini buradan alır); yazma yalnızca `ben_admin()` (yönetici) içindir (RLS). Tablo yoksa ya da internet yoksa uygulama son bilinen listeyi, o da yoksa uygulamayla gelen listeyi kullanır.
+4. Panel: Yönetim → "Şehirler": Yayında/Gizli anahtarı, ▲▼ ile sıra. Gizli şehrin içerikleri silinmez; tekrar yayına alınca geri gelir.
+
+## 8e. Pamukkale ve Fethiye kaldırıldı – kontrol sorgusu
+- `supabase/kontrol-sehir-kaldirma.sql` yalnızca OKUR (SELECT): bu iki şehre ait işletme, etkinlik, içerik, fotoğraf, puan ve favori kaydı kaldı mı gösterir. Hiçbir şeyi silmez; kayıt varsa uygulama onları zaten göstermez.
+

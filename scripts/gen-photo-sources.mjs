@@ -6,10 +6,10 @@ import path from 'node:path';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // Photos whose subject is doubtful (see ICERIK-LISTESI.md section D): permission status "kontrol" until a person has looked at them.
-export const CHECK = new Set(['places/boat-trip', 'places/house-of-virgin-mary', 'places/koprulu-canyon', 'places/izmir-kordon', 'places/kayakoy', 'places/bitez-gumbet', 'places/gumusluk',
-  'places/twelve-islands', 'places/kekova', 'places/temple-of-artemis', 'places/sultanahmet', 'places/asansor-konak', 'places/aspendos', 'places/lara', 'places/side', 'places/bodrum-town',
-  'places/olimpos', 'places/tunektepe', 'places/galata-tower', 'places/fethiye-harbour', 'places/denizli', 'places/saklikent-gorge', 'places/rose-valley',
-  'food/denizli-kebab', 'food/fish-market', 'food/village-breakfast', 'food/mandalina', 'food/ayran-tea', 'food/pine-honey', 'food/hibes', 'food/kumru', 'food/aegean-herbs', 'food/otlar', 'food/grilled-fish', 'food/orange-juice']);
+export const CHECK = new Set(['places/boat-trip', 'places/house-of-virgin-mary', 'places/koprulu-canyon', 'places/izmir-kordon', 'places/bitez-gumbet', 'places/gumusluk',
+  'places/kekova', 'places/temple-of-artemis', 'places/sultanahmet', 'places/asansor-konak', 'places/aspendos', 'places/lara', 'places/side', 'places/bodrum-town',
+  'places/olimpos', 'places/tunektepe', 'places/galata-tower', 'places/rose-valley',
+  'food/mandalina', 'food/ayran-tea', 'food/hibes', 'food/kumru', 'food/aegean-herbs', 'food/otlar', 'food/grilled-fish', 'food/orange-juice']);
 
 export function parse(md) {
   const out = {};

@@ -9,8 +9,9 @@ const CATS = [['konser', 'Konser'], ['festival', 'Festival'], ['spor', 'Spor'], 
 const LANGS = [['tr', 'Türkçe'], ['en', 'English'], ['de', 'Deutsch'], ['ru', 'Русский'], ['pl', 'Polski'], ['uk', 'Українська'], ['ar', 'العربية'], ['nl', 'Nederlands']];
 
 export async function list(el, { stale }, nav) {
-  const [rows, cities] = await Promise.all([rest('etkinlikler?select=id,ad,sehir,baslangic,bitis,kategori,aktif,ornek&order=baslangic.desc'), loadCities()]);
+  const [all, cities] = await Promise.all([rest('etkinlikler?select=id,ad,sehir,baslangic,bitis,kategori,aktif,ornek&order=baslangic.desc'), loadCities()]);
   if (stale()) return;
+  const rows = all === null ? null : all.filter((e) => cities.cities.some((c) => c.id === e.sehir)); // events of cities that are not listed are not shown
   if (rows === null) { el.innerHTML = `<h1>Yönetim</h1>${nav}<p class="note">Etkinlikler alınamadı (supabase/guncelleme-003.sql çalıştırıldı mı?).</p>`; return; }
   const today = new Date().toISOString().slice(0, 10);
   const cname = Object.fromEntries(cities.cities.map((c) => [c.id, c.name.tr]));
@@ -34,7 +35,7 @@ export async function edit(el, id, { stale }, nav) {
     const r = await rest(`etkinlikler?select=*&id=eq.${encodeURIComponent(id)}`);
     if (stale()) return;
     if (!r || !r[0]) { el.innerHTML = `<h1>Yönetim</h1>${nav}<p class="note">Etkinlik bulunamadı.</p>`; return; }
-    e = { ...e, ...r[0], saat: r[0].saat || '', mekan: r[0].mekan || '', resmi_link: r[0].resmi_link || '', bilet_link: r[0].bilet_link || '' };
+    e = { ...e, ...r[0], sehir: cities.cities.some((c) => c.id === r[0].sehir) ? r[0].sehir : cities.default, saat: r[0].saat || '', mekan: r[0].mekan || '', resmi_link: r[0].resmi_link || '', bilet_link: r[0].bilet_link || '' };
   }
   const isNew = !e.id;
   const $ = (s) => el.querySelector(s);

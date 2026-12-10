@@ -43,7 +43,8 @@ export async function hub(el, { stale }, nav) {
   const rows = await loadRows();
   if (stale()) return;
   const sources = getSources();
-  const own = rows ? rows.filter((r) => !r.varsayilan && r.izin === 'kontrol').length : 0;
+  const listed = new Set((await loadCities()).cities.map((c) => c.id));
+  const own = rows ? rows.filter((r) => !r.varsayilan && r.izin === 'kontrol' && (!r.sehir || listed.has(r.sehir))).length : 0;
   const check = Object.entries(sources).filter(([k, s]) => !/^cities\//.test(k) && s.i === 'kontrol').length + own;
   el.innerHTML = `${H('İçerik ve fotoğraf yönetimi', nav)}
     ${rows === null ? '<p class="note">Veritabanına ulaşılamadı: supabase/guncelleme-004.sql çalıştırıldı mı? (Fotoğraf ve metin kaydı için gerekli.)</p>' : ''}
@@ -59,7 +60,7 @@ async function picker(el, mode, [city, tur], { stale }, nav) {
   const base = `#/admin/${mode}`;
   const cities = await loadCities();
   if (stale()) return null;
-  if (!city) { el.innerHTML = `${crumb('#/admin/content', 'İçerik yönetimi')}${H('Şehir seçin', nav)}<div class="bigs">${cities.cities.map((c) => big(`${base}/${c.id}`, c.name.tr)).join('')}</div>`; return null; }
+  if (!city || !cities.cities.some((c) => c.id === city)) { el.innerHTML = `${crumb('#/admin/content', 'İçerik yönetimi')}${H('Şehir seçin', nav)}<div class="bigs">${cities.cities.map((c) => big(`${base}/${c.id}`, c.name.tr)).join('')}</div>`; return null; }
   const cname = cities.cities.find((c) => c.id === city)?.name.tr || city;
   if (!tur) {
     const tt = mode === 'texts' ? TURLER.filter((x) => x[0] !== 'rota') : TURLER;

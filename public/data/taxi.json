@@ -5,9 +5,7 @@
     "istanbul": "İstanbul taksi ücret tarifesi",
     "cappadocia": "Nevşehir taksi ücret tarifesi",
     "bodrum": "Bodrum taksi ücret tarifesi",
-    "fethiye": "Fethiye taksi ücret tarifesi",
-    "izmir": "İzmir taksi ücret tarifesi",
-    "pamukkale": "Denizli taksi ücret tarifesi"
+    "izmir": "İzmir taksi ücret tarifesi"
   },
   "tariffs": {}
 }

@@ -4,9 +4,9 @@ import { haversineKm } from './geo.js';
 
 const set = (s) => new Set(s.split(/\s+/).filter(Boolean));
 export const INDOOR = set('antalya-museum basilica-cistern grand-bazaar kemeralti hagia-sophia blue-mosque suleymaniye-mosque derinkuyu bodrum-castle topkapi-palace dolmabahce-palace');
-export const COOL = set('manavgat-waterfall koprulu-canyon upper-duden lower-duden kursunlu saklikent-gorge butterfly-valley ihlara-valley cleopatra-pool karahayit');
-export const SUNSET = set('hidirlik-tower konyaalti lara kaputas lower-duden kaleici kas tunektepe izmir-kordon galata-tower bosphorus-cruise oludeniz-beach uchisar-castle rose-valley gumusluk yalikavak cesme');
-export const EARLY = set('aspendos perge side manavgat-waterfall hagia-sophia topkapi-palace blue-mosque ephesus goreme-open-air-museum travertines hierapolis');
+export const COOL = set('manavgat-waterfall koprulu-canyon upper-duden lower-duden kursunlu ihlara-valley');
+export const SUNSET = set('hidirlik-tower konyaalti lara kaputas lower-duden kaleici kas tunektepe izmir-kordon galata-tower bosphorus-cruise uchisar-castle rose-valley gumusluk yalikavak cesme');
+export const EARLY = set('aspendos perge side manavgat-waterfall hagia-sophia topkapi-palace blue-mosque ephesus goreme-open-air-museum');
 export const HOT_TEMP = 32;
 
 const isIndoor = (p) => INDOOR.has(p.id) || p.category === 'museum';
