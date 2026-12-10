@@ -1,0 +1,102 @@
+[
+  {
+    "id": "airport",
+    "icon": "✈️",
+    "title": {
+      "tr": "Havalimanından Alanya'ya",
+      "en": "From the airport to Alanya",
+      "de": "Vom Flughafen nach Alanya",
+      "ru": "Из аэропорта в Аланью",
+      "pl": "Z lotniska do Alanyi",
+      "uk": "З аеропорту до Аланії",
+      "ar": "من المطار إلى ألانيا",
+      "nl": "Van de luchthaven naar Alanya"
+    },
+    "body": {
+      "tr": "İki havalimanı kullanılır: Gazipaşa-Alanya Havalimanı (GZP) Alanya merkezinin yaklaşık 40 km doğusundadır (kabaca 40–50 dakika); Antalya Havalimanı (AYT) yaklaşık 120–130 km batıdadır (kabaca 2 saat veya biraz fazlası). Seçenekler: özel veya paylaşımlı transfer (önceden rezerve edin, toplam fiyatı sorun), taksi (fiyatı önceden anlaşın), kiralık araç veya Antalya otogarından şehirlerarası otobüs. Mesafe, süre ve ücretler doğrulanmadı.",
+      "en": "Two airports serve Alanya: Gazipaşa-Alanya Airport (GZP) is about 40 km east of the centre (roughly 40–50 minutes), and Antalya Airport (AYT) is about 120–130 km to the west (roughly 2 hours or a bit more). Options: private or shared transfer (book in advance and ask for the total price), taxi (agree the price first), a rental car, or an intercity bus from Antalya bus station. Distances, times and fares are not verified.",
+      "de": "Alanya wird von zwei Flughäfen bedient: Gazipaşa-Alanya (GZP) liegt etwa 40 km östlich des Zentrums (ca. 40–50 Minuten), Antalya (AYT) etwa 120–130 km westlich (ca. 2 Stunden oder etwas mehr). Möglichkeiten: privater oder geteilter Transfer (vorab buchen, Gesamtpreis erfragen), Taxi (Preis vorher vereinbaren), Mietwagen oder Fernbus vom Busbahnhof Antalya. Entfernungen, Zeiten und Preise sind nicht geprüft.",
+      "ru": "Аланью обслуживают два аэропорта: Газипаша-Аланья (GZP) примерно в 40 км к востоку от центра (около 40–50 минут), а аэропорт Анталии (AYT) примерно в 120–130 км к западу (около 2 часов или чуть больше). Варианты: индивидуальный или групповой трансфер (бронируйте заранее и уточняйте итоговую цену), такси (цену согласуйте заранее), аренда авто или междугородний автобус с автовокзала Анталии. Расстояния, время и цены не проверены.",
+      "pl": "Alanyę obsługują dwa lotniska: Gazipaşa-Alanya (GZP) około 40 km na wschód od centrum (ok. 40–50 minut) oraz Antalya (AYT) około 120–130 km na zachód (ok. 2 godziny lub trochę więcej). Opcje: transfer prywatny lub wspólny (rezerwuj wcześniej i pytaj o cenę całkowitą), taksówka (cenę ustal wcześniej), wynajem auta lub autobus międzymiastowy z dworca w Antalyi. Odległości, czasy i ceny nie zostały sprawdzone.",
+      "uk": "Аланію обслуговують два аеропорти: Газіпаша-Аланія (GZP) приблизно за 40 км на схід від центру (близько 40–50 хвилин) і аеропорт Анталії (AYT) приблизно за 120–130 км на захід (близько 2 годин або трохи більше). Варіанти: індивідуальний чи груповий трансфер (бронюйте заздалегідь і уточнюйте загальну ціну), таксі (ціну погоджуйте наперед), оренда авто або міжміський автобус з автовокзалу Анталії. Відстані, час і ціни не перевірено.",
+      "ar": "يخدم ألانيا مطاران: مطار غازي باشا–ألانيا (GZP) على بعد نحو 40 كم شرق المركز (نحو 40–50 دقيقة)، ومطار أنطاليا (AYT) على بعد نحو 120–130 كم غربا (نحو ساعتين أو أكثر قليلا). الخيارات: نقل خاص أو مشترك (احجز مسبقا واسأل عن السعر الإجمالي)، تاكسي (اتفق على السعر أولا)، سيارة مستأجرة، أو حافلة بين المدن من محطة حافلات أنطاليا. لم تُتحقق المسافات والأزمنة والأسعار.",
+      "nl": "Alanya heeft twee luchthavens: Gazipaşa-Alanya (GZP) ligt ongeveer 40 km ten oosten van het centrum (circa 40–50 minuten) en Antalya (AYT) ongeveer 120–130 km ten westen (circa 2 uur of iets meer). Opties: privé- of gedeelde transfer (vooraf boeken en naar de totaalprijs vragen), taxi (prijs vooraf afspreken), huurauto of een intercitybus vanaf het busstation van Antalya. Afstanden, tijden en tarieven zijn niet gecontroleerd."
+    },
+    "verify": true
+  },
+  {
+    "id": "intercity",
+    "icon": "🚌",
+    "title": {
+      "tr": "Şehirlerarası otobüs",
+      "en": "Intercity bus",
+      "de": "Fernbus",
+      "ru": "Междугородний автобус",
+      "pl": "Autobus międzymiastowy",
+      "uk": "Міжміський автобус",
+      "ar": "الحافلة بين المدن",
+      "nl": "Intercitybus"
+    },
+    "body": {
+      "tr": "Alanya otogarından Antalya ve diğer şehirlere şehirlerarası otobüsler kalkar. Biletleri otogardan veya firmaların sitelerinden alabilirsiniz; Antalya–Alanya yolculuğu trafiğe göre genellikle birkaç saat sürer. Otogar şehir merkezinin dışındadır; merkeze dolmuş veya taksiyle gidilir. Sefer saatleri ve ücretler doğrulanmadı.",
+      "en": "Intercity buses to Antalya and other cities leave from the Alanya bus station. You can buy tickets at the station or on the operators' websites; the Antalya–Alanya trip usually takes a few hours depending on traffic. The bus station is outside the centre, so use a dolmuş or taxi to get into town. Timetables and fares are not verified.",
+      "de": "Vom Busbahnhof Alanya fahren Fernbusse nach Antalya und in andere Städte. Tickets gibt es am Busbahnhof oder auf den Websites der Unternehmen; die Fahrt Antalya–Alanya dauert je nach Verkehr meist einige Stunden. Der Busbahnhof liegt außerhalb des Zentrums, ins Zentrum geht es per Dolmuş oder Taxi. Fahrpläne und Preise nicht geprüft.",
+      "ru": "С автовокзала Аланьи отправляются междугородние автобусы в Анталию и другие города. Билеты можно купить на вокзале или на сайтах перевозчиков; поездка Анталия — Аланья обычно занимает несколько часов в зависимости от трафика. Автовокзал находится за пределами центра, в центр добирайтесь на долмуше или такси. Расписание и цены не проверены.",
+      "pl": "Z dworca autobusowego w Alanyi odjeżdżają autobusy międzymiastowe do Antalyi i innych miast. Bilety kupisz na dworcu lub na stronach przewoźników; podróż Antalya–Alanya trwa zwykle kilka godzin, zależnie od ruchu. Dworzec leży poza centrum, do centrum dojedziesz dolmuszem lub taksówką. Rozkłady i ceny nie zostały sprawdzone.",
+      "uk": "З автовокзалу Аланії відправляються міжміські автобуси до Анталії та інших міст. Квитки можна купити на вокзалі чи на сайтах перевізників; поїздка Анталія — Аланія зазвичай триває кілька годин залежно від трафіку. Автовокзал розташований поза центром, до центру добирайтеся долмушем або таксі. Розклад і ціни не перевірено.",
+      "ar": "تنطلق الحافلات بين المدن إلى أنطاليا ومدن أخرى من محطة حافلات ألانيا. يمكن شراء التذاكر من المحطة أو من مواقع الشركات؛ وتستغرق الرحلة بين أنطاليا وألانيا عادة بضع ساعات بحسب الازدحام. تقع المحطة خارج المركز فاستخدم الدولموش أو التاكسي للوصول إلى البلدة. لم تُتحقق الجداول والأسعار.",
+      "nl": "Vanaf het busstation van Alanya vertrekken intercitybussen naar Antalya en andere steden. Tickets koop je op het station of op de websites van de maatschappijen; de reis Antalya–Alanya duurt meestal enkele uren afhankelijk van het verkeer. Het busstation ligt buiten het centrum; ga per dolmuş of taxi de stad in. Dienstregelingen en tarieven niet gecontroleerd."
+    },
+    "verify": true
+  },
+  {
+    "id": "dolmus-bus",
+    "icon": "🚐",
+    "title": {
+      "tr": "Şehir içi dolmuş ve otobüs",
+      "en": "City dolmuş and bus",
+      "de": "Dolmuş und Stadtbus",
+      "ru": "Городской долмуш и автобус",
+      "pl": "Dolmusz i autobus miejski",
+      "uk": "Міський долмуш і автобус",
+      "ar": "الدولموش والحافلة داخل المدينة",
+      "nl": "Stads-dolmuş en bus"
+    },
+    "body": {
+      "tr": "Sahil boyunca dolmuşlar ve belediye otobüsleri çalışır; hat güzergâhı genellikle ön camda yazılıdır. İnmek istediğinizde şoföre seslenin veya zili kullanın. Ödeme biçimi (nakit veya kart) ve ücretler değişebilir; hat ve saatleri yerinde sorun. Yaz akşamlarında araçlar kalabalık olabilir.",
+      "en": "Dolmuş minibuses and municipal buses run along the coast; the route is usually written on the windscreen. Call out to the driver or use the bell when you want to get off. Payment (cash or card) and fares can change; ask locally about lines and times. Vehicles can be crowded on summer evenings.",
+      "de": "Dolmuş-Minibusse und städtische Busse verkehren entlang der Küste; die Route steht meist an der Windschutzscheibe. Rufen Sie dem Fahrer zu oder nutzen Sie die Klingel, wenn Sie aussteigen möchten. Zahlungsart (bar oder Karte) und Preise können sich ändern; fragen Sie vor Ort nach Linien und Zeiten. An Sommerabenden können die Fahrzeuge voll sein.",
+      "ru": "Вдоль побережья ходят долмуши (маршрутки) и городские автобусы; маршрут обычно написан на лобовом стекле. Чтобы выйти, скажите водителю или нажмите звонок. Способ оплаты (наличные или карта) и тарифы могут меняться; линии и расписание уточняйте на месте. В летние вечера транспорт может быть переполнен.",
+      "pl": "Wzdłuż wybrzeża kursują dolmusze (minibusy) i autobusy miejskie; trasa jest zwykle wypisana na przedniej szybie. Aby wysiąść, zawołaj do kierowcy lub użyj dzwonka. Sposób płatności (gotówka lub karta) i ceny mogą się zmieniać; o linie i godziny pytaj na miejscu. W letnie wieczory pojazdy bywają zatłoczone.",
+      "uk": "Уздовж узбережжя ходять долмуші (маршрутки) й міські автобуси; маршрут зазвичай написаний на лобовому склі. Щоб вийти, скажіть водієві або натисніть дзвінок. Спосіб оплати (готівка чи картка) і тарифи можуть змінюватися; лінії та розклад уточнюйте на місці. Літніми вечорами транспорт може бути переповнений.",
+      "ar": "تعمل الدولموش (الحافلات الصغيرة) وحافلات البلدية على طول الساحل؛ ويُكتب المسار عادة على الزجاج الأمامي. نادِ السائق أو استخدم الجرس عند رغبتك بالنزول. قد تتغير طريقة الدفع (نقدا أو بطاقة) والأجرة؛ اسأل محليا عن الخطوط والمواعيد. قد تزدحم المركبات في أمسيات الصيف.",
+      "nl": "Dolmuş-minibusjes en stadsbussen rijden langs de kust; de route staat meestal op de voorruit. Roep de chauffeur of gebruik de bel als je wilt uitstappen. Betaalwijze (contant of kaart) en tarieven kunnen veranderen; vraag ter plaatse naar lijnen en tijden. In de zomeravonden kunnen de voertuigen vol zijn."
+    },
+    "verify": true
+  },
+  {
+    "id": "taxi",
+    "icon": "🚕",
+    "title": {
+      "tr": "Taksi",
+      "en": "Taxi",
+      "de": "Taxi",
+      "ru": "Такси",
+      "pl": "Taksówka",
+      "uk": "Таксі",
+      "ar": "التاكسي",
+      "nl": "Taxi"
+    },
+    "body": {
+      "tr": "Taksilerde taksimetre kullanılmasını isteyin; kısa mesafede başlangıç ücreti ve kilometre ücreti uygulanır. Uzun mesafede (havalimanı, Dim, Sapadere gibi) bineceğiniz yerde toplam fiyatı önceden anlaşın. Kesin tarife ve ücretler için resmî tarifeye bakın; ücretler doğrulanmadı.",
+      "en": "Ask the taxi to use the meter; on short trips a starting fare and a per-kilometre fare apply. For long trips (airport, Dim, Sapadere and similar) agree the total price before you get in. For exact tariffs check the official tariff; fares are not verified.",
+      "de": "Bitten Sie den Taxifahrer, das Taxameter zu benutzen; bei kurzen Fahrten gelten Grundpreis und Kilometerpreis. Vereinbaren Sie bei langen Fahrten (Flughafen, Dim, Sapadere u. Ä.) vor dem Einsteigen den Gesamtpreis. Genaue Tarife finden Sie im offiziellen Tarif; die Preise sind nicht geprüft.",
+      "ru": "Просите водителя включить счётчик; на коротких поездках действуют стоимость посадки и тариф за километр. Для дальних поездок (аэропорт, Дим, Сападере и т. п.) договаривайтесь об итоговой цене до посадки. Точные тарифы смотрите в официальном тарифе; цены не проверены.",
+      "pl": "Poproś kierowcę o włączenie taksometru; na krótkich trasach obowiązuje opłata początkowa i stawka za kilometr. Na dłuższe trasy (lotnisko, Dim, Sapadere itp.) ustal cenę całkowitą przed wsiadaniem. Dokładne taryfy sprawdź w oficjalnej taryfie; ceny nie zostały sprawdzone.",
+      "uk": "Просіть водія увімкнути лічильник; на коротких поїздках діють вартість посадки й тариф за кілометр. Для далеких поїздок (аеропорт, Дім, Сападере тощо) домовляйтеся про загальну ціну до посадки. Точні тарифи дивіться в офіційному тарифі; ціни не перевірено.",
+      "ar": "اطلب من السائق تشغيل العداد؛ وفي الرحلات القصيرة تُطبَّق أجرة فتح العداد وأجرة الكيلومتر. وفي الرحلات الطويلة (المطار وديم وسابادري ونحوها) اتفق على السعر الإجمالي قبل الركوب. للتعرفة الدقيقة راجع التعرفة الرسمية؛ لم تُتحقق الأسعار.",
+      "nl": "Vraag de chauffeur de meter aan te zetten; bij korte ritten gelden een starttarief en een kilometertarief. Spreek bij lange ritten (luchthaven, Dim, Sapadere en dergelijke) de totaalprijs af voordat je instapt. Raadpleeg voor exacte tarieven het officiële tarief; prijzen zijn niet gecontroleerd."
+    },
+    "verify": true
+  }
+]

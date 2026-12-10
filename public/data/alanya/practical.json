@@ -1,0 +1,152 @@
+[
+  {
+    "id": "money",
+    "icon": "₺",
+    "title": {
+      "tr": "Para ve döviz bozdurma",
+      "en": "Money and currency exchange",
+      "de": "Geld und Geldwechsel",
+      "ru": "Деньги и обмен валюты",
+      "pl": "Pieniądze i wymiana walut",
+      "uk": "Гроші та обмін валют",
+      "ar": "المال وصرف العملات",
+      "nl": "Geld en wisselen"
+    },
+    "body": {
+      "tr": "Para birimi Türk lirasıdır (₺). Döviz için lisanslı döviz bürolarını veya bankaları kullanın, yerde ve sokakta değiştirmeyin. Kurları ve komisyonu birkaç yerde karşılaştırın, işlem fişini saklayın. Kartlar yaygın olarak kabul edilir; küçük işletmeler ve pazarlar için biraz nakit bulundurun. Bankamatiklerde kur dönüşümünü kabul etmeden önce lira ile ödemeyi seçmek genellikle daha elverişlidir.",
+      "en": "The currency is the Turkish lira (₺). Change money at licensed exchange offices or banks, not on the street. Compare rates and commission in a few places and keep the receipt. Cards are widely accepted; carry some cash for small businesses and markets. At ATMs it is usually cheaper to choose to pay in lira instead of accepting the machine's own conversion.",
+      "de": "Die Währung ist die Türkische Lira (₺). Tauschen Sie Geld in lizenzierten Wechselstuben oder Banken, nicht auf der Straße. Vergleichen Sie Kurse und Provision an mehreren Stellen und behalten Sie den Beleg. Karten werden weitgehend akzeptiert; für kleine Läden und Märkte etwas Bargeld mitnehmen. An Geldautomaten ist es meist günstiger, in Lira abzurechnen statt die automatische Umrechnung zu akzeptieren.",
+      "ru": "Валюта — турецкая лира (₺). Меняйте деньги в лицензированных обменных пунктах или банках, а не на улице. Сравните курсы и комиссию в нескольких местах и сохраните чек. Карты принимают широко; для мелких заведений и рынков держите немного наличных. В банкоматах обычно выгоднее выбрать оплату в лирах, а не соглашаться на конвертацию банкомата.",
+      "pl": "Walutą jest lira turecka (₺). Wymieniaj pieniądze w licencjonowanych kantorach lub bankach, nie na ulicy. Porównaj kursy i prowizję w kilku miejscach i zachowaj potwierdzenie. Karty są szeroko akceptowane; na drobne zakupy i targi miej trochę gotówki. W bankomatach zwykle taniej jest wybrać rozliczenie w lirach, niż zgodzić się na przewalutowanie bankomatu.",
+      "uk": "Валюта — турецька ліра (₺). Міняйте гроші в ліцензованих обмінних пунктах або банках, а не на вулиці. Порівняйте курси й комісію в кількох місцях і збережіть чек. Картки приймають широко; для дрібних закладів і ринків майте трохи готівки. У банкоматах зазвичай вигідніше обрати оплату в лірах, а не погоджуватися на конвертацію банкомата.",
+      "ar": "العملة هي الليرة التركية (₺). غيّر المال في مكاتب الصرافة المرخّصة أو البنوك لا في الشارع. قارن الأسعار والعمولة في أكثر من مكان واحتفظ بالإيصال. البطاقات مقبولة على نطاق واسع؛ احمل بعض النقد للمحال الصغيرة والأسواق. في أجهزة الصراف غالبا ما يكون أرخص اختيار الدفع بالليرة بدل قبول تحويل الجهاز.",
+      "nl": "De munteenheid is de Turkse lira (₺). Wissel geld bij erkende wisselkantoren of banken, niet op straat. Vergelijk koersen en commissie op meerdere plekken en bewaar de bon. Kaarten worden breed geaccepteerd; neem wat contant geld mee voor kleine zaken en markten. Bij geldautomaten is het meestal goedkoper om in lira af te rekenen dan de eigen omrekening van de automaat te accepteren."
+    },
+    "verify": false
+  },
+  {
+    "id": "markets",
+    "icon": "🛒",
+    "title": {
+      "tr": "Semt pazarları",
+      "en": "Neighbourhood markets",
+      "de": "Wochenmärkte",
+      "ru": "Районные рынки",
+      "pl": "Targi osiedlowe",
+      "uk": "Районні ринки",
+      "ar": "أسواق الأحياء",
+      "nl": "Wijkmarkten"
+    },
+    "body": {
+      "tr": "Alanya'da semt pazarları haftanın farklı günlerinde kurulur; taze meyve, sebze, baharat ve yöresel ürünler satılır. Hangi mahallede hangi gün kurulduğu bu uygulamada doğrulanmadı: otelinizin resepsiyonuna veya yerel halka sorun. Pazarlık genelde beklenir, ama etiketli fiyatlarda gerek yoktur.",
+      "en": "Neighbourhood markets in Alanya are held on different days of the week and sell fresh fruit, vegetables, spices and local products. Which day each neighbourhood has its market is not verified here: ask at your hotel reception or a local. Some bargaining is usually expected, but not on labelled prices.",
+      "de": "Wochenmärkte in Alanya finden an unterschiedlichen Wochentagen statt und verkaufen frisches Obst, Gemüse, Gewürze und regionale Produkte. Welcher Stadtteil an welchem Tag Markt hat, ist hier nicht geprüft: fragen Sie an der Hotelrezeption oder Einheimische. Etwas Handeln wird meist erwartet, bei ausgezeichneten Preisen aber nicht.",
+      "ru": "Районные рынки в Аланье работают в разные дни недели и торгуют свежими фруктами, овощами, специями и местными продуктами. В какой день работает рынок в каждом районе, здесь не проверено: спросите на ресепшене отеля или у местных. Обычно принято немного торговаться, но не при ценниках.",
+      "pl": "Targi osiedlowe w Alanyi odbywają się w różne dni tygodnia i sprzedaje się na nich świeże owoce, warzywa, przyprawy i lokalne produkty. W jakim dniu odbywa się targ w danej dzielnicy, nie sprawdzono: zapytaj w recepcji hotelu lub miejscowych. Zwykle oczekuje się lekkiego targowania, ale nie przy cenach z metką.",
+      "uk": "Районні ринки в Аланії працюють у різні дні тижня й торгують свіжими фруктами, овочами, спеціями та місцевими продуктами. У який день працює ринок у кожному районі, тут не перевірено: запитайте на рецепції готелю чи в місцевих. Зазвичай прийнято трохи торгуватися, але не за цінників.",
+      "ar": "تُقام أسواق الأحياء في ألانيا في أيام مختلفة من الأسبوع وتبيع الفواكه والخضار الطازجة والتوابل والمنتجات المحلية. لم يُتحقق هنا من يوم سوق كل حيّ: اسأل في استقبال الفندق أو السكان المحليين. يُتوقع عادة بعض المساومة لكن ليس على الأسعار المعلنة.",
+      "nl": "Wijkmarkten in Alanya worden op verschillende dagen van de week gehouden en verkopen vers fruit, groente, kruiden en lokale producten. Welke dag elke wijk markt heeft, is hier niet gecontroleerd: vraag het bij de hotelreceptie of aan een local. Een beetje afdingen wordt meestal verwacht, maar niet bij prijzen met label."
+    },
+    "verify": true
+  },
+  {
+    "id": "shopping",
+    "icon": "🛍️",
+    "title": {
+      "tr": "Alışveriş",
+      "en": "Shopping",
+      "de": "Einkaufen",
+      "ru": "Покупки",
+      "pl": "Zakupy",
+      "uk": "Покупки",
+      "ar": "التسوق",
+      "nl": "Winkelen"
+    },
+    "body": {
+      "tr": "Merkezde çarşı ve Atatürk Bulvarı çevresinde mağazalar, hediyelik eşya dükkânları ve kafeler bulunur; liman ve kale yolunda da küçük dükkânlar vardır. Markalı ürünlerde sahte ürün riskine karşı güvenilir mağazaları tercih edin; tekstil, deri ve halıda kaliteyi ve kumaşı kendiniz kontrol edin.",
+      "en": "In the centre, the bazaar and the area around Atatürk Boulevard have shops, souvenir stores and cafés, and there are small shops along the harbour and the road to the castle. For branded goods prefer reliable stores because of the risk of fakes; check quality and fabric yourself for textiles, leather and carpets.",
+      "de": "Im Zentrum gibt es rund um den Basar und den Atatürk-Boulevard Geschäfte, Souvenirläden und Cafés; auch am Hafen und auf dem Weg zur Burg gibt es kleine Läden. Bei Markenware sollten Sie wegen gefälschter Produkte zuverlässige Geschäfte bevorzugen; prüfen Sie bei Textilien, Leder und Teppichen Qualität und Material selbst.",
+      "ru": "В центре вокруг базара и бульвара Ататюрка расположены магазины, сувенирные лавки и кафе, небольшие лавки есть также у гавани и по дороге к крепости. Для брендовых товаров из-за риска подделок выбирайте надёжные магазины; качество и ткань одежды, кожи и ковров проверяйте сами.",
+      "pl": "W centrum wokół bazaru i bulwaru Atatürka są sklepy, sklepy z pamiątkami i kawiarnie, a małe sklepiki także przy porcie i na drodze do zamku. Przy markowych towarach wybieraj wiarygodne sklepy z powodu ryzyka podróbek; jakość i materiał tekstyliów, skóry i dywanów sprawdzaj sam.",
+      "uk": "У центрі довкола базару й бульвару Ататюрка розташовані магазини, сувенірні крамниці й кафе, а невеликі крамнички є також біля гавані й дорогою до фортеці. Для брендових товарів через ризик підробок обирайте надійні магазини; якість і тканину одягу, шкіри та килимів перевіряйте самі.",
+      "ar": "في المركز حول البازار وشارع أتاتورك متاجر ومحال هدايا ومقاهٍ، وتوجد محال صغيرة عند الميناء وعلى طريق القلعة. للسلع ذات العلامات التجارية فضّل المتاجر الموثوقة بسبب خطر التقليد؛ وافحص جودة وقماش المنسوجات والجلود والسجاد بنفسك.",
+      "nl": "In het centrum rond de bazaar en de Atatürk-boulevard zijn winkels, souvenirwinkels en cafés, en ook langs de haven en de weg naar het kasteel zijn kleine winkeltjes. Kies voor merkartikelen betrouwbare winkels vanwege namaakrisico; controleer kwaliteit en stof van textiel, leer en tapijten zelf."
+    },
+    "verify": false
+  },
+  {
+    "id": "scams",
+    "icon": "⚠️",
+    "title": {
+      "tr": "Turist tuzakları ve pazarlık",
+      "en": "Tourist traps and bargaining",
+      "de": "Touristenfallen und Handeln",
+      "ru": "Туристические ловушки и торг",
+      "pl": "Pułapki na turystów i targowanie",
+      "uk": "Туристичні пастки й торг",
+      "ar": "فخاخ السياح والمساومة",
+      "nl": "Toeristenvallen en afdingen"
+    },
+    "body": {
+      "tr": "Sizi sokaktan çağıran davetçiler, ‘bedava’ içki veya tur teklifleri, fiyatı olmayan menüler ve komisyonlu ‘fabrika’ gezileri sık görülen tuzaklardır. Oturmadan önce fiyatı sorun, menüde fiyat arayın, hesabı kalem kalem kontrol edin. Tur ve taksi için toplam fiyatı ve neyin dahil olduğunu baştan netleştirin. Pazarlıkta nazik ve sakin olun; etiketli fiyatlı yerlerde pazarlık yapılmaz.",
+      "en": "Common traps are touts calling you off the street, ‘free’ drinks or tour offers, menus without prices and commission-driven ‘factory’ visits. Ask the price before you sit, look for prices on the menu and check the bill line by line. For tours and taxis fix the total price and what is included from the start. Bargain politely and calmly; places with labelled prices do not bargain.",
+      "de": "Häufige Fallen sind Anwerber auf der Straße, „kostenlose“ Getränke- oder Tourangebote, Speisekarten ohne Preise und provisionsgetriebene „Fabrik“-Besuche. Fragen Sie vor dem Hinsetzen nach dem Preis, suchen Sie Preise auf der Karte und prüfen Sie die Rechnung Posten für Posten. Legen Sie bei Touren und Taxis Gesamtpreis und Leistungen von Anfang an fest. Handeln Sie höflich und ruhig; wo Preise ausgezeichnet sind, wird nicht gehandelt.",
+      "ru": "Частые ловушки — зазывалы на улице, «бесплатные» напитки или туры, меню без цен и «фабричные» поездки с комиссией. Спрашивайте цену до того, как сесть, ищите цены в меню и проверяйте счёт по строчкам. Для туров и такси сразу договаривайтесь об итоговой цене и о том, что в неё входит. Торгуйтесь вежливо и спокойно; там, где указаны цены, не торгуются.",
+      "pl": "Typowe pułapki to naganiacze na ulicy, „darmowe” drinki lub wycieczki, menu bez cen i „fabryczne” wizyty nastawione na prowizję. Pytaj o cenę, zanim usiądziesz, szukaj cen w menu i sprawdzaj rachunek pozycja po pozycji. Przy wycieczkach i taksówkach ustal od początku cenę całkowitą i zakres. Targuj się uprzejmie i spokojnie; tam, gdzie są ceny z metką, się nie targuje.",
+      "uk": "Типові пастки — зазивали на вулиці, «безкоштовні» напої чи тури, меню без цін і «фабричні» поїздки з комісією. Запитуйте ціну, перш ніж сісти, шукайте ціни в меню й перевіряйте рахунок за пунктами. Для турів і таксі одразу домовляйтеся про загальну ціну й що в неї входить. Торгуйтеся ввічливо й спокійно; де вказані ціни, не торгуються.",
+      "ar": "من الفخاخ الشائعة المنادون في الشارع وعروض المشروبات أو الجولات «المجانية» وقوائم الطعام بلا أسعار وزيارات «المصانع» بدافع العمولة. اسأل عن السعر قبل الجلوس وابحث عنه في القائمة وراجع الفاتورة بندا بندا. حدّد للجولات والتاكسي السعر الإجمالي وما يشمله من البداية. ساوم بأدب وهدوء؛ ولا مساومة حيث الأسعار معلنة.",
+      "nl": "Veelvoorkomende vallen zijn ronselaars op straat, ‘gratis’ drankjes of tourtjes, menu's zonder prijzen en op commissie gerichte ‘fabrieks’bezoeken. Vraag de prijs voordat je gaat zitten, zoek prijzen op de kaart en controleer de rekening post voor post. Spreek voor tours en taxi's vanaf het begin de totaalprijs en de inhoud af. Dingt beleefd en rustig af; waar prijzen zijn aangegeven, wordt niet onderhandeld."
+    },
+    "verify": false
+  },
+  {
+    "id": "flags-sun",
+    "icon": "🚩",
+    "title": {
+      "tr": "Plaj bayrakları ve güneş",
+      "en": "Beach flags and sun",
+      "de": "Strandflaggen und Sonne",
+      "ru": "Пляжные флаги и солнце",
+      "pl": "Flagi plażowe i słońce",
+      "uk": "Пляжні прапори й сонце",
+      "ar": "أعلام الشاطئ والشمس",
+      "nl": "Strandvlaggen en zon"
+    },
+    "body": {
+      "tr": "Yeşil bayrak genelde güvenli, sarı bayrak dikkat ve zayıf yüzücüler için risk, kırmızı bayrak yüzmenin yasak olduğunu gösterir; kırmızıyken denize girmeyin. Yaz aylarında güneş 11–16 arasında çok güçlüdür: yüksek faktörlü krem, şapka, gözlük ve bol su kullanın, çocukları gölgede tutun. Deniz kestanesi ve denizanası için su ayakkabısı işe yarar.",
+      "en": "A green flag usually means safe, yellow means caution and a risk for weak swimmers, and red means swimming is forbidden: do not enter the water under a red flag. In summer the sun is very strong between 11 and 16: use high-factor sunscreen, a hat, sunglasses and plenty of water, and keep children in the shade. Water shoes help against sea urchins and jellyfish.",
+      "de": "Grün bedeutet meist sicher, Gelb Vorsicht und Risiko für schwache Schwimmer, Rot Badeverbot: Gehen Sie bei roter Flagge nicht ins Wasser. Im Sommer ist die Sonne zwischen 11 und 16 Uhr sehr stark: Sonnencreme mit hohem Lichtschutzfaktor, Hut, Sonnenbrille und viel Wasser; Kinder im Schatten halten. Badeschuhe helfen gegen Seeigel und Quallen.",
+      "ru": "Зелёный флаг обычно означает безопасно, жёлтый — осторожность и риск для слабых пловцов, красный — купание запрещено: при красном флаге в воду не заходите. Летом солнце очень сильное с 11 до 16: используйте крем с высоким фактором, шляпу, очки и много воды, держите детей в тени. Аквашузы помогают от морских ежей и медуз.",
+      "pl": "Zielona flaga zwykle oznacza bezpiecznie, żółta ostrożność i ryzyko dla słabych pływaków, czerwona zakaz kąpieli: przy czerwonej fladze nie wchodź do wody. Latem słońce jest bardzo silne między 11 a 16: używaj kremu z wysokim filtrem, kapelusza, okularów i dużo wody, dzieci trzymaj w cieniu. Buty do wody pomagają przy jeżowcach i meduzach.",
+      "uk": "Зелений прапор зазвичай означає безпечно, жовтий — обережність і ризик для слабких плавців, червоний — купання заборонене: за червоного прапора у воду не заходьте. Влітку сонце дуже сильне з 11 до 16: використовуйте крем із високим фактором, капелюх, окуляри й багато води, тримайте дітей у тіні. Аквашузи допомагають від морських їжаків і медуз.",
+      "ar": "العلم الأخضر يعني عادة آمن، والأصفر الحذر وخطر على ضعاف السباحة، والأحمر منع السباحة: لا تدخل الماء تحت العلم الأحمر. في الصيف تكون الشمس قوية جدا بين 11 و16: استخدم واقي شمس عالي الحماية وقبعة ونظارة وماء كثيرا وأبقِ الأطفال في الظل. تفيد الأحذية المائية ضد قنافذ البحر وقناديله.",
+      "nl": "Groen betekent meestal veilig, geel voorzichtigheid en risico voor zwakke zwemmers, rood zwemverbod: ga bij een rode vlag niet het water in. In de zomer is de zon tussen 11 en 16 uur erg sterk: gebruik zonnebrand met hoge factor, een hoed, zonnebril en veel water en houd kinderen in de schaduw. Waterschoenen helpen tegen zee-egels en kwallen."
+    },
+    "verify": false
+  },
+  {
+    "id": "emergency-112",
+    "icon": "🆘",
+    "title": {
+      "tr": "Acil durum: 112",
+      "en": "Emergency: 112",
+      "de": "Notfall: 112",
+      "ru": "Экстренный вызов: 112",
+      "pl": "Nagły wypadek: 112",
+      "uk": "Екстрений виклик: 112",
+      "ar": "الطوارئ: 112",
+      "nl": "Noodgeval: 112"
+    },
+    "body": {
+      "tr": "Türkiye'de tek acil çağrı numarası 112'dir; ambulans, polis, itfaiye ve jandarma için aranır. Nerede olduğunuzu ve ne olduğunu söyleyin. Alanya'ya özel sağlık rehberi ve hastanelere yol tarifi için Acil Durum ekranındaki Sağlık düğmesine bakın.",
+      "en": "The single emergency number in Türkiye is 112; call it for an ambulance, police, fire brigade and gendarmerie. Say where you are and what has happened. For the Alanya health guide and directions to hospitals, use the Health button on the Emergency screen.",
+      "de": "Die einheitliche Notrufnummer in der Türkei ist 112; sie gilt für Krankenwagen, Polizei, Feuerwehr und Gendarmerie. Sagen Sie, wo Sie sind und was passiert ist. Den Gesundheitsratgeber für Alanya und Wegbeschreibungen zu Krankenhäusern finden Sie über die Schaltfläche Gesundheit im Notfall-Bildschirm.",
+      "ru": "Единый номер экстренной помощи в Турции — 112; он действует для скорой, полиции, пожарных и жандармерии. Назовите, где вы находитесь и что случилось. Медицинский справочник по Аланье и маршруты к больницам — на кнопке «Здоровье» на экране экстренной помощи.",
+      "pl": "Jedynym numerem alarmowym w Turcji jest 112; dzwoni się pod niego po pogotowie, policję, straż pożarną i żandarmerię. Powiedz, gdzie jesteś i co się stało. Poradnik zdrowotny dla Alanyi i trasy do szpitali znajdziesz pod przyciskiem Zdrowie na ekranie alarmowym.",
+      "uk": "Єдиний номер екстреної допомоги в Туреччині — 112; він діє для швидкої, поліції, пожежників і жандармерії. Назвіть, де ви перебуваєте й що сталося. Медичний довідник по Аланії та маршрути до лікарень — на кнопці «Здоров'я» на екрані екстреної допомоги.",
+      "ar": "رقم الطوارئ الموحد في تركيا هو 112؛ يُطلب للإسعاف والشرطة والإطفاء والدرك. قل أين أنت وماذا حدث. للاطلاع على دليل الصحة الخاص بألانيا وطرق الوصول إلى المستشفيات استخدم زر الصحة في شاشة الطوارئ.",
+      "nl": "Het enige alarmnummer in Turkije is 112; bel het voor ambulance, politie, brandweer en gendarmerie. Zeg waar je bent en wat er is gebeurd. Voor de gezondheidsgids van Alanya en routes naar ziekenhuizen gebruik je de knop Gezondheid op het noodscherm."
+    },
+    "verify": false
+  }
+]

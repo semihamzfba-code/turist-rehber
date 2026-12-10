@@ -1,0 +1,332 @@
+{
+  "disclaimer": {
+    "en": "Typical ranges from general climate knowledge, not forecasts or official statistics. Check the forecast before you travel.",
+    "de": "Typische Spannen aus allgemeinem Klimawissen, keine Vorhersage und keine amtliche Statistik. Prüfen Sie vor der Reise die Wettervorhersage.",
+    "ru": "Типичные диапазоны по общим климатическим сведениям, а не прогноз и не официальная статистика. Перед поездкой посмотрите прогноз погоды.",
+    "tr": "Genel iklim bilgisine dayanan tipik aralıklardır; tahmin veya resmî istatistik değildir. Yolculuktan önce hava tahminine bakın.",
+    "pl": "Typowe zakresy wynikają z ogólnej wiedzy o klimacie, a nie z prognoz ani oficjalnych statystyk. Przed podróżą sprawdź prognozę pogody.",
+    "uk": "Типові діапазони — із загальних знань про клімат, а не прогнози чи офіційна статистика. Перед поїздкою перевірте прогноз погоди.",
+    "ar": "النطاقات المعتادة مستمدة من معرفة عامة بالمناخ وليست توقعات أو إحصاءات رسمية. تحقق من توقعات الطقس قبل السفر.",
+    "nl": "Typische bereiken komen uit algemene klimaatkennis, niet uit voorspellingen of officiële statistieken. Controleer de weersverwachting voordat je reist."
+  },
+  "profiles": {
+    "winter": {
+      "title": {
+        "en": "Winter",
+        "de": "Winter",
+        "ru": "Зима",
+        "tr": "Kış",
+        "pl": "Zima",
+        "uk": "Зима",
+        "ar": "الشتاء",
+        "nl": "Winter"
+      },
+      "expect": {
+        "en": "Mild but the wettest time of year. Sunny spells are common, nights are cool, and snow can fall on the nearby mountains. The sea is too cold for most people. Ancient sites are comfortable and quiet.",
+        "de": "Mild, aber die regenreichste Zeit des Jahres. Sonnige Abschnitte sind häufig, die Nächte sind kühl und in den nahen Bergen kann Schnee fallen. Das Meer ist für die meisten zu kalt. Antike Stätten sind angenehm und ruhig.",
+        "ru": "Мягко, но это самое дождливое время года. Часто бывает солнечно, ночи прохладные, а в близлежащих горах может выпасть снег. Море для большинства слишком холодное. Античные памятники комфортны и малолюдны.",
+        "tr": "Ilıman ama yılın en yağışlı dönemi. Güneşli aralar sık görülür, geceler serindir ve yakındaki dağlara kar yağabilir. Deniz çoğu kişi için fazla soğuktur. Antik alanlar rahat ve sakindir.",
+        "pl": "Łagodna, ale najbardziej deszczowa pora roku. Częste są słoneczne przerwy, noce są chłodne, a w pobliskich górach może padać śnieg. Morze jest dla większości zbyt zimne. Starożytne stanowiska są komfortowe i spokojne.",
+        "uk": "М'яка, але найвологіша пора року. Часті сонячні проміжки, ночі прохолодні, а в сусідніх горах може випасти сніг. Море для більшості надто холодне. Античні пам'ятки комфортні й тихі.",
+        "ar": "معتدل لكنه أكثر فصول السنة مطرا. فترات الشمس شائعة والليالي باردة وقد يتساقط الثلج على الجبال القريبة. البحر بارد جدا لمعظم الناس. المواقع الأثرية مريحة وهادئة.",
+        "nl": "Mild maar de natste tijd van het jaar. Zonnige perioden zijn gewoon, de nachten zijn koel en op de nabijgelegen bergen kan sneeuw vallen. De zee is voor de meesten te koud. Antieke sites zijn aangenaam en rustig."
+      },
+      "wear": {
+        "en": "Layers, a light jacket and a waterproof layer or umbrella. Closed shoes with grip.",
+        "de": "Mehrere Schichten, leichte Jacke und wasserdichte Schicht oder Schirm. Geschlossene Schuhe mit Profil.",
+        "ru": "Одежда в несколько слоёв, лёгкая куртка и непромокаемый слой или зонт. Закрытая обувь с протектором.",
+        "tr": "Katmanlı giyim, ince mont ve yağmurluk ya da şemsiye. Tabanı tutuşlu kapalı ayakkabı.",
+        "pl": "Warstwy ubrań, lekka kurtka i warstwa przeciwdeszczowa lub parasol. Zamknięte buty z dobrą przyczepnością.",
+        "uk": "Багатошаровий одяг, легка куртка та дощовик чи парасоля. Закрите взуття з добрим зчепленням.",
+        "ar": "طبقات من الملابس وسترة خفيفة وطبقة واقية من المطر أو مظلة. أحذية مغلقة بقبضة جيدة.",
+        "nl": "Lagen kleding, een lichte jas en een regenjas of paraplu. Gesloten schoenen met grip."
+      }
+    },
+    "spring": {
+      "title": {
+        "en": "Spring",
+        "de": "Frühling",
+        "ru": "Весна",
+        "tr": "İlkbahar",
+        "pl": "Wiosna",
+        "uk": "Весна",
+        "ar": "الربيع",
+        "nl": "Lente"
+      },
+      "expect": {
+        "en": "Warming up and green, with showers becoming rare by May. Excellent for sightseeing and hiking. The sea is still cool in March and April and starts to be inviting in May.",
+        "de": "Es wird wärmer und grün, Schauer werden bis Mai selten. Ausgezeichnet für Besichtigungen und Wanderungen. Das Meer ist im März und April noch kühl und wird im Mai einladender.",
+        "ru": "Теплеет и зеленеет, к маю дожди становятся редкими. Отлично для осмотра достопримечательностей и походов. В марте и апреле море ещё прохладное, в мае становится приятнее.",
+        "tr": "Hava ısınır ve her yer yeşillenir; mayısa doğru sağanaklar azalır. Gezi ve yürüyüş için mükemmel. Deniz mart ve nisanda hâlâ serindir, mayısta davetkâr olmaya başlar.",
+        "pl": "Robi się cieplej i zielono, a przelotne opady do maja stają się rzadkie. Doskonała pora na zwiedzanie i wędrówki. Morze jest jeszcze chłodne w marcu i kwietniu, a w maju zaczyna zapraszać.",
+        "uk": "Теплішає й зеленіє, а короткі дощі до травня стають рідкісними. Чудова пора для огляду визначних місць і походів. Море ще прохолодне в березні й квітні та починає манити в травні.",
+        "ar": "يزداد الجو دفئا واخضرارا وتصبح الزخات نادرة بحلول مايو. وقت ممتاز للتجول والمشي الجبلي. البحر ما يزال باردا في مارس وأبريل ويبدأ بإغراء السباحة في مايو.",
+        "nl": "Het wordt warmer en groener, en buien worden in mei zeldzaam. Uitstekend voor bezienswaardigheden en wandelen. De zee is in maart en april nog koel en begint in mei uitnodigend te worden."
+      },
+      "wear": {
+        "en": "Layers: T-shirt by day, a light jacket for evenings. Swimwear from May.",
+        "de": "Schichten: tagsüber T-Shirt, abends leichte Jacke. Badekleidung ab Mai.",
+        "ru": "Слои: днём футболка, вечером лёгкая куртка. Купальник – с мая.",
+        "tr": "Katmanlar: gündüz tişört, akşam ince ceket. Mayıstan itibaren mayo.",
+        "pl": "Warstwy: T-shirt w dzień, lekka kurtka na wieczór. Strój kąpielowy od maja.",
+        "uk": "Шари: футболка вдень, легка куртка ввечері. Купальник — з травня.",
+        "ar": "طبقات: قميص قصير نهارا وسترة خفيفة مساء. ملابس السباحة من مايو.",
+        "nl": "Lagen: t-shirt overdag, een lichte jas 's avonds. Zwemkleding vanaf mei."
+      }
+    },
+    "summer": {
+      "title": {
+        "en": "Early and late summer (June, September)",
+        "de": "Früh- und Spätsommer (Juni, September)",
+        "ru": "Начало и конец лета (июнь, сентябрь)",
+        "tr": "Erken ve geç yaz (Haziran, Eylül)",
+        "pl": "Wczesne i późne lato (czerwiec, wrzesień)",
+        "uk": "Раннє й пізнє літо (червень, вересень)",
+        "ar": "أوائل الصيف وأواخره (يونيو، سبتمبر)",
+        "nl": "Vroege en late zomer (juni, september)"
+      },
+      "expect": {
+        "en": "Hot, sunny and dry with a warm sea. Busy with holidaymakers. Do outdoor sightseeing in the morning or late afternoon.",
+        "de": "Heiß, sonnig und trocken mit warmem Meer. Viele Urlauber. Besichtigungen im Freien am Morgen oder späten Nachmittag.",
+        "ru": "Жарко, солнечно и сухо, море тёплое. Много отдыхающих. Осмотр на открытом воздухе – утром или поздно днём.",
+        "tr": "Sıcak, güneşli ve kurak; deniz ılık. Tatilciler çok. Açık hava gezilerini sabah veya geç öğleden sonra yapın.",
+        "pl": "Gorąco, słonecznie i sucho, morze ciepłe. Tłoczno od wczasowiczów. Zwiedzanie na świeżym powietrzu rób rano lub późnym popołudniem.",
+        "uk": "Спекотно, сонячно й сухо, море тепле. Людно від відпочивальників. Огляд просто неба влаштовуйте зранку чи пізно вдень.",
+        "ar": "حار ومشمس وجاف والبحر دافئ. مزدحم بالمصطافين. تجول في الهواء الطلق صباحا أو في أواخر العصر.",
+        "nl": "Heet, zonnig en droog met een warme zee. Druk met vakantiegangers. Doe buitenactiviteiten 's ochtends of laat in de middag."
+      },
+      "wear": {
+        "en": "Light, loose cotton, a hat, sunglasses and sun cream. Sandals plus sturdy shoes for ruins.",
+        "de": "Leichte, lockere Baumwollkleidung, Hut, Sonnenbrille und Sonnencreme. Sandalen und feste Schuhe für Ruinen.",
+        "ru": "Лёгкая свободная хлопковая одежда, головной убор, очки и солнцезащитный крем. Сандалии и крепкая обувь для руин.",
+        "tr": "Hafif, bol pamuklu giysiler, şapka, güneş gözlüğü ve güneş kremi. Sandalet ve kalıntılar için sağlam ayakkabı.",
+        "pl": "Lekka, luźna bawełna, czapka, okulary przeciwsłoneczne i krem z filtrem. Sandały oraz solidne buty na ruiny.",
+        "uk": "Легка вільна бавовна, капелюх, сонцезахисні окуляри та крем. Сандалі плюс міцне взуття для руїн.",
+        "ar": "قطن خفيف فضفاض وقبعة ونظارات شمسية وكريم واقٍ. صنادل مع حذاء متين للآثار.",
+        "nl": "Lichte, losse katoenen kleding, een hoed, zonnebril en zonnecrème. Sandalen plus stevige schoenen voor ruïnes."
+      }
+    },
+    "peak": {
+      "title": {
+        "en": "Peak summer (July, August)",
+        "de": "Hochsommer (Juli, August)",
+        "ru": "Разгар лета (июль, август)",
+        "tr": "Yaz zirvesi (Temmuz, Ağustos)",
+        "pl": "Szczyt lata (lipiec, sierpień)",
+        "uk": "Розпал літа (липень, серпень)",
+        "ar": "ذروة الصيف (يوليو، أغسطس)",
+        "nl": "Hoogzomer (juli, augustus)"
+      },
+      "expect": {
+        "en": "The hottest and busiest weeks. Heat illness is a real risk around midday. Book accommodation and popular tours ahead, start days early and rest in the shade after lunch.",
+        "de": "Die heißesten und vollsten Wochen. Mittags besteht ein echtes Risiko für Hitzeerkrankungen. Unterkunft und beliebte Touren vorab buchen, Tage früh beginnen und nach dem Mittagessen im Schatten ruhen.",
+        "ru": "Самые жаркие и самые людные недели. В полдень реальный риск теплового удара. Бронируйте жильё и популярные экскурсии заранее, начинайте день рано и отдыхайте в тени после обеда.",
+        "tr": "En sıcak ve en kalabalık haftalar. Öğle saatlerinde sıcak çarpması gerçek bir risktir. Konaklamayı ve popüler turları önceden ayırtın, güne erken başlayın, öğle yemeğinden sonra gölgede dinlenin.",
+        "pl": "Najgorętsze i najbardziej zatłoczone tygodnie. Udar cieplny to realne zagrożenie około południa. Rezerwuj noclegi i popularne wycieczki z wyprzedzeniem, zaczynaj dni wcześnie i odpoczywaj w cieniu po obiedzie.",
+        "uk": "Найспекотніші й найлюдніші тижні. Тепловий удар — реальна загроза близько полудня. Бронюйте житло й популярні екскурсії заздалегідь, починайте день рано й відпочивайте в тіні після обіду.",
+        "ar": "أسخن الأسابيع وأكثرها ازدحاما. ضربة الشمس خطر حقيقي حول الظهيرة. احجز الإقامة والجولات الشهيرة مسبقا وابدأ أيامك مبكرا واسترح في الظل بعد الغداء.",
+        "nl": "De heetste en drukste weken. Hitteziekte is rond het middaguur een reëel risico. Boek accommodatie en populaire excursies vooraf, begin de dagen vroeg en rust na de lunch in de schaduw."
+      },
+      "wear": {
+        "en": "As in early summer, plus a wide-brimmed hat and a refillable water bottle.",
+        "de": "Wie im Frühsommer, dazu ein breitkrempiger Hut und eine nachfüllbare Wasserflasche.",
+        "ru": "Как в начале лета, плюс шляпа с широкими полями и многоразовая бутылка для воды.",
+        "tr": "Erken yazdaki gibi; ayrıca geniş kenarlı şapka ve yeniden doldurulabilir su şişesi.",
+        "pl": "Jak na początku lata, plus kapelusz z szerokim rondem i butelka na wodę do ponownego napełniania.",
+        "uk": "Як на початку літа, плюс капелюх із широкими крисами та пляшка для води, яку можна наповнювати.",
+        "ar": "كما في أوائل الصيف مع قبعة عريضة الحواف وزجاجة ماء قابلة لإعادة التعبئة.",
+        "nl": "Zoals in de vroege zomer, plus een hoed met brede rand en een hervulbare waterfles."
+      }
+    },
+    "autumn": {
+      "title": {
+        "en": "Autumn (October, November)",
+        "de": "Herbst (Oktober, November)",
+        "ru": "Осень (октябрь, ноябрь)",
+        "tr": "Sonbahar (Ekim, Kasım)",
+        "pl": "Jesień (październik, listopad)",
+        "uk": "Осінь (жовтень, листопад)",
+        "ar": "الخريف (أكتوبر، نوفمبر)",
+        "nl": "Herfst (oktober, november)"
+      },
+      "expect": {
+        "en": "October is warm with a still-warm sea and fewer people; November cools down and the first rains return. A good time for both beach and sightseeing in October.",
+        "de": "Der Oktober ist warm, das Meer noch warm und es sind weniger Menschen unterwegs; im November wird es kühler und der Regen kehrt zurück. Im Oktober gut für Strand und Besichtigungen.",
+        "ru": "Октябрь тёплый, море ещё тёплое, людей меньше; в ноябре холодает и возвращаются первые дожди. В октябре хорошо и для пляжа, и для осмотра достопримечательностей.",
+        "tr": "Ekim ılıktır, deniz hâlâ sıcaktır ve daha az kişi vardır; kasımda hava serinler ve ilk yağmurlar döner. Ekimde hem plaj hem gezi için iyidir.",
+        "pl": "Październik jest ciepły, morze wciąż ciepłe, a ludzi mniej; w listopadzie robi się chłodniej i wracają pierwsze deszcze. W październiku dobry czas zarówno na plażę, jak i zwiedzanie.",
+        "uk": "Жовтень теплий, море ще тепле, людей менше; у листопаді холоднішає й повертаються перші дощі. У жовтні добре і для пляжу, і для огляду визначних місць.",
+        "ar": "أكتوبر دافئ والبحر ما يزال دافئا والناس أقل؛ ونوفمبر أبرد وتعود الأمطار الأولى. وقت جيد للشاطئ والتجول في أكتوبر.",
+        "nl": "Oktober is warm met een nog warme zee en minder mensen; november koelt af en de eerste regens keren terug. In oktober is het een goede tijd voor zowel strand als bezienswaardigheden."
+      },
+      "wear": {
+        "en": "Light clothes with a layer for evenings; a rain jacket in November.",
+        "de": "Leichte Kleidung mit einer Schicht für abends; im November eine Regenjacke.",
+        "ru": "Лёгкая одежда и один слой на вечер; в ноябре – дождевик.",
+        "tr": "Hafif giysiler ve akşam için bir kat; kasımda yağmurluk.",
+        "pl": "Lekkie ubrania z warstwą na wieczór; kurtka przeciwdeszczowa w listopadzie.",
+        "uk": "Легкий одяг із додатковим шаром на вечір; дощовик у листопаді.",
+        "ar": "ملابس خفيفة مع طبقة للمساء؛ وسترة مطر في نوفمبر.",
+        "nl": "Lichte kleding met een extra laag voor 's avonds; een regenjas in november."
+      }
+    }
+  },
+  "months": [
+    {
+      "month": 1,
+      "day_c": [
+        15,
+        17
+      ],
+      "sea_c": [
+        17,
+        19
+      ],
+      "crowds": "low",
+      "profile": "winter"
+    },
+    {
+      "month": 2,
+      "day_c": [
+        16,
+        18
+      ],
+      "sea_c": [
+        16,
+        18
+      ],
+      "crowds": "low",
+      "profile": "winter"
+    },
+    {
+      "month": 3,
+      "day_c": [
+        19,
+        21
+      ],
+      "sea_c": [
+        17,
+        19
+      ],
+      "crowds": "low",
+      "profile": "spring"
+    },
+    {
+      "month": 4,
+      "day_c": [
+        22,
+        24
+      ],
+      "sea_c": [
+        18,
+        20
+      ],
+      "crowds": "medium",
+      "profile": "spring"
+    },
+    {
+      "month": 5,
+      "day_c": [
+        26,
+        28
+      ],
+      "sea_c": [
+        21,
+        23
+      ],
+      "crowds": "medium",
+      "profile": "spring"
+    },
+    {
+      "month": 6,
+      "day_c": [
+        30,
+        32
+      ],
+      "sea_c": [
+        24,
+        26
+      ],
+      "crowds": "high",
+      "profile": "summer"
+    },
+    {
+      "month": 7,
+      "day_c": [
+        33,
+        35
+      ],
+      "sea_c": [
+        27,
+        29
+      ],
+      "crowds": "high",
+      "profile": "peak"
+    },
+    {
+      "month": 8,
+      "day_c": [
+        33,
+        35
+      ],
+      "sea_c": [
+        28,
+        30
+      ],
+      "crowds": "high",
+      "profile": "peak"
+    },
+    {
+      "month": 9,
+      "day_c": [
+        31,
+        33
+      ],
+      "sea_c": [
+        28,
+        30
+      ],
+      "crowds": "high",
+      "profile": "summer"
+    },
+    {
+      "month": 10,
+      "day_c": [
+        27,
+        29
+      ],
+      "sea_c": [
+        26,
+        28
+      ],
+      "crowds": "medium",
+      "profile": "autumn"
+    },
+    {
+      "month": 11,
+      "day_c": [
+        22,
+        24
+      ],
+      "sea_c": [
+        22,
+        24
+      ],
+      "crowds": "low",
+      "profile": "autumn"
+    },
+    {
+      "month": 12,
+      "day_c": [
+        17,
+        19
+      ],
+      "sea_c": [
+        19,
+        21
+      ],
+      "crowds": "low",
+      "profile": "winter"
+    }
+  ]
+}

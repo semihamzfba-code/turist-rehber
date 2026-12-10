@@ -118,6 +118,7 @@ const EMOJI = { '⚠️': 'triangle-alert', '🚦': 'traffic-cone', '🕌': 'lan
   '💧': 'droplets', '🛂': 'file-text', '🕒': 'clock', '🔎': 'search', '🚩': 'flag', '🚌': 'bus', '✈️': 'plane', '🏥': 'hospital', '👮': 'shield-check', '🎒': 'backpack', '🏛️': 'landmark',
   '💊': 'pill', '🌙': 'moon', '🤝': 'handshake', '🍵': 'coffee', '🛍️': 'shopping-bag', '📷': 'camera', '🇹🇷': 'flag', '🔥': 'flame', '🗺️': 'map', '🚐': 'bus', '👗': 'shirt', '🪸': 'waves',
   '💳': 'credit-card', '🚋': 'tram-front', '🏙️': 'building-2', '🚇': 'train-front', '⛪': 'church', '🪂': 'wind', '⛴️': 'ship', '🚪': 'door-open', '👣': 'footprints', '🍽️': 'utensils',
-  '🧳': 'briefcase', '🧖': 'droplets', '📱': 'smartphone', '👕': 'shirt', '👜': 'shopping-bag', '🍸': 'wine', '⛵': 'ship', '🎈': 'wind', '🥾': 'footprints', '🏍️': 'bike', '🖼️': 'image', '🚆': 'train-front' };
+  '🧳': 'briefcase', '🧖': 'droplets', '📱': 'smartphone', '👕': 'shirt', '👜': 'shopping-bag', '🍸': 'wine', '⛵': 'ship', '🎈': 'wind', '🥾': 'footprints', '🏍️': 'bike', '🖼️': 'image', '🚆': 'train-front',
+  '🪪': 'file-text', '🌊': 'waves', '🛟': 'shield-alert', '🛒': 'shopping-bag', '🆘': 'siren' };
 /** Lucide icon for the emoji stored in the card data files (emoji are never shown). */
 export const emojiIcon = (e) => icon(EMOJI[e] || 'info');

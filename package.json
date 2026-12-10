@@ -23,7 +23,8 @@
     "check:admin": "node scripts/check-admin.mjs dist",
     "check:cities": "node scripts/check-cities.mjs dist",
     "check:food": "node scripts/check-food.mjs dist",
-    "check:places": "node scripts/check-places.mjs dist"
+    "check:places": "node scripts/check-places.mjs dist",
+    "check:alanya": "node scripts/check-alanya.mjs dist"
   },
   "devDependencies": {
     "@capacitor/android": "^8.6.3",

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "before",
+    "icon": "🔎",
+    "verify": true,
+    "title": {
+      "en": "Before you pay",
+      "de": "Bevor Sie zahlen",
+      "ru": "Прежде чем платить",
+      "tr": "Ödemeden önce",
+      "pl": "Zanim zapłacisz",
+      "uk": "Перш ніж платити",
+      "ar": "قبل أن تدفع",
+      "nl": "Voordat je betaalt"
+    },
+    "body": {
+      "en": "• Ask the price first – for drinks, fish, taxis without a meter, boat trips and anything without a price list.\n• Compare two or three places. Prices in main squares, harbours and next to big sights are usually higher than a few streets away.\n• Check a supermarket shelf price for water, soft drinks and snacks; cafés and kiosks always add a margin, but a very large gap is a warning sign.\n• Look at the menu: printed prices with VAT included are normal. Be wary of menus without prices.\n• Fish and some specials are priced by weight – ask for the price per kilo and have it weighed.",
+      "de": "• Fragen Sie zuerst nach dem Preis – bei Getränken, Fisch, Taxis ohne Taxameter, Bootsfahrten und allem ohne Preisliste.\n• Vergleichen Sie zwei oder drei Orte. Die Preise an Hauptplätzen, Häfen und direkt an großen Sehenswürdigkeiten sind meist höher als ein paar Straßen weiter.\n• Prüfen Sie den Regalpreis im Supermarkt für Wasser, Softdrinks und Snacks; Cafés und Kioske schlagen immer etwas auf, aber ein sehr großer Abstand ist ein Warnzeichen.\n• Schauen Sie auf die Karte: gedruckte Preise inklusive Mehrwertsteuer sind normal. Seien Sie bei Karten ohne Preise misstrauisch.\n• Fisch und manche Spezialitäten werden nach Gewicht berechnet – fragen Sie nach dem Kilopreis und lassen Sie wiegen.",
+      "ru": "• Сначала спросите цену – на напитки, рыбу, такси без счётчика, лодочные прогулки и всё, где нет прайса.\n• Сравните два-три места. Цены на главных площадях, в гаванях и рядом с крупными достопримечательностями обычно выше, чем в нескольких улицах оттуда.\n• Посмотрите цену на полке супермаркета на воду, напитки и закуски; кафе и киоски всегда делают наценку, но очень большая разница – тревожный знак.\n• Смотрите меню: печатные цены с НДС – норма. Остерегайтесь меню без цен.\n• Рыбу и некоторые блюда продают на вес – спросите цену за килограмм и попросите взвесить.",
+      "tr": "• Önce fiyatı sorun: içecekler, balık, taksimetresiz taksi, tekne turları ve fiyat listesi olmayan her şey için.\n• İki üç yeri karşılaştırın. Ana meydanlardaki, limanlardaki ve büyük yerlerin yanındaki fiyatlar genelde birkaç sokak ötesinden yüksektir.\n• Su, meşrubat ve atıştırmalıkların market raf fiyatına bakın; kafeler ve büfeler her zaman kâr ekler, ama çok büyük fark uyarı işaretidir.\n• Menüye bakın: KDV dâhil basılı fiyatlar normaldir. Fiyatsız menülerden şüphelenin.\n• Balık ve bazı özel yemekler gramajla fiyatlanır; kilo fiyatını sorun ve tartılmasını isteyin.",
+      "pl": "• Najpierw zapytaj o cenę – napojów, ryb, taksówek bez taksometru, rejsów łodzią i wszystkiego, co nie ma cennika.\n• Porównaj dwa–trzy miejsca. Ceny na głównych placach, w portach i przy dużych atrakcjach są zwykle wyższe niż kilka ulic dalej.\n• Sprawdź cenę na półce w supermarkecie za wodę, napoje i przekąski; kawiarnie i kioski zawsze doliczają marżę, ale bardzo duża różnica to sygnał ostrzegawczy.\n• Spójrz na menu: ceny wydrukowane z VAT-em są normalne. Uważaj na menu bez cen.\n• Ryby i niektóre dania specjalne wycenia się według wagi – zapytaj o cenę za kilogram i poproś o zważenie.",
+      "uk": "• Спершу запитайте ціну — напоїв, риби, таксі без лічильника, прогулянок на катері й усього, що не має прайсу.\n• Порівняйте два-три місця. Ціни на головних площах, у гаванях і поруч із великими пам'ятками зазвичай вищі, ніж за кілька вулиць.\n• Перевірте ціну на полиці супермаркету на воду, напої й снеки; кафе та кіоски завжди додають націнку, але дуже велика різниця — тривожний знак.\n• Погляньте на меню: надруковані ціни з ПДВ — норма. Остерігайтеся меню без цін.\n• Рибу та деякі спеціальні страви оцінюють за вагою — запитайте ціну за кілограм і попросіть зважити.",
+      "ar": "• اسأل عن السعر أولا – للمشروبات والسمك وسيارات الأجرة دون عداد ورحلات القوارب وكل ما ليس له قائمة أسعار.\n• قارن بين مكانين أو ثلاثة. الأسعار في الساحات الرئيسية والموانئ وبجوار المعالم الكبرى أعلى عادة منها على بعد شوارع قليلة.\n• تحقق من سعر الرف في السوبرماركت للماء والمشروبات الغازية والوجبات الخفيفة؛ فالمقاهي والأكشاك تضيف هامشا دائما، لكن الفارق الكبير جدا علامة تحذير.\n• انظر إلى القائمة: الأسعار المطبوعة شاملة ضريبة القيمة المضافة هي المعتادة. احذر القوائم بلا أسعار.\n• يُسعَّر السمك وبعض الأطباق الخاصة بالوزن – اسأل عن سعر الكيلو واطلب وزنه.",
+      "nl": "• Vraag eerst de prijs – voor drankjes, vis, taxi's zonder meter, boottochten en alles zonder prijslijst.\n• Vergelijk twee of drie plekken. Prijzen op hoofdpleinen, in havens en naast grote bezienswaardigheden zijn meestal hoger dan een paar straten verderop.\n• Kijk naar de schapprijs in de supermarkt voor water, frisdrank en snacks; cafés en kiosken rekenen altijd een marge, maar een heel groot verschil is een waarschuwingssignaal.\n• Bekijk het menu: gedrukte prijzen inclusief btw zijn normaal. Wees op je hoede voor menu's zonder prijzen.\n• Vis en sommige specials worden op gewicht geprijsd – vraag naar de prijs per kilo en laat hem wegen."
+    }
+  },
+  {
+    "id": "flags",
+    "icon": "🚩",
+    "verify": true,
+    "title": {
+      "en": "Warning signs",
+      "de": "Warnzeichen",
+      "ru": "Тревожные признаки",
+      "tr": "Uyarı işaretleri",
+      "pl": "Sygnały ostrzegawcze",
+      "uk": "Тривожні ознаки",
+      "ar": "علامات التحذير",
+      "nl": "Waarschuwingssignalen"
+    },
+    "body": {
+      "en": "• A price that changes when you are ready to pay.\n• “Special” or “tourist” prices that are not written down.\n• Pressure to decide quickly, or a bill with items you did not order.\n• Cash-only demands with no receipt for big amounts.\nWhat to do: stay calm, ask for an itemised bill, pay only what you ordered, and walk away if you feel pressured. For serious disputes, ask for help from the tourism police or your hotel.",
+      "de": "• Ein Preis, der sich ändert, wenn Sie zahlen wollen.\n• „Spezial“- oder „Touristen“-Preise, die nirgends angeschrieben sind.\n• Druck, schnell zu entscheiden, oder eine Rechnung mit Posten, die Sie nicht bestellt haben.\n• Forderung nach Barzahlung ohne Beleg bei großen Beträgen.\nWas tun: ruhig bleiben, eine detaillierte Rechnung verlangen, nur Bestelltes zahlen und weggehen, wenn Sie sich bedrängt fühlen. Bei ernsten Streitfällen bitten Sie die Touristenpolizei oder Ihr Hotel um Hilfe.",
+      "ru": "• Цена, которая меняется, когда вы готовы платить.\n• «Особые» или «туристические» цены, которые нигде не написаны.\n• Давление с требованием решить быстро или счёт с позициями, которые вы не заказывали.\n• Требование платить только наличными без чека за крупные суммы.\nЧто делать: сохраняйте спокойствие, попросите подробный счёт, платите только за заказанное и уходите, если на вас давят. При серьёзных спорах обратитесь за помощью в туристическую полицию или в отель.",
+      "tr": "• Ödemeye hazır olduğunuzda değişen fiyat.\n• Yazılı olmayan “özel” veya “turist” fiyatları.\n• Hızlı karar vermeniz için baskı veya sipariş etmediğiniz kalemlerin olduğu hesap.\n• Büyük tutarlarda fişsiz, yalnızca nakit talebi.\nNe yapmalı: sakin kalın, kalem kalem hesap isteyin, yalnızca sipariş ettiğinizi ödeyin, baskı hissederseniz uzaklaşın. Ciddi anlaşmazlıklarda turizm polisinden veya otelinizden yardım isteyin.",
+      "pl": "• Cena, która zmienia się, gdy jesteś gotowy zapłacić.\n• „Specjalne” lub „turystyczne” ceny, które nie są nigdzie zapisane.\n• Presja na szybką decyzję lub rachunek z pozycjami, których nie zamawiałeś.\n• Żądanie zapłaty wyłącznie gotówką bez paragonu przy dużych kwotach.\nCo robić: zachowaj spokój, poproś o rachunek ze szczegółami, zapłać tylko za to, co zamówiłeś, i odejdź, jeśli czujesz presję. W poważnych sporach poproś o pomoc policję turystyczną lub swój hotel.",
+      "uk": "• Ціна, яка змінюється, коли ви готові платити.\n• «Спеціальні» чи «туристичні» ціни, які ніде не записані.\n• Тиск, щоб вирішити швидко, або рахунок із позиціями, яких ви не замовляли.\n• Вимога розрахунку лише готівкою без чека за великі суми.\nЩо робити: зберігайте спокій, просіть детальний рахунок, платіть лише за замовлене й залишайте заклад, якщо відчуваєте тиск. У серйозних суперечках просіть допомоги туристичної поліції або свого готелю.",
+      "ar": "• سعر يتغير عندما تكون مستعدا للدفع.\n• أسعار «خاصة» أو «سياحية» غير مكتوبة.\n• ضغط لاتخاذ قرار سريع أو فاتورة فيها بنود لم تطلبها.\n• اشتراط الدفع نقدا دون إيصال في المبالغ الكبيرة.\nما العمل: حافظ على هدوئك واطلب فاتورة مفصلة وادفع فقط ما طلبته وانصرف إن شعرت بالضغط. في النزاعات الجدية اطلب مساعدة شرطة السياحة أو فندقك.",
+      "nl": "• Een prijs die verandert als je klaar bent om te betalen.\n• “Speciale” of “toeristenprijzen” die nergens staan opgeschreven.\n• Druk om snel te beslissen, of een rekening met items die je niet hebt besteld.\n• Eisen om alleen contant te betalen zonder bon bij grote bedragen.\nWat te doen: blijf kalm, vraag om een gespecificeerde rekening, betaal alleen wat je hebt besteld en loop weg als je je onder druk gezet voelt. Bij ernstige geschillen kun je hulp vragen aan de toeristenpolitie of je hotel."
+    }
+  },
+  {
+    "id": "fixed",
+    "icon": "🚌",
+    "verify": true,
+    "title": {
+      "en": "Prices that are regulated",
+      "de": "Regulierte Preise",
+      "ru": "Регулируемые цены",
+      "tr": "Düzenlenmiş fiyatlar",
+      "pl": "Ceny regulowane",
+      "uk": "Регульовані ціни",
+      "ar": "الأسعار المنظَّمة",
+      "nl": "Gereguleerde prijzen"
+    },
+    "body": {
+      "en": "Metered taxi fares and public transport fares follow official tariffs, so you can check them rather than haggle: insist on the meter in taxis. Museum and ancient site tickets have posted prices at the entrance.",
+      "de": "Taxameter-Fahrpreise und Nahverkehrstarife folgen amtlichen Tarifen, die Sie nachprüfen können, statt zu feilschen: bestehen Sie im Taxi auf dem Taxameter. Eintrittskarten für Museen und antike Stätten haben am Eingang ausgehängte Preise.",
+      "ru": "Тарифы такси по счётчику и общественного транспорта устанавливаются официально, поэтому их можно проверить, а не торговаться: в такси требуйте счётчик. Билеты в музеи и на античные объекты имеют цены, вывешенные у входа.",
+      "tr": "Taksimetre ücretleri ve toplu taşıma bedelleri resmî tarifelere uyar; pazarlık yerine kontrol edebilirsiniz: taksilerde taksimetrede ısrar edin. Müze ve ören yeri biletlerinin fiyatı girişte asılıdır.",
+      "pl": "Opłaty za przejazd taksometrem i komunikacją publiczną wynikają z oficjalnych taryf, więc możesz je sprawdzić zamiast się targować: w taksówkach nalegaj na taksometr. Bilety do muzeów i na stanowiska starożytne mają ceny wywieszone przy wejściu.",
+      "uk": "Вартість проїзду таксі за лічильником і громадським транспортом визначається офіційними тарифами, тож їх можна перевірити, а не торгуватися: вимагайте лічильник у таксі. Квитки в музеї та на античні пам'ятки мають ціни, вивішені біля входу.",
+      "ar": "أجرة التاكسي بالعداد وأجرة المواصلات العامة تتبع تعرفات رسمية، فيمكنك التحقق منها بدل المساومة: أصرّ على العداد في التاكسي. تذاكر المتاحف والمواقع الأثرية أسعارها معلنة عند المدخل.",
+      "nl": "Taximeterritten en tarieven van het openbaar vervoer volgen officiële tarieven, dus je kunt ze controleren in plaats van af te dingen: sta in taxi's op de meter. Tickets voor musea en antieke sites hebben prijzen die bij de ingang hangen."
+    },
+    "links": [
+      {
+        "label": {
+          "en": "AntalyaKart (official)",
+          "de": "AntalyaKart (offiziell)",
+          "ru": "AntalyaKart (официальный сайт)",
+          "tr": "AntalyaKart (resmî)",
+          "pl": "AntalyaKart (oficjalna)",
+          "uk": "AntalyaKart (офіційна)",
+          "ar": "AntalyaKart (الرسمية)",
+          "nl": "AntalyaKart (officieel)"
+        },
+        "url": "https://www.antalyakart.com.tr"
+      }
+    ]
+  }
+]

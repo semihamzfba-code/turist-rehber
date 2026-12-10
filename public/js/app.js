@@ -29,6 +29,7 @@ const views = {
   currency: () => import('./views/currency.js'),
   tips: () => import('./views/tips.js'),
   emergency: () => import('./views/emergency.js'),
+  health: () => import('./views/health.js'),
   transport: () => import('./views/cards.js'),
   taxi: () => import('./views/taxi.js'),
   restaurants: () => import('./views/biz.js'),
@@ -51,7 +52,7 @@ const views = {
 };
 const tabOf = { restaurants: 'restaurants', tours: 'tours', biz: 'restaurants', account: 'more', admin: 'more', home: 'home', now: 'home', hotel: 'more', menu: 'more', events: 'more', event: 'more', places: 'places', place: 'places', map: 'map', routes: 'more', route: 'more',
   more: 'more', practical: 'more', phrases: 'more', food: 'more', season: 'more', culture: 'more', safety: 'more',
-  currency: 'more', taxi: 'more', tips: 'more', emergency: 'more', transport: 'more',
+  currency: 'more', taxi: 'more', tips: 'more', emergency: 'more', health: 'more', transport: 'more',
   search: 'home', mine: 'more', nearby: 'places', settings: 'more',
   'add-business': 'more', premium: 'more', privacy: 'more', terms: 'more', contact: 'more' };
 

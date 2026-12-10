@@ -30,7 +30,16 @@ export const loadAllCities = async () => applySettings((await bundledCities()).c
 export async function loadBaseFile(city, name) {
   const cities = await bundledCities(); // a hidden city keeps working for the admin; only the visible list is filtered
   const src = cities.cities.find((c) => c.id === city)?.shared?.[name] || city;
-  return getJson(`${src}/${name}.json`);
+  const list = await getJson(`${src}/${name}.json`);
+  return name === 'food' ? resolveRefs(list, cities.cities, city) : list;
+}
+
+/** A food entry {"ref": "<id>"} reuses the one record of another city (e.g. Alanya shows Antalya's gülüklü çorba), so photos are shared. */
+async function resolveRefs(list, cityList, city) {
+  if (!list.some((f) => f.ref)) return list;
+  const pools = await Promise.all(cityList.filter((c) => c.id !== city).map((c) => getJson(`${c.shared?.food || c.id}/food.json`).catch(() => [])));
+  const all = pools.flat();
+  return list.map((f) => (f.ref ? all.find((x) => x.id === f.ref) : f)).filter(Boolean);
 }
 
 /** City file with published admin content (new places/foods, edited texts) merged into places and food. */

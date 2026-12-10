@@ -30,7 +30,8 @@
         "de": "Strände, Altstadt und antike Ruinen an der Türkischen Riviera.",
         "ru": "Пляжи, старый город и античные руины на Турецкой Ривьере.",
         "tr": "Türk Rivierası'nda plajlar, eski şehir ve antik kentler."
-      }
+      },
+      "nearby": "alanya"
     },
     {
       "id": "istanbul",
@@ -166,6 +167,51 @@
         "de": "Ephesos, Ägäisküste und ein lebhafter Basar.",
         "ru": "Эфес, берег Эгейского моря и оживлённый базар.",
         "tr": "Efes, Ege kıyıları ve canlı bir tarihî çarşı."
+      }
+    },
+    {
+      "id": "alanya",
+      "name": {
+        "en": "Alanya",
+        "de": "Alanya",
+        "ru": "Аланья",
+        "tr": "Alanya",
+        "pl": "Alanya",
+        "uk": "Аланія",
+        "ar": "ألانيا",
+        "nl": "Alanya"
+      },
+      "center": [
+        36.5436,
+        32.0
+      ],
+      "zoom": 11,
+      "bounds": [
+        [
+          36.25,
+          31.65
+        ],
+        [
+          36.78,
+          32.4
+        ]
+      ],
+      "shared": {
+        "phrases": "antalya",
+        "tipping": "antalya",
+        "safety": "antalya"
+      },
+      "health": true,
+      "nearby": "antalya",
+      "intro": {
+        "en": "Seljuk castle, caves, long beaches and nature in the Taurus foothills; about 120 km from Antalya centre and about 40 km from Gazipaşa-Alanya Airport. Best months: May–June and September–October (approximate).",
+        "de": "Seldschukische Burg, Höhlen, lange Strände und Natur am Fuß des Taurus; etwa 120 km vom Zentrum Antalyas und etwa 40 km vom Flughafen Gazipaşa-Alanya. Beste Monate: Mai–Juni und September–Oktober (ungefähr).",
+        "ru": "Сельджукская крепость, пещеры, длинные пляжи и природа у подножия Тавра; около 120 км от центра Антальи и около 40 км от аэропорта Газипаша-Аланья. Лучшие месяцы: май–июнь и сентябрь–октябрь (примерно).",
+        "tr": "Selçuklu kalesi, mağaralar, uzun plajlar ve Toros eteklerinde doğa; Antalya merkezine yaklaşık 120 km, Gazipaşa-Alanya Havalimanı'na yaklaşık 40 km. En iyi aylar: Mayıs–Haziran ve Eylül–Ekim (yaklaşık).",
+        "pl": "Seldżucka twierdza, jaskinie, długie plaże i przyroda u podnóża Taurusu; ok. 120 km od centrum Antalyi i ok. 40 km od lotniska Gazipaşa-Alanya. Najlepsze miesiące: maj–czerwiec i wrzesień–październik (orientacyjnie).",
+        "uk": "Сельджуцька фортеця, печери, довгі пляжі та природа біля підніжжя Тавру; приблизно 120 км від центру Анталії та близько 40 км від аеропорту Газіпаша-Аланія. Найкращі місяці: травень–червень і вересень–жовтень (приблизно).",
+        "ar": "قلعة سلجوقية وكهوف وشواطئ طويلة وطبيعة عند سفوح جبال طوروس؛ تبعد نحو 120 كم عن مركز أنطاليا ونحو 40 كم عن مطار غازي باشا–ألانيا. أفضل الأشهر: مايو–يونيو وسبتمبر–أكتوبر (تقريبا).",
+        "nl": "Seldsjoekse burcht, grotten, lange stranden en natuur aan de voet van de Taurus; ongeveer 120 km van het centrum van Antalya en ongeveer 40 km van de luchthaven Gazipaşa-Alanya. Beste maanden: mei–juni en september–oktober (bij benadering)."
       }
     }
   ]

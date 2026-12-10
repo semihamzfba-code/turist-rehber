@@ -1,0 +1,117 @@
+[
+  {
+    "id": "hospital",
+    "icon": "🏥",
+    "title": {
+      "tr": "Hastaneler ve tıbbi yardım",
+      "en": "Hospitals and medical help",
+      "de": "Krankenhäuser und ärztliche Hilfe",
+      "ru": "Больницы и медицинская помощь",
+      "pl": "Szpitale i pomoc medyczna",
+      "uk": "Лікарні та медична допомога",
+      "ar": "المستشفيات والمساعدة الطبية",
+      "nl": "Ziekenhuizen en medische hulp"
+    },
+    "body": {
+      "tr": "Acil durumda 112'yi arayın. Devlet hastanesi olarak Alanya Eğitim ve Araştırma Hastanesi kullanılır; turistlere hizmet veren özel hastaneler de vardır. Pasaportunuzu ve sigorta bilgilerinizi yanınıza alın. Ayrıntı ve yol tarifi için Alanya Sağlık rehberine bakın.",
+      "en": "In an emergency call 112. The public hospital is the Alanya Training and Research Hospital; there are also private hospitals that serve visitors. Bring your passport and insurance details. For details and directions see the Alanya Health guide.",
+      "de": "Rufen Sie im Notfall die 112 an. Das staatliche Krankenhaus ist das Alanya Eğitim ve Araştırma Hastanesi; es gibt auch private Krankenhäuser, die Gäste versorgen. Nehmen Sie Reisepass und Versicherungsdaten mit. Einzelheiten und Wegbeschreibung finden Sie im Gesundheitsratgeber für Alanya.",
+      "ru": "В экстренной ситуации звоните 112. Государственная больница — Alanya Eğitim ve Araştırma Hastanesi; есть и частные больницы, принимающие туристов. Возьмите паспорт и данные страховки. Подробности и маршрут смотрите в медицинском справочнике по Аланье.",
+      "pl": "W nagłym wypadku dzwoń pod 112. Szpitalem państwowym jest Alanya Eğitim ve Araştırma Hastanesi; są też prywatne szpitale przyjmujące turystów. Zabierz paszport i dane ubezpieczenia. Szczegóły i trasę znajdziesz w poradniku zdrowotnym dla Alanyi.",
+      "uk": "У надзвичайній ситуації телефонуйте 112. Державна лікарня — Alanya Eğitim ve Araştırma Hastanesi; є й приватні лікарні, що приймають туристів. Візьміть паспорт і дані страховки. Подробиці й маршрут дивіться в медичному довіднику по Аланії.",
+      "ar": "في الطوارئ اتصل بـ 112. المستشفى الحكومي هو مستشفى ألانيا للتدريب والأبحاث (Alanya Eğitim ve Araştırma Hastanesi)؛ وتوجد مستشفيات خاصة تخدم الزوار. أحضر جواز سفرك وبيانات التأمين. للتفاصيل والاتجاهات راجع دليل الصحة الخاص بألانيا.",
+      "nl": "Bel in een noodgeval 112. Het openbare ziekenhuis is het Alanya Eğitim ve Araştırma Hastanesi; er zijn ook particuliere ziekenhuizen die bezoekers helpen. Neem je paspoort en verzekeringsgegevens mee. Voor details en routebeschrijving zie de gezondheidsgids voor Alanya."
+    },
+    "verify": true
+  },
+  {
+    "id": "police",
+    "icon": "👮",
+    "title": {
+      "tr": "Polis, jandarma ve sahil güvenlik",
+      "en": "Police, gendarmerie and coast guard",
+      "de": "Polizei, Gendarmerie und Küstenwache",
+      "ru": "Полиция, жандармерия и береговая охрана",
+      "pl": "Policja, żandarmeria i straż przybrzeżna",
+      "uk": "Поліція, жандармерія й берегова охорона",
+      "ar": "الشرطة والدرك وخفر السواحل",
+      "nl": "Politie, gendarmerie en kustwacht"
+    },
+    "body": {
+      "tr": "Polis, jandarma ve itfaiye için de 112'yi arayabilirsiniz. Denizde acil bir durum varsa Sahil Güvenlik Komutanlığı 158 numarasıyla da ulaşılır. Turizm polisi birimlerinin yeri için görevli operatöre veya herhangi bir polise sorun. Numaralar ve birimler doğrulanmadı.",
+      "en": "You can call 112 for police, gendarmerie and fire too. For an emergency at sea the Coast Guard Command can also be reached on 158. For the location of tourism police units ask the operator or any police officer. Numbers and units are not verified.",
+      "de": "Auch für Polizei, Gendarmerie und Feuerwehr können Sie die 112 wählen. Bei einem Notfall auf See ist die Küstenwache auch unter 158 zu erreichen. Wo Touristenpolizei-Einheiten sind, erfahren Sie von der Leitstelle oder jedem Polizisten. Nummern und Einheiten sind nicht geprüft.",
+      "ru": "В полицию, жандармерию и к пожарным тоже можно звонить по 112. При чрезвычайной ситуации на море береговую охрану можно вызвать и по номеру 158. Где находятся подразделения туристической полиции, спросите у оператора или любого полицейского. Номера и подразделения не проверены.",
+      "pl": "Do policji, żandarmerii i straży pożarnej także możesz zadzwonić pod 112. W nagłym wypadku na morzu straż przybrzeżną można wezwać również pod numerem 158. Gdzie są jednostki policji turystycznej, zapytaj operatora lub dowolnego policjanta. Numery i jednostki nie zostały sprawdzone.",
+      "uk": "До поліції, жандармерії та пожежників також можна телефонувати за 112. У надзвичайній ситуації на морі берегову охорону можна викликати й за номером 158. Де розташовані підрозділи туристичної поліції, запитайте в оператора чи будь-якого поліцейського. Номери й підрозділи не перевірено.",
+      "ar": "يمكنك الاتصال بـ 112 أيضا للشرطة والدرك والإطفاء. وفي حالة طارئة في البحر يمكن الوصول إلى قيادة خفر السواحل على الرقم 158 أيضا. لمعرفة أماكن وحدات شرطة السياحة اسأل المشغّل أو أي رجل شرطة. لم تُتحقق الأرقام والوحدات.",
+      "nl": "Voor politie, gendarmerie en brandweer kun je ook 112 bellen. Bij een noodgeval op zee is de kustwacht ook bereikbaar op 158. Vraag de centralist of een agent waar de toeristenpolitie zit. Nummers en eenheden zijn niet gecontroleerd."
+    },
+    "verify": true
+  },
+  {
+    "id": "lost",
+    "icon": "🔎",
+    "title": {
+      "tr": "Kayıp eşya",
+      "en": "Lost property",
+      "de": "Fundsachen",
+      "ru": "Утерянные вещи",
+      "pl": "Rzeczy zagubione",
+      "uk": "Загублені речі",
+      "ar": "المفقودات",
+      "nl": "Verloren voorwerpen"
+    },
+    "body": {
+      "tr": "Eşyanızı kaybettiyseniz veya çalındıysa en yakın karakola başvurun ve tutanağın bir kopyasını alın; sigorta için genelde gerekir. Otel, taksi ve tur firmasıyla da iletişime geçin. Pasaport kaybında ülkenizin büyükelçiliğine veya konsolosluğuna başvurun.",
+      "en": "If something is lost or stolen, go to the nearest police station and get a copy of the report; insurers usually need it. Also contact the hotel, the taxi and the tour company. If you lose your passport, contact your country's embassy or consulate.",
+      "de": "Wenn etwas verloren geht oder gestohlen wird, gehen Sie zur nächsten Polizeistation und lassen Sie sich eine Kopie der Anzeige geben; Versicherungen verlangen sie meist. Kontaktieren Sie auch Hotel, Taxi und Reiseveranstalter. Bei Passverlust wenden Sie sich an die Botschaft oder das Konsulat Ihres Landes.",
+      "ru": "Если вещь утеряна или украдена, обратитесь в ближайший участок полиции и получите копию протокола: она обычно нужна для страховки. Свяжитесь также с отелем, таксистом и туроператором. При потере паспорта обратитесь в посольство или консульство своей страны.",
+      "pl": "Jeśli coś zginęło lub zostało skradzione, zgłoś się na najbliższy posterunek policji i weź kopię zgłoszenia; ubezpieczyciele zwykle jej wymagają. Skontaktuj się też z hotelem, taksówką i organizatorem wycieczki. Przy utracie paszportu zwróć się do ambasady lub konsulatu swojego kraju.",
+      "uk": "Якщо річ загублена чи вкрадена, зверніться до найближчого відділку поліції й отримайте копію протоколу; вона зазвичай потрібна для страхової. Зв'яжіться також із готелем, таксі й туроператором. У разі втрати паспорта зверніться до посольства чи консульства своєї країни.",
+      "ar": "إن فُقد شيء أو سُرق فاذهب إلى أقرب مركز شرطة واحصل على نسخة من المحضر؛ فشركات التأمين تطلبه عادة. تواصل أيضا مع الفندق والتاكسي وشركة الجولات. وعند فقدان جواز السفر راجع سفارة بلدك أو قنصليتها.",
+      "nl": "Als iets kwijt of gestolen is, ga dan naar het dichtstbijzijnde politiebureau en vraag een kopie van de aangifte; verzekeraars hebben die meestal nodig. Neem ook contact op met het hotel, de taxi en de touroperator. Bij verlies van je paspoort neem je contact op met de ambassade of het consulaat van je land."
+    },
+    "verify": true
+  },
+  {
+    "id": "pharmacy",
+    "icon": "💊",
+    "title": {
+      "tr": "Eczane ve nöbetçi eczane",
+      "en": "Pharmacy and duty pharmacy",
+      "de": "Apotheke und Notdienstapotheke",
+      "ru": "Аптека и дежурная аптека",
+      "pl": "Apteka i apteka dyżurna",
+      "uk": "Аптека й чергова аптека",
+      "ar": "الصيدلية والصيدلية المناوبة",
+      "nl": "Apotheek en dienstapotheek"
+    },
+    "body": {
+      "tr": "Eczaneler (‘eczane’) kırmızı-beyaz bir tabela taşır. Gece ve hafta sonu için nöbetçi eczane sistemi vardır; güncel listeyi resmî eczacı odası sayfasında bulabilirsiniz. Reçeteli ilaçlar için doktor reçetesi gerekir.",
+      "en": "Pharmacies (‘eczane’) carry a red-and-white sign. At night and on weekends a duty-pharmacy system applies; the current list is on the official chamber of pharmacists' page. Prescription medicines need a doctor's prescription.",
+      "de": "Apotheken („eczane“) tragen ein rot-weißes Schild. Nachts und am Wochenende gibt es einen Notdienst; die aktuelle Liste finden Sie auf der Seite der offiziellen Apothekerkammer. Verschreibungspflichtige Medikamente brauchen ein ärztliches Rezept.",
+      "ru": "Аптеки («eczane») отмечены красно-белой вывеской. Ночью и в выходные действует система дежурных аптек; актуальный список есть на странице официальной палаты фармацевтов. Рецептурные лекарства требуют рецепта врача.",
+      "pl": "Apteki („eczane”) mają czerwono-biały szyld. W nocy i w weekendy działa system aptek dyżurnych; aktualną listę znajdziesz na stronie oficjalnej izby aptekarskiej. Leki na receptę wymagają recepty lekarza.",
+      "uk": "Аптеки («eczane») мають червоно-білу вивіску. Уночі та у вихідні діє система чергових аптек; актуальний перелік є на сторінці офіційної палати фармацевтів. Рецептурні ліки потребують рецепта лікаря.",
+      "ar": "تحمل الصيدليات («eczane») لافتة حمراء وبيضاء. وفي الليل وعطلة نهاية الأسبوع يوجد نظام صيدليات مناوبة؛ والقائمة الحالية على صفحة غرفة الصيادلة الرسمية. تتطلب الأدوية الموصوفة وصفة طبيب.",
+      "nl": "Apotheken (‘eczane’) hebben een rood-wit bord. 's Nachts en in het weekend geldt een dienstsysteem; de actuele lijst staat op de pagina van de officiële apothekerskamer. Voor receptplichtige medicijnen is een recept van een arts nodig."
+    },
+    "verify": true,
+    "links": [
+      {
+        "label": {
+          "tr": "Nöbetçi eczaneler (Antalya Eczacı Odası)",
+          "en": "Duty pharmacies (Antalya Chamber of Pharmacists)",
+          "de": "Notdienstapotheken (Apothekerkammer Antalya)",
+          "ru": "Дежурные аптеки (Палата фармацевтов Анталии)",
+          "pl": "Apteki dyżurne (Izba Aptekarska w Antalyi)",
+          "uk": "Чергові аптеки (Палата фармацевтів Анталії)",
+          "ar": "الصيدليات المناوبة (غرفة صيادلة أنطاليا)",
+          "nl": "Dienstapotheken (Apothekerskamer Antalya)"
+        },
+        "url": "https://www.antalyaeo.org.tr/nobetci-eczaneler"
+      }
+    ]
+  }
+]

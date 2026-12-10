@@ -1,0 +1,888 @@
+[
+  {
+    "id": "one-day",
+    "kind": "itinerary",
+    "duration_label": {
+      "tr": "1 gün",
+      "en": "1 day",
+      "de": "1 Tag",
+      "ru": "1 день",
+      "pl": "1 dzień",
+      "uk": "1 день",
+      "ar": "يوم واحد",
+      "nl": "1 dag"
+    },
+    "title": {
+      "tr": "Alanya'da 1 gün",
+      "en": "One day in Alanya",
+      "de": "Один день в Аланье",
+      "ru": "Один день в Аланії",
+      "pl": "يوم واحد في ألانيا",
+      "uk": "Ein Tag in Alanya",
+      "ar": "Jeden dzień w Alanyi",
+      "nl": "Een dag in Alanya"
+    },
+    "summary": {
+      "tr": "Teleferikle kaleye çıkın, Kızılkule'yi görün, Damlataş Mağarası'na uğrayın ve gün batımını Kleopatra Plajı'nda karşılayın.",
+      "en": "Ride the cable car to the castle, see the Kızılkule, drop into Damlataş Cave and finish with the sunset on Cleopatra Beach.",
+      "de": "Mit der Seilbahn zur Burg, den Kızılkule ansehen, die Damlataş-Höhle besuchen und den Sonnenuntergang am Kleopatra-Strand genießen.",
+      "ru": "Поднимитесь на канатной дороге к крепости, осмотрите Кызыл-куле, загляните в пещеру Дамлаташ и встретьте закат на пляже Клеопатры.",
+      "pl": "Wjedź kolejką do zamku, zobacz Kızılkule, zajrzyj do jaskini Damlataş i zakończ dzień zachodem słońca na plaży Kleopatry.",
+      "uk": "Підніміться канатною дорогою до фортеці, огляньте Кизил-куле, загляньте до печери Дамлаташ і зустріньте захід сонця на пляжі Клеопатри.",
+      "ar": "اصعد بالتلفريك إلى القلعة، وشاهد كيزيل كولة، وزر كهف دملاتاش، واختم بغروب الشمس على شاطئ كليوباترا.",
+      "nl": "Neem de kabelbaan naar het kasteel, bekijk de Kızılkule, bezoek de Damlataş-grot en sluit af met de zonsondergang op het Cleopatra-strand."
+    },
+    "tips": {
+      "tr": "Kaleye sabah erken çıkın; sıcakta yürüyüş yorucudur. Plaja geçmeden önce kıyafetinizi ve havlunuzu yanınıza alın. Saatler ve ücretler doğrulanmadı.",
+      "en": "Go up to the castle early in the morning; walking in the heat is tiring. Bring swimwear and a towel so you can go straight to the beach. Hours and fares are not verified.",
+      "de": "Fahren Sie früh am Morgen zur Burg; Gehen in der Hitze ist anstrengend. Nehmen Sie Badesachen und Handtuch mit. Zeiten und Preise nicht geprüft.",
+      "ru": "Поднимайтесь к крепости рано утром: ходить по жаре тяжело. Возьмите купальные вещи и полотенце. Часы работы и цены не проверены.",
+      "pl": "Na zamek wjedź wcześnie rano; chodzenie w upale jest męczące. Zabierz strój kąpielowy i ręcznik. Godziny i ceny nie zostały sprawdzone.",
+      "uk": "До фортеці піднімайтеся рано вранці: ходити в спеку виснажливо. Візьміть купальні речі й рушник. Години й ціни не перевірено.",
+      "ar": "اصعد إلى القلعة في الصباح الباكر؛ فالمشي في الحر متعب. أحضر ملابس السباحة ومنشفة. لم تُتحقق المواعيد والأسعار.",
+      "nl": "Ga vroeg naar het kasteel; lopen in de hitte is vermoeiend. Neem zwemkleding en een handdoek mee. Tijden en tarieven niet gecontroleerd."
+    },
+    "stops": [
+      {
+        "place": "cable-car",
+        "note": {
+          "tr": "Kale yönünde yukarı çıkan teleferik; kısa yolculukta koy ve şehir manzarası.",
+          "en": "Cable car climbing towards the castle, with bay and city views on the short ride.",
+          "de": "Seilbahn hinauf zur Burg, mit Blick auf Bucht und Stadt auf der kurzen Fahrt.",
+          "ru": "Канатная дорога наверх к крепости, на коротком подъёме видны бухта и город.",
+          "pl": "Kolejka linowa w górę w stronę zamku, na krótkiej trasie widok na zatokę i miasto.",
+          "uk": "Канатна дорога вгору до фортеці, на короткому підйомі видно затоку й місто.",
+          "ar": "تلفريك يصعد نحو القلعة مع إطلالة على الخليج والمدينة في الرحلة القصيرة.",
+          "nl": "Kabelbaan omhoog richting kasteel met uitzicht op baai en stad tijdens de korte rit."
+        },
+        "day": 1
+      },
+      {
+        "place": "alanya-castle",
+        "note": {
+          "tr": "Yarımadanın tepesindeki Selçuklu kalesi: surlar, İç Kale ve geniş deniz manzarası.",
+          "en": "Seljuk hilltop fortress with walls, the inner castle and wide sea views.",
+          "de": "Seldschukische Festung auf dem Berg mit Mauern, Innerer Burg und weitem Meerblick.",
+          "ru": "Сельджукская крепость на вершине: стены, внутренний замок и вид на море.",
+          "pl": "Seldżucka twierdza na szczycie: mury, zamek wewnętrzny i szeroki widok na morze.",
+          "uk": "Сельджуцька фортеця на вершині: мури, внутрішній замок і краєвид на море.",
+          "ar": "قلعة سلجوقية على القمة بأسوارها وقلعتها الداخلية وإطلالتها على البحر.",
+          "nl": "Seltsjoekse bergvesting met muren, binnenkasteel en wijds uitzicht op zee."
+        },
+        "day": 1
+      },
+      {
+        "place": "kizilkule",
+        "note": {
+          "tr": "Limanı koruyan, 13. yüzyıldan kalma sekizgen taş kule; Alanya'nın simgesi.",
+          "en": "Octagonal 13th-century stone tower guarding the harbour; the symbol of Alanya.",
+          "de": "Achteckiger Steinturm aus dem 13. Jh. am Hafen; Wahrzeichen von Alanya.",
+          "ru": "Восьмиугольная каменная башня XIII века у гавани, символ Аланьи.",
+          "pl": "Ośmioboczna kamienna wieża z XIII w. strzegąca portu; symbol Alanyi.",
+          "uk": "Восьмикутна кам'яна вежа XIII століття біля гавані, символ Аланії.",
+          "ar": "برج حجري ثماني الأضلاع من القرن الثالث عشر يحرس الميناء، رمز ألانيا.",
+          "nl": "Achthoekige stenen toren uit de 13e eeuw bij de haven; het symbool van Alanya."
+        },
+        "day": 1
+      },
+      {
+        "place": "damlatas-cave",
+        "note": {
+          "tr": "Sarkıt ve dikitleriyle ünlü, Damlataş Plajı kıyısındaki küçük mağara.",
+          "en": "Small cave by Damlataş Beach, known for its stalactites and stalagmites.",
+          "de": "Kleine Höhle am Damlataş-Strand, bekannt für Stalaktiten und Stalagmiten.",
+          "ru": "Небольшая пещера у пляжа Дамлаташ, известная сталактитами и сталагмитами.",
+          "pl": "Mała jaskinia przy plaży Damlataş, znana ze stalaktytów i stalagmitów.",
+          "uk": "Невелика печера біля пляжу Дамлаташ, відома сталактитами й сталагмітами.",
+          "ar": "كهف صغير على شاطئ دملاتاش مشهور بالصواعد والهوابط.",
+          "nl": "Kleine grot bij het Damlataş-strand, bekend om stalactieten en stalagmieten."
+        },
+        "day": 1
+      },
+      {
+        "place": "kleopatra-beach",
+        "note": {
+          "tr": "Alanya'nın en bilinen, uzun ve ince kumlu şehir plajı; kale manzaralı.",
+          "en": "Alanya's best-known city beach: long, fine sand, with a view of the castle.",
+          "de": "Alanyas bekanntester Stadtstrand: lang, feiner Sand, mit Blick auf die Burg.",
+          "ru": "Самый известный городской пляж Аланьи: длинный, мелкий песок, вид на крепость.",
+          "pl": "Najbardziej znana miejska plaża Alanyi: długa, drobny piasek, widok na zamek.",
+          "uk": "Найвідоміший міський пляж Аланії: довгий, дрібний пісок, вид на фортецю.",
+          "ar": "أشهر شواطئ ألانيا داخل المدينة: طويل برمل ناعم وإطلالة على القلعة.",
+          "nl": "Het bekendste stadsstrand van Alanya: lang, fijn zand, met zicht op het kasteel."
+        },
+        "day": 1
+      }
+    ]
+  },
+  {
+    "id": "nature-day",
+    "kind": "nature",
+    "duration_label": {
+      "tr": "1 gün",
+      "en": "1 day",
+      "de": "1 Tag",
+      "ru": "1 день",
+      "pl": "1 dzień",
+      "uk": "1 день",
+      "ar": "يوم واحد",
+      "nl": "1 dag"
+    },
+    "title": {
+      "tr": "Doğa günü",
+      "en": "Nature day",
+      "de": "День на природе",
+      "ru": "День на природі",
+      "pl": "يوم الطبيعة",
+      "uk": "Naturtag",
+      "ar": "Dzień w naturze",
+      "nl": "Natuurdag"
+    },
+    "summary": {
+      "tr": "Sabah Sapadere Kanyonu, öğleye doğru Dim Mağarası ve gün sonunda Dim Çayı kıyısında yemek ve serinlik.",
+      "en": "Sapadere Canyon in the morning, Dim Cave towards noon and a meal and cool air by the Dim River at the end of the day.",
+      "de": "Vormittags der Sapadere-Canyon, gegen Mittag die Dim-Höhle und zum Tagesende Essen und Kühle am Dim-Fluss.",
+      "ru": "Утром каньон Сападере, ближе к полудню пещера Дим, а в конце дня обед и прохлада у реки Дим.",
+      "pl": "Rano kanion Sapadere, w południe jaskinia Dim, a pod koniec dnia posiłek i chłód nad rzeką Dim.",
+      "uk": "Зранку каньйон Сападере, ближче до полудня печера Дім, а наприкінці дня обід і прохолода біля річки Дім.",
+      "ar": "كانيون سابادري صباحا، وكهف ديم قرب الظهر، ثم طعام وبرودة على ضفة نهر ديم في آخر اليوم.",
+      "nl": "'s Ochtends de Sapadere-kloof, tegen de middag de Dim-grot en aan het eind van de dag eten en koelte aan de Dim."
+    },
+    "tips": {
+      "tr": "Mesafeler uzundur; yaklaşık bir günlük araç veya tur planlayın. Kaymaz ayakkabı, su ve yedek kıyafet alın; yağmur sonrası dere kenarına inmeyin.",
+      "en": "Distances are long; plan about a day with a vehicle or tour. Bring non-slip shoes, water and spare clothes; do not go down to the riverbank after rain.",
+      "de": "Die Entfernungen sind groß; planen Sie etwa einen Tag mit Fahrzeug oder Tour. Rutschfeste Schuhe, Wasser und Wechselkleidung mitnehmen; gehen Sie nach Regen nicht ans Flussufer.",
+      "ru": "Расстояния большие; запланируйте примерно день с транспортом или туром. Возьмите нескользящую обувь, воду и сменную одежду; после дождя не спускайтесь к берегу реки.",
+      "pl": "Odległości są duże; zaplanuj około dnia z pojazdem lub wycieczką. Zabierz obuwie antypoślizgowe, wodę i ubranie na zmianę; po deszczu nie schodź nad brzeg rzeki.",
+      "uk": "Відстані великі; заплануйте приблизно день із транспортом чи туром. Візьміть нековзне взуття, воду й змінний одяг; після дощу не спускайтеся до берега річки.",
+      "ar": "المسافات طويلة؛ خطط ليوم تقريبا بمركبة أو جولة. أحضر حذاء غير قابل للانزلاق وماء وملابس بديلة؛ ولا تنزل إلى ضفة النهر بعد المطر.",
+      "nl": "De afstanden zijn groot; plan ongeveer een dag met voertuig of tour. Neem antislipschoenen, water en reservekleding mee; ga na regen niet naar de rivieroever."
+    },
+    "stops": [
+      {
+        "place": "sapadere-canyon",
+        "note": {
+          "tr": "Alanya'nın doğusunda dağ köyü yakınında, kayalık geçit ve şelalelerle derin kanyon.",
+          "en": "Deep canyon near a mountain village east of Alanya, with rock gorge and waterfalls.",
+          "de": "Tiefe Schlucht nahe einem Bergdorf östlich von Alanya mit Felsenpassage und Wasserfällen.",
+          "ru": "Глубокий каньон близ горной деревни к востоку от Аланьи со скальным ущельем и водопадами.",
+          "pl": "Głęboki kanion koło górskiej wsi na wschód od Alanyi ze skalnym wąwozem i wodospadami.",
+          "uk": "Глибокий каньйон біля гірського села на схід від Аланії зі скельною ущелиною й водоспадами.",
+          "ar": "وادٍ عميق قرب قرية جبلية شرق ألانيا بممر صخري وشلالات.",
+          "nl": "Diepe kloof bij een bergdorp ten oosten van Alanya met rotspassage en watervallen."
+        },
+        "day": 1
+      },
+      {
+        "place": "dim-cave",
+        "note": {
+          "tr": "Alanya'nın doğusunda, Toros eteğinde geniş salonları ve gölcükleriyle ünlü mağara.",
+          "en": "Large cave in the Taurus foothills east of Alanya, known for its halls and small pools.",
+          "de": "Große Höhle in den Taurus-Ausläufern östlich von Alanya mit Hallen und kleinen Seen.",
+          "ru": "Большая пещера в предгорьях Тавра к востоку от Аланьи: залы и небольшие озёра.",
+          "pl": "Duża jaskinia u podnóża gór Taurus na wschód od Alanyi: sale i niewielkie jeziorka.",
+          "uk": "Велика печера в передгір'ях Тавра на схід від Аланії: зали й невеликі озера.",
+          "ar": "كهف كبير عند سفوح طوروس شرق ألانيا مشهور بقاعاته وبحيراته الصغيرة.",
+          "nl": "Grote grot in de uitlopers van de Taurus ten oosten van Alanya met zalen en kleine meertjes."
+        },
+        "day": 1
+      },
+      {
+        "place": "dim-cayi",
+        "note": {
+          "tr": "Toros'lardan inen soğuk ve berrak nehir; kıyısında piknik ve yemek molası verilir.",
+          "en": "Cold, clear river from the Taurus with riverside picnic and meal stops.",
+          "de": "Kalter, klarer Fluss aus dem Taurus mit Picknick- und Essensplätzen am Ufer.",
+          "ru": "Холодная прозрачная река с Тавра; на берегу устраивают пикники и обеды.",
+          "pl": "Zimna, przejrzysta rzeka z Taurusu; nad brzegiem piknik i przerwa na posiłek.",
+          "uk": "Холодна прозора річка з Тавра; на березі влаштовують пікніки й обіди.",
+          "ar": "نهر بارد صافٍ ينحدر من طوروس يُتنزه ويؤكل على ضفافه.",
+          "nl": "Koude, heldere rivier uit de Taurus met picknick- en eetplekken langs de oever."
+        },
+        "day": 1
+      }
+    ]
+  },
+  {
+    "id": "sea-day",
+    "kind": "itinerary",
+    "duration_label": {
+      "tr": "1 gün",
+      "en": "1 day",
+      "de": "1 Tag",
+      "ru": "1 день",
+      "pl": "1 dzień",
+      "uk": "1 день",
+      "ar": "يوم واحد",
+      "nl": "1 dag"
+    },
+    "title": {
+      "tr": "Deniz günü",
+      "en": "Sea day",
+      "de": "День на море",
+      "ru": "День на морі",
+      "pl": "يوم البحر",
+      "uk": "Meertag",
+      "ar": "Dzień nad morzem",
+      "nl": "Zeedag"
+    },
+    "summary": {
+      "tr": "Sabah tekne turuyla deniz mağaralarını görün, öğleden sonra Damlataş ve Kleopatra plajlarında yüzün.",
+      "en": "See the sea caves on a morning boat tour, then swim at Damlataş and Cleopatra beaches in the afternoon.",
+      "de": "Sehen Sie vormittags die Meereshöhlen auf einer Bootstour und baden Sie nachmittags an den Stränden Damlataş und Kleopatra.",
+      "ru": "Утром осмотрите морские пещеры на лодочной прогулке, а после обеда купайтесь на пляжах Дамлаташ и Клеопатры.",
+      "pl": "Rano zobacz jaskinie morskie podczas rejsu, a po południu kąp się na plażach Damlataş i Kleopatry.",
+      "uk": "Зранку огляньте морські печери під час човнової прогулянки, а по обіді купайтеся на пляжах Дамлаташ і Клеопатри.",
+      "ar": "شاهد الكهوف البحرية في رحلة قارب صباحية ثم اسبح بعد الظهر على شاطئي دملاتاش وكليوباترا.",
+      "nl": "Zie 's ochtends de zeegrotten op een boottocht en zwem 's middags op de stranden Damlataş en Cleopatra."
+    },
+    "tips": {
+      "tr": "Rüzgârlı günlerde tekne turu iptal olabilir; yedek plan olarak plajları öne alın. Güneş koruması, şapka ve su ihmal etmeyin.",
+      "en": "On windy days the boat tour can be cancelled; move the beaches forward as a back-up. Do not forget sun protection, a hat and water.",
+      "de": "Bei Wind kann die Bootstour ausfallen; ziehen Sie als Plan B die Strände vor. Sonnenschutz, Hut und Wasser nicht vergessen.",
+      "ru": "В ветреные дни лодочная прогулка может быть отменена; как запасной вариант переставьте пляжи вперёд. Не забудьте защиту от солнца, шляпу и воду.",
+      "pl": "W wietrzne dni rejs może zostać odwołany; jako plan awaryjny przesuń plaże na początek. Nie zapomnij o ochronie przeciwsłonecznej, kapeluszu i wodzie.",
+      "uk": "У вітряні дні човнову прогулянку можуть скасувати; як запасний варіант поставте пляжі на початок. Не забудьте захист від сонця, капелюх і воду.",
+      "ar": "قد تُلغى رحلة القارب في الأيام العاصفة؛ قدّم الشواطئ كخطة بديلة. لا تنسَ واقي الشمس والقبعة والماء.",
+      "nl": "Bij wind kan de boottocht vervallen; zet de stranden als plan B naar voren. Vergeet zonbescherming, een hoed en water niet."
+    },
+    "stops": [
+      {
+        "place": "boat-tours",
+        "note": {
+          "tr": "Limandan kalkan, kale yarımadasını, deniz mağaralarını ve yüzme molalarını kapsayan tekne turları.",
+          "en": "Boat tours from the harbour past the castle peninsula and sea caves, with swim stops.",
+          "de": "Bootstouren ab Hafen entlang der Burghalbinsel und Meereshöhlen mit Badestopps.",
+          "ru": "Лодочные туры из гавани вдоль полуострова с крепостью и морских пещер, с остановками для купания.",
+          "pl": "Rejsy z portu wzdłuż półwyspu z zamkiem i jaskiń morskich z postojami na kąpiel.",
+          "uk": "Човнові тури з гавані вздовж півострова з фортецею й морських печер, зі зупинками для купання.",
+          "ar": "رحلات قوارب من الميناء حول شبه جزيرة القلعة والكهوف البحرية مع توقفات للسباحة.",
+          "nl": "Boottochten vanuit de haven langs het kasteelschiereiland en zeegrotten met zwemstops."
+        },
+        "day": 1
+      },
+      {
+        "place": "sea-caves",
+        "note": {
+          "tr": "Tekne turlarında görülen Aşıklar, Korsanlar ve Fosforlu mağaralar tek sayfada.",
+          "en": "The Lovers', Pirates' and Phosphorus caves seen on boat tours, on one page.",
+          "de": "Die auf Bootstouren gesehenen Höhlen der Verliebten, Piraten und Phosphorhöhle auf einer Seite.",
+          "ru": "Пещеры Влюблённых, Пиратов и Фосфорная, которые видны на прогулках на лодке, на одной странице.",
+          "pl": "Jaskinie Zakochanych, Piratów i Fosforowa widziane podczas rejsów — na jednej stronie.",
+          "uk": "Печери Закоханих, Піратів і Фосфорна, які видно під час прогулянок на човні, на одній сторінці.",
+          "ar": "كهف العشّاق وكهف القراصنة والكهف الفوسفوري التي تُشاهد في رحلات القوارب، في صفحة واحدة.",
+          "nl": "De Geliefden-, Piraten- en Fosforgrot die je op boottochten ziet, op één pagina."
+        },
+        "day": 1
+      },
+      {
+        "place": "damlatas-beach",
+        "note": {
+          "tr": "Mağaranın ve kalenin dibindeki, merkeze yürüyüş mesafesinde küçük şehir plajı.",
+          "en": "Small city beach at the foot of the cave and castle, within walking distance of the centre.",
+          "de": "Kleiner Stadtstrand am Fuß von Höhle und Burg, zu Fuß vom Zentrum erreichbar.",
+          "ru": "Небольшой городской пляж у подножия пещеры и крепости, пешком от центра.",
+          "pl": "Mała miejska plaża u stóp jaskini i zamku, w zasięgu spaceru od centrum.",
+          "uk": "Невеликий міський пляж біля підніжжя печери й фортеці, пішки від центру.",
+          "ar": "شاطئ مدينة صغير عند سفح الكهف والقلعة على مسافة مشي من المركز.",
+          "nl": "Klein stadsstrand aan de voet van grot en kasteel, op loopafstand van het centrum."
+        },
+        "day": 1
+      },
+      {
+        "place": "kleopatra-beach",
+        "note": {
+          "tr": "Alanya'nın en bilinen, uzun ve ince kumlu şehir plajı; kale manzaralı.",
+          "en": "Alanya's best-known city beach: long, fine sand, with a view of the castle.",
+          "de": "Alanyas bekanntester Stadtstrand: lang, feiner Sand, mit Blick auf die Burg.",
+          "ru": "Самый известный городской пляж Аланьи: длинный, мелкий песок, вид на крепость.",
+          "pl": "Najbardziej znana miejska plaża Alanyi: długa, drobny piasek, widok na zamek.",
+          "uk": "Найвідоміший міський пляж Аланії: довгий, дрібний пісок, вид на фортецю.",
+          "ar": "أشهر شواطئ ألانيا داخل المدينة: طويل برمل ناعم وإطلالة على القلعة.",
+          "nl": "Het bekendste stadsstrand van Alanya: lang, fijn zand, met zicht op het kasteel."
+        },
+        "day": 1
+      }
+    ]
+  },
+  {
+    "id": "three-days",
+    "kind": "itinerary",
+    "duration_label": {
+      "tr": "3 gün",
+      "en": "3 days",
+      "de": "3 Tage",
+      "ru": "3 дня",
+      "pl": "3 dni",
+      "uk": "3 дні",
+      "ar": "3 أيام",
+      "nl": "3 dagen"
+    },
+    "title": {
+      "tr": "Alanya'da 3 gün",
+      "en": "Three days in Alanya",
+      "de": "Три дня в Аланье",
+      "ru": "Три дні в Аланії",
+      "pl": "ثلاثة أيام في ألانيا",
+      "uk": "Drei Tage in Alanya",
+      "ar": "Trzy dni w Alanyi",
+      "nl": "Drie dagen in Alanya"
+    },
+    "summary": {
+      "tr": "Birinci gün kale ve liman, ikinci gün tekne turu ve plaj, üçüncü gün Dim Mağarası ile Dim Çayı.",
+      "en": "Castle and harbour on day one, a boat tour and beach on day two, Dim Cave and the Dim River on day three.",
+      "de": "Am ersten Tag Burg und Hafen, am zweiten Bootstour und Strand, am dritten die Dim-Höhle und der Dim-Fluss.",
+      "ru": "Первый день — крепость и гавань, второй — лодочная прогулка и пляж, третий — пещера Дим и река Дим.",
+      "pl": "Pierwszy dzień: zamek i port, drugi: rejs i plaża, trzeci: jaskinia Dim i rzeka Dim.",
+      "uk": "Перший день — фортеця й гавань, другий — човнова прогулянка й пляж, третій — печера Дім і річка Дім.",
+      "ar": "اليوم الأول القلعة والميناء، والثاني رحلة قارب وشاطئ، والثالث كهف ديم ونهر ديم.",
+      "nl": "Dag één kasteel en haven, dag twee boottocht en strand, dag drie de Dim-grot en de Dim-rivier."
+    },
+    "tips": {
+      "tr": "Yazın her günün sıcak saatlerinde (12–16) gölge ve su molası verin. Bir günü esnek bırakıp hava durumuna göre yer değiştirebilirsiniz.",
+      "en": "In summer take shade and water breaks in the hot hours (12–16) every day. You can keep one day flexible and swap days depending on the weather.",
+      "de": "Legen Sie im Sommer in den heißen Stunden (12–16 Uhr) Schatten- und Trinkpausen ein. Lassen Sie einen Tag flexibel und tauschen Sie je nach Wetter.",
+      "ru": "Летом в жаркие часы (12–16) делайте перерывы в тени и пейте воду. Один день можно оставить гибким и поменять дни в зависимости от погоды.",
+      "pl": "Latem w gorące godziny (12–16) rób przerwy w cieniu i na picie. Jeden dzień zostaw elastyczny i zamieniaj dni zależnie od pogody.",
+      "uk": "Влітку в спекотні години (12–16) робіть перерви в тіні й пийте воду. Один день можна залишити гнучким і міняти дні залежно від погоди.",
+      "ar": "في الصيف خذ استراحات للظل والماء في الساعات الحارة (12–16). يمكنك إبقاء يوم مرنا وتبديل الأيام بحسب الطقس.",
+      "nl": "Las in de zomer in de hete uren (12–16) schaduw- en drinkpauzes in. Houd één dag flexibel en wissel dagen af naargelang het weer."
+    },
+    "stops": [
+      {
+        "place": "alanya-castle",
+        "note": {
+          "tr": "Yarımadanın tepesindeki Selçuklu kalesi: surlar, İç Kale ve geniş deniz manzarası.",
+          "en": "Seljuk hilltop fortress with walls, the inner castle and wide sea views.",
+          "de": "Seldschukische Festung auf dem Berg mit Mauern, Innerer Burg und weitem Meerblick.",
+          "ru": "Сельджукская крепость на вершине: стены, внутренний замок и вид на море.",
+          "pl": "Seldżucka twierdza na szczycie: mury, zamek wewnętrzny i szeroki widok na morze.",
+          "uk": "Сельджуцька фортеця на вершині: мури, внутрішній замок і краєвид на море.",
+          "ar": "قلعة سلجوقية على القمة بأسوارها وقلعتها الداخلية وإطلالتها على البحر.",
+          "nl": "Seltsjoekse bergvesting met muren, binnenkasteel en wijds uitzicht op zee."
+        },
+        "day": 1
+      },
+      {
+        "place": "kizilkule",
+        "note": {
+          "tr": "Limanı koruyan, 13. yüzyıldan kalma sekizgen taş kule; Alanya'nın simgesi.",
+          "en": "Octagonal 13th-century stone tower guarding the harbour; the symbol of Alanya.",
+          "de": "Achteckiger Steinturm aus dem 13. Jh. am Hafen; Wahrzeichen von Alanya.",
+          "ru": "Восьмиугольная каменная башня XIII века у гавани, символ Аланьи.",
+          "pl": "Ośmioboczna kamienna wieża z XIII w. strzegąca portu; symbol Alanyi.",
+          "uk": "Восьмикутна кам'яна вежа XIII століття біля гавані, символ Аланії.",
+          "ar": "برج حجري ثماني الأضلاع من القرن الثالث عشر يحرس الميناء، رمز ألانيا.",
+          "nl": "Achthoekige stenen toren uit de 13e eeuw bij de haven; het symbool van Alanya."
+        },
+        "day": 1
+      },
+      {
+        "place": "tersane",
+        "note": {
+          "tr": "Selçuklu döneminden kalma, kayalıklara oyulmuş tarihî gemi yapım ve onarım alanı.",
+          "en": "Historic Seljuk-era shipbuilding and repair yard cut into the rock by the harbour.",
+          "de": "Historische Werft aus der Seldschukenzeit, in den Fels am Hafen gehauen.",
+          "ru": "Историческая верфь сельджукской эпохи, высеченная в скале у гавани.",
+          "pl": "Zabytkowa stocznia z czasów seldżuckich wykuta w skale przy porcie.",
+          "uk": "Історична верф сельджуцької доби, висічена в скелі біля гавані.",
+          "ar": "حوض تاريخي لبناء السفن وإصلاحها من العهد السلجوقي منحوت في الصخر قرب الميناء.",
+          "nl": "Historische scheepswerf uit de Seltsjoekse tijd, in de rotsen bij de haven uitgehouwen."
+        },
+        "day": 1
+      },
+      {
+        "place": "alanya-harbour",
+        "note": {
+          "tr": "Kızılkule'nin yanındaki liman: yürüyüş yolu, restoranlar ve tekne turlarının kalkış noktası.",
+          "en": "The harbour by the Kızılkule: a promenade, restaurants and the departure point of boat tours.",
+          "de": "Der Hafen am Kızılkule: Promenade, Restaurants und Abfahrtsort der Bootstouren.",
+          "ru": "Гавань у Кызыл-куле: променад, рестораны и место отправления лодочных туров.",
+          "pl": "Port przy Kızılkule: promenada, restauracje i miejsce wypłynięcia rejsów.",
+          "uk": "Гавань біля Кизил-куле: набережна, ресторани й місце відправлення човнових турів.",
+          "ar": "الميناء قرب كيزيل كولة: ممشى ومطاعم ونقطة انطلاق رحلات القوارب.",
+          "nl": "De haven bij de Kızılkule: boulevard, restaurants en vertrekpunt van boottochten."
+        },
+        "day": 1
+      },
+      {
+        "place": "boat-tours",
+        "note": {
+          "tr": "Limandan kalkan, kale yarımadasını, deniz mağaralarını ve yüzme molalarını kapsayan tekne turları.",
+          "en": "Boat tours from the harbour past the castle peninsula and sea caves, with swim stops.",
+          "de": "Bootstouren ab Hafen entlang der Burghalbinsel und Meereshöhlen mit Badestopps.",
+          "ru": "Лодочные туры из гавани вдоль полуострова с крепостью и морских пещер, с остановками для купания.",
+          "pl": "Rejsy z portu wzdłuż półwyspu z zamkiem i jaskiń morskich z postojami na kąpiel.",
+          "uk": "Човнові тури з гавані вздовж півострова з фортецею й морських печер, зі зупинками для купання.",
+          "ar": "رحلات قوارب من الميناء حول شبه جزيرة القلعة والكهوف البحرية مع توقفات للسباحة.",
+          "nl": "Boottochten vanuit de haven langs het kasteelschiereiland en zeegrotten met zwemstops."
+        },
+        "day": 2
+      },
+      {
+        "place": "sea-caves",
+        "note": {
+          "tr": "Tekne turlarında görülen Aşıklar, Korsanlar ve Fosforlu mağaralar tek sayfada.",
+          "en": "The Lovers', Pirates' and Phosphorus caves seen on boat tours, on one page.",
+          "de": "Die auf Bootstouren gesehenen Höhlen der Verliebten, Piraten und Phosphorhöhle auf einer Seite.",
+          "ru": "Пещеры Влюблённых, Пиратов и Фосфорная, которые видны на прогулках на лодке, на одной странице.",
+          "pl": "Jaskinie Zakochanych, Piratów i Fosforowa widziane podczas rejsów — na jednej stronie.",
+          "uk": "Печери Закоханих, Піратів і Фосфорна, які видно під час прогулянок на човні, на одній сторінці.",
+          "ar": "كهف العشّاق وكهف القراصنة والكهف الفوسفوري التي تُشاهد في رحلات القوارب، في صفحة واحدة.",
+          "nl": "De Geliefden-, Piraten- en Fosforgrot die je op boottochten ziet, op één pagina."
+        },
+        "day": 2
+      },
+      {
+        "place": "kleopatra-beach",
+        "note": {
+          "tr": "Alanya'nın en bilinen, uzun ve ince kumlu şehir plajı; kale manzaralı.",
+          "en": "Alanya's best-known city beach: long, fine sand, with a view of the castle.",
+          "de": "Alanyas bekanntester Stadtstrand: lang, feiner Sand, mit Blick auf die Burg.",
+          "ru": "Самый известный городской пляж Аланьи: длинный, мелкий песок, вид на крепость.",
+          "pl": "Najbardziej znana miejska plaża Alanyi: długa, drobny piasek, widok na zamek.",
+          "uk": "Найвідоміший міський пляж Аланії: довгий, дрібний пісок, вид на фортецю.",
+          "ar": "أشهر شواطئ ألانيا داخل المدينة: طويل برمل ناعم وإطلالة على القلعة.",
+          "nl": "Het bekendste stadsstrand van Alanya: lang, fijn zand, met zicht op het kasteel."
+        },
+        "day": 2
+      },
+      {
+        "place": "dim-cave",
+        "note": {
+          "tr": "Alanya'nın doğusunda, Toros eteğinde geniş salonları ve gölcükleriyle ünlü mağara.",
+          "en": "Large cave in the Taurus foothills east of Alanya, known for its halls and small pools.",
+          "de": "Große Höhle in den Taurus-Ausläufern östlich von Alanya mit Hallen und kleinen Seen.",
+          "ru": "Большая пещера в предгорьях Тавра к востоку от Аланьи: залы и небольшие озёра.",
+          "pl": "Duża jaskinia u podnóża gór Taurus na wschód od Alanyi: sale i niewielkie jeziorka.",
+          "uk": "Велика печера в передгір'ях Тавра на схід від Аланії: зали й невеликі озера.",
+          "ar": "كهف كبير عند سفوح طوروس شرق ألانيا مشهور بقاعاته وبحيراته الصغيرة.",
+          "nl": "Grote grot in de uitlopers van de Taurus ten oosten van Alanya met zalen en kleine meertjes."
+        },
+        "day": 3
+      },
+      {
+        "place": "dim-cayi",
+        "note": {
+          "tr": "Toros'lardan inen soğuk ve berrak nehir; kıyısında piknik ve yemek molası verilir.",
+          "en": "Cold, clear river from the Taurus with riverside picnic and meal stops.",
+          "de": "Kalter, klarer Fluss aus dem Taurus mit Picknick- und Essensplätzen am Ufer.",
+          "ru": "Холодная прозрачная река с Тавра; на берегу устраивают пикники и обеды.",
+          "pl": "Zimna, przejrzysta rzeka z Taurusu; nad brzegiem piknik i przerwa na posiłek.",
+          "uk": "Холодна прозора річка з Тавра; на березі влаштовують пікніки й обіди.",
+          "ar": "نهر بارد صافٍ ينحدر من طوروس يُتنزه ويؤكل على ضفافه.",
+          "nl": "Koude, heldere rivier uit de Taurus met picknick- en eetplekken langs de oever."
+        },
+        "day": 3
+      }
+    ]
+  },
+  {
+    "id": "history-walk",
+    "kind": "walk",
+    "duration_label": {
+      "tr": "Yarım gün",
+      "en": "Half day",
+      "de": "Halber Tag",
+      "ru": "Полдня",
+      "pl": "Pół dnia",
+      "uk": "Півдня",
+      "ar": "نصف يوم",
+      "nl": "Halve dag"
+    },
+    "title": {
+      "tr": "Tarih rotası",
+      "en": "History route",
+      "de": "Исторический маршрут",
+      "ru": "Історичний маршрут",
+      "pl": "مسار التاريخ",
+      "uk": "Geschichtsroute",
+      "ar": "Trasa historyczna",
+      "nl": "Geschiedenisroute"
+    },
+    "summary": {
+      "tr": "Kale içinde yürüyüş, Tophane, Kızılkule ve Tersane; günü Arkeoloji Müzesi ile bitirin.",
+      "en": "A walk inside the castle, then Tophane, the Kızılkule and the Tersane; finish the day at the Archaeological Museum.",
+      "de": "Spaziergang in der Burg, dann Tophane, Kızılkule und Tersane; beenden Sie den Tag im Archäologischen Museum.",
+      "ru": "Прогулка по крепости, затем Тофане, Кызыл-куле и Терсане; завершите день в Археологическом музее.",
+      "pl": "Spacer po zamku, potem Tophane, Kızılkule i Tersane; zakończ dzień w Muzeum Archeologicznym.",
+      "uk": "Прогулянка фортецею, потім Тофане, Кизил-куле й Терсане; завершіть день в Археологічному музеї.",
+      "ar": "جولة داخل القلعة ثم توفانة وكيزيل كولة والترسانة؛ واختم اليوم بالمتحف الأثري.",
+      "nl": "Wandel in het kasteel, dan Tophane, de Kızılkule en de Tersane; sluit de dag af in het Archeologisch Museum."
+    },
+    "tips": {
+      "tr": "Kaleye sabah erken çıkın, öğleden sonra müzeye geçin (sıcakta iç mekân). Müze limanın biraz dışındadır; dolmuş veya taksi kullanabilirsiniz.",
+      "en": "Go up to the castle early in the morning and move to the museum in the afternoon (indoors in the heat). The museum is a little away from the harbour; take a dolmuş or taxi.",
+      "de": "Gehen Sie früh zur Burg und am Nachmittag ins Museum (drinnen bei Hitze). Das Museum liegt etwas abseits des Hafens; Dolmuş oder Taxi nutzen.",
+      "ru": "В крепость поднимайтесь рано утром, а после обеда идите в музей (в жару — в помещении). Музей находится чуть в стороне от гавани; воспользуйтесь долмушем или такси.",
+      "pl": "Na zamek idź wcześnie rano, a po południu do muzeum (wnętrze w upale). Muzeum leży nieco z dala od portu; skorzystaj z dolmusza lub taksówki.",
+      "uk": "До фортеці йдіть рано вранці, а по обіді — до музею (у спеку — приміщення). Музей трохи осторонь гавані; скористайтеся долмушем або таксі.",
+      "ar": "اصعد إلى القلعة مبكرا وانتقل إلى المتحف بعد الظهر (مكان مغلق في الحر). يقع المتحف بعيدا قليلا عن الميناء؛ استخدم الدولموش أو التاكسي.",
+      "nl": "Ga vroeg naar het kasteel en 's middags naar het museum (binnen bij hitte). Het museum ligt wat buiten de haven; neem een dolmuş of taxi."
+    },
+    "stops": [
+      {
+        "place": "alanya-castle",
+        "note": {
+          "tr": "Yarımadanın tepesindeki Selçuklu kalesi: surlar, İç Kale ve geniş deniz manzarası.",
+          "en": "Seljuk hilltop fortress with walls, the inner castle and wide sea views.",
+          "de": "Seldschukische Festung auf dem Berg mit Mauern, Innerer Burg und weitem Meerblick.",
+          "ru": "Сельджукская крепость на вершине: стены, внутренний замок и вид на море.",
+          "pl": "Seldżucka twierdza na szczycie: mury, zamek wewnętrzny i szeroki widok na morze.",
+          "uk": "Сельджуцька фортеця на вершині: мури, внутрішній замок і краєвид на море.",
+          "ar": "قلعة سلجوقية على القمة بأسوارها وقلعتها الداخلية وإطلالتها على البحر.",
+          "nl": "Seltsjoekse bergvesting met muren, binnenkasteel en wijds uitzicht op zee."
+        },
+        "day": 1
+      },
+      {
+        "place": "tophane",
+        "note": {
+          "tr": "Limanın yanındaki, kale surlarının eteğindeki tarihî mahalle; Kızılkule ve Tersane yürüyüşünün parçası.",
+          "en": "The historic quarter at the foot of the walls by the harbour, part of the Kızılkule and Tersane walk.",
+          "de": "Das historische Viertel am Fuß der Mauern am Hafen, Teil des Rundgangs zu Kızılkule und Tersane.",
+          "ru": "Исторический квартал у подножия стен рядом с гаванью, часть прогулки к Кызыл-куле и Терсане.",
+          "pl": "Zabytkowa dzielnica u stóp murów przy porcie, część spaceru do Kızılkule i Tersane.",
+          "uk": "Історичний квартал біля підніжжя мурів поряд із гаванню, частина прогулянки до Кизил-куле й Терсане.",
+          "ar": "حيّ تاريخي عند سفح الأسوار قرب الميناء، جزء من جولة كيزيل كولة والترسانة.",
+          "nl": "De historische wijk aan de voet van de muren bij de haven, onderdeel van de wandeling naar Kızılkule en Tersane."
+        },
+        "day": 1
+      },
+      {
+        "place": "kizilkule",
+        "note": {
+          "tr": "Limanı koruyan, 13. yüzyıldan kalma sekizgen taş kule; Alanya'nın simgesi.",
+          "en": "Octagonal 13th-century stone tower guarding the harbour; the symbol of Alanya.",
+          "de": "Achteckiger Steinturm aus dem 13. Jh. am Hafen; Wahrzeichen von Alanya.",
+          "ru": "Восьмиугольная каменная башня XIII века у гавани, символ Аланьи.",
+          "pl": "Ośmioboczna kamienna wieża z XIII w. strzegąca portu; symbol Alanyi.",
+          "uk": "Восьмикутна кам'яна вежа XIII століття біля гавані, символ Аланії.",
+          "ar": "برج حجري ثماني الأضلاع من القرن الثالث عشر يحرس الميناء، رمز ألانيا.",
+          "nl": "Achthoekige stenen toren uit de 13e eeuw bij de haven; het symbool van Alanya."
+        },
+        "day": 1
+      },
+      {
+        "place": "tersane",
+        "note": {
+          "tr": "Selçuklu döneminden kalma, kayalıklara oyulmuş tarihî gemi yapım ve onarım alanı.",
+          "en": "Historic Seljuk-era shipbuilding and repair yard cut into the rock by the harbour.",
+          "de": "Historische Werft aus der Seldschukenzeit, in den Fels am Hafen gehauen.",
+          "ru": "Историческая верфь сельджукской эпохи, высеченная в скале у гавани.",
+          "pl": "Zabytkowa stocznia z czasów seldżuckich wykuta w skale przy porcie.",
+          "uk": "Історична верф сельджуцької доби, висічена в скелі біля гавані.",
+          "ar": "حوض تاريخي لبناء السفن وإصلاحها من العهد السلجوقي منحوت في الصخر قرب الميناء.",
+          "nl": "Historische scheepswerf uit de Seltsjoekse tijd, in de rotsen bij de haven uitgehouwen."
+        },
+        "day": 1
+      },
+      {
+        "place": "alanya-museum",
+        "note": {
+          "tr": "Alanya ve çevresinden çıkan arkeolojik ve etnografik eserleri sergileyen müze.",
+          "en": "Museum showing archaeological and ethnographic finds from Alanya and its surroundings.",
+          "de": "Museum mit archäologischen und ethnografischen Funden aus Alanya und Umgebung.",
+          "ru": "Музей с археологическими и этнографическими находками из Аланьи и окрестностей.",
+          "pl": "Muzeum z zabytkami archeologicznymi i etnograficznymi z Alanyi i okolic.",
+          "uk": "Музей з археологічними та етнографічними знахідками з Аланії та околиць.",
+          "ar": "متحف يعرض آثارا أثرية وإثنوغرافية من ألانيا ومحيطها.",
+          "nl": "Museum met archeologische en etnografische vondsten uit Alanya en omgeving."
+        },
+        "day": 1
+      }
+    ]
+  },
+  {
+    "id": "ancient-cities-day",
+    "kind": "ancient",
+    "duration_label": {
+      "tr": "Tam gün",
+      "en": "Full day",
+      "de": "Ganzer Tag",
+      "ru": "Целый день",
+      "pl": "Cały dzień",
+      "uk": "Цілий день",
+      "ar": "يوم كامل",
+      "nl": "Hele dag"
+    },
+    "title": {
+      "tr": "Antik kentler günü",
+      "en": "Ancient cities day",
+      "de": "День античных городов",
+      "ru": "День античних міст",
+      "pl": "يوم المدن الأثرية",
+      "uk": "Tag der antiken Städte",
+      "ar": "Dzień starożytnych miast",
+      "nl": "Dag van de antieke steden"
+    },
+    "summary": {
+      "tr": "Doğuda Syedra ve Iotape, batıda Alarahan Kervansarayı ile Alara Kalesi; kalıntılar ve kervansaray bir arada.",
+      "en": "Syedra and Iotape in the east, the Alarahan caravanserai and Alara Castle in the west: ruins and a caravanserai together.",
+      "de": "Syedra und Iotape im Osten, die Karawanserei Alarahan und die Burg Alara im Westen: Ruinen und Karawanserei zusammen.",
+      "ru": "Сиедра и Иотапа на востоке, караван-сарай Аларахан и крепость Алара на западе: руины и караван-сарай вместе.",
+      "pl": "Syedra i Iotape na wschodzie, karawanseraj Alarahan i zamek Alara na zachodzie: ruiny i karawanseraj razem.",
+      "uk": "Сіедра й Іотапа на сході, караван-сарай Аларахан і фортеця Алара на заході: руїни й караван-сарай разом.",
+      "ar": "سيدرا ويوتابي في الشرق وخان ألارا وقلعة ألارا في الغرب: آثار وخان معا.",
+      "nl": "Syedra en Iotape in het oosten, de karavanserai Alarahan en kasteel Alara in het westen: ruïnes en karavanserai samen."
+    },
+    "tips": {
+      "tr": "Syedra ve Iotape doğuda, Alarahan ve Alara Kalesi batıda; mesafeler uzundur, istenirse iki ayrı güne bölün. Çoğunda tesis yoktur: su, yiyecek, şapka ve sağlam ayakkabı alın.",
+      "en": "Syedra and Iotape are east, Alarahan and Alara Castle west; distances are long, so split it into two days if you like. Most sites have no facilities: bring water, food, a hat and sturdy shoes.",
+      "de": "Syedra und Iotape liegen im Osten, Alarahan und die Burg Alara im Westen; die Entfernungen sind groß, teilen Sie sie bei Bedarf auf zwei Tage auf. Meist gibt es keine Einrichtungen: Wasser, Essen, Hut und feste Schuhe mitnehmen.",
+      "ru": "Сиедра и Иотапа — на востоке, Аларахан и крепость Алара — на западе; расстояния большие, при желании разделите маршрут на два дня. Почти везде нет удобств: возьмите воду, еду, шляпу и крепкую обувь.",
+      "pl": "Syedra i Iotape leżą na wschodzie, Alarahan i zamek Alara na zachodzie; odległości są duże, w razie potrzeby podziel trasę na dwa dni. Zwykle brak udogodnień: zabierz wodę, jedzenie, kapelusz i mocne buty.",
+      "uk": "Сіедра та Іотапа — на сході, Аларахан і фортеця Алара — на заході; відстані великі, за бажання поділіть маршрут на два дні. Здебільшого немає зручностей: візьміть воду, їжу, капелюх і міцне взуття.",
+      "ar": "سيدرا ويوتابي في الشرق وألارا خان وقلعة ألارا في الغرب؛ المسافات طويلة فقسّم الرحلة إلى يومين إن شئت. معظم المواقع بلا مرافق: أحضر الماء والطعام وقبعة وحذاء متينا.",
+      "nl": "Syedra en Iotape liggen in het oosten, Alarahan en kasteel Alara in het westen; de afstanden zijn groot, splits het zo nodig over twee dagen. De meeste plekken hebben geen voorzieningen: neem water, eten, een hoed en stevige schoenen mee."
+    },
+    "stops": [
+      {
+        "place": "syedra",
+        "note": {
+          "tr": "Seki yakınında tepede kurulu antik kent; Roma ve Bizans dönemi kalıntıları.",
+          "en": "Hilltop ancient city near Seki with Roman and Byzantine remains.",
+          "de": "Antike Stadt auf einem Hügel bei Seki mit römischen und byzantinischen Resten.",
+          "ru": "Античный город на холме близ Секи: римские и византийские руины.",
+          "pl": "Starożytne miasto na wzgórzu koło Seki z pozostałościami rzymskimi i bizantyjskimi.",
+          "uk": "Античне місто на пагорбі біля Секі: римські та візантійські руїни.",
+          "ar": "مدينة أثرية على تلة قرب سيكي ببقايا رومانية وبيزنطية.",
+          "nl": "Antieke stad op een heuvel bij Seki met Romeinse en Byzantijnse resten."
+        },
+        "day": 1
+      },
+      {
+        "place": "iotape",
+        "note": {
+          "tr": "Gazipaşa yönünde, kıyıdaki bir burun üzerinde antik kent; kıyı ve deniz manzaralı.",
+          "en": "Ancient city on a coastal headland towards Gazipaşa, with sea views.",
+          "de": "Antike Stadt auf einem Küstenvorsprung Richtung Gazipaşa mit Meerblick.",
+          "ru": "Античный город на прибрежном мысе в сторону Газипаши, с видом на море.",
+          "pl": "Starożytne miasto na przylądku w stronę Gazipaşy z widokiem na morze.",
+          "uk": "Античне місто на прибережному мисі в бік Газіпаші, з видом на море.",
+          "ar": "مدينة أثرية على رأس ساحلي باتجاه غازي باشا بإطلالة على البحر.",
+          "nl": "Antieke stad op een kaap richting Gazipaşa met uitzicht op zee."
+        },
+        "day": 1
+      },
+      {
+        "place": "alarahan",
+        "note": {
+          "tr": "Alara Çayı kıyısında, 13. yüzyıldan kalma Selçuklu kervansarayı.",
+          "en": "13th-century Seljuk caravanserai on the banks of the Alara river.",
+          "de": "Seldschukische Karawanserei aus dem 13. Jh. am Ufer des Alara.",
+          "ru": "Сельджукский караван-сарай XIII века на берегу реки Алара.",
+          "pl": "Seldżucki karawanseraj z XIII w. nad rzeką Alara.",
+          "uk": "Сельджуцький караван-сарай XIII століття на березі річки Алара.",
+          "ar": "خان سلجوقي من القرن الثالث عشر على ضفة نهر ألارا.",
+          "nl": "Seltsjoekse karavanserai uit de 13e eeuw aan de oever van de Alara."
+        },
+        "day": 1
+      },
+      {
+        "place": "alara-castle",
+        "note": {
+          "tr": "Alara vadisinde kayalık bir tepeye kurulu ortaçağ kalesi; yürüyüşle çıkılır.",
+          "en": "Medieval castle on a rocky hill in the Alara valley, reached on foot.",
+          "de": "Mittelalterliche Burg auf einem Felshügel im Alara-Tal, zu Fuß erreichbar.",
+          "ru": "Средневековая крепость на скалистом холме в долине Алара, подъём пешком.",
+          "pl": "Średniowieczny zamek na skalistym wzgórzu w dolinie Alara, dojście pieszo.",
+          "uk": "Середньовічна фортеця на скелястому пагорбі в долині Алара, підйом пішки.",
+          "ar": "قلعة من العصور الوسطى على تلة صخرية في وادي ألارا، يُصعد إليها سيرا.",
+          "nl": "Middeleeuws kasteel op een rotsige heuvel in het Alara-dal, te voet bereikbaar."
+        },
+        "day": 1
+      }
+    ]
+  },
+  {
+    "id": "family-day",
+    "kind": "family",
+    "duration_label": {
+      "tr": "1 gün",
+      "en": "1 day",
+      "de": "1 Tag",
+      "ru": "1 день",
+      "pl": "1 dzień",
+      "uk": "1 день",
+      "ar": "يوم واحد",
+      "nl": "1 dag"
+    },
+    "title": {
+      "tr": "Çocuklu aile günü",
+      "en": "Family day with children",
+      "de": "День для семьи с детьми",
+      "ru": "День для родини з дітьми",
+      "pl": "يوم عائلي مع الأطفال",
+      "uk": "Familientag mit Kindern",
+      "ar": "Dzień rodzinny z dziećmi",
+      "nl": "Gezinsdag met kinderen"
+    },
+    "summary": {
+      "tr": "Mağara macerası, kumlu plajda oyun, teleferik yolculuğu ve akşam limanda yürüyüş; tempo çocuklara göre yavaştır.",
+      "en": "A cave adventure, play on the sandy beach, a cable-car ride and an evening stroll in the harbour, at a pace that suits children.",
+      "de": "Höhlenabenteuer, Spielen am Sandstrand, Seilbahnfahrt und abendlicher Hafenspaziergang in einem für Kinder passenden Tempo.",
+      "ru": "Приключение в пещере, игры на песчаном пляже, поездка на канатной дороге и вечерняя прогулка по гавани в спокойном для детей темпе.",
+      "pl": "Przygoda w jaskini, zabawa na piaszczystej plaży, przejażdżka kolejką i wieczorny spacer po porcie w tempie dostosowanym do dzieci.",
+      "uk": "Пригода в печері, ігри на піщаному пляжі, поїздка канатною дорогою й вечірня прогулянка гаванню в темпі, зручному для дітей.",
+      "ar": "مغامرة في الكهف ولعب على الشاطئ الرملي وركوب التلفريك ومشي مسائي في الميناء بإيقاع يناسب الأطفال.",
+      "nl": "Een grotavontuur, spelen op het zandstrand, een rit met de kabelbaan en 's avonds een wandeling door de haven, in een tempo dat bij kinderen past."
+    },
+    "tips": {
+      "tr": "Çocuklar için sabah erken başlayın, öğlen gölgede dinlenin. Su parkı isterseniz ayrı bir güne planlayın. Plajda ve mağarada çocukları gözünüzden ayırmayın.",
+      "en": "Start early for the children and rest in the shade at midday. If you want a water park, plan it for a separate day. Keep children in sight on the beach and in the cave.",
+      "de": "Starten Sie für die Kinder früh und ruhen Sie mittags im Schatten. Einen Wasserpark planen Sie besser für einen eigenen Tag. Behalten Sie Kinder am Strand und in der Höhle im Blick.",
+      "ru": "Для детей начинайте рано, а в полдень отдыхайте в тени. Аквапарк лучше запланировать на отдельный день. На пляже и в пещере не выпускайте детей из виду.",
+      "pl": "Zacznij wcześnie ze względu na dzieci, a w południe odpoczywaj w cieniu. Park wodny zaplanuj na osobny dzień. Pilnuj dzieci na plaży i w jaskini.",
+      "uk": "Для дітей починайте рано, а в полудень відпочивайте в тіні. Аквапарк краще запланувати на окремий день. На пляжі й у печері не випускайте дітей із поля зору.",
+      "ar": "ابدأ مبكرا من أجل الأطفال واسترح في الظل عند الظهر. خطط للمتنزه المائي في يوم منفصل. أبقِ الأطفال في مرمى بصرك على الشاطئ وفي الكهف.",
+      "nl": "Begin vroeg voor de kinderen en rust 's middags in de schaduw. Plan een waterpark op een aparte dag. Houd kinderen op het strand en in de grot in het oog."
+    },
+    "stops": [
+      {
+        "place": "damlatas-cave",
+        "note": {
+          "tr": "Sarkıt ve dikitleriyle ünlü, Damlataş Plajı kıyısındaki küçük mağara.",
+          "en": "Small cave by Damlataş Beach, known for its stalactites and stalagmites.",
+          "de": "Kleine Höhle am Damlataş-Strand, bekannt für Stalaktiten und Stalagmiten.",
+          "ru": "Небольшая пещера у пляжа Дамлаташ, известная сталактитами и сталагмитами.",
+          "pl": "Mała jaskinia przy plaży Damlataş, znana ze stalaktytów i stalagmitów.",
+          "uk": "Невелика печера біля пляжу Дамлаташ, відома сталактитами й сталагмітами.",
+          "ar": "كهف صغير على شاطئ دملاتاش مشهور بالصواعد والهوابط.",
+          "nl": "Kleine grot bij het Damlataş-strand, bekend om stalactieten en stalagmieten."
+        },
+        "day": 1
+      },
+      {
+        "place": "kleopatra-beach",
+        "note": {
+          "tr": "Alanya'nın en bilinen, uzun ve ince kumlu şehir plajı; kale manzaralı.",
+          "en": "Alanya's best-known city beach: long, fine sand, with a view of the castle.",
+          "de": "Alanyas bekanntester Stadtstrand: lang, feiner Sand, mit Blick auf die Burg.",
+          "ru": "Самый известный городской пляж Аланьи: длинный, мелкий песок, вид на крепость.",
+          "pl": "Najbardziej znana miejska plaża Alanyi: długa, drobny piasek, widok na zamek.",
+          "uk": "Найвідоміший міський пляж Аланії: довгий, дрібний пісок, вид на фортецю.",
+          "ar": "أشهر شواطئ ألانيا داخل المدينة: طويل برمل ناعم وإطلالة على القلعة.",
+          "nl": "Het bekendste stadsstrand van Alanya: lang, fijn zand, met zicht op het kasteel."
+        },
+        "day": 1
+      },
+      {
+        "place": "cable-car",
+        "note": {
+          "tr": "Kale yönünde yukarı çıkan teleferik; kısa yolculukta koy ve şehir manzarası.",
+          "en": "Cable car climbing towards the castle, with bay and city views on the short ride.",
+          "de": "Seilbahn hinauf zur Burg, mit Blick auf Bucht und Stadt auf der kurzen Fahrt.",
+          "ru": "Канатная дорога наверх к крепости, на коротком подъёме видны бухта и город.",
+          "pl": "Kolejka linowa w górę w stronę zamku, na krótkiej trasie widok na zatokę i miasto.",
+          "uk": "Канатна дорога вгору до фортеці, на короткому підйомі видно затоку й місто.",
+          "ar": "تلفريك يصعد نحو القلعة مع إطلالة على الخليج والمدينة في الرحلة القصيرة.",
+          "nl": "Kabelbaan omhoog richting kasteel met uitzicht op baai en stad tijdens de korte rit."
+        },
+        "day": 1
+      },
+      {
+        "place": "alanya-harbour",
+        "note": {
+          "tr": "Kızılkule'nin yanındaki liman: yürüyüş yolu, restoranlar ve tekne turlarının kalkış noktası.",
+          "en": "The harbour by the Kızılkule: a promenade, restaurants and the departure point of boat tours.",
+          "de": "Der Hafen am Kızılkule: Promenade, Restaurants und Abfahrtsort der Bootstouren.",
+          "ru": "Гавань у Кызыл-куле: променад, рестораны и место отправления лодочных туров.",
+          "pl": "Port przy Kızılkule: promenada, restauracje i miejsce wypłynięcia rejsów.",
+          "uk": "Гавань біля Кизил-куле: набережна, ресторани й місце відправлення човнових турів.",
+          "ar": "الميناء قرب كيزيل كولة: ممشى ومطاعم ونقطة انطلاق رحلات القوارب.",
+          "nl": "De haven bij de Kızılkule: boulevard, restaurants en vertrekpunt van boottochten."
+        },
+        "day": 1
+      }
+    ]
+  },
+  {
+    "id": "sunset-evening",
+    "kind": "walk",
+    "duration_label": {
+      "tr": "Akşam",
+      "en": "Evening",
+      "de": "Abend",
+      "ru": "Вечер",
+      "pl": "Wieczór",
+      "uk": "Вечір",
+      "ar": "مساء",
+      "nl": "Avond"
+    },
+    "title": {
+      "tr": "Gün batımı ve akşam",
+      "en": "Sunset and evening",
+      "de": "Закат и вечер",
+      "ru": "Захід сонця й вечір",
+      "pl": "الغروب والمساء",
+      "uk": "Sonnenuntergang und Abend",
+      "ar": "Zachód słońca i wieczór",
+      "nl": "Zonsondergang en avond"
+    },
+    "summary": {
+      "tr": "Gün batımını izleyin, limanda akşam yemeği yiyin ve isterseniz gece hayatı bölgesinde gezin.",
+      "en": "Watch the sunset, have dinner at the harbour and, if you like, stroll through the nightlife area.",
+      "de": "Sehen Sie den Sonnenuntergang, essen Sie im Hafen zu Abend und bummeln Sie, wenn Sie mögen, durchs Ausgehviertel.",
+      "ru": "Встретьте закат, поужинайте в гавани и при желании прогуляйтесь по району ночной жизни.",
+      "pl": "Zobacz zachód słońca, zjedz kolację w porcie i, jeśli chcesz, przejdź się po rejonie życia nocnego.",
+      "uk": "Зустріньте захід сонця, повечеряйте в гавані й за бажання прогуляйтеся районом нічного життя.",
+      "ar": "شاهد الغروب وتناول العشاء في الميناء ثم تجول إن شئت في منطقة الحياة الليلية.",
+      "nl": "Kijk naar de zonsondergang, eet in de haven en wandel desgewenst door het uitgaansgebied."
+    },
+    "tips": {
+      "tr": "Gün batımı saatini önceden kontrol edin ve erken gidin. Gece hesapları kalem kalem kontrol edin, dönüşte taksimetreli taksi kullanın.",
+      "en": "Check the sunset time in advance and arrive early. Check night-time bills line by line and use a metered taxi on the way back.",
+      "de": "Prüfen Sie die Sonnenuntergangszeit vorab und kommen Sie früh. Prüfen Sie Abendrechnungen Posten für Posten und nehmen Sie zurück ein Taxi mit Taxameter.",
+      "ru": "Заранее узнайте время заката и приходите пораньше. Проверяйте вечерние счета по строчкам, а возвращайтесь на такси со счётчиком.",
+      "pl": "Sprawdź wcześniej godzinę zachodu i przyjdź wcześniej. Sprawdzaj wieczorne rachunki pozycja po pozycji, a wracaj taksówką z taksometrem.",
+      "uk": "Заздалегідь дізнайтеся час заходу й приходьте раніше. Перевіряйте вечірні рахунки за пунктами, а повертайтеся таксі з лічильником.",
+      "ar": "تحقق من وقت الغروب مسبقا واحضر مبكرا. راجع فواتير المساء بندا بندا واستخدم تاكسي بعداد عند العودة.",
+      "nl": "Controleer de zonsondergangtijd vooraf en kom vroeg. Controleer avondrekeningen post voor post en neem terug een taxi met meter."
+    },
+    "stops": [
+      {
+        "place": "sunset-spots",
+        "note": {
+          "tr": "Kale tepesi, Kleopatra Plajı ve liman çevresinde gün batımı izlemek için en iyi yerler.",
+          "en": "The best places to watch the sunset: the castle hill, Cleopatra Beach and the harbour area.",
+          "de": "Die besten Orte für den Sonnenuntergang: Burghügel, Kleopatra-Strand und Hafenbereich.",
+          "ru": "Лучшие места для заката: холм с крепостью, пляж Клеопатры и район гавани.",
+          "pl": "Najlepsze miejsca na zachód słońca: wzgórze z zamkiem, plaża Kleopatry i okolice portu.",
+          "uk": "Найкращі місця для заходу сонця: пагорб із фортецею, пляж Клеопатри й район гавані.",
+          "ar": "أفضل الأماكن لمشاهدة الغروب: تلة القلعة وشاطئ كليوباترا ومحيط الميناء.",
+          "nl": "De beste plekken voor de zonsondergang: de kasteelheuvel, het Cleopatra-strand en de haven."
+        },
+        "day": 1
+      },
+      {
+        "place": "alanya-harbour",
+        "note": {
+          "tr": "Kızılkule'nin yanındaki liman: yürüyüş yolu, restoranlar ve tekne turlarının kalkış noktası.",
+          "en": "The harbour by the Kızılkule: a promenade, restaurants and the departure point of boat tours.",
+          "de": "Der Hafen am Kızılkule: Promenade, Restaurants und Abfahrtsort der Bootstouren.",
+          "ru": "Гавань у Кызыл-куле: променад, рестораны и место отправления лодочных туров.",
+          "pl": "Port przy Kızılkule: promenada, restauracje i miejsce wypłynięcia rejsów.",
+          "uk": "Гавань біля Кизил-куле: набережна, ресторани й місце відправлення човнових турів.",
+          "ar": "الميناء قرب كيزيل كولة: ممشى ومطاعم ونقطة انطلاق رحلات القوارب.",
+          "nl": "De haven bij de Kızılkule: boulevard, restaurants en vertrekpunt van boottochten."
+        },
+        "day": 1
+      },
+      {
+        "place": "nightlife",
+        "note": {
+          "tr": "Liman ve merkez çevresinde yaz sezonunda canlanan bar, kulüp ve gece mekânları bölgesi.",
+          "en": "Bars, clubs and evening venues around the harbour and centre that come alive in the summer season.",
+          "de": "Bars, Clubs und Abendlokale rund um Hafen und Zentrum, die im Sommer aufleben.",
+          "ru": "Бары, клубы и вечерние заведения вокруг гавани и центра, оживающие летом.",
+          "pl": "Bary, kluby i lokale wieczorne wokół portu i centrum, ożywające w sezonie letnim.",
+          "uk": "Бари, клуби й вечірні заклади довкола гавані й центру, що оживають влітку.",
+          "ar": "حانات ونوادٍ وأماكن سهر حول الميناء والمركز تنشط في موسم الصيف.",
+          "nl": "Bars, clubs en avondlocaties rond de haven en het centrum die in het zomerseizoen tot leven komen."
+        },
+        "day": 1
+      }
+    ]
+  }
+]

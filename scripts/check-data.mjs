@@ -51,7 +51,7 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
     loc(`${dir}: city name`, city.name);
     loc(`${dir}: city intro`, city.intro);
     const [[s, w], [n, e]] = city.bounds;
-    const FILES = ['places', 'routes', 'food', 'phrases', 'practical', 'season', 'culture', 'safety', 'tipping', 'fairprice', 'emergency', 'transport'];
+    const FILES = ['places', 'routes', 'food', 'phrases', 'practical', 'season', 'culture', 'safety', 'tipping', 'fairprice', 'emergency', 'transport', ...(city.health ? ['health'] : [])];
     for (const [f, from] of Object.entries(city.shared || {})) {
       if (!FILES.includes(f)) err(`${dir}: shared file "${f}" is not a known data file`);
       if (f === 'places' || f === 'routes') err(`${dir}: "${f}" cannot be shared (it is city specific)`);
@@ -83,6 +83,11 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
       if (typeof p.coords_approx !== 'boolean') err(`${w0}: coords_approx must be boolean`);
       if (!Array.isArray(p.duration) || p.duration.length !== 2 || p.duration[0] > p.duration[1] || p.duration[0] <= 0) err(`${w0}: duration must be [minHours,maxHours]`);
       for (const f of ['name', 'summary', 'ozet', 'best_time', 'getting_there', 'accessibility']) loc(`${w0}.${f}`, p[f]);
+      if ('tips' in p) loc(`${w0}.tips`, p.tips);
+      if ('sections' in p) {
+        if (!Array.isArray(p.sections) || !p.sections.length) err(`${w0}: sections must be a non-empty list`);
+        for (const [i, sec] of (p.sections || []).entries()) { loc(`${w0}.sections[${i}].title`, sec.title); loc(`${w0}.sections[${i}].body`, sec.body); }
+      }
       for (const l of LANGS) if ((p.ozet?.[l] || '').length > 110) err(`${w0}.ozet.${l}: longer than 110 characters`);
       if (!p.entry || !FEES.includes(p.entry.fee)) err(`${w0}: entry.fee must be one of ${FEES}`);
       else {
@@ -110,9 +115,17 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
       }
     }
 
-    const food = read(file('food'));
+    // A food entry {"ref": "<id>"} reuses a record of another city (one record, photos shared), e.g. Alanya's Antalya specialities.
+    const foodRaw = read(file('food'));
+    const food = foodRaw.map((f) => {
+      if (!('ref' in f)) return f;
+      const hit = cities.cities.filter((c) => c.id !== dir && existsSync(path.join(dataDir, c.id, 'food.json'))).flatMap((c) => read(`${c.id}/food.json`)).find((x) => x.id === f.ref);
+      if (!hit) { err(`${dir}/food: ref "${f.ref}" not found in another city`); return { id: f.ref, __skip: true }; }
+      return { ...hit, __ref: true };
+    });
     unique(`${dir}/food`, food.map((f) => f.id));
     for (const f of food) {
+      if (f.__skip || f.__ref) continue;
       const w0 = `${dir}/food/${f.id}`;
       const fl = [...LANGS, ...NEW_LANGS];
       loc(`${w0}.name`, f.name, fl); loc(`${w0}.description`, f.description, fl); loc(`${w0}.ozet`, f.ozet, fl);
@@ -153,6 +166,9 @@ export function checkData(dataDir = path.join(root, 'public/data')) {
       if (m.sea_c !== null && (!Array.isArray(m.sea_c) || m.sea_c.length !== 2 || m.sea_c[0] > m.sea_c[1])) err(`${w0}: sea_c must be [min,max] or null (no sea)`);
     }
     if (new Set(season.months.map((m) => m.month)).size !== 12) err(`${dir}/season: months must be 1..12 once each`);
+
+    if (city.health) checkCards(dir, 'health', file('health'), read, loc, unique, err);
+    if (city.nearby && !cities.cities.some((c) => c.id === city.nearby)) err(`${dir}: nearby city "${city.nearby}" not in cities.json`);
 
     const practical = read(file('practical'));
     unique(`${dir}/practical`, practical.map((c) => c.id));

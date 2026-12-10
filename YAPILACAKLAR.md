@@ -182,3 +182,13 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] 17.4 "Fotoğraf yok" filtresi (yer/rota/yemek/içecek × şehir)
 - [x] 17.5 Rota kapağı: kendi fotoğrafı → ilk durak → yer tutucu
 - [x] 17.6 Testler (`check-places`), 360px, PR, main'e birleştirme
+
+## FAZ 18 – Alanya şehri (kullanıcı komutu 2026-12-10)
+- [x] 18.1 `alanya` şehri: 8 dil, kapak yer tutucusu, tanıtım (uzaklık, havalimanları, en iyi aylar), `supabase/guncelleme-006.sql` ile varsayılan "Yayında"
+- [x] 18.2 36 yer (tarih/müze, mağara, doğa, plaj, aktivite) – fotoğrafsız, koordinatlı; kalede alt bölümler; "İpuçları ve güvenlik" kutusu
+- [x] 18.3 8 rota; 5 yemek/içecek/yöresel ürün (3'ü Antalya ile aynı kayıt); pratik bilgi, ulaşım, kültür, sezon
+- [x] 18.4 Sağlık ve acil durum ekranı (112, devlet hastanesi, yakındaki hastaneler, rehber) + admin "Sağlık" (sağlık kuruluşu türü)
+- [x] 18.5 Aktivite sayfalarında "Önerilen turlar" (anlaşmalı tur işletmeleri); Antalya↔Alanya bağlantı kartı
+- [x] 18.6 Entegrasyon (harita, arama, yakınımdakiler, şu an ne yapsam, favoriler, otel, etkinlik, işletmeler, admin menüleri, "Fotoğraf yok"), mağaza metinleri
+- [x] 18.7 `DOGRULANACAK.md` → Alanya; testler (`check-alanya`), 360px/8 dil, PR, main'e birleştirme
+

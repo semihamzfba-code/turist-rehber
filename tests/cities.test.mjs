@@ -9,7 +9,7 @@ const ids = (l) => l.map((c) => c.id);
 
 test('removed cities are gone from the bundle: list, data folders, photos', () => {
   const have = ids(bundled.cities);
-  assert.deepEqual(have, ['antalya', 'istanbul', 'cappadocia', 'bodrum', 'izmir']);
+  assert.deepEqual(have, ['antalya', 'istanbul', 'cappadocia', 'bodrum', 'izmir', 'alanya']);
   for (const gone of ['pamukkale', 'fethiye']) {
     assert.ok(!existsSync(new URL(`../public/data/${gone}`, import.meta.url)), `${gone} data folder`);
     assert.ok(!existsSync(new URL(`../public/img/cities/${gone}.webp`, import.meta.url)), `${gone} city photo`);
@@ -51,7 +51,7 @@ test('moveCity swaps neighbours and renumbers; nothing happens at the ends', () 
   const list = C.applySettings(bundled.cities, []);
   const rows = C.moveCity(list, 'istanbul', -1);
   assert.deepEqual(rows.slice(0, 2).map((r) => r.sehir), ['istanbul', 'antalya']);
-  assert.deepEqual(rows.map((r) => r.sira), [10, 20, 30, 40, 50]);
+  assert.deepEqual(rows.map((r) => r.sira), [10, 20, 30, 40, 50, 60]);
   assert.equal(C.moveCity(list, 'antalya', -1), null);
   assert.equal(C.moveCity(list, list.at(-1).id, 1), null);
   const next = C.applySettings(bundled.cities, rows);

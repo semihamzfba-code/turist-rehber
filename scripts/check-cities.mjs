@@ -80,7 +80,7 @@ for (const loc of ['en', 'de', 'ru', 'tr']) {
   const { p, errs } = await open(ctx, '#/');
   await p.waitForSelector('#city-select');
   const opts = await options(p, '#city-select');
-  ok(opts.join() === 'antalya,istanbul,cappadocia,bodrum,izmir', `${loc}: city picker ${opts}`);
+  ok(opts.join() === 'antalya,istanbul,cappadocia,bodrum,izmir,alanya', `${loc}: city picker ${opts}`);
   ok(!GONE.test(await p.textContent('body')), `${loc}: home mentions a removed city`);
   await noOverflow(p, `${loc} home`);
   await p.goto(base + '#/search'); await p.waitForSelector('input[type=search], input');
@@ -110,12 +110,12 @@ db.sehir_ayarlari = [{ sehir: 'izmir', yayinda: true, sira: 5 }, { sehir: 'antal
   const ctx = await browser.newContext({ viewport: view, locale: 'en' }); await mock(ctx);
   const { p, errs } = await open(ctx, '#/'); await p.waitForSelector('#city-select'); await p.waitForTimeout(700);
   const opts = await options(p, '#city-select');
-  ok(opts.join() === 'izmir,antalya,istanbul,cappadocia', `settings applied in the app: ${opts}`);
+  ok(opts.join() === 'izmir,antalya,istanbul,cappadocia,alanya', `settings applied in the app: ${opts}`);
   await p.goto(base + '#/search'); await p.waitForSelector('input'); await p.fill('input', 'bodrum'); await p.waitForTimeout(500);
   ok(!/bodrum castle|bodrum-castle/i.test(await p.textContent('main')), 'search: a hidden city\'s places are not found');
   await p.context().setOffline(true);
   await p.goto(base + '#/'); await p.waitForSelector('#city-select');
-  ok((await options(p, '#city-select')).join() === 'izmir,antalya,istanbul,cappadocia', 'offline: last known city list is used');
+  ok((await options(p, '#city-select')).join() === 'izmir,antalya,istanbul,cappadocia,alanya', 'offline: last known city list is used');
   await p.context().setOffline(false);
   ok(errs.length === 0, `settings: console errors ${errs.slice(0, 2)}`);
   await ctx.close();
@@ -123,7 +123,7 @@ db.sehir_ayarlari = [{ sehir: 'izmir', yayinda: true, sira: 5 }, { sehir: 'antal
 { // supabase down from the start and nothing cached: bundled list
   const ctx = await browser.newContext({ viewport: view, locale: 'en' }); await mock(ctx, { supa: false });
   const { p } = await open(ctx, '#/'); await p.waitForSelector('#city-select');
-  ok((await options(p, '#city-select')).join() === 'antalya,istanbul,cappadocia,bodrum,izmir', 'no database, no cache: bundled list');
+  ok((await options(p, '#city-select')).join() === 'antalya,istanbul,cappadocia,bodrum,izmir,alanya', 'no database, no cache: bundled list');
   await ctx.close();
 }
 db.sehir_ayarlari = [];
@@ -152,17 +152,17 @@ const dialogs = [];
   // city management
   await p.goto(base + '#/admin/cities'); await p.waitForSelector('#clist .adm');
   const names = () => p.$$eval('#clist .adm h3', (h) => h.map((x) => x.textContent.replace(/\s*\(.*$/, '').trim()));
-  ok((await names()).join() === 'Antalya,İstanbul,Kapadokya,Bodrum,İzmir ve Efes', `city list: ${await names()}`);
+  ok((await names()).join() === 'Antalya,İstanbul,Kapadokya,Bodrum,İzmir ve Efes,Alanya', `city list: ${await names()}`);
   ok(!GONE.test(await p.textContent('main')), 'city management: removed city visible');
   await noOverflow(p, 'city management');
-  ok(await p.locator('#clist .adm [data-a=pub][aria-pressed=true]').count() === 5, 'all cities start published');
+  ok(await p.locator('#clist .adm [data-a=pub][aria-pressed=true]').count() === 6, 'all cities start published');
   // reorder
   await p.click('.adm[data-id=istanbul] [data-a=up]'); await p.waitForFunction(() => /Sıra kaydedildi/.test(document.querySelector('#cmsg')?.textContent || ''));
-  ok((await names()).join() === 'İstanbul,Antalya,Kapadokya,Bodrum,İzmir ve Efes', `after up: ${await names()}`);
+  ok((await names()).join() === 'İstanbul,Antalya,Kapadokya,Bodrum,İzmir ve Efes,Alanya', `after up: ${await names()}`);
   ok(db.sehir_ayarlari.find((r) => r.sehir === 'istanbul')?.sira === 10, 'order saved to the database');
   ok(await p.locator('.adm:first-child [data-a=up]').isDisabled(), 'first city cannot move up');
   await p.click('.adm[data-id=istanbul] [data-a=down]'); await p.waitForTimeout(400);
-  ok((await names()).join() === 'Antalya,İstanbul,Kapadokya,Bodrum,İzmir ve Efes', 'moved back down');
+  ok((await names()).join() === 'Antalya,İstanbul,Kapadokya,Bodrum,İzmir ve Efes,Alanya', 'moved back down');
   // hide with confirmation summary
   dialogs.length = 0;
   await p.click('.adm[data-id=bodrum] [data-a=pub]'); await p.waitForFunction(() => /gizlendi/.test(document.querySelector('#cmsg')?.textContent || ''));
@@ -186,7 +186,7 @@ const dialogs = [];
   ok((await options(p, '#city-select')).includes('bodrum'), 'app: city comes back when published again');
   // the last published city cannot be hidden
   await p.goto(base + '#/admin/cities'); await p.waitForSelector('#clist .adm');
-  for (const id of ['istanbul', 'cappadocia', 'bodrum', 'izmir']) { await p.click(`.adm[data-id=${id}] [data-a=pub]`); await p.waitForFunction((i) => document.querySelector(`.adm[data-id=${i}] [data-a=pub][aria-pressed=false]`), id); }
+  for (const id of ['istanbul', 'cappadocia', 'bodrum', 'izmir', 'alanya']) { await p.click(`.adm[data-id=${id}] [data-a=pub]`); await p.waitForFunction((i) => document.querySelector(`.adm[data-id=${i}] [data-a=pub][aria-pressed=false]`), id); }
   ok(await p.locator('.adm[data-id=antalya] [data-a=pub]').isDisabled(), 'last published city cannot be hidden');
   ok(!GONE.test(await p.textContent('main')), 'city management (after changes): removed city visible');
   await noOverflow(p, 'city management after changes');

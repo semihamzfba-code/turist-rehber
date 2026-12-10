@@ -3,9 +3,9 @@
 import { haversineKm } from './geo.js';
 
 const set = (s) => new Set(s.split(/\s+/).filter(Boolean));
-export const INDOOR = set('antalya-museum basilica-cistern grand-bazaar kemeralti hagia-sophia blue-mosque suleymaniye-mosque derinkuyu bodrum-castle topkapi-palace dolmabahce-palace');
+export const INDOOR = set('antalya-museum basilica-cistern grand-bazaar kemeralti hagia-sophia blue-mosque suleymaniye-mosque derinkuyu bodrum-castle topkapi-palace dolmabahce-palace damlatas-cave dim-cave ataturk-house');
 export const COOL = set('manavgat-waterfall koprulu-canyon upper-duden lower-duden kursunlu ihlara-valley');
-export const SUNSET = set('hidirlik-tower konyaalti lara kaputas lower-duden kaleici kas tunektepe izmir-kordon galata-tower bosphorus-cruise uchisar-castle rose-valley gumusluk yalikavak cesme');
+export const SUNSET = set('hidirlik-tower konyaalti lara kaputas lower-duden kaleici kas tunektepe izmir-kordon galata-tower bosphorus-cruise uchisar-castle rose-valley gumusluk yalikavak cesme sunset-spots kleopatra-beach alanya-castle alanya-harbour');
 export const EARLY = set('aspendos perge side manavgat-waterfall hagia-sophia topkapi-palace blue-mosque ephesus goreme-open-air-museum');
 export const HOT_TEMP = 32;
 

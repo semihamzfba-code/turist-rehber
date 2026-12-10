@@ -4,6 +4,16 @@
 - Yemek yenilemesi (PR #21) yayındaydı: canlı sitede `data/antalya/food.json` yeni kimlikleri içeriyor, eski yemek fotoğrafları 404. Eski içeriğin görünmesi servis çalışanı (service worker) önbelleğindendi: önbellek-öncelikli çalıştığı için yeni sürümden sonraki ilk açılış eski kopyayı gösteriyordu.
 - Düzeltme: yeni servis çalışanı devreye girince sayfa bir kez otomatik yenilenir (yönetim panelindeyken yenilenmez). Eski sürümü gören kullanıcı: sayfayı bir kez kapatıp açın ya da yenileyin.
 
+## FAZ 18 – ALANYA ŞEHRİ (2026-12-10)
+- Alanya ayrı şehir olarak eklendi (8 dil, aynı yapı); kapak ve tüm içerik fotoğrafsız ("Fotoğraf yakında"), fotoğrafları panelden yükleyeceksiniz. Veri `public/data/alanya/`, üretim betikleri `tools/alanya/` (yinelenebilir: `python3 tools/alanya/build.py`).
+- İçerik: **36 yer** (tarih 10 + müze 2, mağara 3, doğa 4, plaj 7, liman/semt 1, aktivite 9), **8 rota**, **5 yemek/içecek/yöresel ürün** (gülüklü çorba, fıstıklı limonata, badem kahvesi Antalya ile *aynı kayıt* – `ref`; muz ve avokado yeni), 6 pratik bilgi, 4 ulaşım, 4 acil, 7 sağlık rehberi, kültür/ücret/sezon (Antalya'dan uyarlandı).
+- Yeni ekranlar: **Sağlık ve acil durum** (`#/health`: büyük 112, devlet hastanesi için yalnızca yol tarifi araması, "Yakınımdaki hastaneler", panelden eklenen kuruluşlar, rehber); Acil durum ekranından erişilir. Aktivite sayfalarında **"Önerilen turlar"** (şehrin anlaşmalı tur işletmeleri). Antalya↔Alanya bağlantı kartı. Yerlerde "İpuçları ve güvenlik" kutusu; Alanya Kalesi'nde alt bölümler.
+- Admin: yeni **Sağlık** ekranı (ad, tür devlet/özel/diş/eczane, adres, telefon, WhatsApp, diller, 7/24, konum, aktif/pasif); Alanya tüm şehir menülerinde ve "Fotoğraf yok" filtresinde.
+- **SQL:** `supabase/guncelleme-006.sql` (veri silmez, tekrar çalıştırılabilir): `sehir_ayarlari`'na Alanya (yayında) + `saglik_kuruluslari` tablosu (RLS: herkes aktifleri okur, yalnızca yönetici yazar). Ham link: https://raw.githubusercontent.com/semihamzfba-code/turist-rehber/main/supabase/guncelleme-006.sql
+- Eklenmeyenler: Ulaş ve Fuğla plajları (konum doğrulanamadı). Telefon/adres/ücret/saat yazılmadı; belirsiz her şey `DOGRULANACAK.md` → "Alanya".
+- Testler: `npm test` 71/71, yeni `scripts/check-alanya.mjs` (8 dil, 360px; CI'ya eklendi), check-cities/food/admin/places/biz/flows/rtl/offline/links OK.
+- **BENDEN BEKLENEN:** (1) `guncelleme-006.sql`'i Supabase'te çalıştırın. (2) Özel hastane/klinik/eczaneleri Yönetim → Sağlık'tan ekleyin. (3) Alanya fotoğraflarını İçerik ve fotoğraf → "Fotoğraf yok" listesinden yükleyin. (4) `DOGRULANACAK.md` Alanya maddeleri. (5) pl/uk/ar/nl çevirileri anadili konuşanca gözden geçirilmeli.
+
 ## FAZ 17 – YERLER VE ROTALARDAKİ FOTOĞRAFLARIN KALDIRILMASI (2026-12-10)
 - Silinen: **63 yer fotoğrafı + 63 küçük sürümü = 126 dosya** (`public/img/places/` klasörü tamamen gitti). Rotalar kendi fotoğrafı olmadığı için ilk durağın yer fotoğrafını kullanıyordu; onlar da gitti. `KAYNAKLAR.md` "Yerler (0)", `tools/photo-credits.json`, `manifest.json` (`places: []`) temizlendi. **Şehir kapak fotoğrafları (5) olduğu gibi kaldı.**
 - Her yerde "Fotoğraf yakında" kartı (konu ikonu + yazı, 4+ dil): yer listesi, yer detayı (galeri), rota kartı/detayı, anasayfa "Öne çıkan yerler" ve "Hazır rotalar", haritadaki yer önizlemesi (yeni küçük kart), arama sonuçları (yeni küçük kart). Kırık görsel görünmez.
