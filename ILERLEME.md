@@ -15,10 +15,7 @@
 
 ## FAZ 15 – İKİ ŞEHRİN KALDIRILMASI + ADMİN "ŞEHİR YÖNETİMİ" (2026-12-10)
 - Yayın: https://semihamzfba-code.github.io/turist-rehber/ (PR #19, birleştirme 0c9f859, Pages yayını başarılı)
-**BENDEN BEKLENEN – Supabase'te sırayla çalıştırılacak (ikisi de veri SİLMEZ):**
-1. `supabase/guncelleme-005.sql` – şehir yönetimi tablosu (39 satır, tek dosya). Ham link: https://raw.githubusercontent.com/semihamzfba-code/turist-rehber/main/supabase/guncelleme-005.sql
-2. `supabase/kontrol-sehir-kaldirma.sql` – yalnızca OKUR; kaldırılan iki şehre ait kayıt veritabanında kaldı mı gösterir. Ham link: https://raw.githubusercontent.com/semihamzfba-code/turist-rehber/main/supabase/kontrol-sehir-kaldirma.sql
-SQL çalışmadan uygulama ve panel bozulmaz: "Şehirler" ekranı kaydedemez uyarısı verir, uygulama uygulamayla gelen şehir listesini kullanır.
+**SQL durumu: UYGULANDI.** `guncelleme-005.sql` Success. `kontrol-sehir-kaldirma.sql` çalıştırıldı: 8 tablonun hepsi 0; Pamukkale ve Fethiye'den veritabanında iz kalmadı (kullanıcı teyidi).
 **Yapılanlar**
 - Pamukkale ve Fethiye (Ölüdeniz, Kelebekler Vadisi, Saklıkent, Tlos vb. dahil) uygulamadan tamamen kaldırıldı: şehir seçimi, 2 şehrin tüm veri dosyaları (yer, rota, yemek, pratik bilgi, mevsim, kültür, güvenlik, acil durum, ulaşım, fiyat, ücret), fotoğraflar (dosya + küçük sürüm), `KAYNAKLAR.md` kayıtları, taksi tarifesi araması, "Şu an ne yapsam?" kural listeleri, araç dosyaları (`tools/`), `DOGRULANACAK.md` ve `YAPILACAKLAR.md` satırları. Başka şehirlerin metinlerinde bu iki şehre referans yoktu (tarandı). Çeviri anahtarları: şehir içeriği şehir dosyalarında durduğu için dil dosyalarında bu şehirlere ait anahtar yoktu; kullanılmayan anahtar kalmadı (`check:i18n` geçer).
 - Veritabanında bu şehirlere ait kayıt olsa bile uygulama göstermez: şehir listesi yalnızca uygulamadaki şehirlerden oluşur; etkinlik "tüm şehirler" listesi, panelde işletme/etkinlik/puan/istatistik/içerik listeleri bilinmeyen şehir ve yerleri süzer. Sorgu: `supabase/kontrol-sehir-kaldirma.sql`.
@@ -28,9 +25,8 @@ SQL çalışmadan uygulama ve panel bozulmaz: "Şehirler" ekranı kaydedemez uya
 - Testler: `tests/cities.test.mjs` (birim), `scripts/check-cities.mjs` (`npm run check:cities`, sahte Supabase, 360px, 4 dil; CI'a eklendi).
 
 ## FAZ 14 – ADMİN: İÇERİK VE FOTOĞRAF YÖNETİMİ (2026-12-10)
-**BENDEN BEKLENEN – çalıştırılacak SQL (yalnızca bu bir dosya kaldı; öncekilerin hepsi uygulandı):**
+**SQL durumu: UYGULANDI (kullanıcı teyidi: `guncelleme-004.sql` ve `guncelleme-005.sql` Success).** Tüm SQL dosyaları (kurulum, geri_bildirim, 001–005) uygulandı.
 1. `supabase/guncelleme-004.sql` – tek dosya, 82 satır (150 satırı geçmediği için 004a/004b'ye bölünmedi). Ham link: https://raw.githubusercontent.com/semihamzfba-code/turist-rehber/main/supabase/guncelleme-004.sql
-SQL çalışmadan panel "tablolara ulaşılamadı" der, uygulama bundan etkilenmez (yerleşik fotoğraf ve metinler görünür).
 **Panelin kullanımı (5 adım):** (1) Uygulamada Daha fazla → Üyelik → yönetici e-postasıyla giriş → Yönetim → "İçerik ve fotoğraf". (2) Fotoğraf: Fotoğraflar → şehir → tür (yer/yemek/içecek/rota) → öğe; "+ Fotoğraf ekle" ile kamera/galeriden yükle (otomatik küçülür, WebP, en çok 5 MB). (3) Her fotoğrafa Türkçe+İngilizce açıklama (zorunlu), kaynak türü ve izin durumu (zorunlu) gir; sırayı ↑ ↓ ya da tutaçtan sürükleyerek değiştir (ilk fotoğraf kapak); sil ya da varsayılanı gizle/geri getir. (4) Yeni yemek/içecek/yer: Yemek, içecek ve yer metinleri → şehir → tür → "+ Yeni ekle"; mevcut öğeye dokunarak metnini düzenle; "Önizle" ile telefon görünümünü gör, "Varsayılana dön" ile eskiye dön. (5) "Kontrol edilecek fotoğraflar" ekranı telif/konu şüphesi olan fotoğrafları tek listede toplar; düzeltince izin durumunu "İzinli" ya da "Serbest lisans" yap.
 - Fotoğraflar: öğe başına çok fotoğraf, galeride kaydırınca her fotoğrafın kendi açıklaması (okuyucunun dilinde, yoksa İngilizce), "Yapay zekâ" kaynağında köşede otomatik "Temsili görsel" etiketi (8 dilde), fotoğrafçı adı küçük yazıyla (yerleşik Wikimedia fotoğraflarında da).
 - Yeni/düzenlenmiş içerik: `icerik_ogeleri`; yalnızca değişen alanlar saklanır, silinince varsayılana döner; yeni öğeler `x-` önekli kimlik alır ve asla "doğrulandı" sayılmaz. Çevrimdışıyken son kaydedilen hal gösterilir (önbellek), Supabase kapalıyken uygulama yerleşik içerikle çalışır.
