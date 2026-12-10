@@ -29,15 +29,47 @@ const isDrink = (f) => f.category === 'drink';
 
 async function itemsOf(city, tur) {
   if (tur === 'yer') return loadCityFile(city, 'places');
-  if (tur === 'rota') return loadCityFile(city, 'routes');
+  if (tur === 'rota') return (await loadCityFile(city, 'routes')).map((r) => ({ ...r, id: r.pid })); // photos are keyed by the city-prefixed id
   const food = await loadCityFile(city, 'food');
   return food.filter((f) => (tur === 'icecek') === isDrink(f));
 }
 const defOf = async (tur, item, city) => {
-  if (tur !== 'rota') return defPhoto(tur, item.id);
-  const src = placeImg(item.stops[0]?.place);
-  void city; return { src, thumb: src, key: `places/${item.stops[0]?.place}` };
+  void city; // a route has only its own uploaded photos here; without any, the app shows its first stop's photo, else the placeholder
+  return tur === 'rota' ? null : defPhoto(tur, item.id);
 };
+
+/** Items (place / route / food / drink) without any photo, over every listed city. Routes count as covered when their first stop has a photo. */
+async function missingItems(rows) {
+  const cities = await loadCities();
+  const out = [];
+  for (const c of cities.cities) {
+    for (const tur of ['yer', 'rota', 'yemek', 'icecek']) {
+      for (const x of await itemsOf(c.id, tur)) {
+        const n = adminEntries(tur, x.id, await defOf(tur, x, c.id), rows || []).filter((e) => !e.hidden).length;
+        const viaStop = tur === 'rota' && !n && !placeImg(x.stops?.[0]?.place).endsWith('/_none.webp');
+        if (!n && !viaStop) out.push({ city: c.id, cname: c.name.tr, tur, x });
+      }
+    }
+  }
+  return out;
+}
+const missingCount = async () => { try { return (await missingItems(await loadRows())).length; } catch { return '?'; } };
+
+async function missingList(el, [fc, ft], { stale }, nav) {
+  const [rows, cities] = await Promise.all([loadRows(), loadCities()]);
+  const all = await missingItems(rows);
+  if (stale()) return;
+  fc = fc && fc !== 'all' && cities.cities.some((c) => c.id === fc) ? fc : 'all';
+  ft = TNAME[ft] ? ft : 'all';
+  const shown = all.filter((a) => (fc === 'all' || a.city === fc) && (ft === 'all' || a.tur === ft));
+  const chip = (href, label, on) => `<a class="chip" href="${href}" aria-pressed="${on}">${esc(label)}</a>`;
+  const base = '#/admin/photos/missing';
+  el.innerHTML = `${crumb('#/admin/content', 'İçerik yönetimi')}${H(`Fotoğraf yok (${shown.length})`, nav)}
+    <div class="chips admin-nav" role="group" aria-label="Şehir">${chip(`${base}/all/${ft}`, 'Tüm şehirler', fc === 'all')}${cities.cities.map((c) => chip(`${base}/${c.id}/${ft}`, c.name.tr, fc === c.id)).join('')}</div>
+    <div class="chips admin-nav" role="group" aria-label="Tür">${chip(`${base}/${fc}/all`, 'Tüm türler', ft === 'all')}${TURLER.map(([k, n]) => chip(`${base}/${fc}/${k}`, n, ft === k)).join('')}</div>
+    <p class="foot">Rotada fotoğraf yoksa uygulama ilk durağın fotoğrafını gösterir; o da yoksa "Fotoğraf yakında" kartı çıkar.</p>
+    <div class="bigs">${shown.map(({ city, cname, tur, x }) => big(`#/admin/photos/${city}/${tur}/${x.id}`, nameTr(x), `${cname} · ${TNAME[tur]} · ${x.id}`, '<span class="badge warn">Fotoğraf yok</span>')).join('') || '<p class="empty">Hepsinde fotoğraf var.</p>'}</div>`;
+}
 
 export async function hub(el, { stale }, nav) {
   const rows = await loadRows();
@@ -50,6 +82,7 @@ export async function hub(el, { stale }, nav) {
     ${rows === null ? '<p class="note">Veritabanına ulaşılamadı: supabase/guncelleme-004.sql çalıştırıldı mı? (Fotoğraf ve metin kaydı için gerekli.)</p>' : ''}
     <div class="bigs">
       ${big('#/admin/photos', 'Fotoğraflar', 'Şehir → tür → öğe: yükle, sırala, açıklama ve kaynak yaz')}
+      ${big('#/admin/photos/missing', 'Fotoğraf yok', 'Fotoğrafı olmayan yer, rota, yemek ve içecekler (şehre ve türe göre süz)', `<span class="badge warn">${await missingCount()}</span>`)}
       ${big('#/admin/photos/check', 'Kontrol edilecek fotoğraflar', 'İzin durumu "Kontrol edilecek" olanlar', `<span class="badge warn">${check}</span>`)}
       ${big('#/admin/texts', 'Yemek, içecek ve yer metinleri', 'Mevcut metni düzenle, yeni ekle')}
     </div>`;
@@ -73,6 +106,7 @@ async function picker(el, mode, [city, tur], { stale }, nav) {
 export async function photos(el, params, ctx, nav) {
   const [city, tur, id, pk] = params;
   if (city === 'check') return checkList(el, ctx, nav);
+  if (city === 'missing') return missingList(el, [tur, id], ctx, nav);
   const p = await picker(el, 'photos', params, ctx, nav);
   if (!p) return undefined;
   const [items, rows] = await Promise.all([itemsOf(city, tur), loadRows()]);
@@ -85,7 +119,7 @@ export async function photos(el, params, ctx, nav) {
     const draw = (q = '') => {
       const ql = q.toLowerCase();
       const list = items.filter((x) => nameTr(x).toLowerCase().includes(ql) || x.id.includes(ql)).map((x) => ({
-        x, n: adminEntries(tur, x.id, tur === 'rota' ? { src: 'x', thumb: 'x', key: '' } : defPhoto(tur, x.id), rows).filter((e) => !e.hidden).length }));
+        x, n: adminEntries(tur, x.id, tur === 'rota' ? null : defPhoto(tur, x.id), rows).filter((e) => !e.hidden).length }));
       const card = ({ x, n }) => big(`${p.base}/${city}/${tur}/${x.id}`, nameTr(x), `${isFood ? `${CATN[x.category] || ''} · ` : ''}${x.id} · ${n} fotoğraf`, n ? '' : '<span class="badge warn">Fotoğraf yok</span>');
       let html;
       if (isFood) { // foods and drinks: items without a photo first, then grouped by category

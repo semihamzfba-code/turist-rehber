@@ -1,6 +1,7 @@
 import { esc } from '../util.js';
 import { defaultCity, loadCityFile } from '../data.js';
 import { buildIndex, search } from '../lib/search.js';
+import { photo, placeThumb } from '../lib/ui.js';
 
 export async function render(el, _route, { lang, t, stale }) {
   const city = await defaultCity();
@@ -24,7 +25,7 @@ export async function render(el, _route, { lang, t, stale }) {
     if (!res.length) { out.innerHTML = `<p class="empty">${esc(t('search.none'))}</p>`; return; }
     out.innerHTML = groups.map(([type, key]) => {
       const list = res.filter((r) => r.type === type);
-      return list.length ? `<h2>${esc(t(key))}</h2>${list.map((r) => `<a class="card" href="${esc(r.href)}"><h3>${esc(r.title)}</h3>${r.sub ? `<p>${esc(r.sub)}</p>` : ''}</a>`).join('')}` : '';
+      return list.length ? `<h2>${esc(t(key))}</h2>${list.map((r) => `<a class="card${r.type === 'place' ? ' sres' : ''}" href="${esc(r.href)}">${r.type === 'place' ? photo(placeThumb(r.id), '', r.cat, 'sres-ph') : ''}<span class="sres-b"><h3>${esc(r.title)}</h3>${r.sub ? `<p>${esc(r.sub)}</p>` : ''}</span></a>`).join('')}` : '';
     }).join('');
   }
   const q0 = new URLSearchParams((location.hash.split('?')[1]) || '').get('q');

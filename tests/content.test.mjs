@@ -125,8 +125,9 @@ test('KAYNAKLAR.md is parsed into per-photo sources incl. links with parentheses
   const ids = JSON.parse(readFileSync(new URL('../public/img/manifest.json', import.meta.url), 'utf8'));
   for (const id of ids.places) assert.ok(s[`places/${id}`], `no source for places/${id}`);
   for (const id of ids.food) assert.ok(s[`food/${id}`], `no source for food/${id}`);
-  assert.equal(s['places/boat-trip'].i, 'kontrol');
-  assert.equal(s['places/perge'].t, 'wikimedia');
+  assert.equal(ids.places.length + ids.food.length, 0, 'no bundled place or food photos');
+  assert.equal(Object.keys(s).filter((k) => !k.startsWith('cities/')).length, 0, 'no place or food sources left');
+  assert.equal(s['cities/antalya'].t, 'wikimedia'); // city cover photos stay
 });
 
 test('guncelleme-004.sql: one file under 150 lines, idempotent, never deletes data, admin-only writes', () => {

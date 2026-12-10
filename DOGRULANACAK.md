@@ -141,13 +141,12 @@ Biçim: `- [ ] [alan] bilgi — neden belirsiz — nasıl doğrulanır`. Doğrul
 ## Faz 9 – kalite kontrol
 - [ ] [Lighthouse] Ölçümler yerel sunucuda, Lighthouse'un mobil simülasyonuyla (4x CPU yavaşlatma) yapıldı; canlı sitede (GitHub Pages sıkıştırması, gerçek ağ) yeniden ölçülmeli. Güncel Lighthouse sürümünde ayrı bir "PWA" kategorisi yok; kurulabilirlik `scripts/check-links.mjs` ile (manifest, 192/512/maskable simge, hizmet işçisi denetimi) kontrol edilir
 - [ ] [harita ekranı performansı] Harita ekranı (vektör harita motoru yüzünden) performansta 87–91 aralığında dalgalanıyor, diğer ekranlar 98–100; erişilebilirlikte Eski Şehir'de üst üste binen işaretçiler "hedef boyutu" uyarısı veriyor (ekran 96). Mekanlar aynı ekranda liste olarak da bağlantılıdır
-- [ ] [mekan fotoğrafı] Uygulamada mekan fotoğrafı yok (telifsiz/kendi görselimiz olmadığı için); eksik görsel taraması bu yüzden boş geçer. Kendi çektiğiniz veya lisansı belli fotoğraflar eklenirse `alt` metniyle birlikte kullanılmalı
+- [ ] [mekan fotoğrafı] Yerler ve rotalarda uygulamayla gelen fotoğraf yok (Faz 17); "Fotoğraf yakında" kartı görünür. Fotoğrafları admin panelinden yükleyin ("Fotoğraf yok" filtresi eksikleri listeler). Kendi çektiğiniz veya lisansı belli fotoğraflar eklenirse `alt` metniyle birlikte kullanılmalı
 - [ ] [dış bağlantılar] Dış bağlantıların (OSM, resmî siteler) canlı olup olmadığı otomatik denetlenmez (testler ağsız çalışır); yayından önce elle tıklanıp kontrol edilmeli
 
 
 ## Faz 10–12 eklemeleri
 - [ ] [kart özetleri ("ozet")] 79 yerin tek cümlelik özeti `summary` metninden kısaltılarak yazıldı; içerikte yeni bilgi yok ama tarihsel ifadeler ("6. yüzyıl", "Yedi Harika" vb.) kaynakla bir kez karşılaştırılmalı
-- [ ] [fotoğraflar] Görseller Wikimedia Commons/Pixabay aramasıyla otomatik seçildi; yanlış mekân/konu eşleşmesi olabilir. Her görsel `KAYNAKLAR.md`'de bağlantılı — özellikle tek tek gözle kontrol edilmeli, yanlışsa `public/img/...webp` silinir (uygulama yer tutucu gösterir)
 - [ ] [taksi ücreti] `public/data/taxi.json` boş: açılış ücreti, km ücreti, minimum ücret ve tarife tarihi resmî tarifeden (belediye/ticaret odası) doğrulanıp şehir başına girilmeli. Girilene kadar ekran kullanıcıdan rakamları ister, "resmî tarifeyi kontrol edin" aramasına bağlanır
 - [ ] [hava durumu] Open-Meteo tahmini yaklaşıktır; şehir merkezi koordinatı kullanılır (kıyı/dağ farkı yok). Deniz sıcaklığı her şehirde dönmeyebilir (iç bölge)
 - [ ] [döviz] Kurlar open.er-api.com'dan, bilgi amaçlı
@@ -176,7 +175,6 @@ Uygulamaya hiçbir gerçek etkinlik elle yazılmadı; etkinlikleri siz admin pan
 - Arapça RTL: haritalar, telefon/koordinat ve Türkçe metinler soldan sağa kalır; gerçek cihazda göz kontrolü önerilir.
 
 ## Fotoğraf kaynakları ve izin durumu (Faz 14)
-- Uygulamayla gelen 68 fotoğrafın kaynağı/yazarı/lisansı `KAYNAKLAR.md`'den `public/img/sources.json` dosyasına aktarıldı (`node scripts/gen-photo-sources.mjs`). CC BY / CC BY-SA fotoğraflarda yazar adı uygulamada fotoğrafın altında küçük yazıyla görünür.
-- 18 fotoğraf **"Kontrol edilecek"** olarak işaretli (konusu şüpheli: ör. Köprülü Kanyon için Antelope Canyon, Meryem Ana Evi için jandarma karakolu). Liste: Yönetim → İçerik ve fotoğraf → Kontrol edilecek fotoğraflar. Yanlış olanları gerçek fotoğrafla değiştirin ya da varsayılanı gizleyin. Ayrıntı: `ICERIK-LISTESI.md` bölüm D.
+- Uygulamayla gelen fotoğraf kalmadı (yer/rota/yemek: 0; yalnızca 5 şehir kapağı). Panelden yüklediğiniz fotoğraflarda kaynak/lisans alanlarını doldurun; CC BY / CC BY-SA yazar adı uygulamada fotoğrafın altında görünür.
 - "Yapay zekâ" kaynaklı fotoğraflarda uygulama otomatik "Temsili görsel" etiketi gösterir; yine de gerçek yerler için yanıltıcı olabilir, dikkatli kullanın.
 

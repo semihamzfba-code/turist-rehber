@@ -2,6 +2,7 @@ import { esc, loc } from '../util.js';
 import { loadCities, defaultCity, loadCityFile } from '../data.js';
 import { myRoute } from '../lib/store.js';
 import * as offline from '../lib/offlinemap.js';
+import { photo, placeThumb } from '../lib/ui.js';
 
 const vendor = (p) => new URL(`../../vendor/${p}`, import.meta.url).href;
 
@@ -128,7 +129,7 @@ export async function render(el, route, { lang, t, stale }) {
       // A CSS pin (no image files): a 44px touch target and no separate shadow image.
       const m = L.marker(p.coords, { title: loc(p.name, lang), icon: L.divIcon({ className: 'pin', html: '<span></span>', iconSize: [44, 44], iconAnchor: [22, 40], popupAnchor: [0, -34] }) }).addTo(map);
       m.getElement()?.setAttribute('aria-label', loc(p.name, lang));
-      m.bindPopup(`<a href="#/place/${esc(p.id)}"><strong>${esc(loc(p.name, lang))}</strong></a>`);
+      m.bindPopup(`<a class="mpop" href="#/place/${esc(p.id)}">${photo(placeThumb(p.id), '', p.category, 'mpop-ph')}<strong>${esc(loc(p.name, lang))}</strong></a>`);
       markers.set(p.id, m);
     }
     const mine = showMine ? myRoute().map((id) => mapped.find((p) => p.id === id)).filter(Boolean) : [];
