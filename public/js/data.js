@@ -1,6 +1,7 @@
 // Loads city data from /data/<city>/*.json. Files a city lists under "shared" are read from another city's folder.
 import { DEFAULT_LANG } from './util.js';
 import { applyItems } from './lib/content.js';
+import { visibleCities, applySettings, getCitySettings } from './lib/cities.js';
 export { DEFAULT_LANG };
 
 const cache = new Map();
@@ -17,11 +18,17 @@ async function getJson(rel) {
   return cache.get(rel);
 }
 
-export const loadCities = () => getJson('cities.json');
+const bundledCities = () => getJson('cities.json');
+
+/** The published cities in the configured order (the admin can hide or reorder them; offline the last known list is used). */
+export const loadCities = async () => visibleCities(await bundledCities(), getCitySettings());
+
+/** Every bundled city with its published flag and order, for the admin "city management" screen. */
+export const loadAllCities = async () => applySettings((await bundledCities()).cities, getCitySettings());
 
 /** Raw bundled file, without the admin-managed content merged in (the admin panel needs it to show defaults). */
 export async function loadBaseFile(city, name) {
-  const cities = await loadCities();
+  const cities = await bundledCities(); // a hidden city keeps working for the admin; only the visible list is filtered
   const src = cities.cities.find((c) => c.id === city)?.shared?.[name] || city;
   return getJson(`${src}/${name}.json`);
 }

@@ -1,7 +1,7 @@
 // Admin panel (/#/admin). Turkish only on purpose: it is used by the site owner. Visible only to e-mails in the `adminler` table.
 import { esc } from '../util.js';
 import { icon } from '../lib/icons.js';
-import { loadCities } from '../data.js';
+import { loadCities, loadAllPlaces } from '../data.js';
 import { loadLeaflet } from '../lib/leaflet.js';
 import { rest, rpc, isSignedIn, userEmail, uploadPhoto, deletePhoto } from '../lib/supa.js';
 import { bizCard } from './biz.js';
@@ -27,17 +27,20 @@ export async function render(el, route, ctx) {
   if (sub === 'content') return (await import('./admin-content.js')).hub(el, ctx, nav('content'));
   if (sub === 'photos') return (await import('./admin-content.js')).photos(el, route.params.slice(1), ctx, nav('content'));
   if (sub === 'texts') return (await import('./admin-content.js')).texts(el, route.params.slice(1), ctx, nav('content'));
+  if (sub === 'cities') return (await import('./admin-cities.js')).view(el, ctx, nav('cities'));
   if (sub === 'events') return (await import('./admin-events.js')).list(el, ctx, nav('events'));
   if (sub === 'event') return (await import('./admin-events.js')).edit(el, id, ctx, nav('events'));
   return list(el, ctx);
 }
 
-const nav = (active) => `<div class="chips admin-nav"><a class="chip" href="#/admin" aria-pressed="${active === 'list'}">İşletmeler</a><a class="chip" href="#/admin/stats" aria-pressed="${active === 'stats'}">İstatistik</a><a class="chip" href="#/admin/reviews" aria-pressed="${active === 'reviews'}">Puanlar</a><a class="chip" href="#/admin/events" aria-pressed="${active === 'events'}">Etkinlikler</a><a class="chip" href="#/admin/content" aria-pressed="${active === 'content'}">İçerik ve fotoğraf</a><a class="chip" href="#/admin/edit/new">+ Yeni ekle</a></div>`;
+const nav = (active) => `<div class="chips admin-nav"><a class="chip" href="#/admin" aria-pressed="${active === 'list'}">İşletmeler</a><a class="chip" href="#/admin/stats" aria-pressed="${active === 'stats'}">İstatistik</a><a class="chip" href="#/admin/reviews" aria-pressed="${active === 'reviews'}">Puanlar</a><a class="chip" href="#/admin/events" aria-pressed="${active === 'events'}">Etkinlikler</a><a class="chip" href="#/admin/content" aria-pressed="${active === 'content'}">İçerik ve fotoğraf</a><a class="chip" href="#/admin/cities" aria-pressed="${active === 'cities'}">Şehirler</a><a class="chip" href="#/admin/edit/new">+ Yeni ekle</a></div>`;
 
 async function list(el, { stale }) {
-  const [rows, cities] = await Promise.all([rest('isletmeler?select=*&order=tur.asc,sehir.asc,sira.asc,ad.asc'), loadCities()]);
+  const [all, cities] = await Promise.all([rest('isletmeler?select=*&order=tur.asc,sehir.asc,sira.asc,ad.asc'), loadCities()]);
   if (stale()) return;
-  if (rows === null) { el.innerHTML = `<h1>Yönetim</h1><p class="note">Veritabanına ulaşılamadı veya tablolar yok. supabase/kurulum.sql çalıştırıldı mı?</p>`; return; }
+  if (all === null) { el.innerHTML = `<h1>Yönetim</h1><p class="note">Veritabanına ulaşılamadı veya tablolar yok. supabase/kurulum.sql çalıştırıldı mı?</p>`; return; }
+  const known = new Set(cities.cities.map((c) => c.id));
+  const rows = all.filter((b) => known.has(b.sehir)); // records of cities that are not listed (removed or hidden) stay in the database but are not shown
   const cname = Object.fromEntries(cities.cities.map((c) => [c.id, c.name.tr]));
   const f = { q: '', tur: '', sehir: '', durum: '' };
   const draw = () => {
@@ -78,6 +81,7 @@ async function edit(el, id, { stale }) {
     if (stale()) return;
     if (!r || !r[0]) { el.innerHTML = `<h1>Yönetim</h1><p class="note">Kayıt bulunamadı.</p>${nav('')}`; return; }
     b = r[0];
+    if (!cities.cities.some((c) => c.id === b.sehir)) b = { ...b, sehir: cities.default }; // its city is not listed any more: pick a listed one
   }
   const ml = (key, label, rows = 3) => `<fieldset class="choice"><legend>${label}</legend>${LANGS.map((l) => `<label for="f-${key}-${l}">${LNAME[l]}</label><textarea id="f-${key}-${l}" rows="${rows}">${esc((b[key] || {})[l] || '')}</textarea>`).join('')}</fieldset>`;
   const tx = (k, label, type = 'text') => `<label for="f-${k}">${label}</label><input id="f-${k}" type="${type}" value="${esc(b[k] ?? '')}">`;
@@ -180,8 +184,10 @@ async function edit(el, id, { stale }) {
 }
 
 async function reviews(el, { stale }) {
-  const rows = await rpc('admin_puanlar');
+  const [raw, places] = await Promise.all([rpc('admin_puanlar'), loadAllPlaces()]);
   if (stale()) return;
+  const known = new Set(places.map((p) => p.id));
+  const rows = raw === null ? null : raw.filter((r) => known.has(r.yer_id)); // ratings of places the app no longer lists are not shown
   if (rows === null) { el.innerHTML = `<h1>Yönetim</h1>${nav('reviews')}<p class="note">Puanlar alınamadı (supabase/guncelleme-002.sql çalıştırıldı mı?).</p>`; return; }
   const H = [['manzara', 'Manzara'], ['deger', 'Fiyat/değer'], ['temizlik', 'Temizlik'], ['ulasim', 'Ulaşım'], ['sakin', 'Sakinlik']];
   const f = (v) => (v === null ? '–' : Number(v).toFixed(1).replace('.', ','));
@@ -200,8 +206,11 @@ async function reviews(el, { stale }) {
 }
 
 async function stats(el, { stale }) {
-  const [rows, gen] = await Promise.all([rpc('istatistik', { gun: 30 }), rpc('genel_ozet')]);
+  const [raw, gen, biz, cities] = await Promise.all([rpc('istatistik', { gun: 30 }), rpc('genel_ozet'), rest('isletmeler?select=id,sehir'), loadCities()]);
   if (stale()) return;
+  const known = new Set(cities.cities.map((c) => c.id));
+  const cityOf = new Map((biz || []).map((b) => [b.id, b.sehir]));
+  const rows = raw === null ? null : raw.filter((r) => !cityOf.has(r.isletme_id) || known.has(cityOf.get(r.isletme_id))); // only businesses of listed cities
   if (rows === null) { el.innerHTML = `<h1>Yönetim</h1>${nav('stats')}<p class="note">İstatistik alınamadı (kurulum veya bağlantı).</p>`; return; }
   const g = (gen && gen[0]) || {};
   const month = new Date().toLocaleDateString('tr-TR', { month: 'long', year: 'numeric' });

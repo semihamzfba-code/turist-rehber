@@ -67,9 +67,7 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] İstanbul
 - [x] Kapadokya
 - [x] Bodrum
-- [x] Fethiye ve Ölüdeniz
 - [x] İzmir ve Efes
-- [x] Pamukkale
 - [x] Faz sonu: build + test, PR, main'e birleştirme, yayın linki
 
 ## FAZ 9 – Kalite kontrol
@@ -159,4 +157,13 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] 14.2 Uygulama tarafı: içerik katmanı (önbellekli, çevrimdışı güvenli), galeri + alt yazı + kaynak/telif + "Temsili görsel" etiketi
 - [x] 14.3 Admin: fotoğraf yönetimi (şehir → tür → öğe, yükle, sırala, sil, varsayılanı gizle, açıklama, kaynak, "Kontrol edilecek" filtresi)
 - [x] 14.4 Admin: yeni yemek/içecek/yer ekleme, mevcut metni düzenleme, önizleme, varsayılana dön
-- [ ] 14.5 Testler, 360px/4 dil kontrolü, PR, main'e birleştirme
+- [x] 14.5 Testler, 360px/4 dil kontrolü, PR, main'e birleştirme
+
+## FAZ 15 – İki şehrin uygulamadan kaldırılması + admin "Şehir yönetimi" (kullanıcı komutu 2026-12-10)
+- [x] 15.1 Kaldırılan iki şehir: şehir listesi, veri klasörleri, fotoğraflar (dosya + küçük sürüm), KAYNAKLAR.md, taksi/öneri kuralları, araç dosyaları, DOGRULANACAK.md
+- [x] 15.2 `supabase/kontrol-sehir-kaldirma.sql` (yalnızca okur); veritabanında kayıt kalsa da uygulama ve panel göstermez
+- [x] 15.3 Admin: kaldırılan şehirlerin adı panelde hiçbir yerde yok (menüler, formlar, filtreler, istatistik, puan raporu)
+- [x] 15.4 Admin → "Şehirler": Yayında/Gizli anahtarı, yukarı/aşağı sıra, gizleme öncesi özet onayı, son bilinen liste çevrimdışı
+- [x] 15.5 `supabase/guncelleme-005.sql` (39 satır; yalnızca yönetici yazar, veri silmez)
+- [x] 15.6 Testler (`tests/cities.test.mjs`, `scripts/check-cities.mjs`), 360px/4 dil kontrolü, PR, main'e birleştirme
+

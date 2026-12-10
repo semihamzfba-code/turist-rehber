@@ -1,5 +1,18 @@
 # İLERLEME
 
+## FAZ 15 – İKİ ŞEHRİN KALDIRILMASI + ADMİN "ŞEHİR YÖNETİMİ" (2026-12-10)
+**BENDEN BEKLENEN – Supabase'te sırayla çalıştırılacak (ikisi de veri SİLMEZ):**
+1. `supabase/guncelleme-005.sql` – şehir yönetimi tablosu (39 satır, tek dosya). Ham link: https://raw.githubusercontent.com/semihamzfba-code/turist-rehber/main/supabase/guncelleme-005.sql
+2. `supabase/kontrol-sehir-kaldirma.sql` – yalnızca OKUR; kaldırılan iki şehre ait kayıt veritabanında kaldı mı gösterir. Ham link: https://raw.githubusercontent.com/semihamzfba-code/turist-rehber/main/supabase/kontrol-sehir-kaldirma.sql
+SQL çalışmadan uygulama ve panel bozulmaz: "Şehirler" ekranı kaydedemez uyarısı verir, uygulama uygulamayla gelen şehir listesini kullanır.
+**Yapılanlar**
+- Pamukkale ve Fethiye (Ölüdeniz, Kelebekler Vadisi, Saklıkent, Tlos vb. dahil) uygulamadan tamamen kaldırıldı: şehir seçimi, 2 şehrin tüm veri dosyaları (yer, rota, yemek, pratik bilgi, mevsim, kültür, güvenlik, acil durum, ulaşım, fiyat, ücret), fotoğraflar (dosya + küçük sürüm), `KAYNAKLAR.md` kayıtları, taksi tarifesi araması, "Şu an ne yapsam?" kural listeleri, araç dosyaları (`tools/`), `DOGRULANACAK.md` ve `YAPILACAKLAR.md` satırları. Başka şehirlerin metinlerinde bu iki şehre referans yoktu (tarandı). Çeviri anahtarları: şehir içeriği şehir dosyalarında durduğu için dil dosyalarında bu şehirlere ait anahtar yoktu; kullanılmayan anahtar kalmadı (`check:i18n` geçer).
+- Veritabanında bu şehirlere ait kayıt olsa bile uygulama göstermez: şehir listesi yalnızca uygulamadaki şehirlerden oluşur; etkinlik "tüm şehirler" listesi, panelde işletme/etkinlik/puan/istatistik/içerik listeleri bilinmeyen şehir ve yerleri süzer. Sorgu: `supabase/kontrol-sehir-kaldirma.sql`.
+- Admin → **Şehirler** (`#/admin/cities`): şehir listesi, Yayında/Gizli anahtarı, ▲▼ sıra, gizleme öncesi onay ("Bu şehre ait X yer, Y yemek, Z işletme gizlenecek"; içerik silinmez, tekrar açılınca geri gelir). Gizli şehir uygulamada, haritada, aramada, önerilerde, favori/rota listelerinde ve panel formlarında görünmez. Son yayındaki şehir gizlenemez.
+- Ayar `sehir_ayarlari` tablosunda (RLS: herkes okur, yalnızca yönetici yazar). İnternet yoksa uygulama son bilinen listeyi (cihazda saklanır), o da yoksa uygulamayla gelen listeyi kullanır.
+- Ek düzeltme: panelde etkinlik formu 360px'te yana taşıyordu (tarih alanları), düzeltildi.
+- Testler: `tests/cities.test.mjs` (birim), `scripts/check-cities.mjs` (`npm run check:cities`, sahte Supabase, 360px, 4 dil; CI'a eklendi).
+
 ## FAZ 14 – ADMİN: İÇERİK VE FOTOĞRAF YÖNETİMİ (2026-12-10)
 **BENDEN BEKLENEN – çalıştırılacak SQL (yalnızca bu bir dosya kaldı; öncekilerin hepsi uygulandı):**
 1. `supabase/guncelleme-004.sql` – tek dosya, 82 satır (150 satırı geçmediği için 004a/004b'ye bölünmedi). Ham link: https://raw.githubusercontent.com/semihamzfba-code/turist-rehber/main/supabase/guncelleme-004.sql

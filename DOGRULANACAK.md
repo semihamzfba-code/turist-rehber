@@ -109,11 +109,11 @@ Biçim: `- [ ] [alan] bilgi — neden belirsiz — nasıl doğrulanır`. Doğrul
 - [ ] [paket kimliği] `com.semihamzfba.turistrehber` kesinleşti; Apple'da gerçek kimlikle kayıt gerekir
 
 ## Faz 8 – yeni şehirler
-- [ ] [koordinatlar] İstanbul, Kapadokya, Bodrum, Fethiye/Ölüdeniz, İzmir/Efes ve Pamukkale mekan koordinatları yaklaşık değerlerdir (`coords_approx: true`); haritada "yaklaşık" olarak gösterilir. Yayından önce resmî/haritacılık kaynaklarıyla teyit edilmeli
-- [ ] [giriş ücretleri ve saatler] Yeni şehirlerdeki hiçbir mekan için ücret veya çalışma saati yazılmadı; hepsi `verified:false` ve uygulamada "kontrol edin" notuyla gösterilir (örn. Ayasofya, Topkapı, Efes, Hierapolis, Göreme Açık Hava Müzesi, Bodrum Kalesi)
-- [ ] [iklim aralıkları] Şehir başına aylık sıcaklık/deniz aralıkları genel iklim bilgisine dayanan kaba aralıklardır; resmî iklim verisiyle (MGM) karşılaştırılmalı. Kapadokya ve Pamukkale iç bölge olduğu için deniz sıcaklığı yok (`–`)
+- [ ] [koordinatlar] İstanbul, Kapadokya, Bodrum ve İzmir/Efes mekan koordinatları yaklaşık değerlerdir (`coords_approx: true`); haritada "yaklaşık" olarak gösterilir. Yayından önce resmî/haritacılık kaynaklarıyla teyit edilmeli
+- [ ] [giriş ücretleri ve saatler] Yeni şehirlerdeki hiçbir mekan için ücret veya çalışma saati yazılmadı; hepsi `verified:false` ve uygulamada "kontrol edin" notuyla gösterilir (örn. Ayasofya, Topkapı, Efes, Göreme Açık Hava Müzesi, Bodrum Kalesi)
+- [ ] [iklim aralıkları] Şehir başına aylık sıcaklık/deniz aralıkları genel iklim bilgisine dayanan kaba aralıklardır; resmî iklim verisiyle (MGM) karşılaştırılmalı. Kapadokya iç bölge olduğu için deniz sıcaklığı yok (`–`)
 - [ ] [ulaşım bilgisi] Havalimanı mesafeleri, süreler ve hat türleri (İstanbul metro/vapur, İzmir banliyö/metro, dolmuş hatları) yaklaşık verilmiştir; sefer saatleri ve ücretler yazılmadı, güncel kaynaktan kontrol edilmeli
-- [ ] [İstanbul / Kapadokya / Bodrum özel konular] Kapadokya balon uçuşu, Fethiye yamaç paraşütü ve tekne turları için "lisanslı işletmeci, sigorta, hava durumu" uyarıları genel tavsiyedir; işletmeci/fiyat önerisi yapılmadı. Mevzuat ve güvenlik kayıtları kontrol edilmeli
+- [ ] [İstanbul / Kapadokya / Bodrum özel konular] Kapadokya balon uçuşu ve tekne turları için "lisanslı işletmeci, sigorta, hava durumu" uyarıları genel tavsiyedir; işletmeci/fiyat önerisi yapılmadı. Mevzuat ve güvenlik kayıtları kontrol edilmeli
 - [ ] [dinî / anıt yerler] Meryem Ana Evi'nin tarihsel kanıtı tartışmalıdır (metinde belirtildi); Kayaköy mübadele anlatımı ve diğer tarih ifadeleri tarihçi/kaynak ile gözden geçirilmeli
 - [ ] [paylaşılan içerik] Yeni şehirler `phrases` ve `tipping` dosyalarını Antalya'dan paylaşır (`cities.json` → `shared`); şehre özgü bahşiş/pazarlık alışkanlıklarında fark varsa ayrı dosya yazılmalı
 - [ ] [kültür/güvenlik/pratik kartları] Yeni şehirlerde genel Türkiye kartları Antalya ile ortaktır, üzerine şehre özgü kartlar eklendi; acil durum ve "adil fiyat" dosyaları şablondan üretildi, gerçek telefon/fiyat yok (yalnızca 112/155/110 gibi ulusal numaralar)
@@ -136,7 +136,7 @@ Biçim: `- [ ] [alan] bilgi — neden belirsiz — nasıl doğrulanır`. Doğrul
 - [ ] [Supabase/üyelik] SQL çalıştırılmadan üyelik, önerilen restoran/tur ve yönetim paneli kapalı kalır. Çalıştırıldıktan sonra RLS politikaları (yalnızca aktif işletmeler herkese açık) test hesabıyla doğrulanmalı
 - [ ] [işletme bilgileri] Panelden girilen telefon/WhatsApp/fiyat/saat bilgileri işletmeyle teyit edilmeli; uygulama fiyatı "…'dan başlayan, tarihli" olarak gösterir
 - [ ] [hukuki] Gizlilik politikasının üyelik/Supabase bölümleri (GDPR/KVKK) avukat tarafından gözden geçirilmeli; Supabase veri bölgesi (proje bölgesi) politikaya yazılmadı — Dashboard → Project Settings'ten bakıp eklenmeli
-- [ ] [genel Pixabay görselleri] Köprülü Kanyon, Tünektepe, Gül Vadisi, Gümüşlük, Saklıkent, Fethiye (şehir), Kemeraltı ve Asansör için Wikimedia hız sınırına takıldığından Pixabay'den genel sorgu görseli kondu; mekânı tam göstermeyebilir — değiştirilmeli
+- [ ] [genel Pixabay görselleri] Köprülü Kanyon, Tünektepe, Gül Vadisi, Gümüşlük, Kemeraltı ve Asansör için Wikimedia hız sınırına takıldığından Pixabay'den genel sorgu görseli kondu; mekânı tam göstermeyebilir — değiştirilmeli
 
 ## Faz 13b – Etkinlik takvimi (tarihleri doğrulanacak)
 Uygulamaya hiçbir gerçek etkinlik elle yazılmadı; etkinlikleri siz admin panelinden (Etkinlikler → + Etkinlik ekle) girersiniz. Aşağıdakiler Antalya'nın düzenli etkinlikleridir; **tarihleri, mekânları ve bilet bilgileri her yıl resmî sayfadan doğrulanıp öyle girilmelidir** (ben tarih vermedim):
@@ -158,7 +158,7 @@ Uygulamaya hiçbir gerçek etkinlik elle yazılmadı; etkinlikleri siz admin pan
 - Arapça RTL: haritalar, telefon/koordinat ve Türkçe metinler soldan sağa kalır; gerçek cihazda göz kontrolü önerilir.
 
 ## Fotoğraf kaynakları ve izin durumu (Faz 14)
-- Uygulamayla gelen 117 fotoğrafın kaynağı/yazarı/lisansı `KAYNAKLAR.md`'den `public/img/sources.json` dosyasına aktarıldı (`node scripts/gen-photo-sources.mjs`). CC BY / CC BY-SA fotoğraflarda yazar adı uygulamada fotoğrafın altında küçük yazıyla görünür.
-- 35 fotoğraf **"Kontrol edilecek"** olarak işaretli (konusu şüpheli: ör. Köprülü Kanyon için Antelope Canyon, Meryem Ana Evi için jandarma karakolu, dört yemekte ortak somonlu kanepe). Liste: Yönetim → İçerik ve fotoğraf → Kontrol edilecek fotoğraflar. Yanlış olanları gerçek fotoğrafla değiştirin ya da varsayılanı gizleyin. Ayrıntı: `ICERIK-LISTESI.md` bölüm D.
+- Uygulamayla gelen 93 fotoğrafın kaynağı/yazarı/lisansı `KAYNAKLAR.md`'den `public/img/sources.json` dosyasına aktarıldı (`node scripts/gen-photo-sources.mjs`). CC BY / CC BY-SA fotoğraflarda yazar adı uygulamada fotoğrafın altında küçük yazıyla görünür.
+- 26 fotoğraf **"Kontrol edilecek"** olarak işaretli (konusu şüpheli: ör. Köprülü Kanyon için Antelope Canyon, Meryem Ana Evi için jandarma karakolu, dört yemekte ortak somonlu kanepe). Liste: Yönetim → İçerik ve fotoğraf → Kontrol edilecek fotoğraflar. Yanlış olanları gerçek fotoğrafla değiştirin ya da varsayılanı gizleyin. Ayrıntı: `ICERIK-LISTESI.md` bölüm D.
 - "Yapay zekâ" kaynaklı fotoğraflarda uygulama otomatik "Temsili görsel" etiketi gösterir; yine de gerçek yerler için yanıltıcı olabilir, dikkatli kullanın.
 

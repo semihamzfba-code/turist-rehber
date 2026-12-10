@@ -6,6 +6,7 @@ import { onCityChange } from './data.js';
 import { skeleton, watchImages, loadImageManifest } from './lib/ui.js';
 import { consumeAuthHash } from './lib/supa.js';
 import { refreshContent } from './lib/content.js';
+import { refreshCitySettings } from './lib/cities.js';
 import { icon } from './lib/icons.js';
 import { getHotel } from './lib/hotel.js';
 
@@ -115,8 +116,11 @@ async function boot() {
   // Admin-managed photos/texts: show the last saved copy at once, fetch the newest in the background (silently ignored when offline).
   const CONTENT_VIEWS = new Set(['home', 'places', 'place', 'food', 'routes', 'route', 'now', 'nearby', 'mine', 'search']);
   const syncContent = () => refreshContent().then((changed) => { if (changed && CONTENT_VIEWS.has(current.name)) render(current, { focus: false }); }).catch(() => {});
-  syncContent();
-  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') syncContent(); });
+  // City list (published/hidden, order) set in the admin panel: the last saved copy is used at once, the newest is fetched in the background.
+  const syncCities = () => refreshCitySettings().then((changed) => { if (changed && current.name !== 'admin') render(current, { focus: false }); }).catch(() => {});
+  const syncAll = () => { syncContent(); syncCities(); };
+  syncAll();
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') syncAll(); });
   if ('serviceWorker' in navigator && location.protocol !== 'file:' && !window.Capacitor?.isNativePlatform?.()) {
     navigator.serviceWorker.register('sw.js').catch(() => { /* offline support is optional */ });
   }
