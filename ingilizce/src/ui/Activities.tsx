@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Picture, Role, Unit } from '../lib/types.ts';
 import { content } from '../lib/content.ts';
-import { matchOption, normalize } from '../lib/check.ts';
+import { matchOption } from '../lib/check.ts';
 import { dueWords, errorQuestions, recordAnswer } from '../lib/progress.ts';
 import { seenUnits, wordQuestion } from '../lib/plan.ts';
 import { canRecord, canSpeak, hush, record, speak } from '../lib/speech.ts';
@@ -10,6 +10,7 @@ import { update, useStore, state } from '../lib/store.ts';
 import { shuffle, today, trDate } from '../lib/util.ts';
 import { ClaudeButton, inputProps, Mic, Say } from './bits.tsx';
 import { Scene } from './Scene.tsx';
+import { WritingCheck } from './Writing.tsx';
 import { Feedback, QuestionView, type Answer } from './Question.tsx';
 
 type Done = { onDone: () => void; doneLabel?: string };
@@ -70,12 +71,11 @@ export function correctionPrompt(kind: string, topic: string, lines: string[]): 
   return `Ben ana dili Türkçe olan, ${state.level ?? 'A1'} seviyesinde İngilizce öğrenen biriyim. Aşağıda ${kind} için yazdığım İngilizce cümleler var. Konu: ${topic}.\n\nLütfen:\n1. Her cümleyi tek tek düzelt; doğruysa "doğru" de.\n2. Her yanlışın nedenini kısa ve basit Türkçeyle açıkla.\n3. Aynı şeyi daha doğal söyleyen, seviyeme uygun bir örnek ver.\n4. Sonunda çalışmam gereken en önemli bir konuyu yaz.\n\nCümlelerim:\n${lines.map((l, i) => `${i + 1}. ${l}`).join('\n')}`;
 }
 
-export function Journal({ unit, onDone, doneLabel = 'Kaydet ve devam et' }: { unit: Unit } & Done) {
+export function Journal({ unit, onDone, doneLabel = 'Devam' }: { unit: Unit } & Done) {
   const s = useStore();
   const date = today();
   const old = s.journal.find((j) => j.date === date && j.topic === unit.journal.topic);
   const [lines, setLines] = useState(old?.lines ?? ['', '', '']);
-  const [saved, setSaved] = useState(false);
   const full = lines.every((l) => l.trim().split(/\s+/).length >= 2);
   const store = () => update((st) => {
     st.journal = st.journal.filter((j) => !(j.date === date && j.topic === unit.journal.topic));
@@ -86,13 +86,10 @@ export function Journal({ unit, onDone, doneLabel = 'Kaydet ve devam et' }: { un
       <h2>Günlük: {unit.journal.topic}</h2>
       <p className="sub">Bugün için 3 İngilizce cümle yaz. Başlangıç kalıplarını kullanabilirsin.</p>
       {lines.map((l, i) => <label key={i} className="field"><span lang="en">{unit.journal.starters[i]}</span>
-        <input {...inputProps} autoCapitalize="sentences" value={l} placeholder={`${i + 1}. cümle`} onChange={(e) => { setSaved(false); setLines(lines.map((x, j) => (j === i ? e.target.value : x))); }} /></label>)}
-      {!saved && <button className="btn" disabled={!full} onClick={() => { store(); setSaved(true); }}>Kaydet</button>}
-      {!full && <p className="note">Üç cümle de en az iki kelime olunca kaydedebilirsin.</p>}
-      {saved && <div className="card"><h3>Örnek cümleler</h3>{unit.journal.samples.map((x) => <p key={x}><span lang="en">{x}</span> <Say text={x} /></p>)}
-        <p className="sub">Uygulama serbest cümleleri kendisi düzeltemez. Düzeltme için Claude’a gönder.</p>
-        <ClaudeButton text={correctionPrompt('günlüğüm', unit.journal.topic, lines)} />
-        <button className="btn" onClick={onDone}>{doneLabel === 'Kaydet ve devam et' ? 'Devam' : doneLabel}</button></div>}
+        <input {...inputProps} autoCapitalize="sentences" value={l} placeholder={`${i + 1}. cümle`} onChange={(e) => setLines(lines.map((x, j) => (j === i ? e.target.value : x)))} /></label>)}
+      {!full && <p className="note">Üç cümle de en az iki kelime olunca kontrol edebilirsin.</p>}
+      <WritingCheck task={{ kind: 'gunluk', lines, samples: unit.journal.samples }} ready={full} onCheck={store} onDone={onDone} doneLabel={doneLabel}
+        note="Günlüğün kaydedildi." claude={correctionPrompt('günlüğüm', unit.journal.topic, lines)} />
     </section>
   );
 }
@@ -100,7 +97,7 @@ export function Journal({ unit, onDone, doneLabel = 'Kaydet ve devam et' }: { un
 export function JournalHistory() {
   const s = useStore();
   if (!s.journal.length) return <p className="note">Henüz günlük yazmadın.</p>;
-  return <>{s.journal.map((j) => <details key={j.date + j.topic} className="card"><summary>{trDate(j.date)} · {j.topic}</summary>{j.lines.map((l, i) => <p key={i} lang="en">{l}</p>)}<ClaudeButton text={correctionPrompt('günlüğüm', j.topic, j.lines)} /></details>)}</>;
+  return <>{s.journal.map((j) => <details key={j.date + j.topic} className="card"><summary>{trDate(j.date)} · {j.topic}</summary>{j.lines.map((l, i) => <p key={i} lang="en">{l}</p>)}<ClaudeButton text={correctionPrompt('günlüğüm', j.topic, j.lines)} small /></details>)}</>;
 }
 
 export function Shadowing({ unit, onDone, doneLabel = 'Devam' }: { unit: Unit } & Done) {
@@ -141,9 +138,7 @@ export function Shadowing({ unit, onDone, doneLabel = 'Devam' }: { unit: Unit } 
 
 export function PictureTalk({ pic, onDone, doneLabel = 'Devam' }: { pic: Picture } & Done) {
   const [v, setV] = useState('');
-  const [step, setStep] = useState<'write' | 'review'>('write');
-  const [checks, setChecks] = useState<number[]>([]);
-  const lines = v.split(/\n|(?<=[.!?])\s+/).filter((x) => x.trim());
+  const lines = v.split('\n').filter((x) => x.trim());
   return (
     <section className="stack">
       <h2>Resmi anlat</h2>
@@ -151,14 +146,8 @@ export function PictureTalk({ pic, onDone, doneLabel = 'Devam' }: { pic: Picture
       <div className="chips">{pic.help.map(([en, tr]) => <button key={en} className="chip" onClick={() => speak(en)}><span lang="en">{en}</span> <small>{tr}</small></button>)}</div>
       <textarea {...inputProps} autoCapitalize="sentences" rows={4} aria-label="Resmi anlatan cümlelerin" placeholder="Resimde gördüklerini 3 cümleyle anlat" value={v} onChange={(e) => setV(e.target.value)} />
       <div className="row"><Mic onText={(t) => setV((x) => (x ? x + '\n' : '') + t[0].toUpperCase() + t.slice(1) + '.')} /></div>
-      {step === 'write' ? <button className="btn" disabled={lines.length < 1} onClick={() => setStep('review')}>Bitirdim</button> : (
-        <div className="card">
-          <h3>Örnek cevap</h3>{pic.samples.map((x) => <p key={x}><span lang="en">{x}</span> <Say text={x} /></p>)}
-          <h3>Kendini kontrol et</h3>
-          {pic.checks.map((x, i) => <label key={i} className="check"><input type="checkbox" checked={checks.includes(i)} onChange={() => setChecks(checks.includes(i) ? checks.filter((c) => c !== i) : [...checks, i])} />{x}</label>)}
-          <ClaudeButton text={correctionPrompt('resim anlatma çalışmam', `${pic.title} (resimde: ${pic.items.map((x) => x[0]).join(', ')})`, lines)} />
-          <button className="btn" onClick={onDone}>{doneLabel}</button>
-        </div>)}
+      <WritingCheck task={{ kind: 'resim', lines, samples: pic.samples, checks: pic.checks.map(([label, test]) => ({ label, test })), picture: { items: pic.items.map((x) => x[0]), help: pic.help.map((x) => x[0]) } }}
+        ready={lines.length > 0} onDone={onDone} doneLabel={doneLabel} claude={correctionPrompt('resim anlatma çalışmam', `${pic.title} (resimde: ${pic.items.map((x) => x[0]).join(', ')})`, lines)} />
     </section>
   );
 }
@@ -210,22 +199,13 @@ export function ErrorTest({ onDone }: Done) {
 export function OwnSentence({ unit, i, onDone }: { unit: Unit; i: number } & Done) {
   const o = unit.own[i];
   const [v, setV] = useState('');
-  const [show, setShow] = useState(false);
-  const okForm = new RegExp(o.must, 'i').test(normalize(v));
   return (
     <section className="stack">
       <h2>Kendi cümleni kur</h2><p className="ask small">{o.prompt}</p><p className="sub" lang="en">{o.hint}</p>
-      <textarea {...inputProps} autoCapitalize="sentences" rows={3} aria-label="Cümlen" value={v} onChange={(e) => { setV(e.target.value); setShow(false); }} />
+      <textarea {...inputProps} autoCapitalize="sentences" rows={3} aria-label="Cümlen" value={v} onChange={(e) => setV(e.target.value)} />
       <div className="row"><Mic onText={(t) => setV((x) => (x ? x + ' ' : '') + t[0].toUpperCase() + t.slice(1) + '.')} /></div>
-      {!show ? <button className="btn" disabled={v.trim().split(/\s+/).length < 2} onClick={() => setShow(true)}>Örneklerle karşılaştır</button> : (
-        <div className="card">
-          {!okForm && <p className="warn">{o.mustNote}</p>}
-          {!/^[A-ZÇĞİÖŞÜ]/.test(v.trim()) && <p className="warn">Cümle büyük harfle başlar.</p>}
-          {!/[.!?]$/.test(v.trim()) && <p className="warn">Cümlenin sonuna nokta koy.</p>}
-          <h3>Örnek cevaplar</h3>{o.samples.map((x) => <p key={x}><span lang="en">{x}</span> <Say text={x} /></p>)}
-          <ClaudeButton text={correctionPrompt('cümle kurma çalışmam', o.prompt, [v])} />
-          <button className="btn" onClick={onDone}>Devam</button>
-        </div>)}
+      <WritingCheck task={{ kind: 'cumle', lines: v.split('\n'), samples: o.samples, checks: [{ label: o.mustNote, test: 're:' + o.must }] }} ready={v.trim().split(/\s+/).length >= 2}
+        onDone={onDone} doneLabel="Devam" claude={correctionPrompt('cümle kurma çalışmam', o.prompt, [v])} />
     </section>
   );
 }

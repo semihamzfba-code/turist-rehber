@@ -47,7 +47,7 @@ export function sectionOf(q: Question): Section {
   if (q.word || q.t === 'match' || q.t === 'spell') return 'kelime';
   if (q.t === 'listen' || q.t === 'dict') return 'dinleme';
   if (q.t === 'read') return 'okuma';
-  if (q.t === 'tr' || q.t === 'order') return 'yazma';
+  if (q.t === 'tr' || q.t === 'order' || q.t === 'fix') return 'yazma';
   return 'gramer';
 }
 

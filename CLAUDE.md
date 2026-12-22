@@ -27,9 +27,10 @@ Yayın: https://semihamzfba-code.github.io/turist-rehber/ingilizce/
 3. Boş ya da "yakında" yazan ders bırakma. Her aşamada İngilizce cümleleri, Türkçe çevirileri ve cevap anahtarlarını kontrol et, uygulamayı test et.
 4. Rehberin 1., 5. ve 7. kuralları (kök listeler, mekan verisi, dört dil) burada geçerli değildir; arayüz yalnızca Türkçedir. Push, faz sonu PR/yayın ve anahtar gizliliği kuralları (2, 3, 6) geçerlidir.
 5. Göndermeden önce `ingilizce/` içinde: `npm test`, `npm run build`, `npm run test:e2e`. Zamanlama hatası aramak için `LAG=200 npm run test:e2e`.
+6. **main'e birleştirmeden önce** kullanıcıya PR'ın içeriğini kısaca Türkçe özetle (ne var, hangi dosyalar, rehbere dokunuldu mu) ve onayını bekle. Onaysız birleştirme yok; faz sonu kuralından (3) önce gelir.
 
 ### Durum (22 Aralık 2026)
-**Yapılan – 1. aşama (PR #28) ve 2. aşama; kullanıcının denemesi bekleniyor:**
+**Yapılan – 1. aşama (PR #28) ve 2. aşama (PR #30), ikisi de yayında; kullanıcının denemesi bekleniyor:**
 - Uygulama iskeleti: React + Vite + TypeScript, PWA, çevrimdışı, JSON yedek alma ve geri yükleme.
 - 25 dakikalık ders akışı, geri sayım, duraklatma, "Bitir / 5 dk daha", mola, kaldığı yerden devam, "Bugün vaktim az".
 - 10 temel etkinlik; rol yapma (3 rol × 4 seviye = 12 diyalog), günlük, gölgeleme, resim anlatma (14 sahne: 8 A1, 6 A2), hız turu, hata defteri.
@@ -145,7 +146,8 @@ Kullanıcı aksini söylerse değiştir.
 - **Süre:** bir aşamanın süresi dolunca kalan sorular atlanır; cümle kurma, günlük ve rol yapma gibi etkinlikler atlanmaz.
 - **Kısa program:** tekrar, hata defteri ve bekleyen kelimelerden oluşur; program sırasını ilerletmez.
 - **Günde 3 ders sınırı:** sonrasında "Bugünlük bu kadar" görünür, "Yine de şimdi devam et" ile geçilebilir.
-- **Serbest yazı:** API olmadığı için otomatik düzeltilmez; biçim uyarısı, örnek cevap ve "Claude'a gönder" vardır.
+- **Serbest yazı (resim, günlük, kendi cümlen):** "Kontrol et" ile çevrimdışı, kurallı kontrol yapılır. Üç sonuç var: "Doğru görünüyor" (yapısı tamamen tanındı), "Düzeltilecek yer var" (kesin kural; yanlış → doğru + Türkçe neden), "Bundan emin değilim" (örnek cevap gösterilir). Öncelik doğru cümleye yanlış dememek; şüphede kural susar. Büyük harf, nokta ve kesme işareti yalnızca uyarıdır.
+- **Yazıdaki kesin hatalar** hata defterine "Kendi cümleni düzelt" sorusu olarak girer; aynı gün yeniden kontrol sayıyı artırmaz. "Kendini kontrol et" maddelerini uygulama işaretler. "Claude'a gönder" isteğe bağlı küçük düğmedir.
 - **Ses kayıtları** saklanmaz.
 - **Ek deneme:** Pratik menüsünden açılır, program sırasını değiştirmez.
 
@@ -153,4 +155,6 @@ Kullanıcı aksini söylerse değiştir.
 - `content/`: `program.json` (günler), `lessons/` (konular), `roles/`, `pictures.json`, `placement.json`. Yeni gün eklemek için konu JSON'u ve `program.json` satırı yeterlidir; `scripts/check-content.mjs` cevap anahtarlarını denetler.
 - `src/lib/`: cevap kontrolü, tekrar, plan, sınav (arayüzden bağımsız, testli). `src/ui/`: ekranlar.
 - Konu JSON'unda `texts`: birkaç soruda geçen okuma metni; soruda `"text": "@a"` ile çağrılır. Programda `levelExam: true`: seviye sonu sınavı günü.
+- `src/lib/writing/`: yazı kontrolü. Ekranlar yalnızca `index.ts`teki `checkWriting`i bilir; yapay zekâ eklemek için `WritingChecker` arayüzünü uygulayıp `setChecker` ile takmak yeterli (hata verirse kurallı kontrole döner). `lexicon.ts` kelime türleri, `spell.ts` yazım, `rules.ts` kesin hatalar, `parse.ts` cümle yapısı, `tasks.ts` maddelerin kural dili (`pictures.json` → `checks`), `words.ts` SCOWL kelime listesi.
+- `tests/data/`: yazı kontrolünün sınama cümleleri (`dogru`, `zor`, `yanlis`, `kacan`). Kural eklerken yeni cümleyi buraya da ekle.
 - `scripts/e2e.mjs`: tarayıcı testi (`program`, `pratik`, `seviye` parçaları). `scripts/sw.template.js`: çevrimdışı çalışma.

@@ -52,6 +52,16 @@ export function recordAnswer(s: State, q: Question, ok: boolean, date: string): 
   }
 }
 
+/** Öğrencinin kendi yazdığı hatalı cümleleri deftere ekler; aynı gün yeniden kontrol etmek sayıyı artırmaz. */
+export function addWritingErrors(s: State, qs: Question[], date: string): number {
+  let added = 0;
+  for (const q of qs) {
+    const e = s.errors[q.id];
+    if (!e) { s.errors[q.id] = { q, dates: [], added: date, wrong: 1 }; added++; } else if (e.added !== date) { e.q = q; e.wrong++; e.dates = []; e.added = date; added++; }
+  }
+  return added;
+}
+
 export const errorQuestions = (s: State) => Object.values(s.errors).sort((a, b) => b.wrong - a.wrong || a.dates.length - b.dates.length).map((e) => e.q);
 /** Tanıtılan ve en az bir kez doğru bilinen kelimeler. */
 export const learnedCount = (s: State) => Object.values(s.words).filter((w) => w.right > 0).length;

@@ -159,3 +159,11 @@ figure svg { width: 100%; } figure text { font-size: 11px; fill: var(--soft); } 
 .lesson > div:not([class]) { display: flex; flex-direction: column; gap: 1rem; }
 .card .tag { justify-self: start; }
 .card > .between { flex-wrap: nowrap; text-align: center; }
+/* Yazı kontrolü */
+.report { display: grid; gap: .8rem; }
+.sent { background: var(--card); border: 1px solid var(--line); border-left: .35rem solid var(--soft); border-radius: .8rem; padding: .8rem 1rem; display: grid; gap: .5rem; }
+.sent.ok { border-left-color: var(--good); } .sent.error { border-left-color: var(--bad); }
+.sent > .mine { font-size: 1.15rem; } .sent > b { color: var(--soft); } .sent.ok > b { color: var(--good); } .sent.error > b { color: var(--bad); }
+.fix { display: grid; gap: .15rem; } .fix s { color: var(--bad); } .fix strong { color: var(--good); } .fix .arrow { color: var(--soft); }
+.auto { list-style: none; padding: 0; margin: 0; display: grid; gap: .5rem; } .auto li { display: grid; grid-template-columns: 1.6rem 1fr; gap: .5rem; align-items: start; }
+.auto svg { width: 1.6rem; height: 1.6rem; color: var(--soft); } .auto .ok svg { color: var(--good); }
