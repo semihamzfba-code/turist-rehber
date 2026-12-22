@@ -27,9 +27,10 @@ Yayın: https://semihamzfba-code.github.io/turist-rehber/ingilizce/
 3. Boş ya da "yakında" yazan ders bırakma. Her aşamada İngilizce cümleleri, Türkçe çevirileri ve cevap anahtarlarını kontrol et, uygulamayı test et.
 4. Rehberin 1., 5. ve 7. kuralları (kök listeler, mekan verisi, dört dil) burada geçerli değildir; arayüz yalnızca Türkçedir. Push, faz sonu PR/yayın ve anahtar gizliliği kuralları (2, 3, 6) geçerlidir.
 5. Göndermeden önce `ingilizce/` içinde: `npm test`, `npm run build`, `npm run test:e2e`. Zamanlama hatası aramak için `LAG=200 npm run test:e2e`.
+6. **main'e birleştirmeden önce** kullanıcıya PR'ın içeriğini kısaca Türkçe özetle (ne var, hangi dosyalar, rehbere dokunuldu mu) ve onayını bekle. Onaysız birleştirme yok; faz sonu kuralından (3) önce gelir.
 
 ### Durum (22 Aralık 2026)
-**Yapılan – 1. aşama (PR #28) ve 2. aşama; kullanıcının denemesi bekleniyor:**
+**Yapılan – 1. aşama (PR #28) ve 2. aşama (PR #30), ikisi de yayında; kullanıcının denemesi bekleniyor:**
 - Uygulama iskeleti: React + Vite + TypeScript, PWA, çevrimdışı, JSON yedek alma ve geri yükleme.
 - 25 dakikalık ders akışı, geri sayım, duraklatma, "Bitir / 5 dk daha", mola, kaldığı yerden devam, "Bugün vaktim az".
 - 10 temel etkinlik; rol yapma (3 rol × 4 seviye = 12 diyalog), günlük, gölgeleme, resim anlatma (14 sahne: 8 A1, 6 A2), hız turu, hata defteri.
