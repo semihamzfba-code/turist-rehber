@@ -54,11 +54,11 @@ export async function copy(text: string): Promise<boolean> {
 }
 
 /** Metni düzeltme talimatıyla panoya kopyalar. */
-export function ClaudeButton({ text }: { text: string }) {
+export function ClaudeButton({ text, small }: { text: string; small?: boolean }) {
   const [msg, setMsg] = useState('');
   return (
     <div>
-      <button className="btn ghost" disabled={!text.trim()} onClick={async () => setMsg((await copy(text)) ? 'Kopyalandı. Claude’u açıp yapıştır.' : 'Kopyalanamadı. Metni elle seçip kopyala.')}>Claude’a gönder</button>
+      <button className={small ? 'link' : 'btn ghost'} disabled={!text.trim()} onClick={async () => setMsg((await copy(text)) ? 'Kopyalandı. Claude’u açıp yapıştır.' : 'Kopyalanamadı. Metni elle seçip kopyala.')}>Claude’a gönder</button>
       {msg && <p className="note" role="status">{msg} <a href="https://claude.ai/new" target="_blank" rel="noreferrer">Claude’u aç</a></p>}
     </div>
   );

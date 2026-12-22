@@ -16,6 +16,7 @@ Kural: Her aşama bitince DUR, kullanıcı denesin. Boş ya da "yakında" yazan 
 - [x] A1 seviye sonu sınavı
 - [x] A2: geçmiş zaman, will/going to, karşılaştırma, sayılabilirlik, should/must + denemeler + seviye sonu sınavı
 - [x] Kelime tekrar dengesi, 8 yeni resim, seviye testine A1–A2 günleri, yenilemede iki kez sayılan soru düzeltmesi
+- [x] Yazı kontrolü: resim, günlük ve kendi cümlende çevrimdışı otomatik kontrol, hata defterine kayıt
 - [ ] Kullanıcı denemesi ve onayı
 
 ## 3. Aşama – B1 ve B2

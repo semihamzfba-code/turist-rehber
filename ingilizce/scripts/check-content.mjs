@@ -1,4 +1,5 @@
 /* İçerik denetimi: cevap anahtarları, boşluklar, seçenekler, dallanan diyaloglar ve havuz büyüklükleri. */
+import { ruleChecker } from '../src/lib/writing/index.ts';
 import { loadContent } from './load-content.mjs';
 import { check, normalize, tokens, matchOption } from '../src/lib/check.ts';
 import { canGap } from '../src/lib/plan.ts';
@@ -78,6 +79,11 @@ for (const r of c.roles) {
   }
   for (const k of Object.keys(r.nodes)) if (!reach.has(k)) bad(r.id, `ulaşılamayan düğüm: ${k}`);
   if (!reach.has('end')) bad(r.id, 'son yok');
+}
+for (const p of c.pictures) {
+  const r = await ruleChecker.check({ kind: 'resim', lines: p.samples, samples: p.samples, checks: p.checks.map(([label, test]) => ({ label, test })), picture: { items: p.items.map((x) => x[0]), help: p.help.map((x) => x[0]) } });
+  for (const k of r.checks) if (!k.ok) bad(p.id, `örnek cevap şu maddeyi sağlamıyor: ${k.label}`);
+  for (const s of r.sentences) if (s.status !== 'ok') bad(p.id, `yazı kontrolü örnek cevabı doğru bulmuyor: ${s.text}`);
 }
 if (errors.length) { console.error(`${errors.length} içerik hatası:\n` + errors.join('\n')); process.exit(1); }
 console.log(`İçerik tamam: ${Object.keys(c.units).length} konu, ${allWords.size} kelime, ${seenKeys.size} yazılmış soru, ${c.roles.length} rol, ${c.pictures.length} resim.`);

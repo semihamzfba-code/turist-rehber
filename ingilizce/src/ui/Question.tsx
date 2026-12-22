@@ -8,7 +8,7 @@ import { inputProps, Mic, Say } from './bits.tsx';
 export function answerText(q: Question): string {
   switch (q.t) {
     case 'fill': return q.q.includes('(') || !/[a-z]/i.test(q.q) ? q.a[0] : fillIn(q.q, q.a[0]);
-    case 'spell': case 'order': case 'tr': case 'dict': return q.a[0];
+    case 'spell': case 'order': case 'tr': case 'dict': case 'fix': return q.a[0];
     case 'choose': return q.q.includes('___') ? fillIn(q.q.split('\n')[0], q.o[q.a]) : q.o[q.a];
     case 'dialog': case 'read': case 'listen': return q.o[q.a];
     case 'error': return q.q.split(' ').map((w) => { const c = w.replace(/[.,?!]/g, ''); return c === q.wrong ? w.replace(q.wrong, /^[A-Z]/.test(q.wrong) ? cap(q.fix[0]) : q.fix[0]) : w; }).join(' ');
@@ -20,7 +20,7 @@ const fillIn = (s: string, a: string) => { const t = a === '—' ? s.replace('__
 
 const TITLES: Record<Question['t'], string> = {
   fill: 'Boşluğu doldur', spell: 'İngilizcesini yaz', choose: 'Doğru olanı seç', order: 'Kelimeleri sıraya koy', tr: 'İngilizceye çevir',
-  match: 'Kelimeleri eşleştir', dict: 'Dinle ve yaz', error: 'Hatalı kelimeyi bul', dialog: 'Konuşmayı tamamla', read: 'Oku ve cevapla', listen: 'Dinle ve cevapla',
+  match: 'Kelimeleri eşleştir', dict: 'Dinle ve yaz', error: 'Hatalı kelimeyi bul', fix: 'Kendi cümleni düzelt', dialog: 'Konuşmayı tamamla', read: 'Oku ve cevapla', listen: 'Dinle ve cevapla',
 };
 
 export interface Answer { ok: boolean; given: string; notes: string[]; near: boolean }
@@ -68,17 +68,18 @@ function Choice({ q, exam, done, submit }: P<'choose' | 'dialog' | 'read' | 'lis
   );
 }
 
-function Typed({ q, exam, done, submit }: P<'fill' | 'spell' | 'tr' | 'dict'>) {
+function Typed({ q, exam, done, submit }: P<'fill' | 'spell' | 'tr' | 'dict' | 'fix'>) {
   const [v, setV] = useState('');
   const [hint, setHint] = useState(0);
   const ref = useRef<HTMLInputElement>(null);
   useEffect(() => { ref.current?.focus({ preventScroll: true }); }, []);
   const best = q.a[0];
   const send = () => { const r = check(v, q.a); submit(r.ok, v, r.notes, r.near); };
-  const long = q.t === 'tr' || q.t === 'dict';
+  const long = q.t === 'tr' || q.t === 'dict' || q.t === 'fix';
   return (
     <form className="stack" onSubmit={(e) => { e.preventDefault(); if (v.trim()) send(); }}>
-      {q.t === 'dict' ? <Audio text={best} /> : <p className="ask" lang={q.t === 'fill' ? 'en' : 'tr'}>{q.q.replace('___', '_____')}</p>}
+      {q.t === 'dict' ? <Audio text={best} /> : <p className="ask" lang={q.t === 'fill' || q.t === 'fix' ? 'en' : 'tr'}>{q.q.replace('___', '_____')}</p>}
+      {q.t === 'fix' && <p className="sub">Bunu sen yazmıştın. İçinde hata var; doğrusunu yaz.</p>}
       {q.t === 'fill' && q.tr && <p className="sub">{q.tr}</p>}
       <input ref={ref} {...inputProps} aria-label="Cevabın" value={v} disabled={done} placeholder={long ? 'Cümleyi yaz' : 'Kelimeyi yaz'} onChange={(e) => setV(e.target.value)} />
       {!exam && !done && (

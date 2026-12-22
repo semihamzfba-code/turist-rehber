@@ -9,6 +9,8 @@ export type Question = QBase & (
   | { t: 'match'; pairs: [string, string][] }
   | { t: 'dict'; a: string[] }
   | { t: 'error'; q: string; wrong: string; fix: string[] }
+  /** Öğrencinin kendi yazdığı hatalı cümle; doğrusunu baştan yazar. */
+  | { t: 'fix'; q: string; a: string[] }
   | { t: 'dialog'; lines: [string, string][]; o: string[]; a: number }
   | { t: 'read'; text: string; q: string; o: string[]; a: number }
   | { t: 'listen'; say: string; q: string; o: string[]; a: number }
@@ -35,7 +37,9 @@ export interface RoleNode { n: string; tr: string; o: RoleOption[]; best?: strin
 export interface Role { id: string; role: 'garson' | 'doktor' | 'vize'; level: string; title: string; scene: string; nodes: Record<string, RoleNode> }
 export interface Picture {
   id: string; level: string; title: string; bg: string; /** Sokak sahnesinde asfalt çizer. */ road?: boolean; items: [string, number, number, number?, string?][];
-  help: [string, string][]; samples: string[]; checks: string[];
+  help: [string, string][]; samples: string[];
+  /** [madde, uygulamanın onu nasıl sınayacağı] – kural dili: src/lib/writing/tasks.ts */
+  checks: [string, string][];
 }
 export interface ProgramDay { day: number; kind: 'normal' | 'sinav'; unit: string; role?: string; picture?: string; /** 3. ders seviye sonu sınavıdır. */ levelExam?: boolean }
 export interface Content {

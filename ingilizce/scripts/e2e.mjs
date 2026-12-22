@@ -80,15 +80,15 @@ async function playLesson(tag, wrong) {
     } else if (step.k === 'word') await btn('Sesli tekrar ettim, devam').click();
     else if (step.k === 'grammar') await btn('Anladım').click();
     else if (step.k === 'summary') await btn('Hatırladım').click();
-    else if (step.k === 'own') { await page.locator('textarea').fill('My name is Ali. This is there is can I have.'); await btn('Örneklerle karşılaştır').click(); await look(tag + '-own2'); await btn('Devam').click(); }
+    else if (step.k === 'own') { await page.locator('textarea').fill('My name is Ali. She have a cat.'); await btn('Kontrol et').click(); await page.locator('.sent[data-status=error]').waitFor(); await look(tag + '-own2'); await btn('Devam').click(); }
     else if (step.k === 'shadow') { while (await btn('Sonraki cümle').count()) await btn('Sonraki cümle').click(); await btn('Devam').click(); }
     else if (step.k === 'role') await playRole(tag, 'Devam');
-    else if (step.k === 'picture') { await page.locator('textarea').fill('This is a family. They are happy.'); await btn('Bitirdim').click(); await look(tag + '-picture2'); await btn('Devam').click(); }
+    else if (step.k === 'picture') { await page.locator('textarea').fill('This is a family. They are happy.'); await btn('Kontrol et').click(); await page.locator('.auto').waitFor(); await look(tag + '-picture2'); await btn('Devam').click(); }
     else if (step.k === 'speed') { await btn('Başla').click(); await page.locator('.opt').first().click(); await look(tag + '-speed2'); await setSt((x) => { x.session.i++; }); await btn('Derse kaldığın yerden devam et').click(); }
     else if (step.k === 'journal') {
       const inp = page.locator('.field input');
       for (let i = 0; i < 3; i++) await inp.nth(i).fill('I am happy.');
-      await btn('Kaydet').click(); await btn('Claude’a gönder').click();
+      await btn('Kontrol et').click(); await btn('Claude’a gönder').click(); assert.equal(await page.locator('.sent.ok').count(), 3);
       assert.match(await page.evaluate(() => navigator.clipboard.readText()), /1\. I am happy\./);
       await look(tag + '-journal2'); await btn('Devam').click();
     }
@@ -195,6 +195,23 @@ async function practice() {
   await page.goto(URL_ + '#/pratik'); await look('pratik');
   for (const p of ['rol', 'gunluk', 'golge', 'golge/a1-02', 'resim', 'hiz', 'hata', 'konu', 'konu/a1-01', 'deneme']) { await page.goto(URL_ + '#/pratik/' + p); await page.waitForTimeout(80); await look('p-' + p.replace('/', '-')); }
   for (const p of loadContent().pictures.map((x) => x.id)) { await page.goto(URL_ + '#/pratik/resim/' + p); await page.locator('.scene').waitFor(); await look('resim-' + p); }
+  // Yazı kontrolü: hata, emin değilim, doğru; maddeler kendiliğinden işaretlenir; hata defterine girer ve düzeltilir
+  await page.goto(URL_ + '#/pratik/resim/mutfak'); await page.getByRole('heading', { name: 'Mutfak' }).waitFor(); await page.locator('textarea').fill('There is a cat under the table.\nThere is two apple.\nthe fridge is near the window\nThe cat the bread quickly blue.\nThere is a horse.');
+  await btn('Kontrol et').click(); await page.locator('.auto').waitFor(); await look('yazi-resim');
+  assert.deepEqual(await page.locator('.sent').evaluateAll((l) => l.map((x) => x.dataset.status)), ['ok', 'error', 'ok', 'unsure', 'ok']);
+  assert.deepEqual(await page.locator('.auto li').evaluateAll((l) => l.map((x) => x.dataset.ok)), ['true', 'true', 'true']);
+  await page.getByText('Resimde göremediğim').waitFor(); assert.equal(await page.locator('.auto input').count(), 0);
+  assert.match(await page.locator('.sent.unsure').innerText(), /Örnek: There is/);
+  const own = Object.values((await st()).errors).filter((x) => x.q.t === 'fix'); assert.equal(own.length, 1); assert.equal(own[0].q.a[0], 'There are two apples.');
+  await page.locator('textarea').fill('There are two apples.'); await btn('Yeniden kontrol et').click(); await page.locator('.sent').nth(1).waitFor({ state: 'detached' }); assert.equal(await page.locator('.sent.ok').count(), 1);
+  await setSt((s) => { s.errors = Object.fromEntries(Object.entries(s.errors).filter(([, v]) => v.q.t === 'fix' || v.q.t === 'choose')); });
+  await page.goto(URL_ + '#/pratik/hata'); await page.getByText('There is two apple.').waitFor(); await look('yazi-defter');
+  await btn('Yanlışlarımdan test yap').click();
+  for (let i = 0; i < 20 && !(await page.locator('.q[data-type=fix]').count()); i++) { await page.locator('.opt').first().click(); await btn('Devam').click(); }
+  await look('yazi-duzelt'); await page.getByLabel('Cevabın').fill('there are two apples'); await btn('Kontrol et').click(); await page.locator('.fb.ok').waitFor();
+  await page.goto(URL_ + '#/pratik/gunluk'); await page.getByRole('heading', { name: 'Günlük', exact: true }).waitFor(); for (const [i, t] of ['I am a student.', 'My brother work in a bank.', 'He like football'].entries()) await page.locator('.field input').nth(i).fill(t);
+  await btn('Kontrol et').click(); await page.locator('.sent').nth(2).waitFor(); await look('yazi-gunluk'); assert.equal(await page.locator('.sent.error').count(), 2); assert.equal((await st()).journal[0].lines[1], 'My brother work in a bank.');
+  await page.evaluate((x) => localStorage.setItem('ing.state.v1', JSON.stringify(x)), seeded()); await page.reload();
   await page.goto(URL_ + '#/pratik/rol/vize-b2'); await playRole('b2', 'Bitir');
   await page.goto(URL_ + '#/pratik/hata'); const errN = Object.keys((await st()).errors).length; assert.ok(errN > 5); await btn('Yanlışlarımdan test yap').click(); await page.locator('.q').waitFor();
   await page.goto(URL_ + '#/ilerleme'); await page.locator('figure').waitFor(); await look('ilerleme');
@@ -211,6 +228,7 @@ async function practice() {
   await page.evaluate(() => navigator.serviceWorker.ready); await page.reload(); await page.waitForTimeout(300);
   await ctx.setOffline(true); await server.close(); await page.reload();
   await btn('Bugünkü derse başla').or(page.getByText('Bugünlük bu kadar')).waitFor(); await look('cevrimdisi');
+  await page.goto(URL_ + '#/pratik/resim/aile'); await page.getByRole('heading', { name: 'Bir aile' }).waitFor(); await page.locator('textarea').fill('She are my mother.'); await btn('Kontrol et').click(); await page.locator('.sent.error').waitFor();
 }
 
 /** 14. gün: ders + A1 sonu sınavı, 15. güne geçiş, sayaç hatası ve programın bittiği ekran. */

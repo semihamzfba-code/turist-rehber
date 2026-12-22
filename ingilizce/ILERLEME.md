@@ -23,3 +23,7 @@
 ## Bilinen sınırlar
 - Konuşma tanıma çoğu tarayıcıda internet ister; yoksa yazarak cevap verilir.
 - Ses kalitesi telefondaki İngilizce sese bağlıdır. Ses, mikrofon ve konuşma tanıma gerçek telefonda henüz denenmedi.
+
+## Yazı kontrolü (22 Aralık 2026, birleştirme onayı bekleniyor)
+- Kural yazarken görülmemiş cümlelerle üç ayrı ölçüm yapıldı (düzeltmelerden önceki ilk sonuçlar): 204 doğru cümlede yanlış alarm 0; 202 yanlış cümlenin 177'si kesin yakalandı, 16'sına "emin değilim", 9'una hatalı "doğru" dendi.
+- Bilinen sınırlar: anlam hataları ("I am going to school with my foot"), his/her karışıklığı ve doğal olmayan ama kurallı cümleler yakalanmaz. B1–B2 yapılarında (that'siz ilgi cümlesi, if 3 gibi) çoğunlukla "emin değilim" denir; 3. aşamada genişletilmeli.
