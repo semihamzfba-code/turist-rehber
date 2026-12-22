@@ -1,5 +1,11 @@
 # Çalışma kuralları (her oturumda geçerli)
 
+Bu depoda birbirinden bağımsız iki uygulama var:
+- **Turist rehberi** (depo kökü): aşağıdaki "Turist rehberi" bölümü geçerlidir.
+- **İngilizcem** (`ingilizce/`): kişisel İngilizce öğrenme uygulaması. "İngilizcem" bölümü geçerlidir. Biri için çalışırken diğerinin dosyalarına dokunma.
+
+## Turist rehberi
+
 Uygulama: Antalya turist rehberi, 4 dilli (EN varsayılan, DE, RU, TR) statik PWA. Yönetim dosyaları (YAPILACAKLAR.md, ILERLEME.md, DOGRULANACAK.md) Türkçedir.
 
 1. Oturum başında `YAPILACAKLAR.md` ve `ILERLEME.md` okunur; ilk işaretlenmemiş maddeden devam edilir. Biten iş baştan yapılmaz.
@@ -9,3 +15,123 @@ Uygulama: Antalya turist rehberi, 4 dilli (EN varsayılan, DE, RU, TR) statik PW
 5. Uydurma mekan, puan, yorum, telefon, fiyat YOK. Google Haritalar verisi/yorumu/fotoğrafı YOK. Emin olunmayan bilgi → `DOGRULANACAK.md` + uygulamada "yaklaşık / kontrol edin".
 6. API anahtarı ve keystore asla commit edilmez; yalnızca ortam değişkeni / GitHub Secrets.
 7. Metinleri kendin yaz; dört dilde eksiksiz. `npm run check:i18n` ve `npm run check:data` geçmeli.
+
+## İngilizcem (`ingilizce/`)
+
+Yayın: https://semihamzfba-code.github.io/turist-rehber/ingilizce/
+İş listesi `ingilizce/YAPILACAKLAR.md`, durum `ingilizce/ILERLEME.md`. Bu bölüm kullanıcının isteklerinin tam kaydıdır; ayrıntıda bu bölüm esas alınır.
+
+### Çalışma kuralları
+1. Oturum başında `ingilizce/YAPILACAKLAR.md` ve `ingilizce/ILERLEME.md` okunur.
+2. **Her aşama bitince DUR, kullanıcı denesin.** Onay gelmeden sonraki aşamaya geçme.
+3. Boş ya da "yakında" yazan ders bırakma. Her aşamada İngilizce cümleleri, Türkçe çevirileri ve cevap anahtarlarını kontrol et, uygulamayı test et.
+4. Rehberin 1., 5. ve 7. kuralları (kök listeler, mekan verisi, dört dil) burada geçerli değildir; arayüz yalnızca Türkçedir. Push, faz sonu PR/yayın ve anahtar gizliliği kuralları (2, 3, 6) geçerlidir.
+5. Göndermeden önce `ingilizce/` içinde: `npm test`, `npm run build`, `npm run test:e2e`. Zamanlama hatası aramak için `LAG=200 npm run test:e2e`.
+
+### Durum (22 Aralık 2026)
+**Yapılan – 1. aşama, yayında, kullanıcının denemesi bekleniyor (PR #28):**
+- Uygulama iskeleti: React + Vite + TypeScript, PWA, çevrimdışı, JSON yedek alma ve geri yükleme.
+- 25 dakikalık ders akışı, geri sayım, duraklatma, "Bitir / 5 dk daha", mola, kaldığı yerden devam, "Bugün vaktim az".
+- 10 temel etkinlik; rol yapma (3 rol × 4 seviye = 12 diyalog), günlük, gölgeleme, resim anlatma (6 sahne), hız turu, hata defteri.
+- Aralıklı tekrar, günlük seri, haftalık özet, zayıf konular, deneme grafiği, isteğe bağlı seviye testi.
+- A1'in ilk 6 günü: 15 ders, 3 deneme, 84 kelime, 336 yazılmış soru.
+
+**Kalan:**
+- Kullanıcı geri bildirimi. Gerçek telefonda henüz denenmeyenler: İngilizce ses, konuşma tanıma, ses kaydı, 25 dk'nın ve günde 12–16 kelimenin uygunluğu.
+- 2., 3. ve 4. aşamalar (aşağıda).
+- Seviye sonu sınavları (ilki A1 tamamlanınca).
+- B1'den sonra İngilizce açıklamaların artması; 30 soruluk B1–B2 denemesinin gerçek içerikle denenmesi (süre ve soru sayısı kodda hazır).
+- A2, B1 ve B2 için resim sahneleri (şu an hepsi A1).
+- Bilinen küçük kusur: cevap verip "Devam"a basmadan sayfa yenilenirse aynı soru yeniden gelir ve ders içi sayaçta iki kez sayılır.
+
+### Aşamalar
+| Aşama | İçerik | Durum |
+|---|---|---|
+| 1 | İskelet, tüm etkinlik türleri, A1'in ilk 6 günü (15 ders, 3 deneme) | Bitti, deneniyor |
+| 2 | A1'in kalanı ve A2, denemeleriyle | Onay bekliyor |
+| 3 | B1 ve B2, denemeleriyle | Bekliyor |
+| 4 | IELTS | Bekliyor |
+
+### Ders programı
+Hazır olan 6 gün (`content/program.json`):
+
+| Gün | Tür | Konu | Yeni kelime | Pratik / sınav |
+|---|---|---|---|---|
+| 1 | Normal | Alfabe, zamirler, to be – tanışma | 16 | Garson A1, aile resmi |
+| 2 | Sınav | to be olumsuz ve soru, sayılar, yaş – tanışma, telefon | 12 | Deneme 1 |
+| 3 | Normal | İyelik (my, his, 's) – aile | 16 | Doktor A1, oda resmi |
+| 4 | Sınav | a/an, çoğul, this/that/these/those – ev, eşyalar | 12 | Deneme 2 |
+| 5 | Normal | there is/are, yer edatları – ev, market | 16 | Vize memuru A1, mutfak resmi |
+| 6 | Sınav | can/can't, sipariş – restoran | 12 | Deneme 3 |
+
+Kalan müfredat (toplam gün sayısı henüz kararlaştırılmadı):
+- **Ağırlık:** A1 %35, A2 %30, B1 %20, B2 %15.
+- **A1 (kalan):** geniş zaman, şimdiki zaman.
+- **A2:** geçmiş zaman, will/going to, karşılaştırma, sayılabilirlik, should/must.
+- **B1:** present perfect, if 1-2, passive, relative clauses, past continuous.
+- **B2:** if 3, reported speech, ileri modallar, bağlaçlar, phrasal verbs.
+- **Konular:** tanışma, aile, ev, market, restoran, ulaşım, sağlık, iş, telefon, banka, seyahat.
+
+### Kullanıcının istekleri
+
+**Amaç:** Tek kullanıcı, giriş/üyelik yok. Ana dili Türkçe, seviyesi sıfır. A1'den B2'ye çıkmak, sonunda IELTS'e hazırlanmak.
+
+**Teknik:** React + Vite + TypeScript; sunucu ve ücretli API yok. Önce telefon, PWA, çevrimdışı. İlerleme tarayıcıda, JSON yedek ve geri yükleme. Ders içeriği koddan ayrı JSON dosyalarında. Seslendirme SpeechSynthesis, konuşma SpeechRecognition; desteklenmiyorsa yazarak cevap.
+
+**Tasarım:** Sade, büyük yazılı, her ekranda tek görev. Menü ve açıklamalar Türkçe; B1'den sonra İngilizce açıklamalar artar. Ana ekranda tek büyük buton: "Bugünkü derse başla", sınavda "Bugünkü denemeye başla".
+
+**Yoğun program** (ilk mesajdaki süre, ders akışı ve sınav düzeniyle çelişince bu geçerlidir):
+- Her gün 3 ders, her ders 25 dk, toplam 75 dk.
+- Normal gün: 1) yeni kelimeler ve gramer 2) yeni konuyla dinleme, okuma, cümle kurma 3) pratik (rol yapma, gölgeleme, resim anlatma, hız turu, hata defteri, günlük 3 cümle).
+- Sınav günü (2 günde bir): 1) yeni kelimeler ve gramer 2) tekrar, hata defteri, günlük 3 cümle 3) ders yerine deneme sınavı.
+- 25 dk akışı: 3 dk önceki dersin tekrarı, 7 dk konu ya da yeni kelimeler (3. derste ısınma ve örnekler), 11 dk alıştırma, 4 dk mini test ve özet.
+- Günde en fazla 20 yeni kelime; tekrarlar birikirse azalt.
+- Her derste geri sayım ve duraklatma. Süre bitince dersi kesme; "Bitir" ya da "5 dk daha" sun.
+- Dersler arasında 5 dk mola öner; dersler günün farklı saatlerinde yapılabilsin.
+- Ana ekranda bugünün 3 dersi kutucuk: tamamlandı, sırada, kilitli.
+- Yarım kalan ders kaldığı yerden sürer. Kaçan ders ve sınav birikmez, program kaldığı yerden kayar.
+- "Bugün vaktim az": tek derslik 25 dk'lık kısa program.
+- Haftalık özet: çalışılan dakika, biten ders, öğrenilen kelime, deneme puanları.
+
+**Ders içeriği:** Yeni kelimede anlam, okunuş, ses, örnek cümle. Kısa Türkçe gramer anlatımı ve Türkçeyle karşılaştırma. Karışık alıştırmalar. Kendi cümleni kur. Mini test %80 altındaysa yanlışlar tekrar edilir.
+
+**Temel etkinlikler:** boşluk doldurma, kelimeyi doğru yazma, doğru kelimeyi işaretleme, karışık kelimelerden cümle kurma, Türkçeden İngilizceye çeviri, kelime-anlam eşleştirme, dinle ve yaz, cümledeki hatayı bul, diyalog tamamlama, kısa metin okuma ve sorular.
+
+**Uygulamalı etkinlikler** (hepsine "Pratik" menüsünden de ulaşılır):
+- Rol yapma: garson, doktor, vize memuru; hazır, dallanan diyaloglar; karşı taraf sesli konuşur; konuşarak, yazarak ya da seçerek cevap; her rolün A1, A2, B1, B2 sürümü; sonunda örnek iyi cevaplar.
+- Günlük: her gün 3 cümle; o günün gramerine uygun konu ve başlangıç kalıbı; tarihle saklanır, eskiler okunur; "Claude'a gönder" düzeltme talimatıyla kopyalar.
+- Gölgeleme: dinlerken aynı anda tekrar; yavaş/normal hız, tekrar butonu, kendi sesini kaydedip karşılaştırma.
+- Resim anlatma: SVG sahneler; yardımcı kelimeler, sonra örnek cevap ve kontrol listesi.
+- Hız turu: 60 saniyede kelime; rekor saklanır.
+- Hata defteri: yanlışlar otomatik kaydolur, yalnızca onlardan test yapılır; farklı günlerde 3 kez doğru bilinen soru çıkar.
+
+**Deneme sınavı:**
+- A1–A2: 20 soru, 20 dk. B1–B2: 30 soru, 35 dk.
+- Bölümler: kelime, gramer, dinleme, okuma, cümle yazma.
+- Soruların %60'ı son 2 günden, %25'i eski konulardan, %15'i hata defterinden.
+- Geniş havuz, aynı deneme tekrarlanmaz. Sınavda ipucu ve doğru cevap gösterilmez.
+- Sonuçta puan, bölüm başarısı, yanlışların Türkçe açıklaması, önceki denemeye göre değişim.
+- %70 altındaysa sonraki derse zayıf konulardan tekrar eklenir. Yanlışlar hata defterine gider; tüm sonuçlar grafikte görünür.
+
+**Genel kurallar:** Yanlışta doğru cevap ve nedeni kısa Türkçeyle açıklanır. Birden fazla doğru cevap kabul edilir (I'm / I am). Büyük harf ve nokta hatası yanlış sayılmaz, uyarılır. Aralıklı tekrar 1, 3, 7, 14, 30 gün; yanlışlar daha sık gelir. Günlük seri, öğrenilen kelime sayısı ve zayıf konular ekranı. Başta isteğe bağlı seviye testi, her seviye sonunda sınav.
+
+**IELTS (B2 sonrası):** Listening, Reading, Writing Task 1-2, Speaking Part 1-2-3. Academic / General Training seçimi, süreli çalışma. 2 günde bir denemeler IELTS formatında: sırayla Listening, Reading, Writing, Speaking; her 4 denemeden sonra 1 tam deneme. Sorular özgün, gerçek sınavlardan kopya yok. Writing'de "Claude'a gönder". Tahmini puanın resmî olmadığı belirtilir.
+
+### Alınan kararlar
+Kullanıcı aksini söylerse değiştir.
+- **Yer:** depoda rehber olduğu için ayrı `ingilizce/` klasörü. `pages.yml` onu rehber derlendikten sonra `/ingilizce/` altına kopyalar; Android/iOS paketlerine girmez. İki uygulama aynı alan adını paylaştığından kayıt anahtarı `ing.state.v1`, önbellek öneki `ing-`.
+- **1. aşama kapsamı:** yoğun program mesajı nedeniyle "10 ders, 5 deneme" yerine 15 ders, 3 deneme.
+- **"Son 2 gün":** son iki program gününün konuları. İlk iki günde eski konu olmadığından o pay da bu konulardan gelir.
+- **Sınav tekrarı:** hata defteri soruları dışında, havuz bitmeden aynı soru gelmez.
+- **Kelime sayısı:** normal günde 16 (10 + 6), sınav gününde 12. Bekleyen tekrar 20'yi geçince günlük sınır 10'a, 40'ı geçince 5'e iner; kalan kelimeler sonraki derslere kayar.
+- **Süre:** bir aşamanın süresi dolunca kalan sorular atlanır; cümle kurma, günlük ve rol yapma gibi etkinlikler atlanmaz.
+- **Kısa program:** tekrar, hata defteri ve bekleyen kelimelerden oluşur; program sırasını ilerletmez.
+- **Günde 3 ders sınırı:** sonrasında "Bugünlük bu kadar" görünür, "Yine de şimdi devam et" ile geçilebilir.
+- **Serbest yazı:** API olmadığı için otomatik düzeltilmez; biçim uyarısı, örnek cevap ve "Claude'a gönder" vardır.
+- **Ses kayıtları** saklanmaz.
+- **Ek deneme:** Pratik menüsünden açılır, program sırasını değiştirmez.
+
+### Kod yapısı
+- `content/`: `program.json` (günler), `lessons/` (konular), `roles/`, `pictures.json`, `placement.json`. Yeni gün eklemek için konu JSON'u ve `program.json` satırı yeterlidir; `scripts/check-content.mjs` cevap anahtarlarını denetler.
+- `src/lib/`: cevap kontrolü, tekrar, plan, sınav (arayüzden bağımsız, testli). `src/ui/`: ekranlar.
+- `scripts/e2e.mjs`: tarayıcı testi (`program` ve `pratik` parçaları). `scripts/sw.template.js`: çevrimdışı çalışma.

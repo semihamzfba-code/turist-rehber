@@ -1,6 +1,6 @@
 # İngilizcem – İlerleme
 
-**Durum:** 1. aşama bitti, kullanıcının denemesi bekleniyor.
+**Durum:** 1. aşama bitti ve yayında (PR #28, 22 Aralık 2026), kullanıcının denemesi bekleniyor. İsteklerin, programın ve kararların tam kaydı: kökteki `CLAUDE.md` → "İngilizcem".
 **Yayın:** https://semihamzfba-code.github.io/turist-rehber/ingilizce/
 
 ## Komutlar
