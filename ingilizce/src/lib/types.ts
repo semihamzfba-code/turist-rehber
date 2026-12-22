@@ -34,10 +34,10 @@ export interface RoleOption { t: string; tr: string; next: string }
 export interface RoleNode { n: string; tr: string; o: RoleOption[]; best?: string }
 export interface Role { id: string; role: 'garson' | 'doktor' | 'vize'; level: string; title: string; scene: string; nodes: Record<string, RoleNode> }
 export interface Picture {
-  id: string; level: string; title: string; bg: string; items: [string, number, number, number?, string?][];
+  id: string; level: string; title: string; bg: string; /** Sokak sahnesinde asfalt çizer. */ road?: boolean; items: [string, number, number, number?, string?][];
   help: [string, string][]; samples: string[]; checks: string[];
 }
-export interface ProgramDay { day: number; kind: 'normal' | 'sinav'; unit: string; role?: string; picture?: string }
+export interface ProgramDay { day: number; kind: 'normal' | 'sinav'; unit: string; role?: string; picture?: string; /** 3. ders seviye sonu sınavıdır. */ levelExam?: boolean }
 export interface Content {
   program: ProgramDay[]; units: Record<string, Unit>; roles: Role[]; pictures: Picture[]; placement: (Question & { level: string; day?: number })[];
 }
@@ -59,10 +59,12 @@ export interface Session {
   kind: 'lesson' | 'short'; day: number; slot: number; title: string;
   steps: Step[]; i: number; elapsed: number; limit: number;
   asked: number; right: number; miniAsked: number; miniRight: number; newWords: number; miss?: Step[];
+  /** Cevabı kaydedilmiş adım: sayfa yenilenirse aynı soru yeniden sorulmaz. */
+  answered?: number;
 }
-export interface ExamSession { day: number; extra: boolean; items: { s: Section; q: Question }[]; answers: { ok: boolean; given: string }[]; remain: number; no: number }
+export interface ExamSession { day: number; extra: boolean; items: { s: Section; q: Question }[]; answers: { ok: boolean; given: string }[]; remain: number; no: number; /** Seviye sonu sınavıysa seviyesi */ level?: string }
 export interface ExamResult {
-  no: number; date: string; day: number; extra: boolean; score: number; right: number; total: number;
+  no: number; date: string; day: number; extra: boolean; level?: string; score: number; right: number; total: number;
   sections: Partial<Record<Section, [number, number]>>; wrong: { s: Section; q: Question; given: string }[];
 }
 export interface WordState { stage: number; due: string; added: string; right: number; wrong: number }

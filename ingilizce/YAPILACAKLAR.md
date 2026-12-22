@@ -12,9 +12,11 @@ Kural: Her aşama bitince DUR, kullanıcı denesin. Boş ya da "yakında" yazan 
 - [x] A1'in ilk 6 günü: 15 ders, 84 kelime, 3 deneme
 
 ## 2. Aşama – A1'in kalanı ve A2
-- [ ] A1: geniş zaman, şimdiki zaman; ulaşım, sağlık, iş, telefon, market konuları + denemeler
-- [ ] A1 seviye sonu sınavı
-- [ ] A2: geçmiş zaman, will/going to, karşılaştırma, sayılabilirlik, should/must + denemeler + seviye sonu sınavı
+- [x] A1: geniş zaman, şimdiki zaman; ulaşım, sağlık, iş, telefon, market konuları + denemeler
+- [x] A1 seviye sonu sınavı
+- [x] A2: geçmiş zaman, will/going to, karşılaştırma, sayılabilirlik, should/must + denemeler + seviye sonu sınavı
+- [x] Kelime tekrar dengesi, 8 yeni resim, seviye testine A1–A2 günleri, yenilemede iki kez sayılan soru düzeltmesi
+- [ ] Kullanıcı denemesi ve onayı
 
 ## 3. Aşama – B1 ve B2
 - [ ] B1 (İngilizce açıklamalar artar) ve B2 konuları, 30 soruluk denemeler, seviye sonu sınavları

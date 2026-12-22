@@ -39,6 +39,7 @@ export function ExamScreen() {
   );
 }
 
+export const examName = (r: { no: number; level?: string }) => (r.level ? `${r.level} sonu sınavı` : `Deneme ${r.no}`);
 const pct = ([a, b]: [number, number]) => Math.round((a / b) * 100);
 function Delta({ now, prev }: { now: number; prev?: number }) {
   if (prev === undefined) return null;
@@ -52,9 +53,10 @@ export function ResultScreen({ no }: { no: number }) {
   if (!r) return <Page title="Sonuç yok" back="ilerleme"><p>Bu deneme bulunamadı.</p></Page>;
   const prev: ExamResult | undefined = s.exams.filter((x) => x.no < no).at(-1);
   return (
-    <Page title={`Deneme ${r.no}`} back="">
+    <Page title={examName(r)} back="">
       <p className="sub">{trDate(r.date)}{r.extra && ' · ek deneme'}</p>
       <div className="card center"><p className="huge">{r.score}</p><p>{r.total} sorudan {r.right} doğru</p>{prev ? <p>Önceki denemeye göre: <Delta now={r.score} prev={prev.score} /></p> : <p className="sub">Bu ilk denemen. Sonraki denemede değişimi burada göreceksin.</p>}</div>
+      {r.level && <p className={r.score < PASS ? 'over' : 'note'}>{r.score < PASS ? `${r.level} için hedef ${PASS} puan. Program devam eder; istersen bu sınavı Pratik menüsünden yeniden çözebilirsin.` : `Tebrikler, ${r.level} seviyesini tamamladın.`}</p>}
       {r.score < PASS && <p className="over">Puan %{PASS} altında. Zayıf konuların bir sonraki dersin başında tekrar gelecek.</p>}
       <h2>Bölümler</h2>
       <div className="card">{SECTIONS.map((k) => { const v = r.sections[k]; if (!v) return null; const p = prev?.sections[k]; return <div key={k} className="meter"><span>{SECTION_NAMES[k]}</span><span>{v[0]}/{v[1]} <Delta now={pct(v)} prev={p && pct(p)} /></span><i><b style={{ width: pct(v) + '%' }} /></i></div>; })}</div>

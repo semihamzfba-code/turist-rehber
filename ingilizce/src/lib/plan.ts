@@ -1,5 +1,5 @@
 /** Ders planı: hangi gün, hangi ders, hangi adımlar. */
-import type { Content, Phase, Question, Section, Session, State, Step, Unit, Word } from './types.ts';
+import type { Content, Phase, ProgramDay, Question, Section, Session, State, Step, Unit, Word } from './types.ts';
 import { dueWords, errorQuestions, logOf, wordAllowance } from './progress.ts';
 import { shuffle, type Rng } from './util.ts';
 
@@ -11,8 +11,8 @@ export const LESSONS_PER_DAY = 3;
 export const dayOf = (c: Content, s: State) => c.program[s.day];
 export const programDone = (c: Content, s: State) => s.day >= c.program.length;
 export const isExamSlot = (c: Content, s: State) => dayOf(c, s)?.kind === 'sinav' && s.slot === 2;
-export const slotTitles = (kind: 'normal' | 'sinav') =>
-  kind === 'normal' ? ['Kelime ve gramer', 'Dinleme, okuma, cümle kurma', 'Pratik'] : ['Kelime ve gramer', 'Tekrar ve hata defteri', 'Deneme sınavı'];
+export const slotTitles = (p: Pick<ProgramDay, 'kind' | 'levelExam'>) =>
+  p.kind === 'normal' ? ['Kelime ve gramer', 'Dinleme, okuma, cümle kurma', 'Pratik'] : ['Kelime ve gramer', 'Tekrar ve hata defteri', p.levelExam ? 'Seviye sonu sınavı' : 'Deneme sınavı'];
 
 export function seenUnits(c: Content, s: State): Unit[] {
   return c.program.filter((_, i) => i < s.day || (i === s.day && s.slot > 0)).map((p) => c.units[p.unit]);
@@ -54,6 +54,8 @@ export function sectionOf(q: Question): Section {
 const qs = (ph: Phase, list: Question[]): Step[] => list.map((q) => ({ ph, k: 'q', q }));
 const known = (c: Content, s: State, u: Unit) => u.words.map((w) => w[0]).filter((e) => s.words[e]);
 
+/** Başta sorulan ve alıştırmalara eklenen tekrar kelimesi sayısı; süresi yetmeyenler kendiliğinden atlanıp sonraki derse kalır. */
+const REVIEW_DUE = 12, EXTRA_DUE = 30;
 /** Dersin ilk 3 dakikası: zayıf konular, süresi gelen kelimeler, önceki dersin soruları. */
 function reviewSteps(c: Content, s: State, date: string, rng: Rng): Question[] {
   const weak = s.weak.flatMap(({ unit, s: sec }) => {
@@ -62,7 +64,7 @@ function reviewSteps(c: Content, s: State, date: string, rng: Rng): Question[] {
     if (sec === 'kelime') return shuffle(known(c, s, u), rng).slice(0, 2).map((e) => wordQuestion(c, e, 'spell', rng));
     return shuffle([...u.gram, ...u.skill, ...u.mini].filter((q) => sectionOf(q) === sec), rng).slice(0, 2);
   }).slice(0, 6);
-  const due = dueWords(s, date).slice(0, 6).map((e) => wordQuestion(c, e, shuffle(kindsFor(c, e), rng)[0], rng));
+  const due = dueWords(s, date).slice(0, REVIEW_DUE).map((e) => wordQuestion(c, e, shuffle(kindsFor(c, e), rng)[0], rng));
   const seen = seenUnits(c, s);
   const last = seen.at(-1);
   const prev = last ? shuffle(last.gram, rng).slice(0, Math.max(2, 8 - weak.length - due.length)) : [];
@@ -80,7 +82,8 @@ function mix<T>(a: T[], b: T[]): T[] {
 }
 
 function takeWords(s: State, own: string[], date: string) {
-  const all = [...new Set([...s.waiting, ...own])].filter((e) => !s.words[e]);
+  // Önce günün kelimeleri: dersin ve denemenin soruları onlara dayanır.
+  const all = [...new Set([...own, ...s.waiting])].filter((e) => !s.words[e]);
   const n = wordAllowance(s, date);
   return { take: all.slice(0, n), defer: all.slice(n) };
 }
@@ -134,8 +137,13 @@ export function startLesson(c: Content, s: State, date: string, rng: Rng = Math.
     ex.push({ ph: 2, k: 'speed' }, ...qs(2, errorQuestions(s).slice(0, 8)), { ph: 2, k: 'journal', unit: u.id });
     mini = [...shuffle([...u.gram, ...u.skill], rng).slice(0, 5), ...wq(known(c, s, u), 3, ['mean', 'spell'])];
   }
+  // Kalan süre, tekrar günü gelen kelimelere gider. Cümle kurma ve günlük en sonda kalır.
+  const asked = new Set(ex.map((st) => (st.k === 'q' ? st.q.word : undefined)));
+  const extra = qs(2, dueWords(s, date).slice(REVIEW_DUE, REVIEW_DUE + EXTRA_DUE).filter((e) => !asked.has(e)).map((e) => wordQuestion(c, e, shuffle(kindsFor(c, e), rng)[0], rng)));
+  const at = ex.findLastIndex((st) => st.k === 'q') + 1;
+  ex.splice(at || Math.max(0, ex.length - 1), 0, ...extra);
   s.weak = [];
-  return (s.session = make('lesson', s.day, s.slot, slotTitles(p.kind)[s.slot], [...review, ...main, ...ex, ...qs(3, unique(mini))]));
+  return (s.session = make('lesson', s.day, s.slot, slotTitles(p)[s.slot], [...review, ...main, ...ex, ...qs(3, unique(mini))]));
 }
 
 /** "Bugün vaktim az": tek derslik karışık tekrar. Program sırasını ilerletmez. */
@@ -185,6 +193,7 @@ export function skipToMini(ses: Session): void {
 export function answerInSession(ses: Session, ok: boolean): void {
   const st = ses.steps[ses.i];
   if (st.k !== 'q') return;
+  ses.answered = ses.i;
   if (!st.rep) { ses.asked++; if (ok) ses.right++; }
   if (st.ph === 3 && !st.rep) { ses.miniAsked++; if (ok) ses.miniRight++; }
   if (!ok && st.ph === 2 && !st.rep) {

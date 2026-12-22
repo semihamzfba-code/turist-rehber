@@ -1,13 +1,13 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { content } from '../lib/content.ts';
 import { dayOf, isExamSlot, LESSONS_PER_DAY, programDone, seenUnits, slotTitles, startLesson, startShort } from '../lib/plan.ts';
-import { examSize, makeExam, PASS, SECTION_NAMES } from '../lib/exam.ts';
+import { daySize, doneLevels, levelExamSize, makeDayExam, makeExam, makeLevelExam, PASS, SECTION_NAMES } from '../lib/exam.ts';
 import { dueWords, emptyState, errorQuestions, learnedCount, parseBackup, streak, week } from '../lib/progress.ts';
 import { backupText, replaceState, saveFailed, state, update, useStore } from '../lib/store.ts';
 import { englishVoices, hush, speak } from '../lib/speech.ts';
 import { addDays, today, trDate } from '../lib/util.ts';
 import { go, Page } from './bits.tsx';
-import { ExamScreen, ResultScreen } from './Exam.tsx';
+import { examName, ExamScreen, ResultScreen } from './Exam.tsx';
 import { GrammarCard, LessonScreen } from './Lesson.tsx';
 import { ErrorTest, Journal, JournalHistory, journalUnit, PictureTalk, RolePlay, Shadowing, SpeedRound } from './Activities.tsx';
 import { answerText, QuestionView } from './Question.tsx';
@@ -37,7 +37,7 @@ export function App() {
 function openNext() {
   if (state.exam) return go('sinav');
   if (state.session) return go('ders');
-  update((s) => { s.settings.started = true; if (isExamSlot(content, s)) makeExam(content, s, false); else startLesson(content, s, today()); });
+  update((s) => { s.settings.started = true; if (isExamSlot(content, s)) makeDayExam(content, s); else startLesson(content, s, today()); });
   go(state.exam ? 'sinav' : 'ders');
 }
 const openShort = () => { if (!state.session) update((s) => startShort(content, s, today())); go('ders'); };
@@ -52,20 +52,20 @@ function Home() {
   const rest = doneToday >= LESSONS_PER_DAY && !more && !s.session && !s.exam;
   const examNow = !over && isExamSlot(content, s);
   const canShort = seenUnits(content, s).length > 0;
-  const label = s.session ? 'Derse kaldığın yerden devam et' : s.exam ? 'Denemeye kaldığın yerden devam et' : examNow ? 'Bugünkü denemeye başla' : 'Bugünkü derse başla';
+  const label = s.session ? 'Derse kaldığın yerden devam et' : s.exam ? 'Denemeye kaldığın yerden devam et' : examNow ? (p.levelExam ? 'Seviye sonu sınavına başla' : 'Bugünkü denemeye başla') : 'Bugünkü derse başla';
   const u = p && content.units[p.unit];
-  const size = u && examSize(u.level);
+  const size = p && daySize(content, p);
   return (
     <main className="page home">
       <p className="streak"><b>{streak(s, date)}</b> günlük seri</p>
       {over ? (
-        <><h1>6 günlük program bitti</h1><p className="lead">15 dersi ve 3 denemeyi tamamladın. Kelimeleri unutmamak için her gün kısa tekrar yap.</p>
+        <><h1>{content.program.length} günlük program bitti</h1><p className="lead">{levelsText()} tamamlandı. Kelimeleri unutmamak için her gün kısa tekrar yap.</p>
           <button className="btn main" onClick={s.exam ? openNext : openShort}>{s.exam || s.session ? 'Kaldığın yerden devam et' : 'Bugünkü tekrara başla'}</button></>
       ) : (
         <>
           <h1>{p.day}. gün{p.kind === 'sinav' && <span className="tag exam">Sınav günü</span>}</h1>
           <p className="lead">{u.title}</p>
-          <ol className="slots3">{slotTitles(p.kind).map((t, i) => {
+          <ol className="slots3">{slotTitles(p).map((t, i) => {
             const st = i < s.slot ? 'done' : i === s.slot ? 'next' : 'locked';
             return <li key={i} className={st} data-state={st}><span className="mark" aria-hidden="true">{st === 'done' ? '✓' : st === 'next' ? i + 1 : <Lock />}</span><b>{t}</b><small>{st === 'done' ? 'Tamamlandı' : st === 'next' ? (s.session?.kind === 'lesson' || s.exam ? 'Yarım kaldı' : 'Sırada') : 'Kilitli'}</small><small>{p.kind === 'sinav' && i === 2 ? `${size.count} soru, ${size.sec / 60} dk` : '25 dk'}</small></li>;
           })}</ol>
@@ -78,6 +78,8 @@ function Home() {
     </main>
   );
 }
+/** Uygulamadaki seviyeler: “A1 ve A2” */
+const levelsText = () => [...new Set(content.program.map((p) => content.units[p.unit].level))].join(' ve ');
 const Lock = () => <svg viewBox="0 0 24 24" width="18" height="18"><rect x="5" y="11" width="14" height="9" rx="2" fill="currentColor" /><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" strokeWidth="2" /></svg>;
 
 const ROLE_NAMES = { garson: 'Garson', doktor: 'Doktor', vize: 'Vize memuru' };
@@ -125,7 +127,8 @@ function PracticeItem({ kind, id }: { kind: string; id?: string }) {
       {units.length ? <><p className="lead">Gördüğün konulardan yeni bir deneme hazırlanır. Programındaki sıra değişmez.</p>
         <p className="sub">Sorular önce hiç sorulmayanlardan seçilir. Havuz biterse en eski sorular geri gelir.</p>
         <button className="btn" onClick={() => { if (!state.exam) update((st) => makeExam(content, st, true)); go('sinav'); }}>{s.exam ? 'Yarım kalan denemeye devam et' : 'Denemeye başla'}</button></>
-        : <p className="lead">Önce ilk dersini bitir. Deneme, gördüğün konulardan hazırlanır.</p>}</Page>;
+        : <p className="lead">Önce ilk dersini bitir. Deneme, gördüğün konulardan hazırlanır.</p>}
+      {!s.exam && doneLevels(content, s).map((l) => { const z = levelExamSize(l); return <button key={l} className="btn ghost" onClick={() => { update((st) => makeLevelExam(content, st, l, true)); go('sinav'); }}>{l} sonu sınavını yeniden çöz ({z.count} soru, {z.sec / 60} dk)</button>; })}</Page>;
   }
 }
 
@@ -165,8 +168,8 @@ function ScoreChart() {
             <text x={x} y={base + 17} textAnchor="middle">{e.no}</text></g>;
         })}
       </svg>
-      <figcaption>Deneme {act.no}: {act.score} puan, {trDate(act.date)}</figcaption>
-      <div className="list">{[...s.exams].reverse().map((e) => <a key={e.no} href={`#/sonuc/${e.no}`}><b>Deneme {e.no}: {e.score}</b><small>{trDate(e.date)} · ayrıntılar</small></a>)}</div>
+      <figcaption>{examName(act)}: {act.score} puan, {trDate(act.date)}</figcaption>
+      <div className="list">{[...s.exams].reverse().map((e) => <a key={e.no} href={`#/sonuc/${e.no}`}><b>{examName(e)}: {e.score}</b><small>{trDate(e.date)} · ayrıntılar</small></a>)}</div>
     </figure>
   );
 }
@@ -238,25 +241,25 @@ function Settings() {
   );
 }
 
-/** Seviye testi: bir seviyede yarıdan az doğru yapınca durur. */
+/** Seviye testi: bir seviyede soruların dörtte birinden fazlası yanlış olunca durur. */
 function Placement() {
   const s = useStore();
   const levels = ['A1', 'A2', 'B1', 'B2'];
   const qs = useMemo(() => content.placement, []);
   const [ans, setAns] = useState<boolean[]>([]);
   const [go1, setGo1] = useState(false);
-  const score = (l: string) => { const idx = qs.map((q, i) => (q.level === l ? i : -1)).filter((i) => i >= 0 && i < ans.length); return { full: idx.length === qs.filter((q) => q.level === l).length, right: idx.filter((i) => ans[i]).length, n: idx.length }; };
-  const failed = levels.find((l) => { const x = score(l); return x.full && x.right / x.n < 0.75; });
+  const score = (l: string) => { const idx = qs.map((q, i) => (q.level === l ? i : -1)).filter((i) => i >= 0 && i < ans.length); return { all: qs.filter((q) => q.level === l).length, right: idx.filter((i) => ans[i]).length, n: idx.length }; };
+  const failed = levels.find((l) => { const x = score(l); return x.n - x.right > x.all * 0.25; });
   const end = !!failed || ans.length === qs.length;
   const level = failed ?? 'B2';
   useEffect(() => { if (end) update((st) => { st.level = level; }); }, [end]);
   if (!go1) return <Page title="Seviye testi" back=""><p className="lead">En çok {qs.length} soru. Bilmediğin yerde test kendiliğinden biter. Süre yok.</p><p className="sub">Hiç İngilizce bilmiyorsan bu testi atlayıp ilk derse başlayabilirsin.</p><button className="btn" onClick={() => setGo1(true)}>Teste başla</button></Page>;
   if (end) {
-    const firstWrong = qs.findIndex((q, i) => q.level === 'A1' && !ans[i]);
+    const firstWrong = qs.findIndex((q, i) => q.level === level && q.day && !ans[i]);
     const day = firstWrong < 0 ? content.program.length : qs[firstWrong].day!;
     const fresh = s.day === 0 && s.slot === 0 && !s.session;
     return <Page title="Sonuç" back=""><div className="card center"><p className="sub">Çalışmaya başlaman gereken seviye</p><p className="huge">{level}</p></div>
-      <p>Bu kısa bir tahmindir, resmî bir seviye belgesi değildir. Uygulamada şu an A1’in ilk 6 günü var.</p>
+      <p>Bu kısa bir tahmindir, resmî bir seviye belgesi değildir. Uygulamada şu an {levelsText()} dersleri var.</p>
       {fresh && day > 1 && <button className="btn" onClick={() => {
         update((st) => { // Atlanan günlerin kelimeleri tekrar listesine seyrek eklenir.
           content.program.slice(0, day - 1).forEach((p, d) => content.units[p.unit].words.forEach((w) => { st.words[w[0]] = { stage: 2, due: addDays(today(), 7 + d), added: today(), right: 0, wrong: 0 }; }));

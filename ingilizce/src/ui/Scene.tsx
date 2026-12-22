@@ -34,6 +34,20 @@ const DRAW: Record<string, ReactNode> = {
   tree: <g {...S}><path d="M25 60v38" strokeWidth="8" /><circle cx="25" cy="36" r="29" fill="#5d9c59" /></g>,
   car: <g {...S}><path d="M0 22h12L26 4h34l14 18h18v18H0z" fill="#cf3f36" /><path d="M30 9h12v12H21zM46 9h11l9 12H46z" fill="#bfe3ef" /><circle cx="20" cy="41" r="8" fill="#333" /><circle cx="72" cy="41" r="8" fill="#333" /></g>,
   ball: <g {...S}><circle cx="10" cy="10" r="10" fill="#f2b134" /><path d="M0 10h20M10 0v20" /></g>,
+  doctor: person('#3a3a3a', '#fff', false),
+  sick: <g {...S}><path d="M2 0v60M112 28v32" strokeWidth="5" /><rect x="6" y="14" width="34" height="15" rx="5" fill="#fff" /><circle cx="24" cy="10" r="10" fill="#f2c9a1" /><path d="M14 8Q16-3 26-1q9 1 9 9-10-4-21 0z" fill="#2b2b2b" /><path d="M20 11v.1M28 11v.1" strokeWidth="3" /><path d="M20 17q4-3 8 0" fill="none" /><path d="M2 28q14-10 34-8 40 0 76 8v20H2z" fill="#7fb7be" /></g>,
+  computer: <g {...S}><rect width="46" height="32" rx="3" fill="#22333b" /><rect x="4" y="4" width="38" height="24" fill="#bfe3ef" /><path d="M23 32v8M12 41h22" strokeWidth="4" /></g>,
+  clock: <g {...S}><circle cx="19" cy="19" r="18" fill="#fff" /><path d="M19 8v11l8 5" fill="none" strokeWidth="3" /></g>,
+  medicine: <g {...S}><rect x="2" y="7" width="18" height="24" rx="3" fill="#d9694a" /><rect x="4" width="14" height="7" fill="#fff" /><rect x="2" y="14" width="18" height="9" fill="#fff" /></g>,
+  parasol: <g {...S}><path d="M46 8v104" strokeWidth="4" /><path d="M0 40Q46-28 92 40z" fill="#d9694a" /><path d="M30 40Q34 10 46 6q12 4 16 34z" fill="#fff" /></g>,
+  boat: <g {...S}><path d="M0 44h84l-14 20H14z" fill="#c4523a" /><path d="M42 0v44" strokeWidth="4" /><path d="M46 4l28 34H46z" fill="#fff" /></g>,
+  plane: <g {...S}><path d="M4 22q0-10 14-10h82q18 0 24 12-4 10-20 10H20Q4 34 4 22z" fill="#fff" /><path d="M58 26L34 52h16l34-26zM12 14L2 0h12l14 13z" fill="#2f7f86" /><path d="M44 20h.1M58 20h.1M72 20h.1M86 20h.1" strokeWidth="5" /></g>,
+  suitcase: <g {...S}><path d="M12 10V0h14v10" fill="none" /><rect y="10" width="38" height="42" rx="4" fill="#7a5ba6" /><path d="M10 10v42M28 10v42M8 55h.1M30 55h.1" strokeWidth="3" /></g>,
+  gate: <g {...S}><rect width="74" height="28" rx="4" fill="#f2b134" /><text x="37" y="19" textAnchor="middle" fontSize="14" fontWeight="700" fill="#22333b" stroke="none">GATE 4</text></g>,
+  plate: <g {...S}><ellipse cx="22" cy="12" rx="22" ry="7" fill="#fff" /><path d="M10 10Q20-4 34 9z" fill="#e0a458" /></g>,
+  bank: <g {...S}><rect x="2" y="34" width="116" height="80" fill="#eef3f4" /><path d="M-3 34L60 2l63 32z" fill="#8f9aa3" /><text x="60" y="29" textAnchor="middle" fontSize="13" fontWeight="700" fill="#22333b" stroke="none">BANK</text><path d="M16 38v74M104 38v74" stroke="#8f9aa3" strokeWidth="8" /><rect x="46" y="62" width="28" height="52" fill="#7a5436" /></g>,
+  cashmachine: <g {...S}><rect width="42" height="84" rx="4" fill="#2f7f86" /><rect x="7" y="9" width="28" height="20" fill="#bfe3ef" /><path d="M11 40h20M11 48h20M9 62h24" strokeWidth="3" stroke="#fff" /></g>,
+  bike: <g {...S}><circle cx="14" cy="34" r="13" fill="none" /><circle cx="62" cy="34" r="13" fill="none" /><path d="M14 34l14-22h22l12 22M28 12l12 22H14M40 34L50 12l-3-8h9M23 8h10" fill="none" strokeWidth="3" /></g>,
   sun: <g><circle cx="14" cy="14" r="14" fill="#f2b134" /></g>,
 };
 export const DRAWABLE = Object.keys(DRAW);
@@ -43,7 +57,8 @@ export function Scene({ p }: { p: Picture }) {
     <svg className="scene" viewBox="0 0 340 255" role="img" aria-label={p.title}>
       {p.bg === 'room'
         ? <><rect width="340" height="255" fill="#fbf1dd" /><rect y="196" width="340" height="59" fill="#dcbf94" /></>
-        : <><rect width="340" height="255" fill="#d5edf5" /><rect y="180" width="340" height="75" fill="#a9cf9a" />{p.id === 'sokak' && <rect y="205" width="340" height="50" fill="#b9bfc2" />}</>}
+        : p.bg === 'beach' ? <><rect width="340" height="255" fill="#d5edf5" /><rect y="110" width="340" height="70" fill="#5fb0c9" /><rect y="172" width="340" height="83" fill="#f0d9a4" /></>
+        : <><rect width="340" height="255" fill="#d5edf5" /><rect y="180" width="340" height="75" fill="#a9cf9a" />{p.road && <rect y="205" width="340" height="50" fill="#b9bfc2" />}</>}
       {p.items.map(([k, x, y], i) => <g key={i} transform={`translate(${x} ${y})`}>{DRAW[k]}</g>)}
     </svg>
   );

@@ -3,7 +3,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Picture, Role, Unit } from '../lib/types.ts';
 import { content } from '../lib/content.ts';
 import { matchOption, normalize } from '../lib/check.ts';
-import { errorQuestions, recordAnswer } from '../lib/progress.ts';
+import { dueWords, errorQuestions, recordAnswer } from '../lib/progress.ts';
 import { seenUnits, wordQuestion } from '../lib/plan.ts';
 import { canRecord, canSpeak, hush, record, speak } from '../lib/speech.ts';
 import { update, useStore, state } from '../lib/store.ts';
@@ -173,7 +173,7 @@ export function SpeedRound({ onDone, doneLabel = 'Devam' }: Done) {
   const best = useRef(s.speed);
   const deck = useRef<string[]>([]);
   const q = useMemo(() => {
-    if (!deck.current.length) deck.current = shuffle(words);
+    if (!deck.current.length) { const due = new Set(dueWords(state, today())); const mix = shuffle(words); deck.current = [...mix.filter((w) => !due.has(w)), ...mix.filter((w) => due.has(w))]; }
     const wq = wordQuestion(content, deck.current.pop()!, Math.random() < 0.5 ? 'mean' : 'en', Math.random);
     return { q: wq, order: shuffle('o' in wq ? wq.o.map((_, i) => i) : []) };
   }, [seq]);
