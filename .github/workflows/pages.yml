@@ -25,6 +25,14 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: npm test
+      # Ayrı uygulama: kişisel İngilizce programı, sitenin /ingilizce/ alt adresinde yayınlanır.
+      - name: Build English app into dist/ingilizce
+        working-directory: ingilizce
+        run: |
+          npm ci
+          npm test
+          npm run build
+          cp -r dist ../dist/ingilizce
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

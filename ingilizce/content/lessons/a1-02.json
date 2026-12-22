@@ -1,0 +1,95 @@
+{
+"id":"a1-02","level":"A1","title":"Kaç yaşındasın? Evli misin?","topic":"Tanışma ve telefon","goal":"am/is/are ile soru sormak, “değil” demek, yaş ve telefon numarası söylemek.","split":12,
+"words":[
+["number","sayı, numara","NAM-bır","My number is seven.","Benim numaram yedi."],
+["phone","telefon","foun","My phone is old.","Telefonum eski."],
+["old","yaşlı, eski; … yaşında","ould","I am twenty years old.","Yirmi yaşındayım."],
+["doctor","doktor","DOK-tır","Is she a doctor?","O bir doktor mu?"],
+["nurse","hemşire","nörs","Anna is a nurse.","Anna bir hemşire."],
+["driver","şoför","DRAY-vır","He is a driver.","O bir şoför."],
+["engineer","mühendis","en-cı-NİIR","She is an engineer.","O bir mühendis."],
+["single","bekâr","SİN-gıl","I am single.","Ben bekârım."],
+["married","evli","ME-rid","They are married.","Onlar evli."],
+["email","e-posta","İİ-meyl","This is my email.","Bu benim e-postam."],
+["here","burada","hiır","Ali is not here.","Ali burada değil."],
+["sorry","üzgünüm, özür dilerim","SO-ri","I am sorry.","Özür dilerim."]
+],
+"grammar":{"blocks":[
+{"h":"Olumsuz: not","p":"“Değil” demek için am/is/are'dan sonra “not” eklersin. Kısaltması: isn't, aren't. “am not” için yalnızca “I'm not” denir.","ex":[["I am not tired. = I'm not tired.","Yorgun değilim."],["He is not here. = He isn't here.","O burada değil."],["They are not married. = They aren't married.","Onlar evli değil."]]},
+{"h":"Soru: başa al","p":"Soru sormak için am/is/are başa geçer. Cevapta da onu kullanırsın.","ex":[["Are you a doctor? – Yes, I am.","Doktor musun? – Evet."],["Is she single? – No, she isn't.","O bekâr mı? – Hayır."],["What is your name?","Adın ne?"]]},
+{"h":"Sayılar 0–20","p":"13'ten 19'a kadar sayıların sonunda “-teen” vardır. Telefon numarasında rakamlar tek tek okunur; 0 için “zero” ya da “oh” denir.","ex":[["zero, one, two, three, four, five","0, 1, 2, 3, 4, 5"],["six, seven, eight, nine, ten","6, 7, 8, 9, 10"],["eleven, twelve, thirteen, fourteen, fifteen","11, 12, 13, 14, 15"],["sixteen, seventeen, eighteen, nineteen, twenty","16, 17, 18, 19, 20"]]},
+{"h":"Onluklar ve yaş","p":"Onluklar “-ty” ile biter: thirty 30, forty 40, fifty 50, sixty 60, seventy 70, eighty 80, ninety 90. Araya çizgi koyarsın: twenty-five 25. Yaş söylerken “have” değil, am/is/are kullanılır.","ex":[["How old are you?","Kaç yaşındasın?"],["I am thirty-two years old.","Otuz iki yaşındayım."]]}],
+"compare":{"h":"Türkçeyle karşılaştır","p":"Türkçede soruyu “mi” yapar; İngilizcede “mi” yoktur, kelimelerin yeri değişir. “Değil” sonda durur; “not” ise am/is/are'ın hemen arkasındadır.","ex":[["You are married. → Are you married?","Evlisin. → Evli misin?"],["She is not a nurse.","O hemşire değil."]]},
+"summary":["Olumsuz: am/is/are + not","Soru: Am/Is/Are + kişi …?","Yaş: I am … years old."]},
+"gram":[
+{"t":"choose","q":"___ you a doctor?","o":["Is","Are","Am"],"a":1,"tr":"Doktor musun?","w":"“you” ile soru “Are” ile başlar."},
+{"t":"choose","q":"She ___ a nurse. She is a doctor.","o":["isn't","aren't","am not"],"a":0,"tr":"O hemşire değil. O doktor.","w":"“She” için olumsuz: is not = isn't."},
+{"t":"choose","q":"Is he married? – Yes, he ___.","o":["are","am","is"],"a":2,"tr":"O evli mi? – Evet.","w":"Soru “Is he” ise cevap “he is” olur."},
+{"t":"fill","q":"I am ___ tired.","a":["not"],"tr":"Yorgun değilim.","w":"“Değil” anlamını “not” verir."},
+{"t":"fill","q":"How ___ are you?","a":["old"],"tr":"Kaç yaşındasın?","w":"Yaş sorusu kalıbı: How old …?"},
+{"t":"fill","q":"___ they here?","a":["are"],"tr":"Onlar burada mı?","w":"“they” ile soru “Are” ile başlar."},
+{"t":"error","q":"Are she single?","wrong":"Are","fix":["is"],"tr":"O bekâr mı?","w":"“she” ile “Is” kullanılır."},
+{"t":"error","q":"I have twenty years old.","wrong":"have","fix":["am"],"tr":"Yirmi yaşındayım.","w":"Yaş söylerken “have” değil “am” kullanılır."},
+{"t":"order","q":"O (kadın) bir mühendis mi?","a":["Is she an engineer?"],"w":"Soruda “is” başa gelir."},
+{"t":"order","q":"Biz evli değiliz.","a":["We are not married."],"w":"“not”, “are”dan hemen sonra gelir."}
+],
+"skill":[
+{"t":"listen","say":"My phone number is five, five, three, eight.","q":"Hangi numara söylendi?","o":["5538","5583","5338"],"a":0,"w":"five 5, five 5, three 3, eight 8."},
+{"t":"listen","say":"I am not a driver. I am an engineer.","q":"Konuşan ne iş yapıyor?","o":["Şoför","Mühendis","Hemşire"],"a":1,"w":"“not a driver” şoför olmadığını söyler."},
+{"t":"dict","a":["Are you married?"],"tr":"Evli misin?"},
+{"t":"dict","a":["He is not here."],"tr":"O burada değil."},
+{"t":"read","text":"This is Mina. She is thirty years old. She is a nurse. She is not married. Her brother is Omid. He is a driver. (brother: erkek kardeş)","q":"Mina için hangisi doğru?","o":["Evlidir.","Bekârdır.","Şofördür."],"a":1,"w":"“She is not married” = Evli değil."},
+{"t":"dialog","lines":[["Anna","How old are you?"],["Sen","___"]],"o":["I am fine.","I am twenty-five.","I am a student."],"a":1,"w":"“How old” yaşı sorar."},
+{"t":"dialog","lines":[["Memur","Are you a teacher?"],["Sen","___"]],"o":["No, I'm not. I'm a nurse.","Yes, she is.","No, he isn't."],"a":0,"w":"“Are you” sorusuna “I” ile cevap verilir."},
+{"t":"tr","q":"O (erkek) doktor değil.","a":["He is not a doctor."],"w":"is + not + a doctor."}
+],
+"mini":[
+{"t":"choose","q":"They ___ here.","o":["isn't","aren't","am not"],"a":1,"tr":"Onlar burada değil.","w":"“They” için olumsuz: aren't."},
+{"t":"choose","q":"15 hangisi?","o":["fifty","five","fifteen"],"a":2,"w":"fifteen 15, fifty 50'dir."},
+{"t":"choose","q":"Are you single? – No, I ___.","o":["am not","isn't","aren't"],"a":0,"tr":"Bekâr mısın? – Hayır.","w":"“I” için olumsuz: I am not."},
+{"t":"fill","q":"___ he a driver?","a":["is"],"tr":"O bir şoför mü?","w":"“he” ile soru “Is” ile başlar."},
+{"t":"fill","q":"We are ___ doctors.","a":["not"],"tr":"Biz doktor değiliz.","w":"“not”, “are”dan sonra gelir."},
+{"t":"error","q":"Is you a nurse?","wrong":"Is","fix":["are"],"tr":"Hemşire misin?","w":"“you” ile “Are” kullanılır."},
+{"t":"tr","q":"Evli misin?","a":["Are you married?"],"w":"Soruda “are” başa gelir."},
+{"t":"tr","q":"Ben burada değilim.","a":["I am not here."],"w":"am + not + here."},
+{"t":"listen","say":"She is sixteen years old.","q":"Kaç yaşında?","o":["6","16","60"],"a":1,"w":"sixteen 16; vurgu “-teen” üzerindedir."},
+{"t":"dict","a":["Is she a doctor?"],"tr":"O bir doktor mu?"}
+],
+"own":[
+{"prompt":"Yaşını ve mesleğini (ya da öğrenci olduğunu) yaz.","hint":"I am … years old. I am a …","must":"\\bi am\\b","mustNote":"Yaş için “I am” kullan, “I have” değil.","samples":["I am thirty years old. I am a driver.","I'm twenty-two. I'm a student."]},
+{"prompt":"Olmadığın bir şeyi, sonra olduğun şeyi yaz.","hint":"I am not … I am …","must":"\\bnot\\b","mustNote":"İlk cümlede “not” olsun.","samples":["I am not a doctor. I am a teacher.","I'm not married. I'm single."]}
+],
+"exam":{
+"gramer":[
+{"t":"choose","q":"___ she from Turkey?","o":["Are","Am","Is"],"a":2,"tr":"O Türkiyeli mi?","w":"“she” ile soru “Is” ile başlar."},
+{"t":"choose","q":"I ___ a nurse. I am a doctor.","o":["am not","isn't","aren't"],"a":0,"tr":"Hemşire değilim. Doktorum.","w":"“I” için olumsuz: am not."},
+{"t":"choose","q":"40 hangisi?","o":["fourteen","forty","four"],"a":1,"w":"forty 40, fourteen 14'tür. “forty”de u yoktur."},
+{"t":"choose","q":"Are they married? – No, they ___.","o":["isn't","am not","aren't"],"a":2,"tr":"Onlar evli mi? – Hayır.","w":"“they” için olumsuz: aren't."},
+{"t":"fill","q":"She is ___ here.","a":["not"],"tr":"O burada değil.","w":"“Değil” = not."},
+{"t":"fill","q":"I ___ thirty years old.","a":["am"],"tr":"Otuz yaşındayım.","w":"Yaş “am/is/are” ile söylenir."},
+{"t":"error","q":"Is they students?","wrong":"Is","fix":["are"],"tr":"Onlar öğrenci mi?","w":"“they” ile “Are” kullanılır."},
+{"t":"error","q":"He aren't a driver.","wrong":"aren't","fix":["isn't","is not"],"tr":"O şoför değil.","w":"“He” için olumsuz: isn't."}
+],
+"dinleme":[
+{"t":"listen","say":"My number is seven, zero, two, nine.","q":"Hangi numara söylendi?","o":["7029","7092","7209"],"a":0,"w":"seven 7, zero 0, two 2, nine 9."},
+{"t":"listen","say":"Is Tom a doctor? No, he isn't. He is a driver.","q":"Tom ne iş yapıyor?","o":["Doktor","Şoför","Mühendis"],"a":1,"w":"“No, he isn't” doktor olmadığını söyler."},
+{"t":"listen","say":"I am forty-five years old.","q":"Konuşan kaç yaşında?","o":["35","54","45"],"a":2,"w":"forty 40 + five 5 = 45."},
+{"t":"dict","a":["They are not married."],"tr":"Onlar evli değil."},
+{"t":"dict","a":["Are you a nurse?"],"tr":"Hemşire misin?"}
+],
+"okuma":[
+{"t":"read","text":"Name: Paul Green. Age: 38. Job: engineer. Married: yes. Phone: 555 0142. (age: yaş, job: iş)","q":"Paul ne iş yapıyor?","o":["Öğretmen","Mühendis","Doktor"],"a":1,"w":"job = iş; engineer = mühendis."},
+{"t":"read","text":"Name: Paul Green. Age: 38. Job: engineer. Married: yes. Phone: 555 0142. (age: yaş, job: iş)","q":"Hangi cümle doğru?","o":["Paul is single.","Paul is eighteen.","Paul is married."],"a":2,"w":"Formda “Married: yes” yazıyor."},
+{"t":"read","text":"A: Hello, is Lisa here? B: No, I'm sorry. She isn't here. A: Is this her number? 555 0199? B: Yes, it is.","q":"Lisa nerede?","o":["Burada","Burada değil","Telefonda konuşuyor"],"a":1,"w":"“She isn't here” = O burada değil."},
+{"t":"read","text":"A: Hello, is Lisa here? B: No, I'm sorry. She isn't here. A: Is this her number? 555 0199? B: Yes, it is.","q":"Numara doğru mu?","o":["Evet","Hayır","Belli değil"],"a":0,"w":"“Yes, it is” numarayı onaylıyor."}
+],
+"yazma":[
+{"t":"tr","q":"Kaç yaşındasın?","a":["How old are you?"],"w":"Kalıp: How old are you?"},
+{"t":"tr","q":"O (kadın) evli değil.","a":["She is not married."],"w":"is + not + married."},
+{"t":"tr","q":"O (erkek) burada mı?","a":["Is he here?"],"w":"Soruda “is” başa gelir."},
+{"t":"order","q":"Ben mühendis değilim.","a":["I am not an engineer."],"w":"am + not + an engineer."},
+{"t":"order","q":"Onlar doktor mu?","a":["Are they doctors?"],"w":"Soruda “are” başa gelir."}
+]},
+"journal":{"topic":"Ben kimim, kim değilim?","starters":["I am … years old.","I am not …","I am …"],"samples":["I am twenty-eight years old.","I am not a doctor.","I am a driver and I am single."]},
+"shadow":[["How old are you?","Kaç yaşındasın?"],["I'm twenty-five years old.","Yirmi beş yaşındayım."],["Are you married?","Evli misin?"],["No, I'm not. I'm single.","Hayır. Bekârım."],["What's your phone number?","Telefon numaran ne?"],["I'm sorry, she isn't here.","Üzgünüm, o burada değil."]]
+}

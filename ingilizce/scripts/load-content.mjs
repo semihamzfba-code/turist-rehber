@@ -1,0 +1,6 @@
+import { readFileSync, readdirSync } from 'node:fs';
+import { buildContent } from '../src/lib/build.ts';
+const root = new URL('../content/', import.meta.url);
+const json = (p) => JSON.parse(readFileSync(new URL(p, root), 'utf8'));
+const dir = (d) => readdirSync(new URL(d + '/', root)).sort().map((f) => json(`${d}/${f}`));
+export const loadContent = () => buildContent({ program: json('program.json'), units: dir('lessons'), roles: dir('roles').flat(), pictures: json('pictures.json'), placement: json('placement.json') });

@@ -1,0 +1,8 @@
+[
+  { "day": 1, "kind": "normal", "unit": "a1-01", "role": "garson-a1", "picture": "aile" },
+  { "day": 2, "kind": "sinav", "unit": "a1-02" },
+  { "day": 3, "kind": "normal", "unit": "a1-03", "role": "doktor-a1", "picture": "oda" },
+  { "day": 4, "kind": "sinav", "unit": "a1-04" },
+  { "day": 5, "kind": "normal", "unit": "a1-05", "role": "vize-a1", "picture": "mutfak" },
+  { "day": 6, "kind": "sinav", "unit": "a1-06" }
+]

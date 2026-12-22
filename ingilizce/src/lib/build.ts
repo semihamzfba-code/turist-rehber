@@ -1,0 +1,19 @@
+/** Ham JSON'u uygulamanın kullandığı biçime çevirir (kimlik ve konu ekler). Tarayıcı ve testler ortak kullanır. */
+import type { Content, ProgramDay, Question, Role, Unit, Picture } from './types.ts';
+
+type Raw = any;
+export function buildContent(raw: { program: ProgramDay[]; units: Raw[]; roles: Raw[]; pictures: Picture[]; placement: Raw[] }): Content {
+  const units: Record<string, Unit> = {};
+  for (const u of raw.units) {
+    const tag = (qs: Raw[], g: string): Question[] => qs.map((q, i) => ({ ...q, id: `${u.id}:${g}:${i}`, unit: u.id }));
+    units[u.id] = {
+      ...u, gram: tag(u.gram, 'gram'), skill: tag(u.skill, 'skill'), mini: tag(u.mini, 'mini'),
+      exam: Object.fromEntries(Object.entries(u.exam).map(([s, qs]) => [s, tag(qs as Raw[], `x-${s}`)])) as Unit['exam'],
+    };
+  }
+  const roles: Role[] = raw.roles.map((r) => ({
+    ...r,
+    nodes: Object.fromEntries(Object.entries(r.nodes as Raw).map(([k, n]: [string, Raw]) => [k, { n: n.n, tr: n.tr, o: n.o.map(([t, tr, next]: string[]) => ({ t, tr, next })) }])),
+  }));
+  return { program: raw.program, units, roles, pictures: raw.pictures, placement: raw.placement.map((q, i) => ({ ...q, id: `yer:${i}` })) };
+}

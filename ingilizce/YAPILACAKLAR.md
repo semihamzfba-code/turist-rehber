@@ -1,0 +1,25 @@
+# İngilizcem – Yapılacaklar
+
+Kural: Her aşama bitince DUR, kullanıcı denesin. Boş ya da "yakında" yazan ders bırakma. Bu uygulamanın arayüzü yalnızca Türkçedir (rehberin 4 dil kuralı burada geçerli değildir).
+
+## 1. Aşama – iskelet, tüm etkinlikler, 6 günlük program
+- [x] React + Vite + TypeScript, PWA, çevrimdışı, JSON yedek
+- [x] 25 dakikalık ders akışı (3+7+11+4), duraklatma, "Bitir / 5 dk daha", mola, kaldığı yerden devam
+- [x] Günün 3 dersi, sınav günü, kayan program, "Bugün vaktim az"
+- [x] 10 temel etkinlik; rol yapma (3 rol × 4 seviye), günlük, gölgeleme, resim anlatma, hız turu, hata defteri
+- [x] Aralıklı tekrar, günlük 20 kelime sınırı, haftalık özet, zayıf konular, deneme grafiği
+- [x] Seviye testi
+- [x] A1'in ilk 6 günü: 15 ders, 84 kelime, 3 deneme
+
+## 2. Aşama – A1'in kalanı ve A2
+- [ ] A1: geniş zaman, şimdiki zaman; ulaşım, sağlık, iş, telefon, market konuları + denemeler
+- [ ] A1 seviye sonu sınavı
+- [ ] A2: geçmiş zaman, will/going to, karşılaştırma, sayılabilirlik, should/must + denemeler + seviye sonu sınavı
+
+## 3. Aşama – B1 ve B2
+- [ ] B1 (İngilizce açıklamalar artar) ve B2 konuları, 30 soruluk denemeler, seviye sonu sınavları
+
+## 4. Aşama – IELTS
+- [ ] Listening, Reading, Writing 1-2, Speaking 1-2-3; Academic / General; süreli; 4 bölüm denemesinden sonra 1 tam deneme
+
+Ağırlık hedefi: A1 %35, A2 %30, B1 %20, B2 %15.

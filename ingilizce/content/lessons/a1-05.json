@@ -1,0 +1,104 @@
+{
+"id":"a1-05","level":"A1","title":"Buzdolabında süt var mı?","topic":"Ev ve market","goal":"Nerede ne olduğunu söylemek: there is / there are ve in, on, under, next to.","split":10,
+"words":[
+["room","oda","ruum","There are two rooms.","İki oda var."],
+["kitchen","mutfak","Kİ-çın","The table is in the kitchen.","Masa mutfakta."],
+["bathroom","banyo, tuvalet","BAAT-ruum","Where is the bathroom?","Banyo nerede?"],
+["garden","bahçe","GAAR-dın","The dog is in the garden.","Köpek bahçede."],
+["fridge","buzdolabı","fric","The milk is in the fridge.","Süt buzdolabında."],
+["milk","süt","milk","There is milk in the cup.","Fincanda süt var."],
+["bread","ekmek","bred","Is there any bread?","Hiç ekmek var mı?"],
+["egg","yumurta","eg","There are six eggs.","Altı yumurta var."],
+["apple","elma","E-pıl","An apple is on the table.","Masanın üstünde bir elma var."],
+["cheese","peynir","çiiz","The cheese is next to the milk.","Peynir sütün yanında."],
+["market","market, pazar","MAR-kit","The market is big.","Market büyük."],
+["shop","dükkân","şop","There is a shop here.","Burada bir dükkân var."],
+["street","sokak, cadde","striit","Our street is nice.","Sokağımız güzel."],
+["water","su","WOO-tır","Water, please.","Su, lütfen."],
+["near","yakın, yakınında","niır","The shop is near my house.","Dükkân evimin yakınında."],
+["where","nerede","weır","Where is the market?","Market nerede?"]
+],
+"grammar":{"blocks":[
+{"h":"There is / There are","p":"“… var” demek için kullanılır. Tek şey için there is, birden fazla için there are. Süt, su, ekmek gibi sayılmayanlar tekil sayılır.","ex":[["There is a table in the kitchen.","Mutfakta bir masa var."],["There are three eggs.","Üç yumurta var."],["There is milk in the fridge.","Buzdolabında süt var."]]},
+{"h":"Yok ve var mı?","p":"“Yok” için not eklenir; “var mı?” için is/are başa geçer. Çoğullar ve sayılmayanlarla soruda ve olumsuzda “any” (hiç) kullanılır.","ex":[["There isn't a lamp in the room.","Odada lamba yok."],["There aren't any eggs.","Hiç yumurta yok."],["Is there a shop near here? – Yes, there is.","Yakında dükkân var mı? – Evet, var."]]},
+{"h":"Yer bildiren kelimeler","p":"in içinde, on üstünde, under altında, next to yanında, near yakınında. Yer isminden önce gelirler.","ex":[["The key is in the bag.","Anahtar çantanın içinde."],["The cat is under the bed.","Kedi yatağın altında."],["The lamp is on the table.","Lamba masanın üstünde."]]}],
+"compare":{"h":"Türkçeyle karşılaştır","p":"Türkçede yer önce, “var” sonda: “Mutfakta masa var.” İngilizcede tersidir: önce “there is”, sonra eşya, en son yer. “-de/-da” eki yerine in, on gibi ayrı bir kelime öne gelir.","ex":[["There is a cat in the garden.","Bahçede bir kedi var."],["in the kitchen","mutfakta"]]},
+"summary":["Tek/sayılmayan: there is · Çoğul: there are","Yok: there isn't / aren't · Var mı: Is there / Are there …?","in içinde, on üstünde, under altında, next to yanında"]},
+"gram":[
+{"t":"choose","q":"There ___ a table in the room.","o":["is","are","am"],"a":0,"tr":"Odada bir masa var.","w":"“a table” tek; “there is” gerekir."},
+{"t":"choose","q":"There ___ four chairs.","o":["is","are","isn't"],"a":1,"tr":"Dört sandalye var.","w":"“four chairs” çoğul; “there are” gerekir."},
+{"t":"choose","q":"There aren't ___ apples.","o":["a","an","any"],"a":2,"tr":"Hiç elma yok.","w":"Olumsuz çoğulda “any” kullanılır."},
+{"t":"choose","q":"The cat is ___ the table. (altında)","o":["on","under","in"],"a":1,"tr":"Kedi masanın altında.","w":"under = altında."},
+{"t":"fill","q":"___ there a bathroom here?","a":["is"],"tr":"Burada bir banyo var mı?","w":"Tek şey sorulurken “Is there”."},
+{"t":"fill","q":"There ___ two bathrooms.","a":["are"],"tr":"İki banyo var.","w":"İki tane var, yani çoğul: are."},
+{"t":"fill","q":"The milk is ___ the fridge.","a":["in"],"tr":"Süt buzdolabının içinde.","w":"in = içinde."},
+{"t":"error","q":"There are a dog in the garden.","wrong":"are","fix":["is"],"tr":"Bahçede bir köpek var.","w":"“a dog” tek; “is” gerekir."},
+{"t":"error","q":"There is five eggs.","wrong":"is","fix":["are"],"tr":"Beş yumurta var.","w":"“five eggs” çoğul; “are” gerekir."},
+{"t":"order","q":"Mutfakta bir buzdolabı var.","a":["There is a fridge in the kitchen.","In the kitchen there is a fridge."],"w":"Önce “there is”, sonra eşya, en son yer."}
+],
+"skill":[
+{"t":"listen","say":"There is bread on the table, but there isn't any cheese.","q":"Ne yok?","o":["Ekmek","Peynir","Masa"],"a":1,"w":"“there isn't any cheese” = hiç peynir yok."},
+{"t":"listen","say":"Excuse me, where is the market? It is next to the bus stop.","q":"Market nerede? (bus stop: otobüs durağı)","o":["Durağın yanında","Bahçenin yanında","Evin altında"],"a":0,"w":"next to = yanında."},
+{"t":"listen","say":"My house is small. There are three rooms and a kitchen.","q":"Kaç oda var?","o":["İki","Üç","Dört"],"a":1,"w":"three rooms = üç oda."},
+{"t":"dict","a":["There are two eggs."],"tr":"İki yumurta var."},
+{"t":"dict","a":["Where is the bathroom?"],"tr":"Banyo nerede?"},
+{"t":"dict","a":["The key is under the book."],"tr":"Anahtar kitabın altında."},
+{"t":"read","text":"This is my kitchen. There is a table and there are four chairs. The fridge is next to the window. There is milk and cheese in the fridge, but there aren't any eggs. The bread is on the table. The market is near my house.","q":"Buzdolabında ne yok?","o":["Süt","Peynir","Yumurta"],"a":2,"w":"“there aren't any eggs” = hiç yumurta yok."},
+{"t":"read","text":"This is my kitchen. There is a table and there are four chairs. The fridge is next to the window. There is milk and cheese in the fridge, but there aren't any eggs. The bread is on the table. The market is near my house.","q":"Buzdolabı nerede?","o":["Masanın yanında","Pencerenin yanında","Kapının yanında"],"a":1,"w":"next to the window = pencerenin yanında."},
+{"t":"read","text":"This is my kitchen. There is a table and there are four chairs. The fridge is next to the window. There is milk and cheese in the fridge, but there aren't any eggs. The bread is on the table. The market is near my house.","q":"Ekmek nerede?","o":["Masanın üstünde","Buzdolabında","Markette"],"a":0,"w":"on the table = masanın üstünde."},
+{"t":"dialog","lines":[["Sen","Is there any milk?"],["Satıcı","___"]],"o":["Yes, there is. It's in the fridge.","Yes, they are.","No, I'm not."],"a":0,"w":"“Is there” sorusuna “there is” ile cevap verilir."},
+{"t":"dialog","lines":[["Turist","Is there a shop near here?"],["Sen","___"]],"o":["Yes, there is. It is on this street.","Yes, it is a shop.","No, there aren't any eggs."],"a":0,"w":"“Yes, there is” = Evet, var; sonra yerini söylersin."},
+{"t":"order","q":"Yakında bir market var mı?","a":["Is there a market near here?"],"w":"Soruda “is” başa gelir: Is there …?"},
+{"t":"tr","q":"Köpek bahçede.","a":["The dog is in the garden."],"w":"bahçede = in the garden."},
+{"t":"tr","q":"Hiç ekmek yok.","a":["There is not any bread.","There is no bread."],"w":"Ekmek sayılmaz; “there isn't any bread”."}
+],
+"mini":[
+{"t":"choose","q":"___ there any eggs?","o":["Is","Are","Am"],"a":1,"tr":"Hiç yumurta var mı?","w":"“eggs” çoğul: Are there."},
+{"t":"choose","q":"The book is ___ the table. (üstünde)","o":["in","under","on"],"a":2,"tr":"Kitap masanın üstünde.","w":"on = üstünde."},
+{"t":"choose","q":"There ___ water in the cup.","o":["is","are","am"],"a":0,"tr":"Fincanda su var.","w":"Su sayılmaz, tekil sayılır: is."},
+{"t":"fill","q":"There ___ an apple in the bag.","a":["is"],"tr":"Çantada bir elma var.","w":"“an apple” tek: is."},
+{"t":"fill","q":"The shop is next ___ my house.","a":["to"],"tr":"Dükkân evimin yanında.","w":"Kalıp: next to."},
+{"t":"error","q":"Is there two rooms?","wrong":"Is","fix":["are"],"tr":"İki oda mı var?","w":"“two rooms” çoğul: Are there."},
+{"t":"tr","q":"Süt buzdolabında.","a":["The milk is in the fridge.","Milk is in the fridge."],"w":"-de/-da yerine “in the” gelir."},
+{"t":"tr","q":"Üç oda var.","a":["There are three rooms."],"w":"Çoğul: there are."},
+{"t":"listen","say":"The cat is under the chair.","q":"Kedi nerede?","o":["Sandalyenin üstünde","Sandalyenin altında","Sandalyenin yanında"],"a":1,"w":"under = altında."},
+{"t":"dict","a":["There is a shop here."],"tr":"Burada bir dükkân var."}
+],
+"own":[
+{"prompt":"Evinde kaç oda var ve bir odada ne var?","hint":"There are … rooms. There is a … in the …","must":"\\bthere (is|are)\\b","mustNote":"There is ya da There are kullan.","samples":["There are three rooms in my house. There is a big table in the kitchen.","There is a bed in my room."]},
+{"prompt":"Sokağında ya da buzdolabında olan ve olmayan bir şey yaz.","hint":"There is … There isn't …","must":"\\bthere (is|are)\\b","mustNote":"There is/are ve There isn't/aren't kullan.","samples":["There is a shop on my street. There isn't a market.","There is milk in the fridge. There aren't any eggs."]}
+],
+"exam":{
+"gramer":[
+{"t":"choose","q":"There ___ a big garden.","o":["are","is","aren't"],"a":1,"tr":"Büyük bir bahçe var.","w":"“a garden” tek: is."},
+{"t":"choose","q":"Is there a market here? – No, there ___.","o":["isn't","aren't","is"],"a":0,"tr":"Burada market var mı? – Hayır, yok.","w":"Soru “Is there”; olumsuz cevap “there isn't”."},
+{"t":"choose","q":"My phone is ___ my bag. (içinde)","o":["on","in","under"],"a":1,"tr":"Telefonum çantamın içinde.","w":"in = içinde."},
+{"t":"choose","q":"There isn't ___ cheese.","o":["any","an","two"],"a":0,"tr":"Hiç peynir yok.","w":"Olumsuzda sayılmayan isimle “any”."},
+{"t":"fill","q":"There ___ ten apples.","a":["are"],"tr":"On elma var.","w":"Çoğul: are."},
+{"t":"fill","q":"The dog is ___ the bed.","a":["under"],"tr":"Köpek yatağın altında.","w":"under = altında."},
+{"t":"error","q":"There are milk in the fridge.","wrong":"are","fix":["is"],"tr":"Buzdolabında süt var.","w":"Süt sayılmaz; tekil: is."},
+{"t":"error","q":"Are there a shop near here?","wrong":"Are","fix":["is"],"tr":"Yakında bir dükkân var mı?","w":"“a shop” tek: Is there."}
+],
+"dinleme":[
+{"t":"listen","say":"There are five apples and two eggs on the table.","q":"Kaç yumurta var?","o":["İki","Beş","Yedi"],"a":0,"w":"two eggs = iki yumurta."},
+{"t":"listen","say":"Where is my phone? It is on the fridge.","q":"Telefon nerede?","o":["Buzdolabının içinde","Buzdolabının üstünde","Buzdolabının yanında"],"a":1,"w":"on = üstünde; in olsaydı içinde olurdu."},
+{"t":"listen","say":"There isn't a garden, but there is a big kitchen.","q":"Evde ne var?","o":["Büyük bir bahçe","Büyük bir mutfak","Büyük bir banyo"],"a":1,"w":"“there is a big kitchen”; bahçe yok."},
+{"t":"dict","a":["There is a cat in the garden."],"tr":"Bahçede bir kedi var."},
+{"t":"dict","a":["Is there any bread?"],"tr":"Hiç ekmek var mı?"}
+],
+"okuma":[
+{"t":"read","text":"Hi Mum, there isn't any milk in the fridge. There are two eggs and there is cheese. The money is under the lamp. Love, Efe (money: para)","q":"Ne almak gerekiyor?","o":["Yumurta","Süt","Peynir"],"a":1,"w":"“there isn't any milk” = hiç süt yok."},
+{"t":"read","text":"Hi Mum, there isn't any milk in the fridge. There are two eggs and there is cheese. The money is under the lamp. Love, Efe (money: para)","q":"Para nerede?","o":["Lambanın altında","Buzdolabında","Kutunun içinde"],"a":0,"w":"under the lamp = lambanın altında."},
+{"t":"read","text":"HOUSE FOR RENT: two rooms, a kitchen and a bathroom. There is a small garden. There is a market next to the house. There isn't a bus stop on the street. (for rent: kiralık)","q":"Hangisi doğru?","o":["Evin bahçesi yok.","Evin yanında market var.","Sokakta otobüs durağı var."],"a":1,"w":"“a market next to the house” = evin yanında market."},
+{"t":"read","text":"HOUSE FOR RENT: two rooms, a kitchen and a bathroom. There is a small garden. There is a market next to the house. There isn't a bus stop on the street. (for rent: kiralık)","q":"Kaç oda var?","o":["Bir","İki","Üç"],"a":1,"w":"two rooms = iki oda."}
+],
+"yazma":[
+{"t":"tr","q":"Masanın üstünde bir kitap var.","a":["There is a book on the table.","On the table there is a book."],"w":"there is + eşya + on the table."},
+{"t":"tr","q":"Banyo nerede?","a":["Where is the bathroom?"],"w":"Where + is + yer?"},
+{"t":"tr","q":"Altı yumurta var.","a":["There are six eggs."],"w":"Çoğul: there are."},
+{"t":"order","q":"Bahçede köpek yok.","a":["There is not a dog in the garden."],"w":"there is + not + eşya + yer."},
+{"t":"order","q":"Dükkân marketin yanında.","a":["The shop is next to the market."],"w":"next to + yer ismi."}
+]},
+"journal":{"topic":"Evim ve sokağım","starters":["There is a … in my …","There are … in my house.","There isn't …"],"samples":["There is a small kitchen in my house.","There are three rooms in my house.","There isn't a garden, but there is a park near my house."]},
+"shadow":[["Is there a shop near here?","Yakında bir dükkân var mı?"],["Yes, there is.","Evet, var."],["Where's the bathroom?","Banyo nerede?"],["It's next to the kitchen.","Mutfağın yanında."],["There isn't any milk.","Hiç süt yok."],["There are six eggs in the fridge.","Buzdolabında altı yumurta var."]]
+}

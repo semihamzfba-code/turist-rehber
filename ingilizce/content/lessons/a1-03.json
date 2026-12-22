@@ -1,0 +1,104 @@
+{
+"id":"a1-03","level":"A1","title":"Bu benim ailem","topic":"Aile","goal":"Aileni tanıtmak; my, your, his, her ve ’s kullanmak.","split":10,
+"words":[
+["family","aile","FE-mı-li","My family is big.","Ailem büyük."],
+["mother","anne","MA-dhır","My mother is a nurse.","Annem hemşire."],
+["father","baba","FAA-dhır","His father is a driver.","Onun babası şoför."],
+["sister","kız kardeş, abla","SİS-tır","Her sister is ten.","Onun kız kardeşi on yaşında."],
+["brother","erkek kardeş, ağabey","BRA-dhır","My brother is tall.","Erkek kardeşim uzun boylu."],
+["wife","karı, eş (kadın)","wayf","His wife is a doctor.","Onun karısı doktor."],
+["husband","koca, eş (erkek)","HAZ-bınd","Her husband is here.","Onun kocası burada."],
+["son","oğul","san","Our son is a student.","Oğlumuz öğrenci."],
+["daughter","kız evlat","DOO-tır","Their daughter is five.","Onların kızı beş yaşında."],
+["parents","anne baba","PE-rınts","My parents are from İzmir.","Annem babam İzmirli."],
+["big","büyük","big","Their house is big.","Onların evi büyük."],
+["small","küçük","smool","Our family is small.","Bizim ailemiz küçük."],
+["house","ev","haus","This is our house.","Bu bizim evimiz."],
+["dog","köpek","dog","Your dog is nice.","Köpeğin güzel."],
+["cat","kedi","ket","Its name is Pamuk. It is my cat.","Onun adı Pamuk. O benim kedim."],
+["photo","fotoğraf","FOU-tou","This is a photo of my family.","Bu, ailemin bir fotoğrafı."]
+],
+"grammar":{"blocks":[
+{"h":"Benim, senin, onun","p":"Sahipliği isimden önce gelen küçük bir kelime anlatır. Bu kelime tekil ve çoğulda değişmez.","ex":[["my / your","benim / senin, sizin"],["his / her / its","onun (erkek / kadın / hayvan, eşya)"],["our / their","bizim / onların"]]},
+{"h":"his mi, her mi?","p":"Sahibe bakarsın, sahip olunan kişiye değil. Ali'nin annesi: Ali erkek olduğu için “his mother”.","ex":[["Ali: his mother, his sister","Ali: onun annesi, onun kız kardeşi"],["Ayşe: her father, her brother","Ayşe: onun babası, onun erkek kardeşi"]]},
+{"h":"İsimle sahiplik: 's","p":"Bir isimle sahiplik anlatmak için isme 's eklenir. Sahip önce gelir.","ex":[["Ali's house","Ali'nin evi"],["my sister's dog","kız kardeşimin köpeği"]]}],
+"compare":{"h":"Türkçeyle karşılaştır","p":"Türkçede iki ek vardır: “Ali'nin ev-i”. İngilizcede tek işaret yeter: Ali's house. “Annem” derken sondaki “-m” yerine başa “my” gelir.","ex":[["my mother","annem"],["her brother","onun (kadının) erkek kardeşi"]]},
+"summary":["my, your, his, her, its, our, their","his/her sahibe göre seçilir.","Ali'nin evi = Ali's house"]},
+"gram":[
+{"t":"choose","q":"I am Can. ___ mother is a teacher.","o":["My","Your","I"],"a":0,"tr":"Ben Can. Annem öğretmen.","w":"“I” kişidir; “benim” demek için “my” gerekir."},
+{"t":"choose","q":"This is Ayşe. ___ husband is a driver.","o":["His","Her","She"],"a":1,"tr":"Bu Ayşe. Onun kocası şoför.","w":"Sahip Ayşe, yani kadın: her."},
+{"t":"choose","q":"This is Tom. ___ sister is a nurse.","o":["Her","He","His"],"a":2,"tr":"Bu Tom. Onun kız kardeşi hemşire.","w":"Sahip Tom, yani erkek: his."},
+{"t":"choose","q":"Ali'nin kızı","o":["Ali daughter","Ali's daughter","daughter's Ali"],"a":1,"w":"Sahip + 's + sahip olunan: Ali's daughter."},
+{"t":"fill","q":"We are from Ankara. ___ house is small.","a":["our"],"tr":"Biz Ankaralıyız. Evimiz küçük.","w":"we → our (bizim)."},
+{"t":"fill","q":"They are here. ___ son is here, too.","a":["their"],"tr":"Onlar burada. Onların oğlu da burada.","w":"they → their (onların)."},
+{"t":"fill","q":"Is this ___ dog? – Yes, it is my dog.","a":["your"],"tr":"Bu senin köpeğin mi? – Evet, benim köpeğim.","w":"you → your (senin)."},
+{"t":"error","q":"He mother is a doctor.","wrong":"He","fix":["his"],"tr":"Onun (erkek) annesi doktor.","w":"“He” kişi bildirir; “onun” için “his” gerekir."},
+{"t":"error","q":"Ayşe is here with his husband.","wrong":"his","fix":["her"],"tr":"Ayşe kocasıyla burada.","w":"Sahip Ayşe olduğu için “her” gerekir."},
+{"t":"order","q":"Onun (kadın) erkek kardeşi mühendis.","a":["Her brother is an engineer."],"w":"her + brother + is …"}
+],
+"skill":[
+{"t":"listen","say":"This is my family. My mother is a teacher and my father is a doctor.","q":"Baba ne iş yapıyor?","o":["Öğretmen","Doktor","Şoför"],"a":1,"w":"“my father is a doctor” = babam doktor."},
+{"t":"listen","say":"Our house is small, but our garden is big.","q":"Ne küçük? (garden: bahçe)","o":["Ev","Bahçe","Köpek"],"a":0,"w":"“Our house is small” = Evimiz küçük."},
+{"t":"listen","say":"Her name is Lily. She is my daughter.","q":"Lily kim?","o":["Konuşanın kız kardeşi","Konuşanın annesi","Konuşanın kızı"],"a":2,"w":"daughter = kız evlat."},
+{"t":"dict","a":["My sister is a student."],"tr":"Kız kardeşim öğrenci."},
+{"t":"dict","a":["Their son is six."],"tr":"Onların oğlu altı yaşında."},
+{"t":"dict","a":["This is our house."],"tr":"Bu bizim evimiz."},
+{"t":"read","text":"This is a photo of my family. My parents are Hasan and Zehra. My father is a driver. My mother is a nurse. My brother is Emre. His wife is Ece. Their daughter is two years old. Our dog is in the photo, too. Its name is Max.","q":"Ece kim?","o":["Emre'nin karısı","Emre'nin annesi","Emre'nin kızı"],"a":0,"w":"“His wife is Ece” = Emre'nin karısı Ece."},
+{"t":"read","text":"This is a photo of my family. My parents are Hasan and Zehra. My father is a driver. My mother is a nurse. My brother is Emre. His wife is Ece. Their daughter is two years old. Our dog is in the photo, too. Its name is Max.","q":"Max kim?","o":["Baba","Köpek","Erkek kardeş"],"a":1,"w":"“Our dog … Its name is Max.”"},
+{"t":"read","text":"This is a photo of my family. My parents are Hasan and Zehra. My father is a driver. My mother is a nurse. My brother is Emre. His wife is Ece. Their daughter is two years old. Our dog is in the photo, too. Its name is Max.","q":"Hemşire olan kim?","o":["Hasan","Ece","Zehra"],"a":2,"w":"Anne Zehra'dır: “My mother is a nurse.”"},
+{"t":"dialog","lines":[["Anna","Is this your sister?"],["Sen","___"]],"o":["Yes, it is my dog.","No, she is my wife.","Yes, I am."],"a":1,"w":"Fotoğraftaki kişi soruluyor; “she” ile cevap verilir."},
+{"t":"dialog","lines":[["Tom","What is your father's name?"],["Sen","___"]],"o":["His name is Kemal.","Her name is Kemal.","My name is Kemal."],"a":0,"w":"Baba erkek olduğu için “his name”."},
+{"t":"order","q":"Ailem çok büyük.","a":["My family is very big."],"w":"very (çok), sıfattan önce gelir."},
+{"t":"tr","q":"Annem babam burada.","a":["My parents are here."],"w":"parents çoğuldur; “are” alır."},
+{"t":"tr","q":"Bu Ali'nin evi.","a":["This is Ali's house."],"w":"Ali'nin = Ali's."}
+],
+"mini":[
+{"t":"choose","q":"You are Sara. What is ___ brother's name?","o":["you","your","her"],"a":1,"tr":"Sen Sara'sın. Erkek kardeşinin adı ne?","w":"senin = your."},
+{"t":"choose","q":"“annemin kedisi”","o":["my mother's cat","my mother cat","my cat's mother"],"a":0,"w":"Sahip “my mother”; 's ona eklenir."},
+{"t":"fill","q":"Ali is married. ___ wife is a teacher.","a":["his"],"tr":"Ali evli. Onun karısı öğretmen.","w":"Sahip Ali, erkek: his."},
+{"t":"fill","q":"Ece is here. ___ son is here, too.","a":["her"],"tr":"Ece burada. Onun oğlu da burada.","w":"Sahip Ece, kadın: her."},
+{"t":"fill","q":"This is our cat. ___ name is Boncuk.","a":["its"],"tr":"Bu bizim kedimiz. Onun adı Boncuk.","w":"Hayvan için “its” kullanılır."},
+{"t":"error","q":"They house is big.","wrong":"They","fix":["their"],"tr":"Onların evi büyük.","w":"onların = their."},
+{"t":"tr","q":"Erkek kardeşim doktor.","a":["My brother is a doctor."],"w":"my brother + is + a doctor."},
+{"t":"tr","q":"Bizim evimiz küçük.","a":["Our house is small."],"w":"bizim = our."},
+{"t":"listen","say":"His daughter is a nurse.","q":"Ne duydun?","o":["Onun oğlu hemşire.","Onun kızı hemşire.","Benim kızım hemşire."],"a":1,"w":"his = onun, daughter = kızı."},
+{"t":"dict","a":["Her husband is an engineer."],"tr":"Onun kocası mühendis."}
+],
+"own":[
+{"prompt":"Ailenden bir kişiyi tanıt: kim, adı ne?","hint":"This is my … His / Her name is …","must":"\\b(my|his|her)\\b","mustNote":"my, his veya her kullan.","samples":["This is my sister. Her name is Elif.","My father's name is Kemal."]},
+{"prompt":"Ailenden iki kişinin mesleğini ya da yaşını yaz.","hint":"My mother is … My brother is …","must":"\\bmy\\b","mustNote":"“my” ile başla: My mother …","samples":["My mother is a teacher. My father is fifty years old.","My brother is a student. My sister is ten."]}
+],
+"exam":{
+"gramer":[
+{"t":"choose","q":"We are married. ___ daughter is three.","o":["Their","Our","We"],"a":1,"tr":"Biz evliyiz. Kızımız üç yaşında.","w":"we → our."},
+{"t":"choose","q":"Mehmet and ___ wife are here.","o":["his","her","he"],"a":0,"tr":"Mehmet ve karısı burada.","w":"Sahip Mehmet, erkek: his."},
+{"t":"choose","q":"“Sara'nın telefonu”","o":["Sara phone","phone's Sara","Sara's phone"],"a":2,"w":"Sahip + 's + eşya."},
+{"t":"choose","q":"My parents and ___ dog","o":["they","their","there"],"a":1,"tr":"Annem babam ve onların köpeği","w":"onların = their."},
+{"t":"fill","q":"I am here with ___ son.","a":["my"],"tr":"Oğlumla buradayım.","w":"I → my."},
+{"t":"fill","q":"She is a doctor. ___ name is Anna.","a":["her"],"tr":"O bir doktor. Onun adı Anna.","w":"she → her."},
+{"t":"error","q":"What is you name?","wrong":"you","fix":["your"],"tr":"Adın ne?","w":"senin = your."},
+{"t":"error","q":"My parents is from İzmir.","wrong":"is","fix":["are"],"tr":"Annem babam İzmirli.","w":"parents çoğuldur; “are” alır."}
+],
+"dinleme":[
+{"t":"listen","say":"My sister is married. Her husband is an engineer.","q":"Mühendis olan kim?","o":["Kız kardeş","Kız kardeşin kocası","Konuşan kişi"],"a":1,"w":"“Her husband” = onun kocası."},
+{"t":"listen","say":"This is Tom's dog. Its name is Lucky.","q":"Lucky kim?","o":["Tom'un oğlu","Tom'un kedisi","Tom'un köpeği"],"a":2,"w":"Tom's dog = Tom'un köpeği."},
+{"t":"listen","say":"Their house is big, but our house is small.","q":"Kimin evi küçük?","o":["Bizim","Onların","İkisi de"],"a":0,"w":"our house = bizim evimiz."},
+{"t":"dict","a":["His mother is a teacher."],"tr":"Onun annesi öğretmen."},
+{"t":"dict","a":["My family is small."],"tr":"Ailem küçük."}
+],
+"okuma":[
+{"t":"read","text":"I am Selin. I am married. My husband's name is Burak. We are from Bursa. Our son is Kaan. He is seven. Burak's parents are here today. (today: bugün)","q":"Kaan kim?","o":["Selin'in kocası","Selin ve Burak'ın oğlu","Burak'ın babası"],"a":1,"w":"“Our son is Kaan” = Oğlumuz Kaan."},
+{"t":"read","text":"I am Selin. I am married. My husband's name is Burak. We are from Bursa. Our son is Kaan. He is seven. Burak's parents are here today. (today: bugün)","q":"Bugün kimler geldi?","o":["Selin'in anne babası","Burak'ın anne babası","Kaan'ın arkadaşları"],"a":1,"w":"Burak's parents = Burak'ın anne babası."},
+{"t":"read","text":"This is Emma's cat. Its name is Milo. Milo is small and old. Emma's brother is Jack. His dog is big. Its name is Rex.","q":"Rex kimin?","o":["Emma'nın","Milo'nun","Jack'in"],"a":2,"w":"“His dog” derken sahip Jack'tir."},
+{"t":"read","text":"This is Emma's cat. Its name is Milo. Milo is small and old. Emma's brother is Jack. His dog is big. Its name is Rex.","q":"Milo nasıl?","o":["Küçük ve yaşlı","Büyük ve yaşlı","Küçük ve mutlu"],"a":0,"w":"small = küçük, old = yaşlı."}
+],
+"yazma":[
+{"t":"tr","q":"Bu benim ailem.","a":["This is my family."],"w":"Bu = this; ardından “is” gelir."},
+{"t":"tr","q":"Onun (kadın) babası şoför.","a":["Her father is a driver."],"w":"Sahip kadın: her."},
+{"t":"tr","q":"Onların köpeği büyük.","a":["Their dog is big."],"w":"onların = their."},
+{"t":"order","q":"Onun (erkek) kız kardeşi evli değil.","a":["His sister is not married."],"w":"his sister + is + not + married."},
+{"t":"order","q":"Oğlun kaç yaşında?","a":["How old is your son?"],"w":"How old + is + kişi?"}
+]},
+"journal":{"topic":"Ailem","starters":["My family is …","My mother is …","My … 's name is …"],"samples":["My family is small.","My mother is a nurse.","My brother's name is Emre."]},
+"shadow":[["This is my family.","Bu benim ailem."],["My mother is a nurse.","Annem hemşire."],["His name is Emre.","Onun adı Emre."],["What's your father's name?","Babanın adı ne?"],["Our house is small.","Evimiz küçük."],["Their daughter is two years old.","Onların kızı iki yaşında."]]
+}

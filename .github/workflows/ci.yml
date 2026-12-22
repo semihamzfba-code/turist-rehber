@@ -33,3 +33,23 @@ jobs:
         run: node scripts/check-offline.mjs
       - name: Broken link / image / installability scan (English; full run is local)
         run: LINK_LANGS=en node scripts/check-links.mjs dist
+  ingilizce:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ingilizce
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: ingilizce/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - name: Browser test (program + practice, 360px)
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+          npm run test:e2e
