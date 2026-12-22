@@ -14,14 +14,19 @@ const PORT = PART === 'program' ? 4179 : 4180;
 const server = await preview({ preview: { port: PORT, strictPort: true }, logLevel: 'error' });
 const URL_ = `http://localhost:${PORT}/`;
 const browser = await chromium.launch();
-const ctx = await browser.newContext({ viewport: { width: 360, height: 740 }, locale: 'tr-TR', acceptDownloads: true, permissions: ['clipboard-read', 'clipboard-write'] });
+const ctx = await browser.newContext({ viewport: { width: 360, height: 740 }, locale: 'tr-TR', reducedMotion: 'reduce', acceptDownloads: true, permissions: ['clipboard-read', 'clipboard-write'] });
 const page = await ctx.newPage();
-page.setDefaultTimeout(8000);
+page.setDefaultTimeout(process.env.CI ? 20000 : 8000);
+// LAG=200: ekran geçişlerini geciktirip yavaş makineyi taklit eder (zamanlama hatalarını yakalamak için).
+if (process.env.LAG) await page.addInitScript((ms) => {
+  const add = window.addEventListener.bind(window);
+  window.addEventListener = (t, f, o) => add(t, t === 'hashchange' ? (e) => setTimeout(() => f(e), ms) : f, o);
+}, +process.env.LAG);
 const problems = [];
 page.on('pageerror', (e) => problems.push('hata: ' + e.message));
 page.on('console', (m) => m.type() === 'error' && problems.push('konsol: ' + m.text()));
 const st = () => page.evaluate(() => JSON.parse(localStorage.getItem('ing.state.v1') ?? 'null'));
-const setSt = async (fn) => { const s = await st(); fn(s); await page.evaluate(() => { location.hash = '#/'; }); await page.waitForTimeout(80); await page.evaluate((x) => localStorage.setItem('ing.state.v1', JSON.stringify(x)), s); await page.reload(); };
+const setSt = async (fn) => { const s = await st(); fn(s); await page.evaluate(() => { location.hash = '#/'; }); await page.locator('.home').waitFor(); await page.evaluate((x) => localStorage.setItem('ing.state.v1', JSON.stringify(x)), s); await page.reload(); };
 let shotNo = 0;
 const taken = new Set();
 async function look(name) {
@@ -101,7 +106,10 @@ async function playRole(tag, end) {
   await page.getByText('Örnek iyi cevaplar').waitFor();
   await look(tag + '-role3'); await btn(end).click();
 }
-const states = () => page.locator('.slots3 li').evaluateAll((l) => l.map((x) => x.dataset.state).join());
+const states = async () => {
+  await page.locator('.slots3').waitFor();
+  return page.locator('.slots3 li').evaluateAll((l) => l.map((x) => x.dataset.state).join());
+};
 
 /** Pratik parçası için: ilk iki günü ve bir denemeyi bitirmiş kayıt. */
 function seeded() {

@@ -161,7 +161,7 @@ function ErrorFind({ q, exam, done, submit }: P<'error'>) {
 
 export function Feedback({ q, a, onNext, next = 'Devam' }: { q: Question; a: Answer; onNext: () => void; next?: string }) {
   const ref = useRef<HTMLButtonElement>(null);
-  useEffect(() => { ref.current?.focus({ preventScroll: true }); ref.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }, []);
+  useEffect(() => { ref.current?.focus({ preventScroll: true }); ref.current?.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }, []);
   const ans = answerText(q);
   const english = !['read', 'listen'].includes(q.t) && !(q.t === 'choose' && q.say);
   return (
