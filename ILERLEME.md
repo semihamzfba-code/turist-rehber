@@ -192,3 +192,6 @@ Supabase → SQL Editor → New query → dosyanın içeriğini yapıştır → 
 - Harita ekranı Lighthouse performansı 87–91 (vektör harita motoru); Eski Şehir'de üst üste binen işaretçiler erişilebilirlikte 96'ya düşürüyor.
 - iOS simülatör derlemesi hiç doğrulanmadı (BENDEN BEKLENEN'e bakın).
 - Kurşunlu Şelalesi ve Tünektepe için koordinat bilinmediğinden haritada işaretli değil.
+
+## Ayrı uygulama: İngilizcem
+- `ingilizce/` klasöründe; ilerlemesi `ingilizce/ILERLEME.md`. Yayın: https://semihamzfba-code.github.io/turist-rehber/ingilizce/ (`pages.yml` rehber derlendikten sonra alt klasöre kopyalar; Android/iOS paketlerine girmez).

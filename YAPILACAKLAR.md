@@ -192,3 +192,5 @@ Durum işaretleri: `- [ ]` yapılacak · `- [x]` bitti · `- [!]` engelli (neden
 - [x] 18.6 Entegrasyon (harita, arama, yakınımdakiler, şu an ne yapsam, favoriler, otel, etkinlik, işletmeler, admin menüleri, "Fotoğraf yok"), mağaza metinleri
 - [x] 18.7 `DOGRULANACAK.md` → Alanya; testler (`check-alanya`), 360px/8 dil, PR, main'e birleştirme
 
+## AYRI UYGULAMA – İngilizcem (`ingilizce/`)
+Kişisel İngilizce öğrenme uygulaması; turist rehberinden bağımsızdır. Kendi listesi: `ingilizce/YAPILACAKLAR.md`. Aşama sonlarında kullanıcının denemesi beklenir, onaysız sonraki aşamaya geçilmez.

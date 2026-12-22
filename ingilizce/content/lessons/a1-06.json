@@ -1,0 +1,94 @@
+{
+"id":"a1-06","level":"A1","title":"Menüyü alabilir miyim?","topic":"Restoran","goal":"can / can't ile yapabildiklerini söylemek, izin ve sipariş istemek.","split":12,
+"words":[
+["swim","yüzmek","swim","I can swim.","Yüzebilirim."],
+["drive","araba kullanmak","drayv","Can you drive?","Araba kullanabiliyor musun?"],
+["cook","yemek pişirmek","kuk","My father can cook.","Babam yemek yapabilir."],
+["speak","konuşmak","spiik","She can speak English.","O İngilizce konuşabilir."],
+["help","yardım etmek","help","Can you help me?","Bana yardım edebilir misin?"],
+["menu","menü","MEN-yu","Can I have the menu, please?","Menüyü alabilir miyim, lütfen?"],
+["soup","çorba","suup","The soup is hot.","Çorba sıcak."],
+["coffee","kahve","KO-fi","A coffee, please.","Bir kahve, lütfen."],
+["tea","çay","tii","Two teas, please.","İki çay, lütfen."],
+["chicken","tavuk","Çİ-kın","Is there any chicken?","Tavuk var mı?"],
+["fish","balık","fiş","The fish is very good.","Balık çok iyi."],
+["bill","hesap (fatura)","bil","Can I have the bill, please?","Hesabı alabilir miyim, lütfen?"]
+],
+"grammar":{"blocks":[
+{"h":"can: -ebilmek","p":"Bir şeyi yapabildiğini “can” anlatır. Bütün kişilerle aynıdır, -s almaz. Ardından fiilin yalın hâli gelir.","ex":[["I can swim.","Yüzebilirim."],["She can cook.","O yemek yapabilir."]]},
+{"h":"can't: -ememek","p":"Olumsuzu cannot ya da kısaca can't olur.","ex":[["I can't drive.","Araba kullanamam."],["He can't speak English.","O İngilizce konuşamaz."]]},
+{"h":"Soru ve rica","p":"Soruda can başa geçer. “Can I have …?” restoranda sipariş verirken, “Can you …?” birinden rica ederken kullanılır.","ex":[["Can you swim? – Yes, I can.","Yüzebilir misin? – Evet."],["Can I have a coffee, please?","Bir kahve alabilir miyim, lütfen?"],["Can you help me, please?","Bana yardım eder misin, lütfen?"]]}],
+"compare":{"h":"Türkçeyle karşılaştır","p":"Türkçede yetenek fiilin içine girer: yüz-ebil-ir-im. İngilizcede ayrı bir kelimedir ve fiilden önce gelir. “to” eklenmez.","ex":[["I can swim.","Yüzebilirim. (“I can to swim” yanlıştır.)"],["He can cook.","Yemek yapabilir. (“He cans” ya da “can cooks” olmaz.)"]]},
+"summary":["can + yalın fiil: I can swim.","Olumsuz can't · Soru: Can you …?","Sipariş: Can I have …, please?"]},
+"gram":[
+{"t":"choose","q":"She can ___.","o":["swims","swim","to swim"],"a":1,"tr":"O yüzebilir.","w":"“can”den sonra yalın fiil gelir: swim."},
+{"t":"choose","q":"I am sorry, I ___ drive.","o":["can't","am not","isn't"],"a":0,"tr":"Üzgünüm, araba kullanamam.","w":"Yapamamak “can't” ile anlatılır."},
+{"t":"choose","q":"___ you speak English?","o":["Are","Is","Can"],"a":2,"tr":"İngilizce konuşabilir misin?","w":"Yetenek sorusu “Can” ile başlar."},
+{"t":"choose","q":"Can I ___ the menu, please?","o":["have","has","am"],"a":0,"tr":"Menüyü alabilir miyim, lütfen?","w":"Kalıp: Can I have …?"},
+{"t":"fill","q":"My mother ___ cook very well.","a":["can"],"tr":"Annem çok iyi yemek yapabilir.","w":"-ebilmek = can."},
+{"t":"fill","q":"Can he swim? – No, he ___.","a":["can't"],"tr":"Yüzebilir mi? – Hayır.","w":"Kısa olumsuz cevap: he can't."},
+{"t":"fill","q":"Can you ___ me, please?","a":["help"],"tr":"Bana yardım edebilir misin, lütfen?","w":"yardım etmek = help."},
+{"t":"error","q":"He cans speak English.","wrong":"cans","fix":["can"],"tr":"O İngilizce konuşabilir.","w":"“can” hiçbir kişide -s almaz."},
+{"t":"error","q":"They can cooks fish.","wrong":"cooks","fix":["cook"],"tr":"Onlar balık pişirebilir.","w":"“can”den sonra fiil yalın kalır: cook."},
+{"t":"order","q":"Hesabı alabilir miyim, lütfen?","a":["Can I have the bill, please?"],"w":"Kalıp: Can I have …, please?"}
+],
+"skill":[
+{"t":"listen","say":"Hello. Can I have a chicken soup and a tea, please?","q":"Müşteri ne içiyor?","o":["Kahve","Çay","Su"],"a":1,"w":"a tea = bir çay."},
+{"t":"listen","say":"I can cook, but I can't drive.","q":"Konuşan ne yapamıyor?","o":["Yemek yapamıyor","Araba kullanamıyor","Yüzemiyor"],"a":1,"w":"“I can't drive” = Araba kullanamam."},
+{"t":"dict","a":["Can I have the menu, please?"],"tr":"Menüyü alabilir miyim, lütfen?"},
+{"t":"dict","a":["She can speak English."],"tr":"O İngilizce konuşabilir."},
+{"t":"read","text":"Waiter: Good evening. Here is the menu. Lena: Thank you. Is there any fish? Waiter: I'm sorry, there isn't any fish today. There is chicken. Lena: OK. Can I have the chicken and a water, please? (waiter: garson)","q":"Lena ne yiyor?","o":["Balık","Tavuk","Çorba"],"a":1,"w":"Balık yok; “Can I have the chicken” diyor."},
+{"t":"dialog","lines":[["Garson","Hello. Can I help you?"],["Sen","___"]],"o":["Yes, please. Can I have a coffee?","Yes, I can swim.","No, he can't."],"a":0,"w":"“Can I help you?” = Buyurun? Siparişini söylersin."},
+{"t":"dialog","lines":[["Anna","Can you drive?"],["Sen","___"]],"o":["Yes, I am.","No, I can't.","Yes, there is."],"a":1,"w":"“Can you” sorusuna can / can't ile cevap verilir."},
+{"t":"tr","q":"Yüzemem.","a":["I can not swim."],"w":"Yapamamak: can't + yalın fiil."}
+],
+"mini":[
+{"t":"choose","q":"We can ___ English.","o":["speaks","to speak","speak"],"a":2,"tr":"Biz İngilizce konuşabiliriz.","w":"“can”den sonra yalın fiil gelir."},
+{"t":"choose","q":"Can she cook? – Yes, she ___.","o":["is","can","cans"],"a":1,"tr":"Yemek yapabilir mi? – Evet.","w":"“Can” ile sorulan soruya “can” ile cevap verilir."},
+{"t":"fill","q":"___ I have a tea, please?","a":["can","could","may"],"tr":"Bir çay alabilir miyim, lütfen?","w":"Rica kalıbı: Can I have …?"},
+{"t":"fill","q":"Can I have the ___, please?","a":["bill"],"tr":"Hesabı alabilir miyim, lütfen?","w":"hesap = bill."},
+{"t":"error","q":"I can swimming.","wrong":"swimming","fix":["swim"],"tr":"Yüzebilirim.","w":"“can”den sonra fiil yalın kalır: swim."},
+{"t":"error","q":"She can drives.","wrong":"drives","fix":["drive"],"tr":"O araba kullanabilir.","w":"“can”den sonra fiil yalın kalır."},
+{"t":"tr","q":"Bana yardım edebilir misin?","a":["Can you help me?","Could you help me?"],"w":"Can + you + yalın fiil."},
+{"t":"tr","q":"O (erkek) yemek yapamaz.","a":["He can not cook."],"w":"can't + cook."},
+{"t":"listen","say":"Can I have two coffees and a water, please?","q":"Kaç kahve istendi?","o":["Bir","İki","Üç"],"a":1,"w":"two coffees = iki kahve."},
+{"t":"dict","a":["The soup is very good."],"tr":"Çorba çok iyi."}
+],
+"own":[
+{"prompt":"Yapabildiğin ve yapamadığın bir şey yaz.","hint":"I can … , but I can't …","must":"\\bcan\\b","mustNote":"can ve can't kullan.","samples":["I can cook, but I can't drive.","I can speak Turkish. I can't swim."]},
+{"prompt":"Restoranda sipariş ver: bir yemek ve bir içecek.","hint":"Can I have … and …, please?","must":"\\bcan i have\\b","mustNote":"“Can I have” ile başla.","samples":["Can I have a soup and a tea, please?","Can I have the fish and a water, please?"]}
+],
+"exam":{
+"gramer":[
+{"t":"choose","q":"My brother can ___ a bus.","o":["drive","drives","to drive"],"a":0,"tr":"Kardeşim otobüs kullanabilir.","w":"“can”den sonra yalın fiil gelir."},
+{"t":"choose","q":"Can they swim? – No, they ___.","o":["aren't","can't","isn't"],"a":1,"tr":"Yüzebilirler mi? – Hayır.","w":"“Can” sorusunun olumsuz cevabı “can't”."},
+{"t":"choose","q":"Kibarca kahve istemek için ne dersin?","o":["I am a coffee.","Can I have a coffee, please?","There is a coffee."],"a":1,"w":"İstek kalıbı: Can I have …, please?"},
+{"t":"choose","q":"He ___ speak English. He is from London.","o":["can","can't","is"],"a":0,"tr":"O İngilizce konuşabilir. Londralı.","w":"Londralı olduğu için konuşabilir: can."},
+{"t":"fill","q":"I ___ swim. Help!","a":["can't"],"tr":"Yüzemiyorum. İmdat!","w":"Yapamamak = can't."},
+{"t":"fill","q":"___ you help me?","a":["can","could"],"tr":"Bana yardım edebilir misin?","w":"Soruda “can” başa gelir."},
+{"t":"error","q":"She can speaks Turkish.","wrong":"speaks","fix":["speak"],"tr":"O Türkçe konuşabilir.","w":"“can”den sonra fiil -s almaz."},
+{"t":"error","q":"Can I has the menu?","wrong":"has","fix":["have"],"tr":"Menüyü alabilir miyim?","w":"“can” ile yalın fiil: have."}
+],
+"dinleme":[
+{"t":"listen","say":"Can I have the fish, please? I'm sorry, there isn't any fish. There is chicken.","q":"Restoranda ne var?","o":["Balık","Tavuk","İkisi de"],"a":1,"w":"“There is chicken”; balık yok."},
+{"t":"listen","say":"My sister can swim and she can drive, but she can't cook.","q":"Kız kardeş ne yapamıyor?","o":["Yemek","Yüzme","Araba kullanma"],"a":0,"w":"“she can't cook” = yemek yapamaz."},
+{"t":"listen","say":"Can you help me? Where is the bathroom?","q":"Konuşan neyi arıyor?","o":["Mutfağı","Banyoyu / tuvaleti","Marketi"],"a":1,"w":"bathroom = banyo, tuvalet."},
+{"t":"dict","a":["I can't drive."],"tr":"Araba kullanamam."},
+{"t":"dict","a":["Can I have a coffee, please?"],"tr":"Bir kahve alabilir miyim, lütfen?"}
+],
+"okuma":[
+{"t":"read","text":"MENU: Soup 4, Chicken 9, Fish 12, Tea 2, Coffee 3. There isn't any soup on Sunday. (Sunday: pazar)","q":"Pazar günü ne yok?","o":["Balık","Çorba","Çay"],"a":1,"w":"“There isn't any soup on Sunday.”"},
+{"t":"read","text":"MENU: Soup 4, Chicken 9, Fish 12, Tea 2, Coffee 3. There isn't any soup on Sunday. (Sunday: pazar)","q":"Tavuk ve çay birlikte ne kadar?","o":["11","12","14"],"a":0,"w":"Chicken 9 + Tea 2 = 11."},
+{"t":"read","text":"Job: We need a cook. Can you cook fish and chicken? Can you speak English? Phone: 555 0163. (we need: ihtiyacımız var, a cook: aşçı)","q":"İlan kim için?","o":["Şoför","Aşçı","Öğretmen"],"a":1,"w":"a cook = aşçı."},
+{"t":"read","text":"Job: We need a cook. Can you cook fish and chicken? Can you speak English? Phone: 555 0163. (we need: ihtiyacımız var, a cook: aşçı)","q":"Hangi beceri gerekiyor?","o":["Araba kullanmak","Yüzmek","İngilizce konuşmak"],"a":2,"w":"“Can you speak English?” sorusu bunu ister."}
+],
+"yazma":[
+{"t":"tr","q":"Annem yüzebilir.","a":["My mother can swim.","My mum can swim."],"w":"kişi + can + yalın fiil."},
+{"t":"tr","q":"Bir çay alabilir miyim, lütfen?","a":["Can I have a tea, please?","Can I have tea, please?","Can I have a cup of tea, please?","Could I have a tea, please?"],"w":"Kalıp: Can I have …, please?"},
+{"t":"tr","q":"Araba kullanabilir misin?","a":["Can you drive?","Can you drive a car?"],"w":"Soruda “can” başa gelir."},
+{"t":"order","q":"O (kadın) İngilizce konuşamaz.","a":["She can not speak English."],"w":"can + not + yalın fiil."},
+{"t":"order","q":"Bana yardım edebilir misin, lütfen?","a":["Can you help me, please?","Can you please help me?"],"w":"Can + you + help + me."}
+]},
+"journal":{"topic":"Neler yapabiliyorum?","starters":["I can …","I can't …","My … can …"],"samples":["I can cook soup.","I can't speak English very well.","My sister can swim and drive."]},
+"shadow":[["Can I have the menu, please?","Menüyü alabilir miyim, lütfen?"],["Can I have a coffee, please?","Bir kahve alabilir miyim, lütfen?"],["I can't swim.","Yüzemem."],["Can you help me?","Bana yardım edebilir misin?"],["She can speak English.","O İngilizce konuşabilir."],["Can I have the bill, please?","Hesabı alabilir miyim, lütfen?"]]
+}

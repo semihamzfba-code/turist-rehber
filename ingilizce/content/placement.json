@@ -1,0 +1,20 @@
+[
+{"level":"A1","day":1,"t":"choose","q":"They ___ happy.","o":["am","is","are"],"a":2,"w":"“They” ile “are” kullanılır."},
+{"level":"A1","day":2,"t":"choose","q":"“Evli misin?”","o":["You are married?","Are you married?","Is you married?"],"a":1,"w":"Soruda “are” başa gelir."},
+{"level":"A1","day":3,"t":"choose","q":"This is Tom. ___ wife is a doctor.","o":["His","Her","He"],"a":0,"w":"Sahip Tom, erkek: his."},
+{"level":"A1","day":4,"t":"choose","q":"___ are my keys.","o":["This","These","That"],"a":1,"w":"Çoğul: these."},
+{"level":"A1","day":5,"t":"choose","q":"There ___ any eggs in the fridge.","o":["isn't","aren't","not"],"a":1,"w":"“eggs” çoğul: aren't."},
+{"level":"A1","day":6,"t":"choose","q":"She can ___ English.","o":["speaks","to speak","speak"],"a":2,"w":"“can”den sonra yalın fiil gelir."},
+{"level":"A2","t":"choose","q":"We ___ to the cinema yesterday.","o":["go","went","are going"],"a":1,"w":"yesterday geçmiş zamandır: go → went."},
+{"level":"A2","t":"choose","q":"My car is ___ than your car.","o":["faster","fast","the fastest"],"a":0,"w":"Karşılaştırmada -er + than kullanılır."},
+{"level":"A2","t":"choose","q":"Look at the clouds! It ___ rain.","o":["is going to","does","was"],"a":0,"w":"Belirtiye dayalı tahminde “going to” kullanılır."},
+{"level":"A2","t":"choose","q":"How ___ sugar do you want?","o":["many","much","any"],"a":1,"w":"Şeker sayılmaz: how much."},
+{"level":"B1","t":"choose","q":"I ___ in this city since 2015.","o":["live","am living","have lived"],"a":2,"w":"“since” ile present perfect kullanılır."},
+{"level":"B1","t":"choose","q":"If it rains, we ___ at home.","o":["will stay","would stay","stayed"],"a":0,"w":"1. tip koşul: If + geniş zaman, will."},
+{"level":"B1","t":"choose","q":"This bridge ___ in 1930.","o":["built","was built","has built"],"a":1,"w":"Edilgen: was + 3. hâl."},
+{"level":"B1","t":"choose","q":"The man ___ lives next door is a pilot.","o":["which","where","who"],"a":2,"w":"Kişi için “who” kullanılır."},
+{"level":"B2","t":"choose","q":"If I had known, I ___ you.","o":["would have called","will call","would call"],"a":0,"w":"3. tip koşul: would have + 3. hâl."},
+{"level":"B2","t":"choose","q":"She said that she ___ tired.","o":["is being","was","has"],"a":1,"w":"Dolaylı anlatımda am → was olur."},
+{"level":"B2","t":"choose","q":"The lights are off. They ___ gone out.","o":["must have","should","can't"],"a":0,"w":"Geçmişe dair güçlü çıkarım: must have + 3. hâl."},
+{"level":"B2","t":"choose","q":"We had to put ___ the meeting until Friday.","o":["up","out","off"],"a":2,"w":"put off = ertelemek."}
+]

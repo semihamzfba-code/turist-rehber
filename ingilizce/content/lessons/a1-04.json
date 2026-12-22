@@ -1,0 +1,94 @@
+{
+"id":"a1-04","level":"A1","title":"Bu ne? Şunlar ne?","topic":"Ev ve eşyalar","goal":"Eşyaları adlandırmak; a/an, çoğul -s ve this/that/these/those kullanmak.","split":12,
+"words":[
+["table","masa","TEY-bıl","The table is big.","Masa büyük."],
+["chair","sandalye","çeır","This is a chair.","Bu bir sandalye."],
+["bag","çanta","beg","That is my bag.","Şu benim çantam."],
+["key","anahtar","kii","These are your keys.","Bunlar senin anahtarların."],
+["book","kitap","buk","It is an old book.","O eski bir kitap."],
+["pen","tükenmez kalem","pen","This pen is blue.","Bu kalem mavi."],
+["door","kapı","door","The door is open.","Kapı açık."],
+["window","pencere","WİN-dou","Those windows are small.","Şu pencereler küçük."],
+["lamp","lamba","lemp","That lamp is nice.","Şu lamba güzel."],
+["bed","yatak","bed","My bed is new.","Yatağım yeni."],
+["cup","fincan","kap","These cups are small.","Bu fincanlar küçük."],
+["box","kutu","boks","What is in the box?","Kutuda ne var?"]
+],
+"grammar":{"blocks":[
+{"h":"a ve an","p":"Tek bir şeyden söz ederken isimden önce a ya da an gelir. Kelime sesli harf sesiyle (a, e, i, o, u) başlıyorsa an, değilse a kullanılır.","ex":[["a book, a chair","bir kitap, bir sandalye"],["an apple, an engineer","bir elma, bir mühendis"]]},
+{"h":"Çoğul: -s","p":"Birden fazlaysa isme -s eklenir; a/an kalkar. s, x, ch, sh ile bitenlere -es gelir. Bazıları kuralsızdır.","ex":[["one key – two keys","bir anahtar – iki anahtar"],["one box – three boxes","bir kutu – üç kutu"],["man – men, woman – women, child – children","adam, kadın, çocuk (kuralsız)"]]},
+{"h":"this, that, these, those","p":"Yakındaysa this (tek) ve these (çok); uzaktaysa that (tek) ve those (çok) denir.","ex":[["This is a pen. / These are pens.","Bu bir kalem. / Bunlar kalem."],["That is a bag. / Those are bags.","Şu bir çanta. / Şunlar çanta."],["What is this? – It is a key.","Bu ne? – Anahtar."]]}],
+"compare":{"h":"Türkçeyle karşılaştır","p":"Türkçede sayıdan sonra çoğul eki gelmez: “iki kitap”. İngilizcede gelir: two books. “Bu kitaplar”da “bu” değişmez, İngilizcede this → these olur.","ex":[["two books","iki kitap (“iki kitaplar” gibi)"],["these books","bu kitaplar"]]},
+"summary":["a + sessiz, an + sesli harf sesi","İki ve üstü: -s / -es","Yakın: this/these · Uzak: that/those"]},
+"gram":[
+{"t":"choose","q":"This is ___ book.","o":["a","an","two"],"a":0,"tr":"Bu bir kitap.","w":"“book” sessiz harfle başlar: a."},
+{"t":"choose","q":"She is ___ engineer.","o":["a","an","—"],"a":1,"tr":"O bir mühendis.","w":"“engineer” sesli harfle başlar: an."},
+{"t":"choose","q":"___ are my keys. (yakında)","o":["This","These","That"],"a":1,"tr":"Bunlar benim anahtarlarım.","w":"Çoğul ve yakın: these."},
+{"t":"choose","q":"___ is my bag. (uzakta)","o":["These","Those","That"],"a":2,"tr":"Şu benim çantam.","w":"Tek ve uzak: that."},
+{"t":"fill","q":"two ___ (box)","a":["boxes"],"tr":"iki kutu","w":"x ile biten isimler -es alır."},
+{"t":"fill","q":"three ___ (chair)","a":["chairs"],"tr":"üç sandalye","w":"Sayıdan sonra isim -s alır."},
+{"t":"fill","q":"one child, two ___","a":["children"],"tr":"bir çocuk, iki çocuk","w":"child kuralsızdır: children."},
+{"t":"error","q":"This are my books.","wrong":"This","fix":["these"],"tr":"Bunlar benim kitaplarım.","w":"“are” ve “books” çoğul; “these” gerekir."},
+{"t":"error","q":"It is a old lamp.","wrong":"a","fix":["an"],"tr":"O eski bir lamba.","w":"Hemen sonraki kelime “old” sesli harfle başlıyor: an."},
+{"t":"order","q":"Şunlar bizim fincanlarımız.","a":["Those are our cups."],"w":"Çoğul ve uzak: those are …"}
+],
+"skill":[
+{"t":"listen","say":"What is this? It is a key.","q":"Eşya ne?","o":["Kalem","Anahtar","Fincan"],"a":1,"w":"key = anahtar."},
+{"t":"listen","say":"These are my books and that is my bag.","q":"Uzakta olan ne?","o":["Kitaplar","Çanta","Masa"],"a":1,"w":"“that” uzaktaki tek şeyi gösterir: that is my bag."},
+{"t":"dict","a":["Those chairs are old."],"tr":"Şu sandalyeler eski."},
+{"t":"dict","a":["This is a small window."],"tr":"Bu küçük bir pencere."},
+{"t":"read","text":"This is my room. My bed is big. The table is small. Those are my books. They are old. That is a lamp. It is new.","q":"Hangisi yeni?","o":["Kitaplar","Lamba","Masa"],"a":1,"w":"“That is a lamp. It is new.”"},
+{"t":"dialog","lines":[["Tom","Are these your keys?"],["Sen","___"]],"o":["Yes, it is.","Yes, they are.","Yes, I am."],"a":1,"w":"“these keys” çoğuldur; cevap “they are”."},
+{"t":"dialog","lines":[["Anna","What is that?"],["Sen","___"]],"o":["It is a box.","They are boxes.","She is a box."],"a":0,"w":"“that” tektir; cevap “It is” ile başlar."},
+{"t":"tr","q":"Bu bir sandalye.","a":["This is a chair.","It is a chair."],"w":"Yakın ve tek: this is a …"}
+],
+"mini":[
+{"t":"choose","q":"It is ___ email.","o":["a","an","two"],"a":1,"tr":"O bir e-posta.","w":"“email” sesli harfle başlar: an."},
+{"t":"choose","q":"___ windows are big. (uzakta)","o":["That","This","Those"],"a":2,"tr":"Şu pencereler büyük.","w":"Çoğul ve uzak: those."},
+{"t":"choose","q":"“iki kadın”","o":["two woman","two women","two womans"],"a":1,"w":"woman kuralsızdır: women."},
+{"t":"fill","q":"five ___ (cup)","a":["cups"],"tr":"beş fincan","w":"Sayıdan sonra isim -s alır."},
+{"t":"fill","q":"___ is my pen. (yakında)","a":["this"],"tr":"Bu benim kalemim.","w":"Tek ve yakın: this."},
+{"t":"error","q":"Those is my bags.","wrong":"is","fix":["are"],"tr":"Şunlar benim çantalarım.","w":"“Those” çoğuldur; “are” alır."},
+{"t":"tr","q":"Bunlar benim anahtarlarım.","a":["These are my keys."],"w":"Çoğul ve yakın: these are …"},
+{"t":"tr","q":"Şu eski bir masa.","a":["That is an old table."],"w":"old sesli harfle başlar: an old table."},
+{"t":"listen","say":"These boxes are small.","q":"Ne duydun?","o":["Bu kutu küçük.","Bu kutular küçük.","Şu kutular büyük."],"a":1,"w":"these boxes = bu kutular."},
+{"t":"dict","a":["That is my book."],"tr":"Şu benim kitabım."}
+],
+"own":[
+{"prompt":"Yanındaki iki eşyayı göster ve adını söyle.","hint":"This is a … These are …","must":"\\b(this|these)\\b","mustNote":"this veya these kullan.","samples":["This is my phone. These are my keys.","This is a cup. This is a book."]},
+{"prompt":"Uzağındaki bir eşyayı göster ve nasıl olduğunu yaz.","hint":"That is … It is …","must":"\\b(that|those)\\b","mustNote":"that veya those kullan.","samples":["That is a window. It is big.","Those chairs are old."]}
+],
+"exam":{
+"gramer":[
+{"t":"choose","q":"___ is a nice photo. (yakında)","o":["This","These","Those"],"a":0,"tr":"Bu güzel bir fotoğraf.","w":"Tek ve yakın: this."},
+{"t":"choose","q":"He is ___ old man.","o":["a","an","two"],"a":1,"tr":"O yaşlı bir adam.","w":"“old” sesli harfle başlar: an."},
+{"t":"choose","q":"“dört çocuk”","o":["four child","four childs","four children"],"a":2,"w":"child → children."},
+{"t":"choose","q":"What are ___? (uzakta)","o":["that","those","this"],"a":1,"tr":"Şunlar ne?","w":"“are” çoğul ister; uzak: those."},
+{"t":"fill","q":"ten ___ (key)","a":["keys"],"tr":"on anahtar","w":"key → keys."},
+{"t":"fill","q":"This is ___ door.","a":["a"],"tr":"Bu bir kapı.","w":"“door” sessiz harfle başlar: a."},
+{"t":"error","q":"These book is old.","wrong":"These","fix":["this"],"tr":"Bu kitap eski.","w":"“book is” tekildir; “this” gerekir."},
+{"t":"error","q":"I am an teacher.","wrong":"an","fix":["a"],"tr":"Ben bir öğretmenim.","w":"“teacher” sessiz harfle başlar: a."}
+],
+"dinleme":[
+{"t":"listen","say":"Is that your bag? No, it isn't. My bag is here.","q":"Konuşanın çantası nerede?","o":["Uzakta","Burada","Kutuda"],"a":1,"w":"“My bag is here” = Çantam burada."},
+{"t":"listen","say":"This is a big table and these are six chairs.","q":"Kaç sandalye var?","o":["Beş","Yedi","Altı"],"a":2,"w":"six chairs = altı sandalye."},
+{"t":"listen","say":"The door is old, but the windows are new.","q":"Hangisi eski?","o":["Kapı","Pencereler","Yatak"],"a":0,"w":"“The door is old” = Kapı eski."},
+{"t":"dict","a":["These are my pens."],"tr":"Bunlar benim kalemlerim."},
+{"t":"dict","a":["What is in the box?"],"tr":"Kutuda ne var?"}
+],
+"okuma":[
+{"t":"read","text":"Ben: What is this? Amy: It is a lamp. Ben: And what are those? Amy: Those are old cups. They are my mother's cups.","q":"Fincanlar kimin?","o":["Amy'nin","Ben'in","Amy'nin annesinin"],"a":2,"w":"my mother's cups = annemin fincanları."},
+{"t":"read","text":"Ben: What is this? Amy: It is a lamp. Ben: And what are those? Amy: Those are old cups. They are my mother's cups.","q":"Ben'in yakınındaki eşya ne?","o":["Lamba","Fincanlar","Kutu"],"a":0,"w":"“this” yakındakini gösterir; cevap: a lamp."},
+{"t":"read","text":"FOR SALE: one bed, two lamps, four chairs. The bed is new. The chairs are old, but nice. Phone: 555 0117. (for sale: satılık)","q":"Kaç lamba satılık?","o":["Bir","İki","Dört"],"a":1,"w":"two lamps = iki lamba."},
+{"t":"read","text":"FOR SALE: one bed, two lamps, four chairs. The bed is new. The chairs are old, but nice. Phone: 555 0117. (for sale: satılık)","q":"Hangisi yeni?","o":["Sandalyeler","Lambalar","Yatak"],"a":2,"w":"“The bed is new” = Yatak yeni."}
+],
+"yazma":[
+{"t":"tr","q":"Bu benim yatağım.","a":["This is my bed."],"w":"Tek ve yakın: this is …"},
+{"t":"tr","q":"Şunlar senin kitapların mı?","a":["Are those your books?"],"w":"Soruda “are” başa gelir; uzak ve çoğul: those."},
+{"t":"tr","q":"İki sandalye eski. (The ile başla)","a":["The two chairs are old."],"w":"two + chairs (çoğul) + are."},
+{"t":"order","q":"Bu fincanlar çok küçük.","a":["These cups are very small."],"w":"these + çoğul isim + are."},
+{"t":"order","q":"Şu eski bir kapı.","a":["That is an old door."],"w":"an + old + door: sıfat isimden önce."}
+]},
+"journal":{"topic":"Odamdaki eşyalar","starters":["This is my …","These are …","That … is …"],"samples":["This is my bed.","These are my books.","That lamp is old, but it is nice."]},
+"shadow":[["What's this?","Bu ne?"],["It's a key.","O bir anahtar."],["Are these your books?","Bunlar senin kitapların mı?"],["Yes, they are.","Evet."],["That's an old lamp.","Şu eski bir lamba."],["Those chairs are nice.","Şu sandalyeler güzel."]]
+}

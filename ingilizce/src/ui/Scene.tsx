@@ -1,0 +1,50 @@
+import type { ReactNode } from 'react';
+import type { Picture } from '../lib/types.ts';
+
+const S = { stroke: '#22333b', strokeWidth: 2, strokeLinejoin: 'round', strokeLinecap: 'round' } as const;
+function person(hair: string, top: string, skirt: boolean): ReactNode {
+  return <g {...S}>
+    <path d={skirt ? 'M12 74l-3 34M28 74l3 34' : 'M15 72v36M25 72v36'} strokeWidth="5" />
+    <path d={skirt ? 'M10 36h20l8 42H2z' : 'M8 36h24v38H8z'} fill={top} />
+    <path d="M8 40L1 62M32 40l7 22" strokeWidth="4" />
+    <circle cx="20" cy="20" r="13" fill="#f2c9a1" />
+    <path d={skirt ? 'M6 34C2 2 38 2 34 34c-3-6-2-14-5-18-6 3-12 3-18 0-3 4-2 12-5 18z' : 'M7 18C7 0 33 0 33 18c-8-5-18-5-26 0z'} fill={hair} />
+    <path d="M15 25q5 4 10 0" fill="none" /><path d="M15 19v1M25 19v1" strokeWidth="3" />
+  </g>;
+}
+const DRAW: Record<string, ReactNode> = {
+  man: person('#4a3428', '#2f7f86', false),
+  woman: person('#7a3e2b', '#d9694a', true),
+  child: <g transform="scale(.66)">{person('#2b2b2b', '#f2b134', false)}</g>,
+  window: <g {...S}><rect width="60" height="56" fill="#bfe3ef" /><path d="M30 0v56M0 28h60" /></g>,
+  bed: <g {...S}><path d="M2 0v60M112 28v32" strokeWidth="5" /><rect x="2" y="28" width="110" height="20" fill="#7fb7be" /><rect x="8" y="16" width="30" height="13" rx="5" fill="#fff" /></g>,
+  table: <g {...S}><rect width="100" height="9" fill="#c08a53" /><path d="M9 9v58M91 9v58" strokeWidth="5" /></g>,
+  chair: <g {...S}><path d="M3 0v70M31 38v32" strokeWidth="5" /><rect x="2" y="32" width="31" height="7" fill="#c08a53" /></g>,
+  lamp: <g {...S}><path d="M6 0h16l7 22H-1z" fill="#ffd166" /><path d="M14 22v30M5 54h18" strokeWidth="3" /></g>,
+  book: <g {...S}><rect width="30" height="7" fill="#d9694a" /><rect x="3" y="7" width="27" height="7" fill="#2f7f86" /></g>,
+  dog: <g {...S}><path d="M10 22v18M38 22v18" strokeWidth="5" /><rect x="5" y="10" width="38" height="17" rx="8" fill="#b98352" /><circle cx="46" cy="9" r="9" fill="#b98352" /><path d="M41 1l-3 11M5 14L-3 4" strokeWidth="4" /><path d="M48 8v1" strokeWidth="3" /></g>,
+  cat: <g {...S}><path d="M8 18v13M27 18v13" strokeWidth="4" /><rect x="4" y="10" width="28" height="13" rx="6" fill="#8f9aa3" /><path d="M27 1l3 5h6l3-5v13H27z" fill="#8f9aa3" /><path d="M4 14Q-7 10-3-2" fill="none" strokeWidth="3" /></g>,
+  fridge: <g {...S}><rect width="58" height="128" rx="5" fill="#eef3f4" /><path d="M0 44h58M48 16v16M48 56v26" /></g>,
+  bread: <g {...S}><path d="M0 19V9Q0 0 10 0h16q10 0 10 9v10z" fill="#d9a35f" /><path d="M11 5v6M18 5v6M25 5v6" /></g>,
+  apple: <g {...S}><circle cx="9" cy="11" r="8" fill="#cf3f36" /><path d="M9 3q1-5 5-5" fill="none" /></g>,
+  cup: <g {...S}><path d="M0 4h17v16H3z" fill="#fff" /><path d="M17 7q8 0 6 5t-7 4" fill="none" /></g>,
+  bag: <g {...S}><path d="M8 12q0-12 9-12t9 12" fill="none" /><path d="M0 12h34l-3 28H3z" fill="#7a5ba6" /></g>,
+  house: <g {...S}><rect x="8" y="42" width="80" height="60" fill="#f6e3b8" /><path d="M0 44L48 4l48 40z" fill="#c4523a" /><rect x="40" y="68" width="18" height="34" fill="#7a5436" /><rect x="16" y="56" width="16" height="16" fill="#bfe3ef" /><rect x="66" y="56" width="16" height="16" fill="#bfe3ef" /></g>,
+  shop: <g {...S}><rect x="2" y="24" width="92" height="73" fill="#fff" /><path d="M-2 26h100l-6-20H4z" fill="#2f7f86" /><text x="48" y="22" textAnchor="middle" fontSize="13" fontWeight="700" fill="#fff" stroke="none">SHOP</text><rect x="10" y="40" width="44" height="34" fill="#bfe3ef" /><rect x="64" y="46" width="20" height="51" fill="#7a5436" /></g>,
+  tree: <g {...S}><path d="M25 60v38" strokeWidth="8" /><circle cx="25" cy="36" r="29" fill="#5d9c59" /></g>,
+  car: <g {...S}><path d="M0 22h12L26 4h34l14 18h18v18H0z" fill="#cf3f36" /><path d="M30 9h12v12H21zM46 9h11l9 12H46z" fill="#bfe3ef" /><circle cx="20" cy="41" r="8" fill="#333" /><circle cx="72" cy="41" r="8" fill="#333" /></g>,
+  ball: <g {...S}><circle cx="10" cy="10" r="10" fill="#f2b134" /><path d="M0 10h20M10 0v20" /></g>,
+  sun: <g><circle cx="14" cy="14" r="14" fill="#f2b134" /></g>,
+};
+export const DRAWABLE = Object.keys(DRAW);
+
+export function Scene({ p }: { p: Picture }) {
+  return (
+    <svg className="scene" viewBox="0 0 340 255" role="img" aria-label={p.title}>
+      {p.bg === 'room'
+        ? <><rect width="340" height="255" fill="#fbf1dd" /><rect y="196" width="340" height="59" fill="#dcbf94" /></>
+        : <><rect width="340" height="255" fill="#d5edf5" /><rect y="180" width="340" height="75" fill="#a9cf9a" />{p.id === 'sokak' && <rect y="205" width="340" height="50" fill="#b9bfc2" />}</>}
+      {p.items.map(([k, x, y], i) => <g key={i} transform={`translate(${x} ${y})`}>{DRAW[k]}</g>)}
+    </svg>
+  );
+}

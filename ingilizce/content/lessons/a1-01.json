@@ -1,0 +1,104 @@
+{
+"id":"a1-01","level":"A1","title":"Merhaba! Ben …","topic":"Tanışma","goal":"Selamlaşmak, adını söylemek ve harflemek, “I am / you are” demek.","split":10,
+"words":[
+["hello","merhaba","he-LOU","Hello, I am Ali.","Merhaba, ben Ali."],
+["goodbye","hoşça kal","gud-BAY","Goodbye, Anna!","Hoşça kal, Anna!"],
+["please","lütfen","pliiz","Tea, please.","Çay, lütfen."],
+["thank you","teşekkür ederim","TENK yu (t: dil dişte)","Thank you, Sara.","Teşekkür ederim, Sara."],
+["yes","evet","yes","Yes, I am a student.","Evet, ben öğrenciyim."],
+["no","hayır","nou","No, thank you.","Hayır, teşekkür ederim."],
+["name","isim, ad","neym","My name is Ali.","Benim adım Ali."],
+["teacher","öğretmen","Tİİ-çır","She is a teacher.","O bir öğretmen."],
+["student","öğrenci","STYUU-dınt","I am a student.","Ben bir öğrenciyim."],
+["friend","arkadaş","frend","He is my friend.","O benim arkadaşım."],
+["happy","mutlu","HE-pi","We are happy.","Biz mutluyuz."],
+["tired","yorgun","TAY-ırd","They are tired.","Onlar yorgun."],
+["from","-den, -dan (nereli)","from","I am from Turkey.","Ben Türkiyeliyim."],
+["Turkey","Türkiye","TÖR-ki","Turkey is beautiful.","Türkiye güzeldir."],
+["nice","hoş, güzel","nays","Nice to meet you.","Tanıştığımıza memnun oldum."],
+["letter","harf; mektup","LE-tır","A is a letter.","A bir harftir."]
+],
+"grammar":{"blocks":[
+{"h":"İngiliz alfabesi","p":"26 harf vardır. Ç, Ğ, I (noktasız), Ö, Ş, Ü yoktur; Q, W ve X vardır. Harflerin adları Türkçeden farklıdır. Adını harflerken bu adları kullanırsın.","ex":[["A · B · C · D · E · F · G","ey · bi · si · di · i · ef · ci"],["H · I · J · K · L · M · N","eyç · ay · cey · key · el · em · en"],["O · P · Q · R · S · T · U","ou · pi · kyu · ar · es · ti · yu"],["V · W · X · Y · Z","vi · dabılyu · eks · vay · zed"]]},
+{"h":"Kişi zamirleri","p":"Kimden söz ettiğini bu kelimeler söyler. “I” (ben) her zaman büyük yazılır. Türkçedeki “o” İngilizcede üçe ayrılır: erkek için he, kadın için she, eşya ve hayvan için it.","ex":[["I / you","ben / sen, siz"],["he / she / it","o (erkek / kadın / eşya, hayvan)"],["we / they","biz / onlar"]]},
+{"h":"am, is, are","p":"Bu üç kelime Türkçedeki “-im, -sin, -dir” ekinin işini yapar. I ile am; he, she, it ile is; you, we, they ile are kullanılır. Konuşurken kısalır: I'm, you're, he's.","ex":[["I am a student. = I'm a student.","Ben öğrenciyim."],["She is happy. = She's happy.","O mutlu."],["They are tired. = They're tired.","Onlar yorgun."]]}],
+"compare":{"h":"Türkçeyle karşılaştır","p":"Türkçede “Mutluyum” tek kelimedir; ben demek gerekmez. İngilizcede kişi de, am/is/are da mutlaka söylenir. Sıra: kişi + am/is/are + geri kalan.","ex":[["I am happy.","Mutluyum. (“Happy” tek başına cümle olmaz.)"],["He is from Turkey.","O Türkiyeli. (“He from Turkey” yanlıştır.)"]]},
+"summary":["I am · he/she/it is · you/we/they are","“I” hep büyük yazılır.","Kişi zamiri atılmaz: “I am tired.”"]},
+"gram":[
+{"t":"choose","q":"I ___ a student.","o":["am","is","are"],"a":0,"tr":"Ben öğrenciyim.","w":"“I” ile her zaman “am” kullanılır."},
+{"t":"choose","q":"She ___ a teacher.","o":["am","is","are"],"a":1,"tr":"O bir öğretmen.","w":"“She” tek kişidir; “is” alır."},
+{"t":"choose","q":"“Ayşe” yerine hangi zamir gelir?","o":["he","she","it"],"a":1,"w":"Ayşe kadın adıdır; kadın için “she” denir."},
+{"t":"fill","q":"They ___ happy.","a":["are"],"tr":"Onlar mutlu.","w":"“They” çoğuldur; “are” alır."},
+{"t":"fill","q":"We ___ friends.","a":["are"],"tr":"Biz arkadaşız.","w":"“We” ile “are” kullanılır."},
+{"t":"fill","q":"He ___ from Turkey.","a":["is"],"tr":"O Türkiyeli.","w":"“He” tek kişidir; “is” alır."},
+{"t":"error","q":"You is my friend.","wrong":"is","fix":["are"],"tr":"Sen benim arkadaşımsın.","w":"“You” ile “is” değil “are” kullanılır."},
+{"t":"error","q":"I are tired.","wrong":"are","fix":["am"],"tr":"Yorgunum.","w":"“I” ile yalnızca “am” kullanılır."},
+{"t":"order","q":"Ben Türkiyeliyim.","a":["I am from Turkey."],"w":"Sıra: kişi + am + from + ülke."},
+{"t":"order","q":"O (kadın) benim arkadaşım.","a":["She is my friend."],"w":"Sıra: kişi + is + geri kalan."}
+],
+"skill":[
+{"t":"listen","say":"Hello! My name is Tom. I am a teacher.","q":"Tom ne iş yapıyor?","o":["Öğrenci","Öğretmen","Doktor"],"a":1,"w":"“I am a teacher” = Ben öğretmenim."},
+{"t":"listen","say":"Hi, I'm Sara. I'm from Turkey.","q":"Sara nereli?","o":["Türkiyeli","İngiliz","Alman"],"a":0,"w":"“I'm from Turkey” = Türkiyeliyim."},
+{"t":"listen","say":"My name is Ben. B, E, N.","q":"Hangi isim harflendi?","o":["Pen","Ben","Dan"],"a":1,"w":"Harfler: B (bi), E (i), N (en) = Ben."},
+{"t":"dict","a":["I am happy."],"tr":"Mutluyum."},
+{"t":"dict","a":["She is a student."],"tr":"O bir öğrenci."},
+{"t":"dict","a":["We are from Turkey."],"tr":"Biz Türkiyeliyiz."},
+{"t":"read","text":"Hello! My name is Emma. I am a student. I am from London. This is Jack. He is my friend. He is a teacher. We are happy.","q":"Emma ne iş yapıyor?","o":["Öğretmen","Öğrenci","Belli değil"],"a":1,"w":"Metinde Emma “I am a student” diyor."},
+{"t":"read","text":"Hello! My name is Emma. I am a student. I am from London. This is Jack. He is my friend. He is a teacher. We are happy.","q":"Jack kim?","o":["Emma'nın arkadaşı","Emma'nın öğrencisi","Emma'nın kardeşi"],"a":0,"w":"“He is my friend” = O benim arkadaşım."},
+{"t":"dialog","lines":[["Anna","Hello! I am Anna."],["Sen","___"]],"o":["Goodbye, Anna.","Hello, Anna. I am Can.","No, thank you."],"a":1,"w":"Biri kendini tanıtınca selam verip kendi adını söylersin."},
+{"t":"dialog","lines":[["Tom","Nice to meet you."],["Sen","___"]],"o":["Nice to meet you, too.","I am tired.","Yes, please."],"a":0,"w":"“too” burada “ben de” demektir: Ben de memnun oldum."},
+{"t":"order","q":"Benim adım Ali.","a":["My name is Ali."],"w":"“Benim adım” = my name; ardından “is” gelir."},
+{"t":"order","q":"Tanıştığımıza memnun oldum.","a":["Nice to meet you."],"w":"Bu bir kalıptır; olduğu gibi ezberle."},
+{"t":"tr","q":"Ben öğretmenim.","a":["I am a teacher."],"w":"Mesleklerden önce “a” gelir: a teacher."},
+{"t":"tr","q":"Onlar yorgun.","a":["They are tired."],"w":"onlar = they; “they” ile “are” kullanılır."}
+],
+"mini":[
+{"t":"choose","q":"We ___ students.","o":["am","is","are"],"a":2,"tr":"Biz öğrenciyiz.","w":"“We” ile “are” kullanılır."},
+{"t":"choose","q":"“My cat” yerine hangi zamir gelir? (cat: kedi)","o":["he","it","they"],"a":1,"w":"Hayvan ve eşya için genelde “it” denir."},
+{"t":"fill","q":"You ___ my teacher.","a":["are"],"tr":"Sen benim öğretmenimsin.","w":"“You” her zaman “are” alır."},
+{"t":"fill","q":"She ___ tired.","a":["is"],"tr":"O yorgun.","w":"“She” ile “is” kullanılır."},
+{"t":"error","q":"He are a student.","wrong":"are","fix":["is"],"tr":"O bir öğrenci.","w":"“He” tek kişidir; “is” alır."},
+{"t":"tr","q":"Biz mutluyuz.","a":["We are happy."],"w":"biz = we; “we” ile “are” kullanılır."},
+{"t":"tr","q":"Ben Türkiyeliyim.","a":["I am from Turkey.","I am Turkish."],"w":"Nereli olduğunu “from” ile söylersin."},
+{"t":"listen","say":"They are teachers.","q":"Ne duydun?","o":["Onlar öğretmen.","O öğretmen.","Biz öğretmeniz."],"a":0,"w":"“They” = onlar."},
+{"t":"dialog","lines":[["Garson","Tea?"],["Sen","___"]],"o":["Yes, please.","Nice to meet you.","I am from Turkey."],"a":0,"w":"Teklifi kabul ederken “Yes, please” denir."},
+{"t":"dict","a":["He is my friend."],"tr":"O benim arkadaşım."}
+],
+"own":[
+{"prompt":"Kendini iki bilgiyle tanıt: adın ve nereli olduğun.","hint":"I am … / I am from …","must":"\\b(i am|my name is)\\b","mustNote":"Cümlende “I am” veya “My name is” olsun.","samples":["I am Elif. I am from Turkey.","My name is Murat. I'm from Turkey."]},
+{"prompt":"Bir arkadaşını anlat: adı ve mesleği ya da nasıl hissettiği.","hint":"He is … / She is …","must":"\\b(he|she|is)\\b","mustNote":"Erkek için “He is”, kadın için “She is” kullan.","samples":["Can is my friend. He is a teacher.","She is my friend. She is happy."]}
+],
+"exam":{
+"gramer":[
+{"t":"choose","q":"It ___ a letter.","o":["am","is","are"],"a":1,"tr":"O bir harf.","w":"“It” ile “is” kullanılır."},
+{"t":"choose","q":"___ am from Turkey.","o":["He","I","They"],"a":1,"tr":"Ben Türkiyeliyim.","w":"“am” yalnızca “I” ile kullanılır."},
+{"t":"choose","q":"“Ali and Ayşe” yerine hangi zamir gelir?","o":["she","we","they"],"a":2,"w":"İki kişi, sen yoksun: onlar = they."},
+{"t":"choose","q":"“Mehmet” yerine hangi zamir gelir?","o":["he","she","it"],"a":0,"w":"Erkek için “he” denir."},
+{"t":"fill","q":"I ___ happy.","a":["am"],"tr":"Mutluyum.","w":"“I” ile “am” kullanılır."},
+{"t":"fill","q":"You ___ a student.","a":["are"],"tr":"Sen bir öğrencisin.","w":"“You” tek kişi de olsa “are” alır."},
+{"t":"error","q":"They is my friends.","wrong":"is","fix":["are"],"tr":"Onlar benim arkadaşlarım.","w":"“They” ile “are” kullanılır."},
+{"t":"error","q":"She am a teacher.","wrong":"am","fix":["is"],"tr":"O bir öğretmen.","w":"“am” yalnızca “I” ile kullanılır."}
+],
+"dinleme":[
+{"t":"listen","say":"Hello. I am Lisa. I am a student.","q":"Lisa kim?","o":["Bir öğretmen","Bir öğrenci","Bir garson"],"a":1,"w":"“I am a student” = Öğrenciyim."},
+{"t":"listen","say":"He is tired.","q":"Ne duydun?","o":["O (erkek) yorgun.","O (kadın) yorgun.","O (erkek) mutlu."],"a":0,"w":"he = o (erkek), tired = yorgun."},
+{"t":"listen","say":"My name is Kate. K, A, T, E.","q":"İsmin ilk harfi hangisi?","o":["C","Q","K"],"a":2,"w":"K harfinin adı “key” diye okunur."},
+{"t":"dict","a":["They are happy."],"tr":"Onlar mutlu."},
+{"t":"dict","a":["My name is Tom."],"tr":"Benim adım Tom."}
+],
+"okuma":[
+{"t":"read","text":"Hi! I am Marco. I am from Italy. I am a teacher. Deniz is my friend. She is from Turkey. She is a student.","q":"Marco nereli?","o":["Türkiyeli","İtalyan","İngiliz"],"a":1,"w":"“I am from Italy” = İtalya'danım."},
+{"t":"read","text":"Hi! I am Marco. I am from Italy. I am a teacher. Deniz is my friend. She is from Turkey. She is a student.","q":"Deniz için hangisi doğru?","o":["Öğretmendir.","Kadındır ve öğrencidir.","İtalyandır."],"a":1,"w":"“She” kadın olduğunu, “a student” öğrenci olduğunu söyler."},
+{"t":"read","text":"Goodbye, Sam! Thank you. You are a nice friend. I am tired, but I am happy. (but: ama)","q":"Yazan kişi nasıl hissediyor?","o":["Yorgun ama mutlu","Mutlu ama aç","Yalnızca yorgun"],"a":0,"w":"tired = yorgun, happy = mutlu."},
+{"t":"read","text":"Goodbye, Sam! Thank you. You are a nice friend. I am tired, but I am happy. (but: ama)","q":"Yazan kişi ne yapıyor?","o":["Tanışıyor","Vedalaşıyor","Çay istiyor"],"a":1,"w":"“Goodbye” ayrılırken söylenir."}
+],
+"yazma":[
+{"t":"tr","q":"O (erkek) bir öğrenci.","a":["He is a student."],"w":"erkek için he + is; meslekten önce “a”."},
+{"t":"tr","q":"Biz arkadaşız.","a":["We are friends."],"w":"“We” çoğuldur: are + friends."},
+{"t":"tr","q":"Yorgunum.","a":["I am tired."],"w":"Türkçede “ben” gizlidir; İngilizcede “I am” yazılır."},
+{"t":"order","q":"Onlar Türkiyeli.","a":["They are from Turkey."],"w":"Sıra: they + are + from + ülke."},
+{"t":"order","q":"Sen iyi bir arkadaşsın. (nice)","a":["You are a nice friend."],"w":"Sıfat isimden önce gelir: a nice friend."}
+]},
+"journal":{"topic":"Kendini tanıt","starters":["My name is …","I am from …","I am …"],"samples":["My name is Ayşe.","I am from Turkey.","I am a student and I am happy."]},
+"shadow":[["Hello, my name is Tom.","Merhaba, benim adım Tom."],["Nice to meet you.","Tanıştığımıza memnun oldum."],["I'm from Turkey.","Ben Türkiyeliyim."],["She's my friend.","O benim arkadaşım."],["We're students.","Biz öğrenciyiz."],["Thank you. Goodbye!","Teşekkürler. Hoşça kal!"]]
+}
