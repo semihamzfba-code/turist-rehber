@@ -5,7 +5,7 @@ type Raw = any;
 export function buildContent(raw: { program: ProgramDay[]; units: Raw[]; roles: Raw[]; pictures: Picture[]; placement: Raw[] }): Content {
   const units: Record<string, Unit> = {};
   for (const u of raw.units) {
-    const tag = (qs: Raw[], g: string): Question[] => qs.map((q, i) => ({ ...q, id: `${u.id}:${g}:${i}`, unit: u.id }));
+    const tag = (qs: Raw[], g: string): Question[] => qs.map((q, i) => ({ ...q, ...(typeof q.text === 'string' && q.text[0] === '@' ? { text: u.texts?.[q.text.slice(1)] ?? '' } : {}), id: `${u.id}:${g}:${i}`, unit: u.id }));
     units[u.id] = {
       ...u, gram: tag(u.gram, 'gram'), skill: tag(u.skill, 'skill'), mini: tag(u.mini, 'mini'),
       exam: Object.fromEntries(Object.entries(u.exam).map(([s, qs]) => [s, tag(qs as Raw[], `x-${s}`)])) as Unit['exam'],

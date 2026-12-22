@@ -20,7 +20,7 @@ export const dueWords = (s: State, date: string) =>
 /** Tekrar birikince günlük yeni kelime hakkı azalır. */
 export function wordAllowance(s: State, date: string): number {
   const due = dueWords(s, date).length;
-  const cap = due > 40 ? 5 : due > 20 ? 10 : DAILY_WORDS;
+  const cap = due > 100 ? 5 : due > 70 ? 10 : DAILY_WORDS;
   return Math.max(0, cap - (s.log[date]?.words ?? 0));
 }
 

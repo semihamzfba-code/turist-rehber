@@ -11,7 +11,7 @@ export function normalize(s: string): string {
     .replace(/\bcan't\b|\bcannot\b/g, 'can not').replace(/\bwon't\b/g, 'will not')
     .replace(/\b(\w+)n't\b/g, '$1 not')
     .replace(/\b(\w+)'m\b/g, '$1 am').replace(/\b(\w+)'re\b/g, '$1 are')
-    .replace(/\b(\w+)'ll\b/g, '$1 will').replace(/\b(\w+)'ve\b/g, '$1 have')
+    .replace(/\b(i|you|he|she|it|we|they|who|what)'d\b/g, '$1 would').replace(/\b(\w+)'ll\b/g, '$1 will').replace(/\b(\w+)'ve\b/g, '$1 have')
     .replace(/\b(he|she|it)'s got\b/g, '$1 has got')
     .replace(/\b(he|she|it|that|there|here|what|where|who|how|this|when)'s\b/g, '$1 is');
   return x.split(' ').map((w) => (/^\d{1,3}$/.test(w) && +w <= 100 ? numWord(+w) : VARIANTS[w] ?? w)).join(' ');

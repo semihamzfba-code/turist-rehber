@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { check, matchOption, normalize } from '../src/lib/check.ts';
 import { addWord, dueWords, emptyState, INTERVALS, parseBackup, recordAnswer, streak, week, wordAllowance } from '../src/lib/progress.ts';
 import { advance, answerInSession, finishLesson, isExamSlot, programDone, skipToMini, startLesson, startShort } from '../src/lib/plan.ts';
-import { finishExam, makeExam, SECTIONS } from '../src/lib/exam.ts';
+import { doneLevels, finishExam, makeDayExam, makeExam, makeLevelExam, SECTIONS } from '../src/lib/exam.ts';
 import { addDays, weekStart } from '../src/lib/util.ts';
 import type { Question, State } from '../src/lib/types.ts';
 // @ts-ignore düz JS yardımcı
@@ -21,6 +21,11 @@ test('kısaltma, büyük harf, noktalama ve Türkçe klavye farkları doğru say
   assert.ok(check("I'm 25 years old", ['I am twenty-five years old.']).ok);
   assert.ok(!check('I is happy', ['I am happy.']).ok);
   assert.ok(!check('', ['I am happy.']).ok);
+  assert.ok(check("I'd like a coffee", ['I would like a coffee.']).ok);
+  assert.ok(check("he won't come", ['He will not come.']).ok);
+  assert.ok(check("they didn't go", ['They did not go.']).ok);
+  assert.ok(check("I'm not going to drive", ['I am not going to drive.']).ok);
+  assert.ok(!check('They went not', ['They did not go.']).ok);
   assert.notEqual(normalize("Ali's house"), normalize('Ali is house'));
   assert.equal(check('i am happy', ['I am happy.']).notes.length, 3);
   assert.equal(check('I am happy.', ['I am happy.']).notes.length, 0);
@@ -63,8 +68,10 @@ test('hata defteri: farklı 3 günde doğru bilinince çıkar', () => {
 test('günde en çok 20 yeni kelime; tekrar birikirse azalır', () => {
   const s = emptyState();
   assert.equal(wordAllowance(s, D), 20);
-  for (let i = 0; i < 25; i++) s.words['k' + i] = { stage: 0, due: D, added: '2026-01-01', right: 0, wrong: 0 };
+  for (let i = 0; i < 71; i++) s.words['k' + i] = { stage: 0, due: D, added: '2026-01-01', right: 0, wrong: 0 };
   assert.equal(wordAllowance(s, D), 10);
+  for (let i = 0; i < 30; i++) s.words['m' + i] = { stage: 0, due: D, added: '2026-01-01', right: 0, wrong: 0 };
+  assert.equal(wordAllowance(s, D), 5);
 });
 
 function doLesson(s: State, date: string, ok: () => boolean) {
@@ -75,7 +82,7 @@ function doLesson(s: State, date: string, ok: () => boolean) {
     const st = ses.steps[ses.i];
     if (st.k === 'word') addWord(s, st.en, date);
     if (st.k === 'q') { const r = st.rep || ok(); recordAnswer(s, st.q, r, date); answerInSession(ses, r); }
-    ses.elapsed += 30;
+    ses.elapsed += 18; // adım başına ortalama süre
     advance(ses);
   }
   assert.equal(new Set(ses.steps.map((x) => x.ph)).has(3), true);
@@ -83,15 +90,28 @@ function doLesson(s: State, date: string, ok: () => boolean) {
   return ses;
 }
 
-test('6 günlük program: 15 ders + 3 deneme, sınavlar tekrarsız ve oranlı', () => {
+test('26 günlük program: 65 ders, 11 deneme, 2 seviye sonu sınavı; sınavlar tekrarsız ve oranlı', () => {
   const s = emptyState();
-  let lessons = 0, exams = 0, date = D;
+  let lessons = 0, exams = 0, levels = 0, date = D;
   const used = new Set<string>();
   while (!programDone(c, s)) {
     if (isExamSlot(c, s)) {
       const errs = new Set(Object.keys(s.errors));
       const day = s.day;
-      const e = makeExam(c, s, false, rng);
+      const e = makeDayExam(c, s, rng);
+      if (e.level) {
+        assert.equal(e.items.length, 30); assert.equal(e.remain, 1800);
+        for (const sct of SECTIONS) assert.equal(e.items.filter((x) => x.s === sct).length, 6);
+        const all = c.program.map((p) => p.unit).filter((u) => c.units[u].level === e.level);
+        for (const u of all) assert.ok(e.items.filter((x) => x.q.unit === u).length >= 1, `${e.level} sınavında konu yok: ${u}`);
+        for (const x of e.items) { assert.ok(all.includes(x.q.unit!)); assert.ok(!used.has(x.q.id), 'tekrar: ' + x.q.id); used.add(x.q.id); }
+        e.answers = e.items.map(() => ({ ok: true, given: 'x' }));
+        const r = finishExam(c, s, date);
+        assert.equal(r.score, 100); assert.equal(r.level, e.level);
+        levels++;
+        if (s.slot === 0) date = addDays(date, 1);
+        continue;
+      }
       assert.equal(e.items.length, 20); assert.equal(e.remain, 1200);
       for (const sct of SECTIONS) assert.equal(e.items.filter((x) => x.s === sct).length, 4);
       assert.equal(new Set(e.items.map((x) => x.q.id)).size, 20);
@@ -109,13 +129,22 @@ test('6 günlük program: 15 ders + 3 deneme, sınavlar tekrarsız ve oranlı', 
     } else { doLesson(s, date, () => rng() > 0.2); lessons++; }
     if (s.slot === 0) date = addDays(date, 1);
   }
-  assert.deepEqual([lessons, exams], [15, 3]);
+  assert.deepEqual([lessons, exams, levels], [65, 11, 2]);
+  assert.deepEqual(doneLevels(c, s), ['A1', 'A2']);
+  const learned = Object.keys(s.words).length;
+  assert.equal(learned + s.waiting.length, Object.values(c.units).reduce((n, u) => n + u.words.length, 0));
+  assert.ok(s.waiting.length < 40, `bekleyen kelime ${s.waiting.length}`);
   for (const [d, l] of Object.entries(s.log)) assert.ok(l.words <= 20, d);
-  assert.ok(streak(s, addDays(date, -1)) >= 6);
-  assert.equal(week(s, D).lessons, 18);
+  assert.ok(streak(s, addDays(date, -1)) >= 26);
+  assert.equal(week(s, D).lessons, 21);
   const short = startShort(c, s, date, rng);
   assert.ok(short.steps.length > 10);
   assert.ok(makeExam(c, s, true, rng).items.length === 20);
+  // Seviye sınavı yeniden çözülebilir; program sırası değişmez
+  const again = makeLevelExam(c, s, 'A1', true, rng);
+  assert.equal(again.items.length, 30);
+  again.answers = again.items.map(() => ({ ok: true, given: '' }));
+  const day = s.day; finishExam(c, s, date); assert.equal(s.day, day);
 });
 
 test('kaçan gün programı kaydırır, birikme olmaz', () => {
@@ -134,6 +163,9 @@ test('mini test %80 altındaysa yanlışlar tekrar gelir; mini teste geç cümle
   skipToMini(ses);
   assert.equal(ses.steps[ses.i].k, 'own');
   while (ses.steps[ses.i].ph !== 3) advance(ses);
+  answerInSession(ses, true);
+  assert.equal(ses.answered, ses.i);
+  ses.miniAsked = ses.miniRight = 0;
   const from = ses.i, mini = ses.steps.length - from;
   for (let i = 0; i < mini; i++) { answerInSession(ses, i > 2); advance(ses); }
   assert.equal(ses.steps.length - from, mini + 3);

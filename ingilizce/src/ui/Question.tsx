@@ -16,7 +16,7 @@ export function answerText(q: Question): string {
   }
 }
 const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
-const fillIn = (s: string, a: string) => { const t = a === '—' ? s.replace('___ ', '') : s.replace('___', a); return cap(t.replace(/\s*\((üstünde|altında|içinde|yakında|uzakta)\)/, '')); };
+const fillIn = (s: string, a: string) => { const t = a === '—' ? s.replace('___ ', '') : s.replace('___', a); return cap(t.replace(/ '(ll|m|re|s)\b/g, "'$1").replace(/\s*\((üstünde|altında|içinde|yakında|uzakta)\)/, '')); };
 
 const TITLES: Record<Question['t'], string> = {
   fill: 'Boşluğu doldur', spell: 'İngilizcesini yaz', choose: 'Doğru olanı seç', order: 'Kelimeleri sıraya koy', tr: 'İngilizceye çevir',
@@ -98,7 +98,7 @@ function Order({ q, exam, done, submit }: P<'order'>) {
   const chips = useMemo(() => {
     const ws = q.a[0].replace(/[.?!]$/, '').replace(/,/g, '').split(' ');
     // İlk kelimeyi ele vermemek için büyük harf yalnızca özel adlarda ve I'da kalır.
-    if (!/^(I|I'm|Ali.*|Turkey)$/.test(ws[0])) ws[0] = ws[0].toLowerCase();
+    if (!/^(I|I'm|I'd|Ali.*|Turkey|Monday|English)$/.test(ws[0])) ws[0] = ws[0].toLowerCase();
     let s = shuffle(ws);
     for (let i = 0; i < 5 && s.join() === ws.join(); i++) s = shuffle(ws);
     return s;

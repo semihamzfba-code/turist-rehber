@@ -43,7 +43,7 @@ export function LessonScreen() {
   };
   const next = () => { update((st) => advance(st.session!)); window.scrollTo(0, 0); if (state.session!.i >= state.session!.steps.length) finish(); };
 
-  useEffect(() => { if (!ses && !result) go(''); else if (ses && ses.i >= ses.steps.length) finish(); }, []);
+  useEffect(() => { if (ses && ses.answered === ses.i) update((st) => advance(st.session!)); if (!ses && !result) go(''); else if (ses && ses.i >= ses.steps.length) finish(); }, []);
   if (result) return <Summary ses={result} />;
   if (!ses || ses.i >= ses.steps.length) return null;
 

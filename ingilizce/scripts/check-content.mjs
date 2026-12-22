@@ -53,6 +53,12 @@ for (const u of Object.values(c.units)) {
   for (const [k, n] of Object.entries(min)) if (u.exam[k].length < n) bad(u.id, `sınav havuzu küçük: ${k}`);
 }
 for (const q of c.placement) question(q);
+for (const u of Object.values(c.units)) for (const [k, t] of Object.entries(u.texts ?? {})) if (!t || ![...u.skill, ...u.exam.okuma].some((q) => q.text === t)) bad(u.id, `metin boş ya da kullanılmıyor: ${k}`);
+c.program.forEach((p, i) => { if (p.day !== i + 1 || (p.kind === 'sinav') !== (i % 2 === 1)) bad(`gün ${p.day}`, 'gün sırası ya da türü yanlış'); });
+const levels = [...new Set(c.program.map((p) => c.units[p.unit]?.level))];
+for (const l of levels) { const last = c.program.filter((p) => c.units[p.unit]?.level === l).at(-1); if (!last.levelExam || last.kind !== 'sinav') bad(l, 'seviye sonu sınavı yok'); }
+if (Object.keys(c.units).length !== c.program.length) bad('program', 'programda olmayan konu var');
+for (const q of c.placement) if (levels.includes(q.level) && c.units[c.program[q.day - 1]?.unit]?.level !== q.level) bad(q.id, 'gün etiketi seviyeye uymuyor');
 for (const p of c.program) {
   if (!c.units[p.unit]) bad(`gün ${p.day}`, 'konu yok');
   if (p.kind === 'normal' && !(c.roles.some((r) => r.id === p.role) && c.pictures.some((x) => x.id === p.picture))) bad(`gün ${p.day}`, 'rol ya da resim yok');
