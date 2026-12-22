@@ -29,6 +29,7 @@ function question(q) {
   if (q.t === 'choose' && (q.q.match(/___/g) ?? []).length > 1) bad(id, 'birden çok boşluk');
   if (q.t === 'dialog' && q.lines.filter((l) => l[1].includes('___')).length !== 1) bad(id, 'diyalogda tek boşluk olmalı');
   if (['tr', 'order', 'dict'].includes(q.t)) for (const a of q.a) if (!/^[A-Z].*[.?!]$/.test(a)) bad(id, `cümle biçimi: ${a}`);
+  if (q.t === 'order') for (const a of q.a) if (/[.;:!?] /.test(a)) bad(id, `sıralama sorusunda ara noktalama kelime kutusuna yapışır: ${a}`);
   if (q.t === 'order') for (const a of q.a) if (tokens(a).slice().sort().join() !== tokens(q.a[0]).slice().sort().join()) bad(id, `aynı kelimelerle kurulamıyor: ${a}`);
   if (q.t === 'error') {
     const ws = q.q.split(' ').map((w) => w.replace(/[.,?!]/g, ''));

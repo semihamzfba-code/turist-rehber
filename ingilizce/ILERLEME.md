@@ -24,6 +24,13 @@
 - Konuşma tanıma çoğu tarayıcıda internet ister; yoksa yazarak cevap verilir.
 - Ses kalitesi telefondaki İngilizce sese bağlıdır. Ses, mikrofon ve konuşma tanıma gerçek telefonda henüz denenmedi.
 
-## Yazı kontrolü (22 Aralık 2026, birleştirme onayı bekleniyor)
+## Yazı kontrolü (22 Aralık 2026, PR #31, yayında)
 - Kural yazarken görülmemiş cümlelerle üç ayrı ölçüm yapıldı (düzeltmelerden önceki ilk sonuçlar): 204 doğru cümlede yanlış alarm 0; 202 yanlış cümlenin 177'si kesin yakalandı, 16'sına "emin değilim", 9'una hatalı "doğru" dendi.
 - Bilinen sınırlar: anlam hataları ("I am going to school with my foot"), his/her karışıklığı ve doğal olmayan ama kurallı cümleler yakalanmaz. B1–B2 yapılarında (that'siz ilgi cümlesi, if 3 gibi) çoğunlukla "emin değilim" denir; 3. aşamada genişletilmeli.
+
+## 3. aşama: B1 ve B2 (22 Aralık 2026, birleştirme onayı bekleniyor)
+- Program 40 güne çıktı: 100 ders, 16 deneme, 4 seviye sonu sınavı, 560 kelime, 2154 yazılmış soru, 13 rol, 21 resim.
+- 26 günü bitirmiş kayıt 27. günden sürer; kayıt biçimi değişmedi.
+- 40 günlük simülasyon: 549 kelime öğretiliyor, 11 kelime sırada kalıyor; günde en çok 20 yeni kelime sınırı aşılmıyor.
+- Yazı kontrolünün yeni gramerdeki ilk ölçümleri (ayar yapılmadan önce görülmemiş cümleler): 114 doğru cümlede yanlış alarm 0; 110 yanlış cümlenin 82'si yakalandı, 8'ine "emin değilim", 20'sine hatalı "doğru" dendi. Sonra kesin olanlar kurala bağlandı, kalanlar `tests/data/kacan.txt` içinde.
+- Bilinen sınırlar: "I had cut my hair" (kestirdim) ve "My car is repairing now" gibi dil bilgisi doğru, anlamı yanlış cümleler yakalanmaz.

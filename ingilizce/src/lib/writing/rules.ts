@@ -1,5 +1,6 @@
 /** Kesin hata kuralları. İlke: kural yalnızca hatadan emin olduğumuz yerde çalışır, şüphede susar. */
 import { BASE, COMPARATIVES, COMPARE, DAYS, FALSE_FORMS, ing, known, MID_ADV, MONTHS, NAMES, NATIONS, PART, PAST, PERSON, PLACES, plural, SING, SUPERLATIVES, tagsOf, third, type Tag } from './lexicon.ts';
+import { laterRules } from './rules-b.ts';
 import { NO_APOS, lower, render, type Edit, type Sent, type Tok } from './tokens.ts';
 
 export interface Hit extends Edit { rule: string; alts: string[]; why: string; wrong?: string }
@@ -16,6 +17,7 @@ const POSSESSIVE: Record<string, string> = { i: 'my', he: 'his', she: 'her', we:
 const OBJECT: Record<string, string> = { i: 'me', he: 'him', she: 'her', we: 'us', they: 'them' };
 const SUBJECT: Record<string, string> = { me: 'I', him: 'he', us: 'we', them: 'they' };
 const GIVE = set('give show send buy bring teach lend');
+const PRONS = set('i you he she we they not');
 const TO_VERB = set('want need hope decide plan promise');
 const SAME_PAST = set('put cut read let hit cost set shut hurt');
 const UNCOUNT_A = set('advice information homework furniture luggage baggage money bread weather news music traffic butter rice cheese milk housework equipment');
@@ -25,7 +27,7 @@ const PLACE_PR = set('in on under at near behind');
 
 /** Ünlü sesle mi başlıyor? Yazılışa değil sese bakılır. */
 export function vowelSound(w: string): boolean {
-  if (/^(hour|honest|honou?r|heir)/.test(w)) return true;
+  if (/^(x-|hour|honest|honou?r|heir)/.test(w)) return true;
   if (/^(uni(?!n|m)|us(e|u|a)|ut(e|i)|uk|eu|ewe|one|once|ur(i|a)n)/.test(w)) return false;
   return /^[aeiou]/.test(w);
 }
@@ -63,6 +65,8 @@ export function findErrors(s: Sent): { hits: Hit[]; doubts: Doubt[] } {
     const f = FALSE_FORMS.get(x.t);
     if (f) put('yazim', i, i, [[f[0]]], f[1]);
   });
+
+  laterRules({ tk, t, is, only, base, same, asks: s.asks, put });
 
   // ——— özne bulma ———
   const npAt = (i: number): Subj | undefined => {
@@ -245,6 +249,7 @@ export function findErrors(s: Sent): { hits: Hit[]; doubts: Doubt[] } {
 
   function pastCheck(u: Subj, k: number, at: number, lead: string[]) {
     const when = tk.findIndex((x, i) => x.t === 'yesterday' || (x.t === 'last' && TIME_LAST.has(t(i + 1)) && t(i - 1) !== 'the') || x.t === 'ago');
+    if (tk.some((x) => x.t === 'since')) return;
     if (when < 0 || tk.some((x, i) => i !== k && (isBe(i) || is(i, 'M', 'X') || (is(i, 'V', 'VD', 'VZ') && !noun(i) && !is(i, 'PR', 'A') && t(i - 1) !== 'to') || (x.tags.has('C') && !['and', 'but', 'so', 'before', 'after', 'since', 'than'].includes(x.t))))) return;
     const v = base(k);
     if ((is(k, 'V') || is(k, 'VZ')) && !is(k, 'VD') && (u.pron || !noun(k)) && PAST.has(v)) put('gecmis', at, k, [[...lead, PAST.get(v)!]], `“${t(when)}${t(when) === 'last' ? ' ' + t(when + 1) : ''}” geçmişi anlatır; fiil geçmiş zamanda olmalı: ${PAST.get(v)}.`);
@@ -314,7 +319,7 @@ export function findErrors(s: Sent): { hits: Hit[]; doubts: Doubt[] } {
       if (is(i + 1, 'NUM') && !['hundred', 'thousand', 'million', 'half', 'quarter', 'one'].includes(nx) && (only(i + 2, 'N', 'V') || only(i + 2, 'NS', 'V', 'VZ')) && !noun(i + 3)) { put('a-cogul', i, i + 1, [[same(i + 1)]], 'Sayıdan önce a/an gelmez.'); continue; }
       if (is(i + 1, 'N', 'A', 'NS', 'U') && !['a.m', 'p.m'].includes(nx)) {
         const j = is(i + 1, 'A') && !(noun(i + 1) && !noun(i + 2)) ? i + 2 : i + 1;
-        if (only(j, 'NS', 'V', 'VZ') && !['few', 'couple', 'lot', 'number'].includes(nx) && !noun(j + 1)) { const one = SING.get(t(j)) ?? t(j); const keep = raw(i + 1, j - 1); put('a-cogul', i, j, [...(one !== t(j) ? [[vowelSound(keep[0] ?? one) ? 'an' : 'a', ...keep, one]] : []), [...keep, same(j)]], '“a / an” yalnızca tekil isimle kullanılır; çoğul isimle kullanılmaz.'); continue; }
+        if (only(j, 'NS', 'V', 'VZ') && !is(j + 1, 'POSS') && !['few', 'couple', 'lot', 'number'].includes(nx) && !noun(j + 1)) { const one = SING.get(t(j)) ?? t(j); const keep = raw(i + 1, j - 1); put('a-cogul', i, j, [...(one !== t(j) ? [[vowelSound(keep[0] ?? one) ? 'an' : 'a', ...keep, one]] : []), [...keep, same(j)]], '“a / an” yalnızca tekil isimle kullanılır; çoğul isimle kullanılmaz.'); continue; }
         if (UNCOUNT_A.has(t(j)) && !['little', 'bit', 'few'].includes(nx) && !noun(j + 1) && !tagsOf(t(j)).has('N')) { put('a-sayilmaz', i, j, [raw(i + 1, j), ...(tk.some((y) => y.t === 'not') ? [] : [['some', ...raw(i + 1, j)]])], `“${t(j)}” sayılmaz; önüne a/an gelmez.`); continue; }
         const want = vowelSound(nx) ? 'an' : 'a';
         if (want !== w && /^[a-z]/.test(nx)) { put('a-an', i, i + 1, [[want, same(i + 1)]], want === 'an' ? `“${nx}” ünlü sesle başlar; önüne “an” gelir.` : `“${nx}” ünsüz sesle başlar; önüne “a” gelir.`); continue; }
@@ -364,8 +369,9 @@ export function findErrors(s: Sent): { hits: Hit[]; doubts: Doubt[] } {
       while (MID_ADV.has(t(v))) v++;
       const why = `“${w}” kelimesinden sonra fiil yalın gelir`;
       if (t(v) === 'to' && is(v + 1, 'V')) { put('modal', v, v + 1, [[same(v + 1)]], why + '; “to” gelmez.'); continue; }
-      if (t(v) === 'be' && only(v + 1, 'V')) { put('modal', v, v + 1, [[same(v + 1)]], why + '; araya “be” girmez.'); continue; }
+      if (t(v) === 'be' && only(v + 1, 'V')) { put('modal', v, v + 1, PRONS.has(t(i - 1)) || !PART.has(t(v + 1)) ? [[same(v + 1)]] : [['be', PART.get(t(v + 1))!], [same(v + 1)]], why + '; araya “be” girmez.'); continue; }
       if (isBe(v)) { put('modal', v, v, [['be']], why + ': be.'); continue; }
+      if (t(i) === 'must' && only(v, 'VD', 'VN') && !is(v + 1, 'D', 'O') && PART.get(base(v)) === t(v)) { put('modal', v, v, [['be', same(v)], [base(v)]], 'Edilgen cümlede “must” sonrasında be + 3. hâl gelir.'); continue; }
       if ((is(v, 'VZ', 'VD') || only(v, 'VG', 'U', 'N', 'A')) && !is(v, 'V') && v < n) { put('modal', v, v, [[base(v)]], why + `: ${base(v)}.`); continue; }
       if (is(v, 'A') && !is(v, 'V', 'ADV', 'VN') && !noun(v) && closes(v) && v < n) { put('modal', v, v, [['be', same(v)]], 'Sıfattan önce “be” gerekir.'); continue; }
     }
@@ -378,7 +384,7 @@ export function findErrors(s: Sent): { hits: Hit[]; doubts: Doubt[] } {
     // want go → want to go
     if ((TO_VERB.has(base(i)) || (['like', 'love'].includes(w) && t(i - 1) === 'would')) && verbHere && t(i - 1) !== 'to' && only(i + 1, 'V') && !(w === 'need' && t(i - 1) === 'not')) { put('to-eksik', i, i + 1, [[w, 'to', nx]], `“${w}” ile ikinci fiil arasına “to” gelir.`); continue; }
     if (['like', 'love', 'hate'].includes(base(i)) && verbHere && t(i - 1) !== 'would' && only(i + 1, 'V')) { put('to-eksik', i, i + 1, [[w, ing(nx)], [w, 'to', nx]], `“${w}” kelimesinden sonra fiil -ing alır: ${ing(nx)}.`); continue; }
-    if (base(i) === 'enjoy' && nx === 'to' && is(i + 2, 'V')) { put('to-ing', i, i + 2, [[w, ing(t(i + 2))]], '“enjoy” kelimesinden sonra fiil -ing alır.'); continue; }
+    if (['enjoy', 'suggest', 'deny', 'avoid', 'dislike'].includes(base(i)) && !is(i, 'NS') && nx === 'to' && only(i + 2, 'V', 'N', 'U', 'VD', 'VN')) { put('to-ing', i, i + 2, [[w, ing(t(i + 2))]], `“${base(i)}” kelimesinden sonra fiil -ing alır.`); continue; }
     // have + üçüncü biçim
     if (['have', 'has', 'had'].includes(w) && !is(i - 1, 'M')) { const v = nx === 'not' || ['never', 'already', 'just', 'ever'].includes(nx) ? i + 2 : i + 1; if (is(v, 'VD') && !is(v, 'VN', 'V', 'A') && !noun(v)) { put('fiil-bicimi', v, v, [[PART.get(base(v))!]], `“${w}” sonrasında üçüncü biçim gelir: ${PART.get(base(v))}.`); continue; } }
     // listen music → listen to music
@@ -439,7 +445,8 @@ export function findErrors(s: Sent): { hits: Hit[]; doubts: Doubt[] } {
     const p = ['old', 'much', 'many', 'far', 'long', 'time', 'often'].includes(t(1)) ? 2 : 1;
     const pr = t(p);
     if (['i', 'you', 'he', 'she', 'we', 'they', 'it'].includes(pr)) {
-      if (isBe(p + 1)) put('soru-sirasi', p, p + 1, [[t(p + 1), pr]], `Soruda ${t(p + 1)} özneden önce gelir.`);
+      if (['have', 'has', 'had'].includes(t(p + 1)) && is(MID_ADV.has(t(p + 2)) ? p + 3 : p + 2, 'VN')) put('soru-sirasi', p, p + 1, [[t(p + 1), pr]], `Soruda ${t(p + 1)} özneden önce gelir.`);
+      else if (isBe(p + 1)) put('soru-sirasi', p, p + 1, [[t(p + 1), pr]], `Soruda ${t(p + 1)} özneden önce gelir.`);
       else if (is(p + 1, 'M')) put('soru-sirasi', p, p + 1, [[t(p + 1), pr]], `Soruda “${t(p + 1)}” özneden önce gelir.`);
       else if (is(p + 1, 'V') && !is(p + 1, 'VD')) put('soru-sirasi', p, p + 1, [[['he', 'she', 'it'].includes(pr) ? 'does' : 'do', pr, t(p + 1)]], 'Soruda özneden önce do / does gerekir.');
       else if (is(p + 1, 'VZ') && ['he', 'she', 'it'].includes(pr)) put('soru-sirasi', p, p + 1, [['does', pr, base(p + 1)]], 'Soruda özneden önce “does” gelir, fiil yalın kalır.');

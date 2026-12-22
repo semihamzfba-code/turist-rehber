@@ -98,7 +98,10 @@ const Examples = ({ list }: { list: [string, string][] }) => <div className="car
 export function GrammarCard({ unit, b, onDone }: { unit: string; b: number; onDone?: () => void }) {
   const u = content.units[unit];
   const x = u.grammar.blocks[b] ?? u.grammar.compare;
-  return <section className="stack"><h2>{x.h}</h2><p className="lead">{x.p}</p><Examples list={x.ex} />{onDone && <button className="btn" onClick={onDone}>Anladım</button>}</section>;
+  return <section className="stack"><h2>{x.h}</h2>
+    {x.en && <p className="lead en" lang="en">{x.en} <Say text={x.en.replace(/[“”]/g, '')} /></p>}
+    {u.level === 'B2' && x.en ? <details className="card" key={x.h}><summary>Türkçe açıklama</summary><p>{x.p}</p></details> : <p className={x.en ? '' : 'lead'}>{x.p}</p>}
+    <Examples list={x.ex} />{onDone && <button className="btn" onClick={onDone}>Anladım</button>}</section>;
 }
 
 function Summary({ ses }: { ses: Session }) {
