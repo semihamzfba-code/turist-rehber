@@ -1,6 +1,6 @@
 # İngilizcem – İlerleme
 
-**Durum:** 1. aşama bitti ve yayında (PR #28, 22 Aralık 2026), kullanıcının denemesi bekleniyor. İsteklerin, programın ve kararların tam kaydı: kökteki `CLAUDE.md` → "İngilizcem".
+**Durum:** 1. ve 2. aşama bitti (22 Aralık 2026): A1 ve A2, 26 gün, 65 ders, 11 deneme, 2 seviye sonu sınavı. Kullanıcının denemesi bekleniyor; onay gelmeden 3. aşamaya geçilmez. İsteklerin, programın ve kararların tam kaydı: kökteki `CLAUDE.md` → "İngilizcem".
 **Yayın:** https://semihamzfba-code.github.io/turist-rehber/ingilizce/
 
 ## Komutlar
@@ -17,7 +17,8 @@
 - Günde 3 dersten sonra mola önerilir ama "Yine de şimdi devam et" ile geçilebilir.
 - Serbest yazılar (günlük, kendi cümlen, resim) otomatik puanlanmaz; biçim uyarısı, örnek cevap ve "Claude'a gönder" vardır.
 - Veriler `ing.state.v1` anahtarında, yalnızca tarayıcıda. Ses kayıtları saklanmaz.
-- Seviye sonu sınavı A1 tamamlanınca (2. aşama) eklenecek.
+- Seviye sonu sınavı 14. ve 26. günün 3. dersidir: 30 soru, 30 dk, seviyenin bütün konularından. Geçme puanı 70, program durmaz.
+- Uzun programda tekrarlar birikip yeni kelimeleri durduruyordu; tekrar sayısı artırıldı, sınırlar 70/100 oldu. Simülasyonda %80–85 doğruyla bütün kelimeler yetişiyor, %70 doğruyla bir kısmı geriye kalıyor.
 
 ## Bilinen sınırlar
 - Konuşma tanıma çoğu tarayıcıda internet ister; yoksa yazarak cevap verilir.

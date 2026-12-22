@@ -34,6 +34,8 @@ const DRAW: Record<string, ReactNode> = {
   tree: <g {...S}><path d="M25 60v38" strokeWidth="8" /><circle cx="25" cy="36" r="29" fill="#5d9c59" /></g>,
   car: <g {...S}><path d="M0 22h12L26 4h34l14 18h18v18H0z" fill="#cf3f36" /><path d="M30 9h12v12H21zM46 9h11l9 12H46z" fill="#bfe3ef" /><circle cx="20" cy="41" r="8" fill="#333" /><circle cx="72" cy="41" r="8" fill="#333" /></g>,
   ball: <g {...S}><circle cx="10" cy="10" r="10" fill="#f2b134" /><path d="M0 10h20M10 0v20" /></g>,
+  doctor: person('#3a3a3a', '#fff', false),
+  sick: <g {...S}><path d="M2 0v60M112 28v32" strokeWidth="5" /><rect x="6" y="14" width="34" height="15" rx="5" fill="#fff" /><circle cx="24" cy="10" r="10" fill="#f2c9a1" /><path d="M14 8Q16-3 26-1q9 1 9 9-10-4-21 0z" fill="#2b2b2b" /><path d="M20 11v.1M28 11v.1" strokeWidth="3" /><path d="M20 17q4-3 8 0" fill="none" /><path d="M2 28q14-10 34-8 40 0 76 8v20H2z" fill="#7fb7be" /></g>,
   computer: <g {...S}><rect width="46" height="32" rx="3" fill="#22333b" /><rect x="4" y="4" width="38" height="24" fill="#bfe3ef" /><path d="M23 32v8M12 41h22" strokeWidth="4" /></g>,
   clock: <g {...S}><circle cx="19" cy="19" r="18" fill="#fff" /><path d="M19 8v11l8 5" fill="none" strokeWidth="3" /></g>,
   medicine: <g {...S}><rect x="2" y="7" width="18" height="24" rx="3" fill="#d9694a" /><rect x="4" width="14" height="7" fill="#fff" /><rect x="2" y="14" width="18" height="9" fill="#fff" /></g>,

@@ -29,45 +29,61 @@ Yayın: https://semihamzfba-code.github.io/turist-rehber/ingilizce/
 5. Göndermeden önce `ingilizce/` içinde: `npm test`, `npm run build`, `npm run test:e2e`. Zamanlama hatası aramak için `LAG=200 npm run test:e2e`.
 
 ### Durum (22 Aralık 2026)
-**Yapılan – 1. aşama, yayında, kullanıcının denemesi bekleniyor (PR #28):**
+**Yapılan – 1. aşama (PR #28) ve 2. aşama; kullanıcının denemesi bekleniyor:**
 - Uygulama iskeleti: React + Vite + TypeScript, PWA, çevrimdışı, JSON yedek alma ve geri yükleme.
 - 25 dakikalık ders akışı, geri sayım, duraklatma, "Bitir / 5 dk daha", mola, kaldığı yerden devam, "Bugün vaktim az".
-- 10 temel etkinlik; rol yapma (3 rol × 4 seviye = 12 diyalog), günlük, gölgeleme, resim anlatma (6 sahne), hız turu, hata defteri.
-- Aralıklı tekrar, günlük seri, haftalık özet, zayıf konular, deneme grafiği, isteğe bağlı seviye testi.
-- A1'in ilk 6 günü: 15 ders, 3 deneme, 84 kelime, 336 yazılmış soru.
+- 10 temel etkinlik; rol yapma (3 rol × 4 seviye = 12 diyalog), günlük, gölgeleme, resim anlatma (14 sahne: 8 A1, 6 A2), hız turu, hata defteri.
+- Aralıklı tekrar, günlük seri, haftalık özet, zayıf konular, deneme grafiği, isteğe bağlı seviye testi (A1–A2'de başlanacak günü önerir).
+- A1 ve A2'nin tamamı: 26 gün, 65 ders, 11 deneme, 2 seviye sonu sınavı, 364 kelime, yaklaşık 1400 yazılmış soru.
 
 **Kalan:**
 - Kullanıcı geri bildirimi. Gerçek telefonda henüz denenmeyenler: İngilizce ses, konuşma tanıma, ses kaydı, 25 dk'nın ve günde 12–16 kelimenin uygunluğu.
-- 2., 3. ve 4. aşamalar (aşağıda).
-- Seviye sonu sınavları (ilki A1 tamamlanınca).
+- 3. ve 4. aşamalar (aşağıda).
 - B1'den sonra İngilizce açıklamaların artması; 30 soruluk B1–B2 denemesinin gerçek içerikle denenmesi (süre ve soru sayısı kodda hazır).
-- A2, B1 ve B2 için resim sahneleri (şu an hepsi A1).
-- Bilinen küçük kusur: cevap verip "Devam"a basmadan sayfa yenilenirse aynı soru yeniden gelir ve ders içi sayaçta iki kez sayılır.
+- B1 ve B2 için resim sahneleri.
 
 ### Aşamalar
 | Aşama | İçerik | Durum |
 |---|---|---|
 | 1 | İskelet, tüm etkinlik türleri, A1'in ilk 6 günü (15 ders, 3 deneme) | Bitti, deneniyor |
-| 2 | A1'in kalanı ve A2, denemeleriyle | Onay bekliyor |
-| 3 | B1 ve B2, denemeleriyle | Bekliyor |
+| 2 | A1'in kalanı ve A2 (7–26. günler), denemeleri ve seviye sonu sınavlarıyla | Bitti, deneniyor |
+| 3 | B1 ve B2, denemeleriyle | Onay bekliyor |
 | 4 | IELTS | Bekliyor |
 
 ### Ders programı
-Hazır olan 6 gün (`content/program.json`):
+Hazır olan 26 gün (`content/program.json`). Tek günler normal (16 kelime), çift günler sınav günü (12 kelime):
 
-| Gün | Tür | Konu | Yeni kelime | Pratik / sınav |
-|---|---|---|---|---|
-| 1 | Normal | Alfabe, zamirler, to be – tanışma | 16 | Garson A1, aile resmi |
-| 2 | Sınav | to be olumsuz ve soru, sayılar, yaş – tanışma, telefon | 12 | Deneme 1 |
-| 3 | Normal | İyelik (my, his, 's) – aile | 16 | Doktor A1, oda resmi |
-| 4 | Sınav | a/an, çoğul, this/that/these/those – ev, eşyalar | 12 | Deneme 2 |
-| 5 | Normal | there is/are, yer edatları – ev, market | 16 | Vize memuru A1, mutfak resmi |
-| 6 | Sınav | can/can't, sipariş – restoran | 12 | Deneme 3 |
+| Gün | Konu | Pratik / sınav |
+|---|---|---|
+| 1 | Alfabe, zamirler, to be – tanışma | Garson A1, aile resmi |
+| 2 | to be olumsuz ve soru, sayılar, yaş – tanışma, telefon | Deneme |
+| 3 | İyelik (my, his, 's) – aile | Doktor A1, oda resmi |
+| 4 | a/an, çoğul, this/that/these/those – ev, eşyalar | Deneme |
+| 5 | there is/are, yer edatları – ev, market | Vize memuru A1, mutfak resmi |
+| 6 | can/can't, sipariş – restoran | Deneme |
+| 7 | Geniş zaman (I/you/we/they), have – günlük yaşam | Garson A1, bahçe resmi |
+| 8 | do/don't, saat ve günler – telefon, randevu | Deneme |
+| 9 | Geniş zaman (he/she/it), does, sıklık – iş | Vize memuru A1, ofis resmi |
+| 10 | Şimdiki zaman – telefon | Deneme |
+| 11 | Geniş / şimdiki zaman farkı, emir, yol tarifi – ulaşım | Garson A1, sokak resmi |
+| 12 | How much, some/any – market | Deneme |
+| 13 | Ağrı ve şikâyet, me/him/her – sağlık | Doktor A1, hasta resmi |
+| 14 | Soru kelimeleri, would like – banka, telefon | **A1 sonu sınavı** |
+| 15 | was/were, there was – seyahat | Garson A2, plaj resmi |
+| 16 | Geçmiş zaman (düzenli) – seyahat | Deneme |
+| 17 | Geçmiş zaman (düzensiz), did – olay anlatma | Doktor A2, kaza resmi |
+| 18 | will – telefon | Deneme |
+| 19 | going to – seyahat planı | Vize memuru A2, havaalanı resmi |
+| 20 | Karşılaştırma (-er, more, than) – ev, şehir | Deneme |
+| 21 | En üstünlük, as … as – restoran | Garson A2, restoran resmi |
+| 22 | much/many, a few/a little – market | Deneme |
+| 23 | should – sağlık | Doktor A2, muayene resmi |
+| 24 | must, have to, mustn't – iş | Deneme |
+| 25 | because, so, but, when – banka | Vize memuru A2, banka resmi |
+| 26 | to / -ing kalıpları, zamanların karışımı – tanışma, aile | **A2 sonu sınavı** |
 
-Kalan müfredat (toplam gün sayısı henüz kararlaştırılmadı):
-- **Ağırlık:** A1 %35, A2 %30, B1 %20, B2 %15.
-- **A1 (kalan):** geniş zaman, şimdiki zaman.
-- **A2:** geçmiş zaman, will/going to, karşılaştırma, sayılabilirlik, should/must.
+Kalan müfredat:
+- **Ağırlık:** A1 %35, A2 %30, B1 %20, B2 %15 → toplam 40 gün: A1 14, A2 12, B1 8, B2 6.
 - **B1:** present perfect, if 1-2, passive, relative clauses, past continuous.
 - **B2:** if 3, reported speech, ileri modallar, bağlaçlar, phrasal verbs.
 - **Konular:** tanışma, aile, ev, market, restoran, ulaşım, sağlık, iş, telefon, banka, seyahat.
@@ -123,7 +139,9 @@ Kullanıcı aksini söylerse değiştir.
 - **1. aşama kapsamı:** yoğun program mesajı nedeniyle "10 ders, 5 deneme" yerine 15 ders, 3 deneme.
 - **"Son 2 gün":** son iki program gününün konuları. İlk iki günde eski konu olmadığından o pay da bu konulardan gelir.
 - **Sınav tekrarı:** hata defteri soruları dışında, havuz bitmeden aynı soru gelmez.
-- **Kelime sayısı:** normal günde 16 (10 + 6), sınav gününde 12. Bekleyen tekrar 20'yi geçince günlük sınır 10'a, 40'ı geçince 5'e iner; kalan kelimeler sonraki derslere kayar.
+- **Kelime sayısı:** normal günde 16 (10 + 6), sınav gününde 12. Bekleyen tekrar 70'i geçince günlük sınır 10'a, 100'ü geçince 5'e iner; kalan kelimeler sonraki derslere kayar. (İlk sınırlar 20 ve 40'tı; 26 günlük simülasyonda kelimelerin yarısı hiç öğretilmiyordu.)
+- **Tekrar yeri:** her dersin başında en çok 12, alıştırmaların sonunda süre kaldıkça en çok 30 kelime daha sorulur. Günün kelimeleri, bekleyen eski kelimelerden önce öğretilir.
+- **Seviye sonu sınavı:** seviyenin son gününde denemenin yerine geçer; o seviyenin bütün konularından 30 soru, 30 dk (B1–B2'de 40 soru, 45 dk). Geçme puanı 70; altında kalınca program durmaz, zayıf konular tekrar edilir. Pratik → Ek deneme'den yeniden çözülebilir.
 - **Süre:** bir aşamanın süresi dolunca kalan sorular atlanır; cümle kurma, günlük ve rol yapma gibi etkinlikler atlanmaz.
 - **Kısa program:** tekrar, hata defteri ve bekleyen kelimelerden oluşur; program sırasını ilerletmez.
 - **Günde 3 ders sınırı:** sonrasında "Bugünlük bu kadar" görünür, "Yine de şimdi devam et" ile geçilebilir.
@@ -134,4 +152,5 @@ Kullanıcı aksini söylerse değiştir.
 ### Kod yapısı
 - `content/`: `program.json` (günler), `lessons/` (konular), `roles/`, `pictures.json`, `placement.json`. Yeni gün eklemek için konu JSON'u ve `program.json` satırı yeterlidir; `scripts/check-content.mjs` cevap anahtarlarını denetler.
 - `src/lib/`: cevap kontrolü, tekrar, plan, sınav (arayüzden bağımsız, testli). `src/ui/`: ekranlar.
-- `scripts/e2e.mjs`: tarayıcı testi (`program` ve `pratik` parçaları). `scripts/sw.template.js`: çevrimdışı çalışma.
+- Konu JSON'unda `texts`: birkaç soruda geçen okuma metni; soruda `"text": "@a"` ile çağrılır. Programda `levelExam: true`: seviye sonu sınavı günü.
+- `scripts/e2e.mjs`: tarayıcı testi (`program`, `pratik`, `seviye` parçaları). `scripts/sw.template.js`: çevrimdışı çalışma.
