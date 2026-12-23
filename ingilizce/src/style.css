@@ -140,7 +140,13 @@ details.card { display: block; } details.card > * + * { margin-top: .6rem; } sum
 .check { display: flex; gap: .7rem; align-items: center; min-height: 2.8rem; }
 .check input { width: 1.5rem; height: 1.5rem; flex: none; accent-color: var(--main); }
 .list { display: grid; gap: .6rem; }
-.list a { display: grid; padding: .85rem 1rem; background: var(--card); border: 1px solid var(--line); border-radius: 1rem; text-decoration: none; color: var(--ink); }
+.list a, .list > button { display: grid; padding: .85rem 1rem; background: var(--card); border: 1px solid var(--line); border-radius: 1rem; text-decoration: none; color: var(--ink); }
+.list > button { font: inherit; text-align: left; cursor: pointer; }
+.list > button:disabled { opacity: .55; }
+.drill { list-style: none; padding: 0; margin: 0; display: grid; gap: .4rem; }
+.drill li { display: flex; justify-content: space-between; gap: 1rem; }
+.notice h2 { margin-top: 0; }
+.backup p { margin: .1rem 0; }
 .list small { color: var(--soft); }
 .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
 .tiles p { background: var(--card); border: 1px solid var(--line); border-radius: 1rem; padding: .7rem 1rem; color: var(--soft); }

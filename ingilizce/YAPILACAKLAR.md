@@ -31,6 +31,21 @@ Kural: Her aşama bitince DUR, kullanıcı denesin. Boş ya da "yakında" yazan 
 - [x] Süreli Listening, Reading, Writing 1-2, Speaking 1-2-3; Academic / General Training seçimi
 - [x] 4 bölüm denemesi (42, 44, 46, 48. günler) ve 1 tam deneme (50. gün); yaklaşık bant puanı, yanlışların kanıtı ve nedeni
 - [x] Pratik → IELTS: yazma ve konuşma görevleri, dinleme ve okuma alıştırması, biten denemeyi yeniden çözme
-- [ ] Kullanıcı denemesi ve onayı
+- [x] Kullanıcı onayı (PR #33); deneme sürüyor
+
+## 5. A1–A2 genişletmesi, 1. paket – ilerleme taşıma ve geçmiş zaman
+- [x] Program değişmeden önce otomatik yedek, Ayarlar'dan eski hâline dönme, yer yoksa dosya isteme
+- [x] İlerlemeyi yeni programa taşıma: aynı konudan, aynı sorudan devam; eski yedek dosyaları çalışır
+- [x] 18 yeni A2 günü (16–19, 21–24, 26–34, 36. günler): 108 kelime, 9 diyalog, 9 resim
+- [x] didn't / wasn't / weren't: 4 ayrım günü, 264 soruluk ayrım turu, günlük ve denemede ayrım soruları, yazı kontrolü kuralı
+- [x] Pratik → Pekiştirme günleri; Ayarlar → programı erken güne alma
+- [x] Test: yeni başlamış, yarım ders, birkaç gün bitirmiş, yarım deneme, IELTS'te olan ve bozuk kayıtlar
+- [ ] Kullanıcı onayı ve denemesi
+
+## 6. Genişletme, 2. paket – A1 (onay gelince)
+- [ ] A1'e 32 pekiştirme günü (14 → 46 gün)
+
+## 7. Genişletme, 3. paket – A2'nin kalanı (onay gelince)
+- [ ] A2'ye 30 pekiştirme günü (30 → 60 gün)
 
 Ağırlık hedefi: A1 %35, A2 %30, B1 %20, B2 %15.

@@ -91,8 +91,9 @@ function doLesson(s: State, date: string, ok: () => boolean) {
   return ses;
 }
 
-test('50 günlük program: 125 ders, 16 deneme, 4 seviye sonu sınavı, 5 IELTS denemesi; sınavlar tekrarsız ve oranlı', () => {
+test('68 günlük program: 170 ders, 25 deneme, 4 seviye sonu sınavı, 5 IELTS denemesi; sınavlar tekrarsız ve oranlı', () => {
   const s = emptyState();
+  const drills = (items: { q: { id: string } }[]) => items.filter((x) => x.q.id.startsWith('ayrim:')).length;
   let lessons = 0, exams = 0, levels = 0, ielts = 0, date = D;
   const used = new Set<string>();
   while (!programDone(c, s)) {
@@ -114,7 +115,9 @@ test('50 günlük program: 125 ders, 16 deneme, 4 seviye sonu sınavı, 5 IELTS 
         assert.equal(e.items.length, B ? 40 : 30); assert.equal(e.remain, B ? 2700 : 1800);
         for (const sct of SECTIONS) assert.equal(e.items.filter((x) => x.s === sct).length, B ? 8 : 6);
         const all = c.program.map((p) => p.unit).filter((u) => c.units[u].level === e.level);
-        for (const u of all) assert.ok(e.items.filter((x) => x.q.unit === u).length >= 1, `${e.level} sınavında konu yok: ${u}`);
+        const topic = (u: string) => c.units[u].base ?? u;
+        for (const u of all.filter((k) => !c.units[k].base)) assert.ok(e.items.some((x) => topic(x.q.unit!) === u), `${e.level} sınavında konu yok: ${u}`);
+        if (e.level === 'A2') assert.ok(drills(e.items) >= 2);
         for (const x of e.items) { assert.ok(all.includes(x.q.unit!)); assert.ok(!used.has(x.q.id), 'tekrar: ' + x.q.id); used.add(x.q.id); }
         e.answers = e.items.map(() => ({ ok: true, given: 'x' }));
         const r = finishExam(c, s, date);
@@ -131,7 +134,8 @@ test('50 günlük program: 125 ders, 16 deneme, 4 seviye sonu sınavı, 5 IELTS 
       for (const x of e.items) if (!errs.has(x.q.id)) { assert.ok(!used.has(x.q.id), 'tekrar: ' + x.q.id); used.add(x.q.id); }
       if (day > 1) {
         const recent = [c.program[day].unit, c.program[day - 1].unit];
-        assert.equal(e.items.filter((x) => !errs.has(x.q.id) && !recent.includes(x.q.unit!)).length, Math.round(N * 0.25));
+        assert.equal(e.items.filter((x) => !errs.has(x.q.id) && !x.q.id.startsWith('ayrim:') && !recent.includes(x.q.unit!)).length, Math.round(N * 0.25));
+        if (c.units[c.program[day].unit].level === 'A2' && day > c.program.findIndex((p) => p.unit === 'a2-ayrim-1')) assert.ok(drills(e.items) >= 2, `gün ${day + 1}: ayrım sorusu az`);
       }
       e.answers = e.items.map((_, i) => ({ ok: i % 2 === 0, given: 'x' }));
       const r = finishExam(c, s, date);
@@ -140,12 +144,13 @@ test('50 günlük program: 125 ders, 16 deneme, 4 seviye sonu sınavı, 5 IELTS 
     } else { doLesson(s, date, () => rng() > 0.2); lessons++; }
     if (s.slot === 0) date = addDays(date, 1);
   }
-  assert.deepEqual([lessons, exams, levels, ielts], [125, 16, 4, 5]);
+  assert.deepEqual([lessons, exams, levels, ielts], [170, 25, 4, 5]);
   assert.deepEqual(s.ielts!.results.map((r) => r.secs.join('')), ['L', 'R', 'W', 'S', 'LRWS']);
   assert.deepEqual(doneLevels(c, s), ['A1', 'A2', 'B1', 'B2']);
   const learned = Object.keys(s.words).length;
   assert.equal(learned + s.waiting.length, Object.values(c.units).reduce((n, u) => n + u.words.length, 0));
-  assert.ok(s.waiting.length < 40, `bekleyen kelime ${s.waiting.length}`);
+  // Kalan kelimeler program bitince günlük kısa tekrarda öğretilir.
+  assert.ok(s.waiting.length < (learned + s.waiting.length) * 0.1, `bekleyen kelime ${s.waiting.length}`);
   for (const [d, l] of Object.entries(s.log)) assert.ok(l.words <= 20, d);
   assert.ok(streak(s, addDays(date, -1)) >= 40);
   assert.equal(week(s, D).lessons, 21);
@@ -202,4 +207,18 @@ test('hafta pazartesi başlar, tekrar listesi yanlışları öne alır', () => {
   assert.equal(weekStart('2026-03-08'), '2026-03-02');
   const s = emptyState(); addWord(s, 'yes', D); addWord(s, 'no', D); s.words.no.wrong = 2;
   assert.deepEqual(dueWords(s, addDays(D, 1)), ['no', 'yes']);
+});
+
+test('didn\'t / wasn\'t / weren\'t: en az 300 soru, her A2 dersinde ayrım soruları, deneme soruları derste çıkmaz', () => {
+  const written = new Set(Object.values(c.units).flatMap((u) => [...u.gram, ...u.skill, ...u.mini, ...Object.values(u.exam).flat()]).filter((q) => /didn't|wasn't|weren't/.test(JSON.stringify(q))).map((q) => q.id));
+  const bank = [...c.drill.practice, ...c.drill.exam];
+  assert.equal(new Set(bank.map((q) => q.id)).size, bank.length);
+  assert.ok(written.size + bank.length >= 300, `${written.size} + ${bank.length}`);
+  const own = new Set(c.drill.practice.map((q) => q.id));
+  const from = c.program.findIndex((p) => p.unit === 'a2-ayrim-1'), end = c.program.findIndex((p) => p.unit === 'b1-01');
+  for (let day = from + 1; day < end; day++) {
+    const s = emptyState(); s.day = day; startLesson(c, s, '2026-03-01');
+    const got = s.session!.steps.filter((x) => x.k === 'q' && x.q.id.startsWith('ayrim:')).map((x) => (x as { q: { id: string } }).q.id);
+    assert.ok(got.length >= 2, `gün ${day + 1}: ${got.length}`); assert.ok(got.every((id) => own.has(id)));
+  }
 });

@@ -1,6 +1,6 @@
 # İngilizcem – İlerleme
 
-**Durum:** 1, 2 ve 3. aşama yayında (PR #28, #30, #31, #32). 4. aşama (IELTS) hazır (23 Aralık 2026), birleştirme onayı bekliyor. İsteklerin, programın ve kararların tam kaydı: kökteki `CLAUDE.md` → "İngilizcem".
+**Durum:** 1–4. aşamalar yayında (PR #28, #30, #31, #32, #33). A1–A2 genişletmesinin 1. paketi hazır (23 Aralık 2026), birleştirme onayı bekliyor. İsteklerin, programın ve kararların tam kaydı: kökteki `CLAUDE.md` → "İngilizcem".
 **Yayın:** https://semihamzfba-code.github.io/turist-rehber/ingilizce/
 
 ## Komutlar
@@ -34,9 +34,17 @@
 - Yazı kontrolünün yeni gramerdeki ilk ölçümleri (ayar yapılmadan önce görülmemiş cümleler): 114 doğru cümlede yanlış alarm 0; 110 yanlış cümlenin 82'si yakalandı, 8'ine "emin değilim", 20'sine hatalı "doğru" dendi. Sonra kesin olanlar kurala bağlandı, kalanlar `tests/data/kacan.txt` içinde.
 - Bilinen sınırlar: "I had cut my hair" (kestirdim) ve "My car is repairing now" gibi dil bilgisi doğru, anlamı yanlış cümleler yakalanmaz.
 
-## 4. aşama: IELTS (23 Aralık 2026, birleştirme onayı bekliyor)
+## 4. aşama: IELTS (23 Aralık 2026, PR #33, yayında)
 - Program 50 güne çıktı: 125 ders, 16 deneme, 4 seviye sonu sınavı, 5 IELTS denemesi, 700 kelime. IELTS içeriği: 230 soru, 12 yazma görevi, 4 konuşma seti; hepsi özgün.
 - 40 günü bitirmiş kayıt 41. günden sürer; IELTS verisi kayda `ielts` alanı olarak eklenir, eski yedekler çalışır.
 - `scripts/check-content.mjs` her cevabın kanıt cümlesinin metinde birebir geçtiğini, boşluk cevabının kelime sınırına uyduğunu ve setlerin 40 soru olduğunu denetler.
 - Yazı kontrolü, sınav metinlerindeki yaklaşık 790 yeni doğru cümlede denendi: ilk ölçümde 6 yanlış alarm çıktı, hepsi düzeltildi; örnekleri `tests/data/zor.txt` içinde.
 - Bilinen sınırlar: iki deneme seti var, bitince denemeler aynı sorularla yeniden çözülür. Kayıtlar cihazın sesiyle okunur; gerçek sınavdaki aksan çeşitliliği yoktur. Yazma ve konuşma puanı otomatik verilmez.
+
+## Genişletme, 1. paket (23 Aralık 2026, birleştirme onayı bekliyor)
+- Program 68 gün: 170 ders, 25 deneme, 4 seviye sonu sınavı, 5 IELTS denemesi, 808 kelime, 3636 yazılmış soru, 22 diyalog, 30 resim. A2 12 günden 30 güne çıktı; A1, B1, B2 ve IELTS'in içeriği değişmedi, günleri kaydı.
+- didn't / wasn't / weren't geçen soru: 538 yazılmış soru + 264 ayrım sorusu.
+- Taşıma, yayındaki sürümün kendi koduyla üretilmiş kayıtlarla denendi (`tests/data/eski-kayit/`). Ayrıca yayındaki derleme tarayıcıda açılıp ders 4. soruda bırakıldı, aynı adreste yeni derlemeye geçildi: ders 4. sorudan sürdü, kelimeler, hata defteri, günlük ve puanlar birebir aynı kaldı, yedek eski kayıtla aynıydı.
+- Yeni sürüm, eskisi önbellekte olduğu için uygulamanın ikinci ya da üçüncü açılışında gelir.
+- 68 günlük simülasyon (%80 doğru): 744 kelime öğretiliyor, 64 kelime sırada kalıyor. A2 sonuna kadar biriken yok; birikme IELTS günlerinde, bekleyen tekrar 70'i geçince yeni kelime azaldığı için oluyor.
+- Yazı kontrolü: yaklaşık 4850 doğru cümlede 1 yanlış alarm ("Its name was Banana!", özel ad). Geçmiş zaman yanlışlarından 103 cümlenin 88'i kesin yakalanıyor (kuraldan önce 71).

@@ -1,5 +1,5 @@
 /* Derlenmiş uygulamayı telefon boyutunda gerçek kullanıcı gibi oynar. Önce: npm run build. Ekran görüntüsü için SHOTS=klasör.
-   Parçalar bağımsızdır ve aynı anda çalışabilir: program, pratik, seviye, ileri, ielts, tam */
+   Parçalar bağımsızdır ve aynı anda çalışabilir: program, pratik, seviye, ileri, ielts, tam, tasima */
 import { createRequire } from 'node:module';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -11,7 +11,7 @@ import { partsOf, talkOf, talkSteps, tasksOf } from '../src/lib/ielts.ts';
 import { today } from '../src/lib/util.ts';
 const { chromium } = createRequire(import.meta.url)('playwright');
 const PART = process.argv[2] ?? 'program';
-const PORT = { program: 4179, pratik: 4180, seviye: 4181, ileri: 4182, ielts: 4183, tam: 4184 }[PART];
+const PORT = { program: 4179, pratik: 4180, seviye: 4181, ileri: 4182, ielts: 4183, tam: 4184, tasima: 4185 }[PART];
 const server = await preview({ preview: { port: PORT, strictPort: true }, logLevel: 'error' });
 const URL_ = `http://localhost:${PORT}/`;
 const browser = await chromium.launch();
@@ -36,6 +36,7 @@ async function look(name) {
   if (process.env.SHOTS && !taken.has(name)) { taken.add(name); await page.screenshot({ path: `${process.env.SHOTS}/${String(++shotNo).padStart(2, '0')}-${name}.png`, fullPage: true }); }
 }
 const btn = (t) => page.getByRole('button', { name: t, exact: true });
+const dayAt = (unit) => loadContent().program.findIndex((p) => p.unit === unit);
 const letters = (s) => s.replace(/[.?!,]/g, '');
 
 async function answer(q, ok, exam) {
@@ -123,7 +124,7 @@ function seeded() {
 }
 
 try {
-  await { program, pratik: practice, seviye: level, ileri: later, ielts, tam: ielts }[PART]();
+  await { program, pratik: practice, seviye: level, ileri: later, ielts, tam: ielts, tasima: move }[PART]();
   const p2 = problems.filter((x) => !/ERR_INTERNET|ERR_CONNECTION/.test(x));
   if (p2.length) { console.error([...new Set(p2)].join('\n')); process.exitCode = 1; } else console.log(`E2E tamam: ${PART}`);
 } catch (e) { await page.screenshot({ path: `${process.env.SHOTS ?? '.'}/HATA-${PART}.png` }).catch(() => {}); console.error(e, problems); process.exitCode = 1; }
@@ -195,7 +196,7 @@ async function practice() {
   assert.equal((await st()).day, 2, 'ek deneme programı değiştirmemeli');
   // Pratik menüsü
   await page.goto(URL_ + '#/pratik'); await look('pratik');
-  for (const p of ['rol', 'gunluk', 'golge', 'golge/a1-02', 'resim', 'hiz', 'hata', 'konu', 'konu/a1-01', 'deneme']) { await page.goto(URL_ + '#/pratik/' + p); await page.waitForTimeout(80); await look('p-' + p.replace('/', '-')); }
+  for (const p of ['rol', 'gunluk', 'golge', 'golge/a1-02', 'resim', 'hiz', 'hata', 'ayrim', 'konu', 'konu/a1-01', 'deneme']) { await page.goto(URL_ + '#/pratik/' + p); await page.waitForTimeout(80); await look('p-' + p.replace('/', '-')); }
   for (const p of loadContent().pictures.map((x) => x.id)) { await page.goto(URL_ + '#/pratik/resim/' + p); await page.locator('.scene').waitFor(); await look('resim-' + p); }
   // Yazı kontrolü: hata, emin değilim, doğru; maddeler kendiliğinden işaretlenir; hata defterine girer ve düzeltilir
   await page.goto(URL_ + '#/pratik/resim/mutfak'); await page.getByRole('heading', { name: 'Mutfak' }).waitFor(); await page.locator('textarea').fill('There is a cat under the table.\nThere is two apple.\nthe fridge is near the window\nThe cat the bread quickly blue.\nThere is a horse.');
@@ -254,25 +255,26 @@ async function level() {
   if (await page.getByText('Yine de şimdi devam et').count()) await page.getByText('Yine de şimdi devam et').click();
   await btn('Bugünkü derse başla').click(); await playLesson('d15', () => false); await btn('Ana ekrana dön').click();
   await page.goto(URL_ + '#/pratik/deneme'); await page.getByRole('button', { name: /A1 sonu sınavını yeniden çöz/ }).waitFor(); await look('seviye-tekrar');
-  await setSt((y) => { y.day = 50; y.slot = 0; }); await page.getByText('50 günlük program bitti').waitFor(); await look('bitti');
+  await setSt((y) => { y.day = 999; y.slot = 0; }); await page.getByText(`${c.program.length} günlük program bitti`).waitFor(); await look('bitti');
 }
 
 /** B1–B2: 26. günde bitirmiş kullanıcı 27. günden sürer, B2 dersleri, 30 soruluk deneme, yeni resimler, B2 sonu sınavı. */
 async function later() {
   const c = loadContent(), s = emptyState();
-  s.settings.started = true; s.day = 26; s.slot = 0;
-  for (const p of c.program.slice(0, 26)) for (const w of c.units[p.unit].words) { addWord(s, w[0], '2026-01-01'); s.words[w[0]].due = '2099-01-01'; }
+  s.settings.started = true; s.day = dayAt('b1-01'); s.slot = 0;
+  for (const p of c.program.slice(0, s.day)) for (const w of c.units[p.unit].words) { addWord(s, w[0], '2026-01-01'); s.words[w[0]].due = '2099-01-01'; }
   await page.goto(URL_); await page.evaluate((x) => localStorage.setItem('ing.state.v1', JSON.stringify(x)), s); await page.reload();
-  await page.locator('.slots3').waitFor(); await page.getByText('27. gün').first().waitFor(); await look('gun27');
+  await page.locator('.slots3').waitFor(); await page.getByText(`${s.day + 1}. gün`).first().waitFor(); await look('gun27');
   await playLesson2('d27', (n) => n % 8 === 3); await playLesson2('d27b', () => false);
-  // 28. gün: 30 soruluk, 35 dakikalık deneme
+  const b1 = dayAt('b1-02'), b2 = dayAt('b2-03'), b2end = dayAt('b2-06');
+  // 30 soruluk, 35 dakikalık deneme
   const learn = (upto) => { for (const p of c.program.slice(0, upto)) for (const w of c.units[p.unit].words) if (!s.words[w[0]]) { addWord(s, w[0], '2026-01-01'); s.words[w[0]].due = '2099-01-01'; } };
-  learn(28); await setSt((x) => { x.day = 27; x.slot = 2; x.words = s.words; x.log = {}; }); await btn('Bugünkü denemeye başla').click();
+  learn(dayAt('b1-03')); await setSt((x) => { x.day = b1; x.slot = 2; x.words = s.words; x.log = {}; }); await btn('Bugünkü denemeye başla').click();
   await page.locator('.q').waitFor(); let e = (await st()).exam; assert.deepEqual([e.items.length, Math.round(e.remain / 60)], [30, 35]);
   for (let i = 0; i < 30; i++) { e = (await st()).exam; await look('b1-' + e.items[i].q.t); await answer(e.items[i].q, i % 5 !== 0, true); }
   await page.getByRole('heading', { name: /Deneme \d+/ }).first().waitFor(); assert.equal((await st()).exams.at(-1).score, 80); await look('b1-sonuc'); await btn('Ana ekrana dön').click();
   // B2 dersi: açıklama İngilizce, Türkçesi istenince açılır
-  learn(36); await setSt((x) => { x.day = 36; x.slot = 2; x.words = s.words; x.log = {}; });
+  learn(b2); await setSt((x) => { x.day = b2; x.slot = 2; x.words = s.words; x.log = {}; });
   await page.goto(URL_ + '#/pratik/konu/b2-01'); const tr = page.getByText('Türkçe açıklama').first(); await tr.waitFor(); await tr.click(); await look('b2-gramer');
   await page.goto(URL_ + '#/'); await playLesson2('d37', () => false);
   // Yeni resimler ve yazı kontrolü
@@ -280,10 +282,10 @@ async function later() {
     await page.goto(URL_ + `#/pratik/resim/${p.id}`); await page.getByRole('heading', { name: p.title }).waitFor(); await page.locator('textarea').fill(p.samples.join(' ')); await btn('Kontrol et').click();
     await page.locator('.sent').first().waitFor(); assert.equal(await page.locator('.sent.error').count(), 0, p.id); await look('resim-' + p.id);
   }
-  // 40. gün: 40 soruluk B2 sonu sınavı
-  learn(40); await setSt((x) => { x.day = 39; x.slot = 2; x.words = s.words; x.log = {}; }); await btn('Seviye sonu sınavına başla').click(); await page.locator('.q').waitFor();
+  // 40 soruluk B2 sonu sınavı
+  learn(b2end + 1); await setSt((x) => { x.day = b2end; x.slot = 2; x.words = s.words; x.log = {}; }); await btn('Seviye sonu sınavına başla').click(); await page.locator('.q').waitFor();
   for (let i = 0; i < 40; i++) { e = (await st()).exam; assert.equal(e.items.length, 40); await answer(e.items[i].q, i % 10 !== 0, true); }
-  await page.getByRole('heading', { name: 'B2 sonu sınavı' }).waitFor(); const x = await st(); assert.equal(x.exams.at(-1).score, 90); assert.equal(x.day, 40); await look('b2-sonu');
+  await page.getByRole('heading', { name: 'B2 sonu sınavı' }).waitFor(); const x = await st(); assert.equal(x.exams.at(-1).score, 90); assert.equal(x.day, b2end + 1); await look('b2-sonu');
   await btn('Ana ekrana dön').click(); await page.getByText('Hangi IELTS’e gireceksin?').waitFor(); await look('ielts-secim');
 }
 
@@ -297,14 +299,14 @@ async function ielts() {
   });
   const c = loadContent(), s = emptyState();
   const learn = (n) => { for (const p of c.program.slice(0, n)) for (const w of c.units[p.unit].words) if (!s.words[w[0]]) { addWord(s, w[0], '2026-01-01'); s.words[w[0]].due = '2099-01-01'; } };
-  s.settings.started = true; s.day = 40; learn(40);
+  s.settings.started = true; const D0 = dayAt('ie-01'), END = c.program.length; s.day = D0; learn(D0);
   await page.goto(URL_); await page.evaluate((x) => localStorage.setItem('ing.state.v1', JSON.stringify(x)), s); await page.reload();
   await page.getByText('Hangi IELTS’e gireceksin?').waitFor(); await look('ielts-secim'); await page.getByRole('button', { name: /^Academic/ }).click();
   if (PART === 'ielts') await playLesson2('d41', (n) => n % 9 === 3);
-  learn(50);
+  learn(END);
   const jump = async (day, slot, mod = 'A') => { await setSt((x) => { x.day = day; x.slot = slot; x.words = s.words; x.log = {}; x.ielts.mod = mod; delete x.ielts.run; delete x.session; }); await page.locator('.slots3').waitFor(); };
   // 41. gün 3. ders: dinleme alıştırması dersin içinde
-  if (PART === 'ielts') { await jump(40, 2); await playLesson2('d41c', () => false); }
+  if (PART === 'ielts') { await jump(D0, 2); await playLesson2('d41c', () => false); }
 
   const part = async (p, wrong = () => false) => {
     let k = 0;
@@ -355,35 +357,35 @@ async function ielts() {
 
   if (PART === 'ielts') {
   // Dinleme denemesi: yenilenince kaldığı yerden sürer
-  await jump(41, 2); await look('ana-ielts'); await btn('Bugünkü denemeye başla').click(); await look('hazirlik');
+  await jump(D0 + 1, 2); await look('ana-ielts'); await btn('Bugünkü denemeye başla').click(); await look('hazirlik');
   await btn('Listening bölümünü başlat').click(); await btn('2. kısım').click(); await page.locator('input.gap, select, .opt').first().waitFor();
   await btn('1. kısım').click(); await page.locator('input.gap').first().fill('deneme'); await page.waitForTimeout(100); await page.getByRole('button', { name: /^Çık/ }).click(); await page.reload();
   await btn('Denemeye kaldığın yerden devam et').click(); assert.equal(await page.locator('input.gap').first().inputValue(), 'deneme');
   await setSt((x) => { x.ielts.run.wait = true; }); await btn('Denemeye kaldığın yerden devam et').click();
   await listening('T1', (i, k) => i === 3 && k > 5);
-  await page.getByText('resmî IELTS sonucu değildir').first().waitFor(); r = await res(); assert.equal(r.right.L, 36); x = await st(); assert.deepEqual([x.day, x.slot], [42, 0]);
+  await page.getByText('resmî IELTS sonucu değildir').first().waitFor(); r = await res(); assert.equal(r.right.L, 36); x = await st(); assert.deepEqual([x.day, x.slot], [D0 + 2, 0]);
   assert.equal(Object.keys(x.errors).filter((e) => e.startsWith('ielts:')).length >= 4, true); await page.locator('details.card').last().locator('summary').first().click(); await look('L-sonuc');
   // Okuma: Academic ve General
-  await jump(43, 2); await btn('Bugünkü denemeye başla').click(); await reading('T1', 'A', (i) => i > 0); r = await res(); assert.equal(r.right.R, 13); await page.getByText('%70 altında').waitFor(); await look('R-sonuc');
-  await jump(43, 2, 'G'); await btn('Bugünkü denemeye başla').click(); await reading('T1', 'G'); r = await res(); assert.deepEqual([r.right.R, r.mod], [40, 'G']);
+  await jump(D0 + 3, 2); await btn('Bugünkü denemeye başla').click(); await reading('T1', 'A', (i) => i > 0); r = await res(); assert.equal(r.right.R, 13); await page.getByText('%70 altında').waitFor(); await look('R-sonuc');
+  await jump(D0 + 3, 2, 'G'); await btn('Bugünkü denemeye başla').click(); await reading('T1', 'G'); r = await res(); assert.deepEqual([r.right.R, r.mod], [40, 'G']);
   // Yazma
-  await jump(45, 2); await btn('Bugünkü denemeye başla').click(); await writing('T1', 'A'); await page.locator('.sent.error').waitFor(); assert.equal(await page.locator('.sent.error').count(), 1);
+  await jump(D0 + 5, 2); await btn('Bugünkü denemeye başla').click(); await writing('T1', 'A'); await page.locator('.sent.error').waitFor(); assert.equal(await page.locator('.sent.error').count(), 1);
   await page.getByRole('button', { name: /gönder/ }).first().click(); const clip = await page.evaluate(() => navigator.clipboard.readText()); assert.match(clip, /Task Achievement/); assert.match(clip, /Grafikteki sayılar/);
   await rate(6); await page.locator('[data-band=W] b').filter({ hasText: '6,0' }).waitFor(); await look('W-sonuc');
   await page.getByLabel(/Claude ya da öğretmenin/).selectOption('5.5'); await page.locator('[data-band=W] b').filter({ hasText: '5,5' }).waitFor();
   // Konuşma
-  await jump(47, 2); await btn('Bugünkü denemeye başla').click(); await speaking('T1'); await rate(6); await page.locator('[data-band=S] b').filter({ hasText: '6,0' }).waitFor(); await look('S-sonuc');
+  await jump(D0 + 7, 2); await btn('Bugünkü denemeye başla').click(); await speaking('T1'); await rate(6); await page.locator('[data-band=S] b').filter({ hasText: '6,0' }).waitFor(); await look('S-sonuc');
   return;
   }
   // 50. gün: General tam deneme, sonra program biter
-  await jump(49, 2, 'G'); await look('ana-tam'); await btn('Bugünkü denemeye başla').click();
+  await jump(END - 1, 2, 'G'); await look('ana-tam'); await btn('Bugünkü denemeye başla').click();
   await listening('T2'); await page.getByText('İstersen ara ver').waitFor(); await reading('T2', 'G'); await writing('T2', 'G'); await speaking('T2');
   await page.getByText('Tahmini genel puan').waitFor(); await rate(7); r = await res(); assert.deepEqual(r.right, { L: 40, R: 40 }); await page.locator('.huge').filter({ hasText: '8,0' }).waitFor(); await look('tam-sonuc');
-  await btn('Ana ekrana dön').click(); await page.getByText('50 günlük program bitti').waitFor();
+  await btn('Ana ekrana dön').click(); await page.getByText(`${END} günlük program bitti`).waitFor();
   await page.goto(URL_ + '#/ilerleme'); await page.getByRole('heading', { name: 'IELTS denemeleri' }).waitFor(); await look('ielts-ilerleme');
   // Süre dolunca bölüm kendiliğinden biter
   await page.goto(URL_ + '#/pratik/ielts'); await look('ielts-menu'); await page.getByRole('button', { name: /yeniden çöz/ }).first().click(); await btn('Listening bölümünü başlat').click();
-  await setSt((y) => { y.ielts.run.remain = 2; }); await btn('Kaldığın yerden devam et').click(); await page.getByText('ek deneme').waitFor(); x = await st(); assert.deepEqual([x.day, x.ielts.results.at(-1).extra], [50, true]);
+  await setSt((y) => { y.ielts.run.remain = 2; }); await btn('Kaldığın yerden devam et').click(); await page.getByText('ek deneme').waitFor(); x = await st(); assert.deepEqual([x.day, x.ielts.results.at(-1).extra], [END, true]);
   // Alıştırmalar
   for (const id of ['LP-1', 'RP-1']) {
     await page.goto(URL_ + '#/pratik/ielts/' + id); const p = c.ielts.parts.find((y) => y.id === id); await page.getByRole('heading', { name: p.sec === 'L' ? 'Listening alıştırması' : 'Reading alıştırması' }).waitFor(); if (id === 'RP-1') await btn('Sorular').click();
@@ -393,6 +395,58 @@ async function ielts() {
   await page.goto(URL_ + '#/pratik/ielts/SP1'); await page.getByText('Örnek cevap').first().waitFor(); await look('konusma-alistirma');
   // Çevrimdışı
   await page.evaluate(() => navigator.serviceWorker.ready); await page.reload(); await page.waitForTimeout(300); await ctx.setOffline(true); await page.reload(); await page.getByText('Örnek cevap').first().waitFor();
+}
+
+/** Eski (50 günlük) sürümün kayıtları: otomatik yedek, taşıma, kaldığı yerden sürme, eski hâline dönme, ayrım turu. */
+async function move() {
+  const c = loadContent(), D = JSON.stringify;
+  const file = (k) => readFileSync(new URL(`../tests/data/eski-kayit/${k}.json`, import.meta.url), 'utf8');
+  const disk = () => page.evaluate(() => ({ s: localStorage.getItem('ing.state.v1'), b: JSON.parse(localStorage.getItem('ing.yedek') ?? '[]') }));
+  const open = async (text) => { await page.goto(URL_); await page.evaluate((x) => { localStorage.clear(); localStorage.setItem('ing.state.v1', x); }, text); await page.evaluate(() => { location.hash = '#/'; }); await page.reload(); await page.locator('.home').waitFor(); };
+  const same = (a, b, f) => { for (const k of f) assert.deepEqual(a[k], b[k], k); };
+  const KEEP = ['words', 'errors', 'journal', 'log', 'exams', 'used', 'topics', 'speed', 'waiting'];
+  // Yeni başlamış: ilk gün
+  let old = file('yeni'); await open(old);
+  await page.getByRole('heading', { name: 'Program genişledi' }).waitFor(); await look('tasima-yeni'); let d = await disk(); assert.equal(d.b[0].text, old);
+  assert.equal(await states(), 'next,locked,locked'); await btn('Tamam').click(); assert.equal(await page.locator('.notice').count(), 0); await page.reload(); await page.locator('.home').waitFor(); assert.equal(await page.locator('.notice').count(), 0);
+  await btn('Bugünkü derse başla').click(); await page.getByText('Yeni kelime').waitFor();
+  // Yarım ders: aynı soruda açılır, sonuna kadar oynanır
+  old = file('yarim-ders'); await open(old); const o1 = JSON.parse(old);
+  d = await disk(); assert.equal(d.b[0].text, old); let s = JSON.parse(d.s); assert.deepEqual([s.day, s.slot, s.session.i], [o1.day, o1.slot, o1.session.i]); assert.deepEqual(s.session.steps, o1.session.steps); same(s, o1, KEEP);
+  await look('tasima-yarim'); await btn('Derse kaldığın yerden devam et').click(); await playLesson('t1', (n) => n % 7 === 2); await btn('Ana ekrana dön').click(); assert.equal(await states(), 'done,done,next');
+  // Yarım deneme
+  old = file('yarim-deneme'); await open(old); await btn('Denemeye kaldığın yerden devam et').click();
+  for (let i = 7; i < 20; i++) { const e = (await st()).exam; assert.equal(e.answers.length, i); await answer(e.items[i].q, true, true); }
+  await page.getByRole('heading', { name: 'Deneme 2' }).waitFor(); s = await st(); assert.deepEqual([s.day, s.slot, s.exams.length], [4, 0, 2]);
+  // Birkaç gün bitirmiş: çalışır, sonra eski hâline döner, yeniden geçer
+  old = file('uc-gun'); await open(old); same(await st(), JSON.parse(old), KEEP); await page.getByText('4. gün').first().waitFor();
+  await playLesson2('t2', () => false); assert.equal(await states(), 'done,next,locked'); const later1 = await st();
+  await page.goto(URL_ + '#/ayarlar'); await look('ayarlar-yedek'); await page.locator('[data-why=guncelleme]').getByRole('button', { name: 'Bu hâline dön' }).click(); await btn('Evet, dön').click(); await page.getByText('o andaki hâline döndü').waitFor();
+  const { hold, prog, ...rest } = await st(); assert.deepEqual([hold, prog], [true, 1]); assert.deepEqual({ ...rest, v: 1 }, JSON.parse(old));
+  await page.reload(); await page.getByText('Eski düzendesin (50 gün)').waitFor(); await look('eski-duzen'); await page.goto(URL_ + '#/'); await page.locator('.slots3').waitFor(); assert.equal(await states(), 'next,locked,locked'); await playLesson2('t3', () => false);
+  await page.goto(URL_ + '#/ayarlar'); d = await disk(); assert.equal(JSON.parse(d.b[0].text).slot, later1.slot);
+  await btn('Yeni programa geç').click(); await page.getByText('Yeni programa geçtin').waitFor(); s = await st(); assert.deepEqual([s.prog, s.hold, s.day, s.slot], [2, undefined, 3, 1]);
+  // Yedek dosyası
+  const [dl] = await Promise.all([page.waitForEvent('download'), page.locator('[data-why=donus]').getByRole('button', { name: 'Dosya olarak indir' }).click()]); assert.deepEqual(JSON.parse(readFileSync(await dl.path(), 'utf8')).state, later1);
+  await page.locator('input[type=file]').setInputFiles({ name: 'e.json', mimeType: 'application/json', buffer: Buffer.from(D({ app: 'ingilizcem', state: JSON.parse(file('gun-18-deneme')) })) }); await page.getByText('Yedek yüklendi.').waitFor();
+  // 18. günde (eski): geçmiş zaman konularını bitirmiş; pekiştirme günleri Pratik'te
+  s = await st(); assert.equal(c.program[s.day].unit, 'a2-04'); assert.equal(s.skipped.length, 17);
+  await page.goto(URL_ + '#/'); await page.locator('.notice').waitFor(); await look('tasima-gun18'); await page.goto(URL_ + '#/pratik'); await look('pratik-yeni'); await page.goto(URL_ + '#/pratik/pekistirme'); await look('pekistirme');
+  await page.getByRole('button', { name: /Dün akşam kim neredeydi/ }).click(); await playLesson('pek', (n) => n % 8 === 5); await btn('Ana ekrana dön').click(); s = await st(); assert.deepEqual([c.program[s.day].unit, s.slot, s.extra['a2-01-p1']], ['a2-04', 2, 1]);
+  await playLesson2('t4', () => false);
+  // Ayrım turu
+  await page.goto(URL_ + '#/pratik/ayrim'); await look('ayrim'); await btn('10 soruya başla').click(); const all = new Map([...c.drill.practice].map((q) => [q.id, q]));
+  for (let i = 0; i < 10; i++) { const q = all.get(await page.locator('.q').getAttribute('data-id')); await look('ayrim-' + q.t); await answer(q, i % 4 !== 1, false); await page.locator('.fb').waitFor(); assert.equal(await page.locator('.fb.no').count(), i % 4 === 1 ? 1 : 0, q.id); if (i % 4 === 1) await look('ayrim-yanlis'); await btn('Devam').click(); }
+  await page.getByText('7 / 10').first().waitFor(); await look('ayrim-son'); assert.equal(Object.keys((await st()).errors).filter((x) => x.startsWith('ayrim:')).length, 3);
+  // Ayrım günleri ve erken güne dönme
+  await page.goto(URL_ + '#/ayarlar'); await page.getByLabel('Gün seç').selectOption({ label: '31. gün: didn\'t mı, wasn\'t mı?' }); await look('erken-gun'); await btn('31. güne dön').click(); await page.getByText('Program 31. güne alındı').waitFor();
+  await setSt((x) => { x.log = {}; }); await playLesson2('ay1', () => false); await playLesson2('ay2', () => false); await playLesson2('ay3', () => false);
+  await setSt((x) => { x.slot = 2; x.log = {}; }); await btn('Bugünkü denemeye başla').click(); await page.locator('.q').waitFor(); assert.ok((await st()).exam.items.filter((x) => x.q.id.startsWith('ayrim:')).length >= 2);
+  // Yedeğe yer yoksa taşınmaz, dosya istenir
+  old = file('uc-gun'); await page.goto(URL_); await page.addInitScript(() => { const f = Storage.prototype.setItem; Storage.prototype.setItem = function (k, v) { if (k === 'ing.yedek' && window.name !== 'serbest') throw new Error('QuotaExceeded'); return f.call(this, k, v); }; });
+  await page.evaluate((x) => { localStorage.clear(); localStorage.setItem('ing.state.v1', x); }, old); await page.reload(); await page.getByRole('heading', { name: 'Önce yedek al' }).waitFor(); await look('yer-yok'); assert.equal((await disk()).s, old);
+  const [d2] = await Promise.all([page.waitForEvent('download'), btn('Yedeği indir').click()]); const f2 = JSON.parse(readFileSync(await d2.path(), 'utf8')).state; assert.deepEqual(f2.words, JSON.parse(old).words); assert.equal((await disk()).s, old);
+  await btn('Dosya indi, devam et').click(); await page.locator('.slots3').waitFor(); assert.equal((await st()).prog, 2);
 }
 
 async function playLesson2(tag, wrong) {

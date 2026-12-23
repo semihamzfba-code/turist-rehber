@@ -1,9 +1,11 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { content } from '../lib/content.ts';
-import { dayOf, isExamSlot, LESSONS_PER_DAY, programDone, seenUnits, slotTitles, startLesson, startShort } from '../lib/plan.ts';
+import { dayOf, isExamSlot, LESSONS_PER_DAY, programDone, seenUnits, slotTitles, startExtra, startLesson, startShort, extraLessons } from '../lib/plan.ts';
 import { daySize, doneLevels, levelExamSize, makeDayExam, makeExam, makeLevelExam, PASS, SECTION_NAMES } from '../lib/exam.ts';
 import { dueWords, emptyState, errorQuestions, learnedCount, parseBackup, streak, week } from '../lib/progress.ts';
-import { backupText, replaceState, saveFailed, state, update, useStore } from '../lib/store.ts';
+import { autoBackups, backupText, joinNewProgram, keepBackup, pending, replaceState, restoreAuto, rewind, saveFailed, state, update, useStore } from '../lib/store.ts';
+import { DRILL_UNIT } from '../lib/build.ts';
+import type { AutoBackup } from '../lib/backup.ts';
 import { englishVoices, hush, speak } from '../lib/speech.ts';
 import { addDays, today, trDate } from '../lib/util.ts';
 import { go, Page } from './bits.tsx';
@@ -11,7 +13,7 @@ import { bandText, band, ieltsName, ieltsOf, MOD_NAMES, overall, SEC_INFO, SEC_N
 import { IeltsHome, IeltsPractice, IeltsResultScreen, IeltsScreen, ModuleChoice } from './Ielts.tsx';
 import { examName, ExamScreen, ResultScreen } from './Exam.tsx';
 import { GrammarCard, LessonScreen } from './Lesson.tsx';
-import { ErrorTest, Journal, JournalHistory, journalUnit, PictureTalk, RolePlay, Shadowing, SpeedRound } from './Activities.tsx';
+import { DrillRound, ErrorTest, Journal, JournalHistory, journalUnit, PictureTalk, RolePlay, Shadowing, SpeedRound } from './Activities.tsx';
 import { answerText, QuestionView } from './Question.tsx';
 
 const route = () => location.hash.replace(/^#\/?/, '').split('/');
@@ -22,6 +24,7 @@ export function App() {
   useEffect(() => { const f = () => { hush(); setR(route()); window.scrollTo(0, 0); }; addEventListener('hashchange', f); return () => removeEventListener('hashchange', f); }, []);
   useEffect(() => { document.documentElement.classList.toggle('big', s.settings.big); }, [s.settings.big]);
   const [a, b, c] = r;
+  if (pending) return <BackupFirst />;
   if (a === 'ders') return <LessonScreen />;
   if (a === 'sinav') return <ExamScreen />;
   if (a === 'sonuc') return <ResultScreen key={b} no={+b} />;
@@ -67,6 +70,7 @@ function Home() {
   const examInfo = p?.ielts ? `${p.ielts.secs.length > 1 ? '4 bölüm' : SEC_INFO[p.ielts.secs[0]]}, ${Math.round(p.ielts.secs.reduce((n, x) => n + SEC_TIME[x], 0) / 60)} dk` : size ? `${size.count} soru, ${size.sec / 60} dk` : '';
   return (
     <main className="page home">
+      {s.notice && <MoveNotice />}
       <p className="streak"><b>{streak(s, date)}</b> günlük seri</p>
       {over ? (
         <><h1>{content.program.length} günlük program bitti</h1><p className="lead">{levelsText()} tamamlandı. Kelimeleri unutmamak için her gün kısa tekrar yap.</p>
@@ -92,12 +96,40 @@ function Home() {
 const levelsText = (ielts = true) => [...new Set(content.program.map((p) => content.units[p.unit].level))].filter((l) => ielts || l !== 'IELTS').join(', ').replace(/, ([^,]*)$/, ' ve $1');
 const Lock = () => <svg viewBox="0 0 24 24" width="18" height="18"><rect x="5" y="11" width="14" height="9" rx="2" fill="currentColor" /><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" strokeWidth="2" /></svg>;
 
+const saveFile = (text: string, name: string) => {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([text], { type: 'application/json' }));
+  a.download = name; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+};
+/** Cihazda otomatik yedeğe yer yoksa: önce dosya indirilir, sonra kayıt taşınır. */
+function BackupFirst() {
+  const [ok, setOk] = useState(false);
+  return <Page title="Önce yedek al"><p className="lead">Program genişledi. İlerlemen yeni programa taşınmadan önce yedeklenmeli, ama cihazda yedek için yer yok.</p>
+    <p>Yedeği dosya olarak indir. İlerlemen o zamana kadar değişmez.</p>
+    <button className="btn" onClick={() => { saveFile(backupText(), `ingilizcem-yedek-${today()}.json`); setOk(true); }}>Yedeği indir</button>
+    {ok && <button className="btn ghost" onClick={() => { replaceState(state); go(''); }}>Dosya indi, devam et</button>}</Page>;
+}
+/** Kayıt yeni programa taşındıktan sonra bir kez görünür. */
+function MoveNotice() {
+  const s = useStore();
+  const n = s.notice!;
+  const over = programDone(content, s);
+  const close = () => update((st) => { delete st.notice; });
+  return <aside className="card notice" role="status"><h2>Program genişledi</h2>
+    <p>A2 geçmiş zaman bölümü uzadı. {over ? 'Bitirdiğin program bitmiş sayılır.' : n.to !== n.from ? `Kaldığın konu aynı; gün numarası ${n.from + 1} iken ${n.to + 1} oldu.` : 'Kaldığın yer aynı.'} Kelimelerin, serin, günlüğün ve puanların duruyor.</p>
+    {n.skipped > 0 && <p>Geçtiğin konulara {n.skipped} pekiştirme günü eklendi. Bunlar <a href="#/pratik/pekistirme">Pratik</a> bölümünde.</p>}
+    <p className="sub">Değişiklikten önce ilerlemen yedeklendi. İstersen <a href="#/ayarlar">Ayarlar</a>'dan eski hâline dönebilirsin.</p>
+    <button className="btn small" onClick={close}>Tamam</button></aside>;
+}
+
 const ROLE_NAMES = { garson: 'Garson', doktor: 'Doktor', vize: 'Vize memuru' };
 function Practice() {
   const s = useStore();
   const items: [string, string, string][] = [
     ['rol', 'Rol yapma', 'Garson, doktor ve vize memuruyla konuş'], ['gunluk', 'Günlük', 'Günde 3 cümle ve eski yazıların'], ['golge', 'Gölgeleme', 'Dinle, aynı anda tekrar et'],
     ['resim', 'Resim anlatma', 'Gördüğünü cümleyle anlat'], ['hiz', 'Hız turu', `60 saniye. Rekorun ${s.speed}`], ['hata', 'Hata defteri', `${Object.keys(s.errors).length} soru bekliyor`],
+    ['ayrim', "didn't mı, wasn't mı?", 'Karıştırdığın üç olumsuz için kısa tur'], ...(s.skipped?.length ? [['pekistirme', 'Pekiştirme günleri', `Geçtiğin konulardan ${s.skipped.length} yeni gün`] as [string, string, string]] : []),
     ['konu', 'Konu anlatımları', 'Gördüğün gramer konularına dön'], ['deneme', 'Ek deneme sınavı', 'Programı değiştirmez'], ['ielts', 'IELTS', 'Yazma ve konuşma görevleri, denemeler'],
   ];
   return <Page title="Pratik"><div className="list">{items.map(([k, t, d]) => <a key={k} href={`#/pratik/${k}`}><b>{t}</b><small>{d}</small></a>)}</div></Page>;
@@ -129,7 +161,14 @@ function PracticeItem({ kind, id }: { kind: string; id?: string }) {
     case 'hiz': return <Page title="Hız turu" back="pratik"><SpeedRound onDone={back} doneLabel="Bitir" /></Page>;
     case 'hata': return <ErrorBook />;
     case 'ielts': return id ? <Page title="IELTS alıştırması" back="pratik/ielts"><IeltsPractice id={id} onDone={() => go('pratik/ielts')} doneLabel="Bitir" /></Page> : <IeltsHome />;
+    case 'ayrim': return <Page title="didn't mı, wasn't mı?" back="pratik"><DrillRound onDone={back} doneLabel="Bitir" /></Page>;
+    case 'pekistirme': return <Page title="Pekiştirme günleri" back="pratik">
+      <p className="lead">Yeni gramer yok. Geçtiğin konuları yeni cümle, diyalog ve metinlerle çalışırsın. Programındaki sıra değişmez.</p>
+      {s.session && <p className="note">Önce yarım kalan dersini bitir: <a href="#/ders">derse dön</a></p>}
+      <div className="list">{(s.skipped ?? []).map((k) => { const p = content.program.find((x) => x.unit === k), n = s.extra?.[k] ?? 0; return p && <button key={k} disabled={!!s.session} onClick={() => { update((st) => startExtra(content, st, k, today())); go('ders'); }}><b>{content.units[k].title}</b><small>{content.units[k].goal}</small><small>{extraLessons(p)} ders{n > 0 && `, ${n} tanesi bitti`}</small></button>; })}</div>
+      {!s.skipped?.length && <p>Hepsini bitirdin.</p>}</Page>;
     case 'konu': {
+      const list = (units.length ? units : [content.units[content.program[0].unit]]).filter((x) => !x.base || x.id === DRILL_UNIT);
       const u = list.find((x) => x.id === id);
       if (u) return <Page title={u.title} back="pratik/konu">{[...u.grammar.blocks, u.grammar.compare].map((_, i) => <GrammarCard key={i} unit={u.id} b={i} />)}</Page>;
       return <Page title="Konu anlatımları" back="pratik"><div className="list">{list.map((x) => <a key={x.id} href={`#/pratik/konu/${x.id}`}><b>{x.title}</b><small>{x.goal}</small></a>)}</div></Page>;
@@ -242,13 +281,7 @@ function Settings() {
   const [voices, setVoices] = useState(englishVoices);
   const file = useRef<HTMLInputElement>(null);
   useEffect(() => { const f = () => setVoices(englishVoices()); window.speechSynthesis?.addEventListener?.('voiceschanged', f); return () => window.speechSynthesis?.removeEventListener?.('voiceschanged', f); }, []);
-  const download = () => {
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([backupText()], { type: 'application/json' }));
-    a.download = `ingilizcem-yedek-${today()}.json`; a.click();
-    setTimeout(() => URL.revokeObjectURL(a.href), 5000);
-    setMsg('Yedek dosyası indirildi.');
-  };
+  const download = () => { saveFile(backupText(), `ingilizcem-yedek-${today()}.json`); setMsg('Yedek dosyası indirildi.'); };
   return (
     <Page title="Ayarlar">
       <h2>Yedek</h2>
@@ -258,23 +291,49 @@ function Settings() {
       <input ref={file} type="file" accept="application/json,.json" hidden onChange={async (e) => {
         const f = e.target.files?.[0]; e.target.value = '';
         if (!f) return;
-        try { replaceState(parseBackup(await f.text())); setMsg('Yedek yüklendi.'); } catch (x) { setMsg(x instanceof SyntaxError ? 'Dosya okunamadı. JSON yedeğini seç.' : (x as Error).message); }
+        try { const st = parseBackup(await f.text()); keepBackup('yukleme'); replaceState(st); setMsg('Yedek yüklendi.'); } catch (x) { setMsg(x instanceof SyntaxError ? 'Dosya okunamadı. JSON yedeğini seç.' : (x as Error).message); }
       }} />
       {msg && <p className="note" role="status">{msg}</p>}
+      <AutoBackups onMsg={setMsg} />
       <h2>Ses</h2>
       <label className="field"><span>Okuma hızı</span><input type="range" min="0.6" max="1.2" step="0.1" value={s.settings.rate} onChange={(e) => update((st) => { st.settings.rate = +e.target.value; })} /></label>
       {voices.length > 1 && <label className="field"><span>İngilizce ses</span><select value={s.settings.voice ?? ''} onChange={(e) => update((st) => { st.settings.voice = e.target.value || undefined; })}><option value="">Otomatik</option>{voices.map((v) => <option key={v.voiceURI} value={v.voiceURI}>{v.name} ({v.lang})</option>)}</select></label>}
       <button className="btn ghost" onClick={() => speak('Hello! Nice to meet you.')}>Sesi dene</button>
       <h2>Görünüm</h2>
       <label className="check"><input type="checkbox" checked={s.settings.big} onChange={(e) => update((st) => { st.settings.big = e.target.checked; })} />Daha büyük yazı</label>
-      {s.day >= 40 || s.ielts?.mod ? <><h2>IELTS türü</h2><div className="seg" role="group" aria-label="IELTS türü">{(['A', 'G'] as const).map((m) => <button key={m} aria-pressed={s.ielts?.mod === m} onClick={() => update((st) => { ieltsOf(st).mod = m; })}>{MOD_NAMES[m]}</button>)}</div><p className="sub">Yarım kalan deneme başladığı türle biter.</p></> : null}
+      {s.day >= content.program.findIndex((p) => content.units[p.unit].level === 'IELTS') || s.ielts?.mod ? <><h2>IELTS türü</h2><div className="seg" role="group" aria-label="IELTS türü">{(['A', 'G'] as const).map((m) => <button key={m} aria-pressed={s.ielts?.mod === m} onClick={() => update((st) => { ieltsOf(st).mod = m; })}>{MOD_NAMES[m]}</button>)}</div><p className="sub">Yarım kalan deneme başladığı türle biter.</p></> : null}
+      <ProgramSettings onMsg={setMsg} />
       <h2>Seviye testi</h2><p className="sub">{s.level ? `Son sonucun: ${s.level}` : 'İsteğe bağlı. Yaklaşık 5 dakika sürer.'}</p>
       <button className="btn ghost" onClick={() => go('seviye')}>Seviye testini aç</button>
       <h2>Baştan başla</h2>
       {!sure ? <button className="btn ghost danger" onClick={() => setSure(true)}>Tüm ilerlemeyi sil</button>
-        : <div className="card"><p>Dersler, kelimeler, günlük ve deneme sonuçları silinir. Geri almak için yedek gerekir.</p><div className="row"><button className="btn small danger" onClick={() => { replaceState(emptyState()); setSure(false); setMsg('İlerleme silindi.'); }}>Evet, sil</button><button className="btn small ghost" onClick={() => setSure(false)}>Vazgeç</button></div></div>}
+        : <div className="card"><p>Dersler, kelimeler, günlük ve deneme sonuçları silinir. Geri almak için yedek gerekir; yukarıdaki otomatik yedekler silinmez.</p><div className="row"><button className="btn small danger" onClick={() => { replaceState(emptyState()); setSure(false); setMsg('İlerleme silindi.'); }}>Evet, sil</button><button className="btn small ghost" onClick={() => setSure(false)}>Vazgeç</button></div></div>}
     </Page>
   );
+}
+
+const WHY: Record<AutoBackup['why'], string> = { guncelleme: 'Program genişlemeden önce', donus: 'Eski hâline dönmeden önce', yukleme: 'Yedek dosyası yüklenmeden önce', erken: 'Gün değiştirilmeden önce' };
+const when = (iso: string) => { const d = new Date(iso); return `${d.toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' })} ${d.toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' })}`; };
+function AutoBackups({ onMsg }: { onMsg: (m: string) => void }) {
+  useStore();
+  const [ask, setAsk] = useState<string>();
+  const list = autoBackups();
+  if (!list.length) return null;
+  return <><h3>Otomatik yedekler</h3><p className="sub">Uygulama ilerlemeni değiştirmeden önce kendisi yedek alır.</p>
+    {list.map((b) => <div key={b.at} className="card backup" data-why={b.why}><p><b>{WHY[b.why]}</b></p><p className="sub">{when(b.at)}</p>
+      {ask === b.at ? <><p>İlerlemen o andaki hâline döner. Sonra yaptıkların da yedeklenir, istersen geri alırsın.</p><div className="row"><button className="btn small" onClick={() => { const ok = restoreAuto(b); setAsk(undefined); onMsg(ok ? 'İlerlemen o andaki hâline döndü.' : 'Şimdiki ilerlemen yedeklenemedi, bu yüzden dönülmedi. Önce “Yedek al” ile dosya indir.'); window.scrollTo(0, 0); }}>Evet, dön</button><button className="btn small ghost" onClick={() => setAsk(undefined)}>Vazgeç</button></div></>
+        : <div className="row"><button className="btn small ghost" onClick={() => setAsk(b.at)}>Bu hâline dön</button><button className="link" onClick={() => saveFile(JSON.stringify({ app: 'ingilizcem', date: b.at, state: JSON.parse(b.text) }, null, 1), `ingilizcem-yedek-${b.at.slice(0, 10)}.json`)}>Dosya olarak indir</button></div>}</div>)}</>;
+}
+function ProgramSettings({ onMsg }: { onMsg: (m: string) => void }) {
+  const s = useStore();
+  const [day, setDay] = useState('');
+  const fail = 'Yedek alınamadı, değişiklik yapılmadı. Önce “Yedek al” ile dosya indir.';
+  const done = (ok: boolean, text: string) => { onMsg(ok ? text : fail); setDay(''); window.scrollTo(0, 0); };
+  return <><h2>Program</h2>
+    {s.hold && <><p>Eski düzendesin ({content.program.length} gün).</p><button className="btn ghost" onClick={() => done(joinNewProgram(), 'Yeni programa geçtin.')}>Yeni programa geç</button></>}
+    {s.day > 0 && <><p className="sub">Bir konuyu baştan çalışmak istersen programı erken bir güne alabilirsin. Kelimelerin, serin ve puanların kalır.</p>
+      <label className="field"><span>Gün seç</span><select value={day} onChange={(e) => setDay(e.target.value)}><option value="">Seç</option>{content.program.slice(0, s.day).map((p, i) => <option key={p.unit} value={i}>{p.day}. gün: {content.units[p.unit].title}</option>)}</select></label>
+      {day !== '' && <button className="btn ghost" onClick={() => done(rewind(+day), `Program ${+day + 1}. güne alındı.`)}>{+day + 1}. güne dön</button>}</>}</>;
 }
 
 /** Seviye testi: bir seviyede soruların dörtte birinden fazlası yanlış olunca durur. */
@@ -291,8 +350,8 @@ function Placement() {
   useEffect(() => { if (end) update((st) => { st.level = level; }); }, [end]);
   if (!go1) return <Page title="Seviye testi" back=""><p className="lead">En çok {qs.length} soru. Bilmediğin yerde test kendiliğinden biter. Süre yok.</p><p className="sub">Hiç İngilizce bilmiyorsan bu testi atlayıp ilk derse başlayabilirsin.</p><button className="btn" onClick={() => setGo1(true)}>Teste başla</button></Page>;
   if (end) {
-    const firstWrong = qs.findIndex((q, i) => q.level === level && q.day && !ans[i]);
-    const day = firstWrong < 0 ? content.program.findIndex((p) => content.units[p.unit].level === 'IELTS') + 1 : qs[firstWrong].day!;
+    const firstWrong = qs.findIndex((q, i) => q.level === level && q.from && !ans[i]);
+    const day = firstWrong < 0 ? content.program.findIndex((p) => content.units[p.unit].level === 'IELTS') + 1 : content.program.findIndex((p) => p.unit === qs[firstWrong].from) + 1;
     const fresh = s.day === 0 && s.slot === 0 && !s.session;
     return <Page title="Sonuç" back=""><div className="card center"><p className="sub">Çalışmaya başlaman gereken seviye</p><p className="huge">{level}</p></div>
       <p>Bu kısa bir tahmindir, resmî bir seviye belgesi değildir. Uygulamada {levelsText(false)} dersleri, ardından IELTS hazırlığı var.</p>

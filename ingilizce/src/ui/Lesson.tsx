@@ -110,10 +110,10 @@ function Summary({ ses }: { ses: Session }) {
   const [until, setUntil] = useState<number>();
   const [, tick] = useState(0);
   useEffect(() => { if (!until) return; const t = setInterval(() => tick((n) => n + 1), 1000); return () => clearInterval(t); }, [until]);
-  const u = content.units[content.program[Math.min(ses.day, content.program.length - 1)].unit];
+  const u = content.units[ses.unit ?? content.program[Math.min(ses.day, content.program.length - 1)].unit];
   const pct = ses.miniAsked ? Math.round((ses.miniRight / ses.miniAsked) * 100) : null;
   const left = until ? Math.ceil((until - Date.now()) / 1000) : 0;
-  const more = ses.kind === 'lesson' && ses.slot < 2;
+  const more = ses.kind !== 'short' && ses.slot < 2;
   return (
     <main className="page">
       <h1>Ders bitti</h1>

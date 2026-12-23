@@ -11,6 +11,8 @@ export type Question = QBase & (
   | { t: 'error'; q: string; wrong: string; fix: string[] }
   /** Öğrencinin kendi yazdığı hatalı cümle; doğrusunu baştan yazar. */
   | { t: 'fix'; q: string; a: string[] }
+  /** Olumlu cümleyi olumsuza çevirir. */
+  | { t: 'neg'; q: string; a: string[] }
   | { t: 'dialog'; lines: [string, string][]; o: string[]; a: number }
   | { t: 'read'; text: string; q: string; o: string[]; a: number }
   | { t: 'listen'; say: string; q: string; o: string[]; a: number }
@@ -23,6 +25,8 @@ export type Word = [string, string, string, string, string];
 export interface GrammarBlock { h: string; p: string; en?: string; ex: [string, string][]; /** Yalnız bu IELTS türünde gösterilir. */ mod?: IeltsMod }
 export interface Unit {
   id: string; level: string; title: string; topic: string; goal: string;
+  /** Pekiştirme günü: yeni gramer getirmez, bu konuyu yeni cümlelerle çalıştırır. */
+  base?: string;
   /** İlk `split` kelime 1. derste, kalanı 2. derste öğretilir. */
   split: number;
   words: Word[];
@@ -44,7 +48,8 @@ export interface Picture {
 }
 export interface ProgramDay { day: number; kind: 'normal' | 'sinav'; unit: string; role?: string; picture?: string; /** 3. ders seviye sonu sınavıdır. */ levelExam?: boolean; /** 3. dersteki IELTS çalışması */ practice?: string; /** 3. ders IELTS denemesidir. */ ielts?: { set: string; secs: IeltsSec[] } }
 export interface Content {
-  program: ProgramDay[]; units: Record<string, Unit>; roles: Role[]; pictures: Picture[]; placement: (Question & { level: string; day?: number })[]; ielts: IeltsContent;
+  /** Etkin program. Eski düzende kalan kullanıcı için `programs` içindeki eskilerden biri olabilir. */
+  program: ProgramDay[]; programs: ProgramDay[][]; drill: { practice: Question[]; exam: Question[] }; units: Record<string, Unit>; roles: Role[]; pictures: Picture[]; placement: (Question & { level: string; from?: string })[]; ielts: IeltsContent;
 }
 
 export type Phase = 0 | 1 | 2 | 3;
@@ -62,7 +67,8 @@ export type Step = { ph: Phase; rep?: boolean } & (
   | { k: 'ielts'; id: string }
 );
 export interface Session {
-  kind: 'lesson' | 'short'; day: number; slot: number; title: string;
+  /** extra: atlanan bir pekiştirme günü; program sırasını ilerletmez. */
+  kind: 'lesson' | 'short' | 'extra'; unit?: string; day: number; slot: number; title: string;
   steps: Step[]; i: number; elapsed: number; limit: number;
   asked: number; right: number; miniAsked: number; miniRight: number; newWords: number; miss?: Step[];
   /** Cevabı kaydedilmiş adım: sayfa yenilenirse aynı soru yeniden sorulmaz. */
@@ -78,7 +84,14 @@ export interface ErrorItem { q: Question; dates: string[]; added: string; wrong:
 export interface DayLog { sec: number; lessons: number; words: number; exams: number[]; /** IELTS denemeleri: “Listening 6.5” */ bands?: string[] }
 export interface State {
   v: 1;
+  /** Kaydın bağlı olduğu program sürümü (yoksa 1). */
+  prog?: number; hold?: boolean;
   day: number; slot: number;
+  /** Program genişleyince geçilmiş kalan pekiştirme günleri ve yapılan dersleri */
+  skipped?: string[]; extra?: Record<string, number>;
+  notice?: { from: number; to: number; skipped: number };
+  /** didn't / wasn't / weren't çalışması: sorulanlar ve tür başına [doğru, toplam] */
+  drill?: { seen: string[]; by: Record<string, [number, number]> };
   words: Record<string, WordState>;
   waiting: string[];
   errors: Record<string, ErrorItem>;

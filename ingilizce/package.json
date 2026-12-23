@@ -7,7 +7,7 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "node scripts/check-content.mjs && node --test \"tests/*.test.ts\"",
-    "test:e2e": "node scripts/e2e.mjs program & a=$!; node scripts/e2e.mjs seviye & c=$!; node scripts/e2e.mjs ileri & d=$!; node scripts/e2e.mjs ielts & f=$!; node scripts/e2e.mjs tam & g=$!; node scripts/e2e.mjs pratik; b=$?; wait $a; a=$?; wait $c; c=$?; wait $d; d=$?; wait $f; f=$?; wait $g; g=$?; exit $((a + b + c + d + f + g))"
+    "test:e2e": "node scripts/e2e.mjs program & a=$!; node scripts/e2e.mjs seviye & c=$!; node scripts/e2e.mjs ileri & d=$!; node scripts/e2e.mjs ielts & f=$!; node scripts/e2e.mjs tam & g=$!; node scripts/e2e.mjs tasima & h=$!; node scripts/e2e.mjs pratik; b=$?; wait $a; a=$?; wait $c; c=$?; wait $d; d=$?; wait $f; f=$?; wait $g; g=$?; wait $h; h=$?; exit $((a + b + c + d + f + g + h))"
   },
   "dependencies": {
     "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.1",

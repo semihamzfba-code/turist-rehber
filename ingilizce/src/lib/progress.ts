@@ -5,8 +5,11 @@ import { addDays, weekStart } from './util.ts';
 export const INTERVALS = [1, 3, 7, 14, 30];
 export const DAILY_WORDS = 20;
 
+/** Program sırası değişince artırılır; eski sıra content/eski/ içine konur (bkz. migrate.ts). */
+export const PROGRAM_VERSION = 2;
+
 export const emptyState = (): State => ({
-  v: 1, day: 0, slot: 0, words: {}, waiting: [], errors: {}, log: {}, journal: [], exams: [], used: [], weak: [], topics: {},
+  v: 1, prog: PROGRAM_VERSION, day: 0, slot: 0, words: {}, waiting: [], errors: {}, log: {}, journal: [], exams: [], used: [], weak: [], topics: {},
   speed: 0, settings: { rate: 1, big: false, started: false },
 });
 
@@ -43,6 +46,11 @@ function reviewWord(s: State, en: string, ok: boolean, date: string): void {
 export function recordAnswer(s: State, q: Question, ok: boolean, date: string): void {
   if (q.word) reviewWord(s, q.word, ok, date);
   if (q.unit) { const t = (s.topics[q.unit] ??= [0, 0]); t[1]++; if (ok) t[0]++; }
+  if (q.id.startsWith('ayrim:')) {
+    const d = (s.drill ??= { seen: [], by: {} }), t = (d.by[q.id.split(':')[1]] ??= [0, 0]);
+    t[1]++; if (ok) t[0]++;
+    d.seen = [...d.seen.filter((x) => x !== q.id), q.id];
+  }
   const e = s.errors[q.id];
   if (!ok) {
     if (e) { e.wrong++; e.dates = []; } else s.errors[q.id] = { q, dates: [], added: date, wrong: 1 };
@@ -90,5 +98,5 @@ export function parseBackup(text: string): State {
   const st = d?.app === 'ingilizcem' ? d.state : null;
   if (!st || st.v !== 1 || typeof st.day !== 'number' || typeof st.words !== 'object' || typeof st.errors !== 'object' || typeof st.log !== 'object' || !Array.isArray(st.journal) || !Array.isArray(st.exams)) throw new Error('Bu dosya bir İngilizcem yedeği değil.');
   const base = emptyState();
-  return { ...base, ...st, settings: { ...base.settings, ...st.settings } };
+  return { ...base, ...st, prog: st.prog ?? 1, settings: { ...base.settings, ...st.settings } };
 }
