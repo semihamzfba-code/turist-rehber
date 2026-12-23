@@ -23,6 +23,10 @@ const SAME_PAST = set('put cut read let hit cost set shut hurt');
 const UNCOUNT_A = set('advice information homework furniture luggage baggage money bread weather news music traffic butter rice cheese milk housework equipment');
 const NO_THE = set('school work bed home church university college hospital prison town class market sea order');
 const TIME_LAST = set('week month year night summer winter spring autumn weekend monday tuesday wednesday thursday friday saturday sunday');
+/** Hem fiil hem sıfat olabildiği için "didn't …" sonrasında doğru olabilen sıfatlar. */
+const VERB_TOO = set('fit last light long own present correct open clean close empty dry warm cool better slow still narrow tidy dirty mean like round right wrong square sound secure well worse more most less much little even only separate complete direct');
+const TIME_WORD = set('week month year night summer winter morning evening afternoon weekend');
+const FEEL = set('tired married bored interested worried excited surprised scared divorced retired confused born pleased annoyed embarrassed disappointed');
 const PLACE_PR = set('in on under at near behind');
 
 /** Ünlü sesle mi başlıyor? Yazılışa değil sese bakılır. */
@@ -67,6 +71,20 @@ export function findErrors(s: Sent): { hits: Hit[]; doubts: Doubt[] } {
   });
 
   laterRules({ tk, t, is, only, base, same, asks: s.asks, put });
+
+  /** do / does / did'den sonra fiil değil sıfat ya da yer geliyorsa asıl fiil yoktur: am/is/are ya da was/were gerekir. */
+  const verbless = (v: number): boolean => {
+    let a = v;
+    while (['very', 'so', 'too', 'really'].includes(t(a)) && !tk[a].stop) a++;
+    if (a >= n) return false;
+    if (FEEL.has(t(a))) return !is(a + 1, 'O', 'D');
+    if (is(a, 'A') && !VERB_TOO.has(t(a)) && (!is(a, 'V', 'VD', 'VZ', 'ADV') || ['late', 'early', 'alone', 'quiet'].includes(t(a)))) return (closes(a) || (['this', 'last'].includes(t(a + 1)) && TIME_WORD.has(t(a + 2)))) && t(a + 1) !== 'down';
+    if (a > v || tk.slice(v + 1).some((_, j) => is(v + 1 + j, 'V', 'VD', 'VZ') && !noun(v + 1 + j))) return false;
+    return (['at', 'in', 'from'].includes(t(v)) && (noun(v + 1) || is(v + 1, 'NAME') || (is(v + 1, 'D') && noun(v + 2))) && !['first', 'all', 'last', 'least', 'fact', 'general'].includes(t(v + 1))) || (['a', 'an'].includes(t(v)) && ((noun(v + 1) && closes(v + 1)) || (is(v + 1, 'A') && noun(v + 2) && closes(v + 2))) && !['bit', 'lot'].includes(t(v + 1)));
+  };
+  const beFor = (aux: string, num: Num) => (aux === 'did' ? (num === 'p' ? 'were' : 'was') : num === 'I' ? 'am' : num === 's' ? 'is' : 'are');
+  const beWhy = (aux: string) => `Cümlede asıl fiil yok; ${aux} kullanılmaz. ${aux === 'did' ? 'Geçmişte was / were' : 'am / is / are'} gerekir.`;
+  const doneX = new Set<number>();
 
   // ——— özne bulma ———
   const npAt = (i: number): Subj | undefined => {
@@ -174,6 +192,8 @@ export function findErrors(s: Sent): { hits: Hit[]; doubts: Doubt[] } {
       const want = past ? (u.n === 'p' ? 'were' : 'was') : u.n === 'I' ? 'am' : u.n === 's' ? 'is' : 'are';
       const wish = next === 'were' && tk.slice(0, k).some((x) => ['if', 'wish'].includes(x.t));
       if (['this', 'that'].includes(u.pron) && next === 'are' && countOf(k + 1) === 'p') { put('be-uyum', at, k, [[u.pron === 'this' ? 'these' : 'those', 'are']], `Çoğul bir şeyi gösterirken “${u.pron === 'this' ? 'these' : 'those'} are” kullanılır.`); return; }
+      const nv = t(k + 1) === 'not' ? k + 2 : -1;
+      if (past && nv > 0 && u.sure && is(nv, 'V') && is(nv, 'A') && ['the', 'my', 'his', 'her', 'our', 'their', 'a'].includes(t(nv + 1)) && noun(nv + 2) && !MEASURE.has(t(nv + 2)) && !['time', 'morning', 'evening', 'afternoon', 'night', 'summer', 'winter'].includes(t(nv + 2)) && closes(nv + 2)) { put('did-was', at, nv, [[...lead, 'did', 'not', t(nv)]], `Cümlede asıl fiil var: ${t(nv)}. Fiil varsa didn't + yalın fiil kullanılır.`); return; }
       if (u.n !== 'x' && u.sure && next !== want && !wish) { put('be-uyum', at, k, [[...lead, want]], past ? `${who} ile “${want}” kullanılır.` : `${who} ile “${want}” kullanılır (I am, he/she/it is, we/you/they are).`); return; }
       let v = k + 1;
       const neg = t(v) === 'not'; if (neg) { if (stop(v)) return; v++; }
@@ -201,6 +221,8 @@ export function findErrors(s: Sent): { hits: Hit[]; doubts: Doubt[] } {
       articleAfterBe(v, u);
       return;
     }
+    if (['do', 'does', 'did'].includes(next) && u.sure && u.n !== 'x' && t(k + 1) === 'not' && !tk[k + 1].stop && verbless(k + 2)) { doneX.add(k); put('did-was', at, k, [[...lead, beFor(next, u.n)]], beWhy(next)); return; }
+    if (next === 'did' && u.pron && u.n !== 'x' && (FEEL.has(t(k + 1)) || ['afraid', 'hungry', 'thirsty', 'happy', 'sad', 'angry', 'ready', 'ill'].includes(t(k + 1))) && verbless(k + 1)) { doneX.add(k); put('did-was', at, k, [[...lead, beFor(next, u.n)]], beWhy(next)); return; }
     if (next === 'do' || next === 'does') {
       const want = third1 ? 'does' : 'do';
       if (u.n !== 'x' && u.sure && next !== want) { put('do-uyum', at, k, [[...lead, want]], third1 ? 'he / she / it (tekil özne) ile “does” kullanılır.' : 'I / you / we / they (çoğul özne) ile “do” kullanılır.'); return; }
@@ -343,13 +365,15 @@ export function findErrors(s: Sent): { hits: Hit[]; doubts: Doubt[] } {
     if ((w === 'much' || (w === 'little' && t(i - 1) === 'a')) && only(i + 1, 'NS')) { put('much-many', i, i + 1, [[w === 'much' ? 'many' : 'few', same(i + 1)]], `“${nx}” sayılabilir ve çoğuldur; “${w === 'much' ? 'many' : 'a few'}” kullanılır.`); continue; }
 
     // do/does/did + yalın fiil
-    if (is(i, 'X')) {
+    if (is(i, 'X') && !doneX.has(i)) {
       let v = -1;
+      if (nx === 'not' && (i === 0 || is(i - 1, 'WH')) && s.asks) { const u = subjAt(i + 2, true); if (u && u.n !== 'x' && u.sure && u.e < n && !tk[u.e - 1].stop && verbless(u.e)) { put('did-was', i, i, [[beFor(w, u.n)]], beWhy(w)); continue; } }
       if (nx === 'not') v = i + 2;
       else if ((i === 0 || is(i - 1, 'WH') || i === first) && (s.asks || is(i + 1, 'S'))) {
         const u = subjAt(i + 1, true);
         if (u) {
           v = u.e;
+          if (u.n !== 'x' && u.sure && v < n && !tk[v - 1].stop && verbless(v)) { put('did-was', i, i, [[beFor(w, u.n)]], beWhy(w)); continue; }
           if (u.n !== 'x' && u.sure && w !== 'did' && is(v, 'V') && (w === 'does') !== (u.n === 's')) { put('do-uyum', i, i, [[u.n === 's' ? 'does' : 'do']], u.n === 's' ? 'he / she / it (tekil özne) sorusunda “does” kullanılır.' : 'I / you / we / they (çoğul özne) sorusunda “do” kullanılır.'); continue; }
         }
       }

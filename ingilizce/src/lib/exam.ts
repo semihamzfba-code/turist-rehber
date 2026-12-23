@@ -1,7 +1,8 @@
 /** Deneme sınavı: soru seçimi, puanlama, zayıf konu çıkarma. */
 import type { Content, ExamResult, ExamSession, ProgramDay, Question, Section, State, Unit } from './types.ts';
+import { DRILL_UNIT } from './build.ts';
 import { errorQuestions, logOf, recordAnswer } from './progress.ts';
-import { kindsFor, nextSlot, sectionOf, seenUnits, wordQuestion } from './plan.ts';
+import { drillActive, drillQuestions, kindsFor, nextSlot, sectionOf, seenUnits, wordQuestion } from './plan.ts';
 import { shuffle, type Rng } from './util.ts';
 
 export const SECTIONS: Section[] = ['kelime', 'gramer', 'dinleme', 'okuma', 'yazma'];
@@ -25,17 +26,23 @@ export function makeDayExam(c: Content, s: State, rng: Rng = Math.random): ExamS
 const wordPool = (c: Content, s: State, u: Unit, rng: Rng) =>
   u.words.map((w) => w[0]).filter((e) => s.words[e]).flatMap((e) => kindsFor(c, e).map((k) => wordQuestion(c, e, k, rng)));
 
+/** Her A2 denemesinde bu kadar didn't / wasn't / weren't sorusu bulunur. */
+export const DRILL_IN_EXAM = 2;
+const examDrill = (c: Content) => c.drill.exam.filter((x) => x.t === 'choose' || x.t === 'error');
+
 export function makeLevelExam(c: Content, s: State, level: string, extra: boolean, rng: Rng = Math.random): ExamSession {
-  const units = c.program.map((p) => c.units[p.unit]).filter((u) => u.level === level);
+  const units = c.program.map((p) => c.units[p.unit]).filter((u) => u.level === level && !s.skipped?.includes(u.id));
+  const topic = (u: Unit) => u.base ?? u.id; // pekiştirme günleri kendi konusuyla sayılır
   const { count, sec } = levelExamSize(level);
   const per = count / SECTIONS.length;
   const usedAt = new Map(s.used.map((id, i) => [id, i]));
-  const load = new Map(units.map((u) => [u.id, 0]));
+  const load = new Map(units.map((u) => [topic(u), 0]));
   const ids = new Set<string>(), words = new Set<string>();
   const items: ExamSession['items'] = [];
-  for (const sct of SECTIONS) for (let n = 0; n < per; n++) {
+  if (level === 'A2' && c.units[DRILL_UNIT]) for (const q of drillQuestions(s, examDrill(c), DRILL_IN_EXAM, rng)) { ids.add(q.id); items.push({ s: 'gramer', q }); load.set(DRILL_UNIT, (load.get(DRILL_UNIT) ?? 0) + 1); }
+  for (const sct of SECTIONS) for (let n = items.filter((x) => x.s === sct).length; n < per; n++) {
     // En az soru alan konudan başla: sınav seviyenin tamamına yayılır.
-    const order = shuffle(units, rng).sort((a, b) => load.get(a.id)! - load.get(b.id)!);
+    const order = shuffle(units, rng).sort((a, b) => load.get(topic(a))! - load.get(topic(b))!);
     const lists = order.map((u) => ({ u, qs: shuffle(sct === 'kelime' ? wordPool(c, s, u, rng) : u.exam[sct], rng).filter((q) => !ids.has(q.id) && !(q.word && words.has(q.word))) }));
     const age = (q: Question) => usedAt.get(q.id) ?? -1;
     const hit = lists.find((l) => l.qs.some((q) => age(q) < 0));
@@ -43,7 +50,7 @@ export function makeLevelExam(c: Content, s: State, level: string, extra: boolea
     if (!from) break;
     const q = [...from.qs].sort((a, b) => age(a) - age(b))[0];
     ids.add(q.id); if (q.word) words.add(q.word);
-    load.set(from.u.id, load.get(from.u.id)! + 1);
+    load.set(topic(from.u), load.get(topic(from.u))! + 1);
     items.push({ s: sct, q });
   }
   s.used = [...s.used.filter((id) => !ids.has(id)), ...ids];
@@ -61,12 +68,14 @@ export function makeExam(c: Content, s: State, extra: boolean, rng: Rng = Math.r
   const free = (sct: Section) => per - items.filter((x) => x.s === sct).length;
   const add = (sct: Section, q: Question) => { ids.add(q.id); if (q.word) words.add(q.word); items.push({ s: sct, q }); };
 
-  const errMax = Math.round(count * 0.15);
+  if (recent.at(-1)!.level === 'A2' && drillActive(c, s.day)) for (const q of drillQuestions(s, examDrill(c), DRILL_IN_EXAM, rng)) add('gramer', q);
+
+  const errMax = Math.round(count * 0.15), errSec = new Set<Section>();
   for (const q of errorQuestions(s)) {
-    if (items.length >= errMax) break;
+    if (errSec.size >= errMax) break;
     const sct = sectionOf(q);
-    if (q.t === 'match' || (q.word && words.has(q.word)) || items.some((x) => x.s === sct)) continue;
-    add(sct, q);
+    if (q.t === 'match' || ids.has(q.id) || (q.word && words.has(q.word)) || errSec.has(sct) || !free(sct)) continue;
+    errSec.add(sct); add(sct, q);
   }
 
   const pool = (units: Unit[], sct: Section): Question[] =>

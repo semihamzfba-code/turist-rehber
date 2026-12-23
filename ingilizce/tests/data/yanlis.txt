@@ -292,3 +292,18 @@ The rent must be pay every month.	The rent must be paid every month.
 The house has been sell.	The house has been sold.
 He denied to take the money.	He denied taking the money.
 I have went to the bank yesterday.	I went to the bank yesterday.
+I didn't tired.	I wasn't tired.
+We didn't ready at eight.	We weren't ready at eight.
+The film didn't good.	The film wasn't good.
+My parents didn't poor.	My parents weren't poor.
+They didn't at home yesterday.	They weren't at home yesterday.
+She didn't late this morning.	She wasn't late this morning.
+I don't hungry.	I am not hungry.
+He doesn't at work today.	He isn't at work today.
+Did you at home yesterday?	Were you at home yesterday?
+Did she happy?	Was she happy?
+Why didn't you at work yesterday?	Why weren't you at work yesterday?
+Where did you born?	Where were you born?
+I didn't a good student.	I wasn't a good student.
+They wasn't open the door.	They didn't open the door.
+I did afraid last night.	I was afraid last night.

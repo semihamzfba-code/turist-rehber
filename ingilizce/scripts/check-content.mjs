@@ -3,6 +3,7 @@ import { ruleChecker } from '../src/lib/writing/index.ts';
 import { loadContent } from './load-content.mjs';
 import { check, normalize, tokens, matchOption } from '../src/lib/check.ts';
 import { asQuestion, evidence, isRight, optionsOf, partsOf, questionsOf, talkOf, talkSteps, tasksOf, textStats } from '../src/lib/ielts.ts';
+import { PROGRAM_VERSION } from '../src/lib/progress.ts';
 import { canGap } from '../src/lib/plan.ts';
 
 const c = loadContent();
@@ -42,7 +43,7 @@ function question(q) {
 const allWords = new Set();
 for (const u of Object.values(c.units)) {
   for (const q of [...u.gram, ...u.skill, ...u.mini, ...Object.values(u.exam).flat()]) question(q);
-  if (u.words.length > 20 || u.words.length < 8) bad(u.id, `kelime sayısı ${u.words.length}`);
+  if (u.words.length > 20 || u.words.length < (u.base ? 6 : 8) || (u.base && u.words.length > 8)) bad(u.id, `kelime sayısı ${u.words.length}`);
   if (new Set(u.words.map((w) => w[1])).size !== u.words.length) bad(u.id, 'aynı Türkçe anlam iki kez');
   for (const w of u.words) {
     if (w.length !== 5 || w.some((x) => !x)) bad(u.id, `eksik kelime alanı: ${w[0]}`);
@@ -58,10 +59,15 @@ for (const u of Object.values(c.units)) {
 for (const q of c.placement) question(q);
 for (const u of Object.values(c.units)) for (const [k, t] of Object.entries(u.texts ?? {})) if (!t || ![...u.skill, ...u.exam.okuma].some((q) => q.text === t)) bad(u.id, `metin boş ya da kullanılmıyor: ${k}`);
 c.program.forEach((p, i) => { if (p.day !== i + 1 || (p.kind === 'sinav') !== (i % 2 === 1)) bad(`gün ${p.day}`, 'gün sırası ya da türü yanlış'); });
+for (const u of Object.values(c.units)) if (u.base) { const at = (id) => c.program.findIndex((p) => p.unit === id); if (at(u.base) < 0 || at(u.base) > at(u.id)) bad(u.id, 'pekiştirme günü konusundan önce'); }
+// Taşıma: eski programların her konusu yeni programda bulunmalı.
+for (const old of c.programs.slice(0, -1)) for (const p of old) if (!c.program.some((x) => x.unit === p.unit)) bad(p.unit, 'eski programdaki konu yeni programda yok');
+if (c.programs.length !== PROGRAM_VERSION) bad('program', 'PROGRAM_VERSION ile program sayısı uyuşmuyor');
+{ const n = {}; for (const q of [...c.drill.practice, ...c.drill.exam]) { n[q.t] = (n[q.t] ?? 0) + 1; q.t === 'neg' ? q.a.forEach((a) => { if (!check(a, q.a).ok || !/^[A-Z0-9].*\.$/.test(a)) bad(q.id, `cevap: ${a}`); }) : question(q); } console.log('  ayrım turu:', JSON.stringify(n)); }
 const levels = [...new Set(c.program.map((p) => c.units[p.unit]?.level))];
 for (const l of levels.filter((x) => x !== 'IELTS')) { const last = c.program.filter((p) => c.units[p.unit]?.level === l).at(-1); if (!last.levelExam || last.kind !== 'sinav') bad(l, 'seviye sonu sınavı yok'); }
 if (Object.keys(c.units).length !== c.program.length) bad('program', 'programda olmayan konu var');
-for (const q of c.placement) if (levels.includes(q.level) && c.units[c.program[q.day - 1]?.unit]?.level !== q.level) bad(q.id, 'gün etiketi seviyeye uymuyor');
+for (const q of c.placement) if (levels.includes(q.level) && c.units[q.from]?.level !== q.level) bad(q.id, 'konu etiketi seviyeye uymuyor');
 for (const p of c.program) {
   if (!c.units[p.unit]) bad(`gün ${p.day}`, 'konu yok');
   if (p.kind === 'normal' && !p.practice && !(c.roles.some((r) => r.id === p.role) && c.pictures.some((x) => x.id === p.picture))) bad(`gün ${p.day}`, 'rol ya da resim yok');

@@ -64,6 +64,8 @@ const DRAW: Record<string, ReactNode> = {
   fallen: <g transform="translate(0 38) rotate(-90)">{person('#4a3428', '#2f7f86', false)}</g>,
   wetsign: <g {...S}><path d="M18 0L0 52h36z" fill="#f2b134" /><path d="M18 17v16M18 41v.1" strokeWidth="4" /></g>,
   papers: <g {...S}><path d="M0 8L4 0h22l-3 8z" fill="#fff" /></g>,
+  cake: <g {...S}><rect y="14" width="48" height="20" rx="4" fill="#f6e3b8" /><path d="M0 20q6 8 12 0t12 0 12 0 12 0v-4H0z" fill="#d9694a" /><path d="M14 14V4M24 14V4M34 14V4" strokeWidth="3" /></g>,
+  cow: <g {...S}><path d="M12 28v20M22 28v20M42 28v20M52 28v20" strokeWidth="5" /><rect x="6" y="8" width="52" height="25" rx="9" fill="#fff" /><path d="M16 9h12q2 12-6 12t-6-12zM38 33q0-12 8-12t8 9z" fill="#22333b" /><rect x="54" y="2" width="18" height="20" rx="7" fill="#fff" /><path d="M56 3l-4-5M70 3l4-5M59 9h.1M67 9h.1M60 17h6" /></g>,
   sun: <g><circle cx="14" cy="14" r="14" fill="#f2b134" /></g>,
 };
 export const DRAWABLE = Object.keys(DRAW);

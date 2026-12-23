@@ -1,6 +1,7 @@
 /** Ders planı: hangi gün, hangi ders, hangi adımlar. */
 import type { Content, Phase, ProgramDay, Question, Section, Session, State, Step, Unit, Word } from './types.ts';
 import { dueWords, errorQuestions, logOf, wordAllowance } from './progress.ts';
+import { DRILL_UNIT } from './build.ts';
 import { ieltsName } from './ielts.ts';
 import { shuffle, type Rng } from './util.ts';
 
@@ -16,7 +17,7 @@ export const slotTitles = (p: Pick<ProgramDay, 'kind' | 'levelExam' | 'ielts'>) 
   p.kind === 'normal' ? ['Kelime ve gramer', 'Dinleme, okuma, cümle kurma', 'Pratik'] : ['Kelime ve gramer', 'Tekrar ve hata defteri', p.ielts ? `IELTS: ${ieltsName(p.ielts.secs)}` : p.levelExam ? 'Seviye sonu sınavı' : 'Deneme sınavı'];
 
 export function seenUnits(c: Content, s: State): Unit[] {
-  return c.program.filter((_, i) => i < s.day || (i === s.day && s.slot > 0)).map((p) => c.units[p.unit]);
+  return c.program.filter((p, i) => (i < s.day || (i === s.day && s.slot > 0)) && !s.skipped?.includes(p.unit)).map((p) => c.units[p.unit]);
 }
 export function findWord(c: Content, en: string): { word: Word; unit: Unit } | undefined {
   for (const unit of Object.values(c.units)) { const word = unit.words.find((w) => w[0] === en); if (word) return { word, unit }; }
@@ -48,7 +49,7 @@ export function sectionOf(q: Question): Section {
   if (q.word || q.t === 'match' || q.t === 'spell') return 'kelime';
   if (q.t === 'listen' || q.t === 'dict') return 'dinleme';
   if (q.t === 'read') return 'okuma';
-  if (q.t === 'tr' || q.t === 'order' || q.t === 'fix') return 'yazma';
+  if (q.t === 'tr' || q.t === 'order' || q.t === 'fix' || q.t === 'neg') return 'yazma';
   return 'gramer';
 }
 
@@ -82,6 +83,27 @@ function mix<T>(a: T[], b: T[]): T[] {
   return out;
 }
 
+/** Ayrım çalışması 1. ayrım gününden sonra, A2 bitene kadar her derse ve denemeye karışır. */
+export const drillActive = (c: Content, day: number) => {
+  const from = c.program.findIndex((p) => p.unit === DRILL_UNIT);
+  return from >= 0 && day > from && c.units[c.program[day]?.unit]?.level === 'A2';
+};
+/** Önce hiç sorulmayanlar, sonra en eskiler; türler dönüşümlü, en çok karıştırılan tür önce. Aynı cümle iki kez gelmez. */
+export function drillQuestions(s: State, pool: Question[], n: number, rng: Rng): Question[] {
+  const at = new Map(s.drill?.seen.map((id, i) => [id, i]));
+  const rate = (k: string) => { const [r, t] = s.drill?.by[k] ?? [0, 0]; return t < 5 ? 0.5 : r / t; };
+  const kinds = shuffle(['d', 's', 'r'], rng).sort((a, b) => rate(a) - rate(b));
+  const lists = kinds.map((k) => shuffle(pool.filter((q) => q.id.split(':')[1] === k), rng).sort((a, b) => (at.get(a.id) ?? -1) - (at.get(b.id) ?? -1)));
+  const out: Question[] = [], used = new Set<string>(), last = () => out.at(-1)?.t;
+  for (let i = 0; out.length < n && i < n * 3; i++) {
+    const list = lists[i % 3].filter((q) => !used.has(q.id.split(':')[2]));
+    const fresh = list.filter((q) => !at.has(q.id));
+    const q = fresh.find((x) => x.t !== last()) ?? list[0];
+    if (q) { out.push(q); used.add(q.id.split(':')[2]); }
+  }
+  return out;
+}
+
 function takeWords(s: State, own: string[], date: string) {
   // Önce günün kelimeleri: dersin ve denemenin soruları onlara dayanır.
   const all = [...new Set([...own, ...s.waiting])].filter((e) => !s.words[e]);
@@ -100,29 +122,43 @@ function wordSteps(c: Content, take: string[], rng: Rng): Step[] {
 
 /** Sıradaki dersi kurar ve duruma yazar. */
 export function startLesson(c: Content, s: State, date: string, rng: Rng = Math.random): Session {
-  const p = dayOf(c, s), u = c.units[p.unit];
+  return (s.session = build(c, s, dayOf(c, s), s.slot, 'lesson', date, rng));
+}
+/** Program genişleyince geçilen bir pekiştirme gününün sıradaki dersi. */
+export function startExtra(c: Content, s: State, unit: string, date: string, rng: Rng = Math.random): Session {
+  const p = c.program.find((x) => x.unit === unit)!;
+  return (s.session = { ...build(c, s, p, s.extra?.[unit] ?? 0, 'extra', date, rng), unit });
+}
+export const extraLessons = (p: ProgramDay) => (p.kind === 'normal' ? 3 : 2);
+function build(c: Content, s: State, p: ProgramDay, slot: number, kind: 'lesson' | 'extra', date: string, rng: Rng): Session {
+  const u = c.units[p.unit];
   const review = qs(0, reviewSteps(c, s, date, rng));
   let main: Step[] = [], ex: Step[] = [], mini: Question[] = [];
   const names = u.words.map((w) => w[0]);
   const wq = (ens: string[], n: number, kinds: WordKind[]) =>
     unique(shuffle(ens.flatMap((e) => kindsFor(c, e).filter((k) => kinds.includes(k)).map((k) => wordQuestion(c, e, k, rng))), rng)).slice(0, n);
 
-  if (s.slot === 0) {
+  // Pekiştirme günü: konunun kendisinden ve önceki konulardan karışık sorular
+  const before = seenUnits(c, s).filter((x) => x.id !== u.id && x.level !== 'IELTS');
+  const mixed = u.base ? unique([...shuffle([...c.units[u.base].gram, ...c.units[u.base].skill], rng).slice(0, 3), ...shuffle(before.flatMap((x) => [...x.gram, ...x.skill]), rng).slice(0, 5)]) : [];
+  const drill = drillActive(c, c.program.indexOf(p)) ? drillQuestions(s, c.drill.practice, 4, rng) : [];
+
+  if (slot === 0) {
     const { take, defer } = takeWords(s, names.slice(0, u.split), date);
     s.waiting = defer;
     main = [...wordSteps(c, take, rng), ...[...u.grammar.blocks, u.grammar.compare].flatMap((g, b): Step[] => (g.mod && g.mod !== (s.ielts?.mod ?? 'A') ? [] : [{ ph: 1, k: 'grammar', unit: u.id, b }]))];
     const pool = take.length ? take : names.slice(0, u.split).filter((e) => s.words[e]);
-    ex = [...qs(2, mix(shuffle(u.gram, rng), wq(pool, 14, ['en', 'gap', 'spell']))), { ph: 2, k: 'own', unit: u.id, i: 0 }];
+    ex = [...qs(2, [...drill, ...mix(shuffle(u.gram, rng), wq(pool, 14, ['en', 'gap', 'spell'])), ...mixed]), { ph: 2, k: 'own', unit: u.id, i: 0 }];
     mini = [...u.mini.slice(0, 5), ...wq(pool, 3, ['mean', 'spell'])];
-  } else if (s.slot === 1 && p.kind === 'normal') {
+  } else if (slot === 1 && p.kind === 'normal') {
     const { take, defer } = takeWords(s, names.slice(u.split), date);
     s.waiting = defer;
     main = [...wordSteps(c, take, rng), { ph: 1, k: 'summary', unit: u.id }];
     const pool = [...new Set([...take, ...known(c, s, u)])];
     ex = [...qs(2, [...u.skill, ...wq(pool, 8, ['gap', 'spell'])]), { ph: 2, k: 'own', unit: u.id, i: 1 }];
     mini = [...u.mini.slice(5), ...wq(pool, 3, ['mean', 'spell'])];
-  } else if (s.slot === 1) {
-    const prev = c.program[s.day - 1] && c.units[c.program[s.day - 1].unit];
+  } else if (slot === 1) {
+    const prev = kind === 'extra' ? u.base && c.units[u.base] : before.at(-1);
     main = [...(prev ? [{ ph: 1, k: 'summary', unit: prev.id } as Step] : []), { ph: 1, k: 'summary', unit: u.id }];
     const pool = [...known(c, s, u), ...(prev ? known(c, s, prev) : [])];
     ex = [
@@ -144,7 +180,7 @@ export function startLesson(c: Content, s: State, date: string, rng: Rng = Math.
   const at = ex.findLastIndex((st) => st.k === 'q') + 1;
   ex.splice(at || Math.max(0, ex.length - 1), 0, ...extra);
   s.weak = [];
-  return (s.session = make('lesson', s.day, s.slot, slotTitles(p)[s.slot], [...review, ...main, ...ex, ...qs(3, unique(mini))]));
+  return make(kind, s.day, slot, slotTitles(p)[slot], [...review, ...main, ...ex, ...qs(3, unique(mini))]);
 }
 
 /** "Bugün vaktim az": tek derslik karışık tekrar. Program sırasını ilerletmez. */
@@ -212,10 +248,15 @@ export function answerInSession(ses: Session, ok: boolean): void {
 
 /** Dersi tamamlar: günlük kayıt + programda bir ders ilerleme. */
 export function finishLesson(c: Content, s: State, date: string): void {
-  const kind = s.session?.kind;
+  const { kind, unit, slot = 0 } = s.session ?? {};
   logOf(s, date).lessons++;
   delete s.session;
   if (kind === 'lesson') nextSlot(c, s);
+  if (kind === 'extra' && unit) {
+    const n = slot + 1, p = c.program.find((x) => x.unit === unit);
+    if (p && n < extraLessons(p)) (s.extra ??= {})[unit] = n;
+    else { delete s.extra?.[unit]; s.skipped = s.skipped?.filter((x) => x !== unit); if (!s.skipped?.length) { delete s.skipped; delete s.extra; } }
+  }
 }
 export function nextSlot(c: Content, s: State): void {
   if (programDone(c, s)) return;

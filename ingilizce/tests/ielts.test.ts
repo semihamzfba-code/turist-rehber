@@ -30,7 +30,7 @@ test('boşluk cevabı: büyük harf ve boşluk önemsiz, yazım önemli, sınır
 });
 
 test('tam deneme: dört bölüm, puan, zayıf konu ve hata defteri', () => {
-  const s = emptyState(); s.day = 49;
+  const s = emptyState(); s.day = c.program.length - 1;
   s.ielts = { mod: 'A', results: [], draft: {} };
   const run = startIelts(s, 'T2', ['L', 'R', 'W', 'S'], false);
   assert.equal(run.remain, SEC_TIME.L);

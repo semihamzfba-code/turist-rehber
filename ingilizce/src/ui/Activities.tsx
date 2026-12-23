@@ -1,10 +1,10 @@
 /** Uygulamalı etkinlikler. Hepsi hem derste hem "Pratik" menüsünde aynı bileşenle çalışır. */
 import { useEffect, useMemo, useRef, useState } from 'react';
-import type { Picture, Role, Unit } from '../lib/types.ts';
+import type { Picture, Question, Role, Unit } from '../lib/types.ts';
 import { content } from '../lib/content.ts';
 import { matchOption } from '../lib/check.ts';
 import { dueWords, errorQuestions, recordAnswer } from '../lib/progress.ts';
-import { seenUnits, wordQuestion } from '../lib/plan.ts';
+import { drillQuestions, seenUnits, wordQuestion } from '../lib/plan.ts';
 import { canRecord, canSpeak, hush, record, speak } from '../lib/speech.ts';
 import { update, useStore, state } from '../lib/store.ts';
 import { shuffle, today, trDate } from '../lib/util.ts';
@@ -211,3 +211,26 @@ export function OwnSentence({ unit, i, onDone }: { unit: Unit; i: number } & Don
 }
 
 export const journalUnit = (): Unit => seenUnits(content, state).at(-1) ?? content.units[content.program[0].unit];
+
+const FORMS = [['d', "didn't"], ['s', "wasn't"], ['r', "weren't"]] as const;
+/** didn't / wasn't / weren't turu: 10 soru; en çok karıştırılan tür önce gelir. */
+export function DrillRound({ onDone, doneLabel = 'Devam' }: Done) {
+  const s = useStore();
+  const [list, setList] = useState<Question[]>([]);
+  const [i, setI] = useState(0);
+  const [a, setA] = useState<Answer>();
+  const [hit, setHit] = useState<Record<string, [number, number]>>({});
+  const start = () => { setList(drillQuestions(state, content.drill.practice, 10, Math.random)); setI(0); setHit({}); setA(undefined); window.scrollTo(0, 0); };
+  const rows = (by: Record<string, [number, number]>) => <ul className="drill">{FORMS.map(([k, f]) => <li key={k}><b lang="en">{f}</b><span>{by[k] ? `${by[k][0]} / ${by[k][1]} doğru` : 'henüz soru yok'}</span></li>)}</ul>;
+  if (!list.length) return <section className="stack">
+    <p className="lead">Tek soru sor: cümlede asıl fiil var mı?</p>
+    <div className="card"><p><b>Fiil var</b> → <b lang="en">didn't</b> + yalın fiil</p><p className="sub"><span lang="en">I didn't go.</span> Gitmedim.</p>
+      <p><b>Fiil yok, I / he / she / it</b> → <b lang="en">wasn't</b></p><p className="sub"><span lang="en">I wasn't tired.</span> Yorgun değildim.</p>
+      <p><b>Fiil yok, you / we / they ve çoğul</b> → <b lang="en">weren't</b></p><p className="sub"><span lang="en">They weren't at home.</span> Evde değillerdi.</p></div>
+    {s.drill && <><h2>Şimdiye kadar</h2>{rows(s.drill.by)}</>}
+    <button className="btn" onClick={start}>10 soruya başla</button></section>;
+  if (i >= list.length) { const n = Object.values(hit).reduce((t, x) => t + x[0], 0); return <section className="stack center"><h2>Tur bitti</h2><p className="huge">{n} / {list.length}</p>{rows(hit)}<p className="sub">Yanlışların hata defterine eklendi.</p><button className="btn" onClick={start}>Bir tur daha</button><button className="btn ghost" onClick={onDone}>{doneLabel}</button></section>; }
+  const q = list[i], k = q.id.split(':')[1];
+  return <><p className="sub">{i + 1} / {list.length}</p><QuestionView key={q.id} q={q} onAnswer={(x) => { setA(x); setHit((h) => { const [r, t] = h[k] ?? [0, 0]; return { ...h, [k]: [r + (x.ok ? 1 : 0), t + 1] }; }); update((st) => recordAnswer(st, q, x.ok, today())); }} />
+    {a && <Feedback q={q} a={a} onNext={() => { setA(undefined); setI(i + 1); }} />}</>;
+}
