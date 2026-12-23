@@ -68,6 +68,14 @@ export function parseSent(text: string): Sent {
     const isName = i > 0 ? !/[.!?]/.test(chunks[x.w - 1]?.post ?? '') : !n || ['BE', 'M', 'X', 'VZ', 'VD', 'C', 'POSS'].some((g) => n.tags.has(g as Tag)) && !n.tags.has('S') && !n.tags.has('D') && !n.tags.has('NS');
     if (MONTHS.has(x.t) && i > 0) x.tags = new Set(['NAME']); else x.tags = new Set(isName ? ['NAME'] : ['M']);
   });
+  // “I'd left / he'd better”: 3. hâl ya da “better” geliyorsa 'd = had; “she's just left” gibi cümlelerde 's = has
+  toks.forEach((x, i) => {
+    if (!x.short || !['would', 'is'].includes(x.t) || (x.t === 'is' && x.raw !== 'is')) return;
+    let k = i + 1; while (['already', 'just', 'never', 'ever', 'always', 'not', 'also', 'only', 'recently'].includes(toks[k]?.t)) k++;
+    const y = toks[k]; if (!y) return;
+    if (x.t === 'would' && ((y.tags.has('VN') && !y.tags.has('V')) || y.t === 'better' || (['come', 'become', 'run', 'put', 'cut', 'let', 'read', 'hit'].includes(y.t) && k > i + 1 && toks[i + 2]?.t === 'just'))) { x.t = x.raw = 'had'; x.tags = new Set(tagsOf('had')); }
+    if (x.t === 'is' && (y.t === 'been' || y.t === 'had')) { x.t = x.raw = 'has'; x.tags = new Set(tagsOf('has')); }
+  });
   return { text, chunks, toks, asks: /\?/.test(text), bare: chunks.map((c) => c.core) };
 }
 

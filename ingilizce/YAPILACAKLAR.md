@@ -20,7 +20,11 @@ Kural: Her aşama bitince DUR, kullanıcı denesin. Boş ya da "yakında" yazan 
 - [ ] Kullanıcı denemesi ve onayı
 
 ## 3. Aşama – B1 ve B2
-- [ ] B1 (İngilizce açıklamalar artar) ve B2 konuları, 30 soruluk denemeler, seviye sonu sınavları
+- [x] B1: 8 gün (27–34), 112 kelime; açıklamalar İngilizce + Türkçe, dinleme ve okuma soruları İngilizce
+- [x] B2: 6 gün (35–40), 84 kelime; açıklamalar İngilizce, Türkçesi istenince açılır
+- [x] 30 soruluk denemeler, B1 ve B2 sonu sınavları (40 soru), 7 resim, "Kaza sonrası" diyaloğu
+- [x] Yazı kontrolüne B1–B2 kuralları; "he's / I'd" kısaltmalarının iki anlamı da doğru sayılır
+- [ ] Kullanıcı denemesi ve onayı
 
 ## 4. Aşama – IELTS
 - [ ] Listening, Reading, Writing 1-2, Speaking 1-2-3; Academic / General; süreli; 4 bölüm denemesinden sonra 1 tam deneme

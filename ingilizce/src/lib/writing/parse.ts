@@ -8,10 +8,10 @@ interface Np { e: number; n: Num }
 const set = (s: string) => new Set(s.split(' '));
 const TIME = set('day week month year night morning evening afternoon weekend summer winter spring autumn time minute hour days weeks months years hours minutes times noon midnight');
 const COPULA = set('be look feel get become taste smell sound turn stay keep seem go');
-const NO_OBJ = set('go come arrive sleep live listen wait look talk smile laugh happen fall work sit stand belong depend agree apologise cry swim rain snow travel');
-const TWO = set('give send tell show buy bring teach ask lend call make cook write read pay sell offer pass cost get find name wish keep paint leave');
-const ING = set('like love enjoy hate start finish stop go begin keep mind prefer practise practice miss suggest dislike continue remember avoid spend see hear watch');
-const SAY = set('think know say hope believe promise tell feel understand remember forget guess hear mean see suppose worry show explain ask decide learn find wish');
+const NO_OBJ = set('go come arrive sleep live listen wait look talk smile laugh happen fall work sit stand belong depend agree apologise cry swim rain snow travel faint recover');
+const TWO = set('give send tell show buy bring teach ask lend call make cook write read pay sell offer pass cost get find name wish keep paint leave offer promise lend refuse deny win');
+const ING = set('like love enjoy hate start finish stop go begin keep mind prefer practise practice miss suggest dislike continue remember avoid spend see hear watch regret deny admit recommend imagine');
+const SAY = set('think know say hope believe promise tell feel understand remember forget guess hear mean see suppose worry show explain ask decide learn find wish claim admit deny announce mention warn remind assume realise realize notice discover regret suggest confirm inform imagine predict wonder');
 const DOER = set('help let make see hear watch');
 const DEG = set('very so too really quite pretty much a_lot more most less least always just only still not already even almost enough completely extremely');
 /** Tek başına, fiilden ya da sıfattan sonra gelmeyen zarflar ("good very", "busy always") */
@@ -19,9 +19,9 @@ const NOT_LAST = set('very quite so most least always never also even just almos
 /** Başka bir ismin önünde sıfat gibi kullanılabilen isimler ("bus stop", "chocolate cake") */
 const MOD = set(`bus train taxi car bike school office hospital hotel kitchen bedroom bathroom garden summer winter spring autumn chocolate tomato chicken fish orange apple lemon football tennis basketball computer phone tv music birthday bank cash coffee tea police street
 city town family water wine beer vegetable fruit science history english math maths bed table desk window door wall plastic paper gold silver glass wool cotton leather stone baby toy traffic road mountain sea beach river lake village farm shop shopping swimming cooking living sleeping
-credit ticket plane flight airport passport job work weekend monday friday saturday sunday morning evening night day world email pocket hand head tooth sun weather news language uniform onion potato rice milk ice cheese ham egg dog cat horse customer safety exam test video film cinema theatre art
+credit ticket plane flight airport passport job work weekend monday friday saturday sunday morning evening night day world email pocket hand head tooth sun weather news language uniform onion potato rice milk ice cheese ham egg dog cat horse customer safety power sales project department ear nut house owner blood travel insurance customer lift report washing alarm dentist family side toilet business company phone exam test video film cinema theatre art
 credit identity id sore cash card fire tram metro ferry boat camp picnic mobile front back side sports battery`);
-const FRONT = set('yes no hello hi okay ok well please sorry thanks then and but so also first now oh hey');
+const FRONT = set('yes no hello hi okay ok well please sorry thanks then and but so also first now oh hey however therefore moreover furthermore otherwise nevertheless unfortunately luckily actually');
 const COLLECTIVE = set('family team police class staff group fish sheep');
 const ORDINAL = set('first second third last other same');
 const WHICH: Record<string, Tag[]> = { this: ['N', 'U'], that: ['N', 'U'], these: ['NS'], those: ['NS'], every: ['N'], each: ['N'], another: ['N'], a: ['N'], an: ['N'], many: ['NS'], few: ['NS'], several: ['NS'], both: ['NS'], much: ['U'], little: ['U'], neither: ['N'], either: ['N'], some: ['NS', 'U'], any: ['NS', 'U', 'N'], enough: ['NS', 'U'], more: ['NS', 'U'], most: ['NS', 'U'], all: ['NS', 'U'] };
@@ -94,7 +94,10 @@ export function grammatical(tk: Tok[], asks: boolean, imperative: boolean): bool
     // of / with / in … ile genişleme ve "who …"
     for (const x of [...out]) if (!tk[x.e - 1].stop) {
       if (is(x.e, 'PR') || t(x.e) === 'to') out.push(...pp(x.e).map((e) => ({ e, n: x.n })));
-      if (['who', 'that', 'which'].includes(t(x.e))) out.push(...vp(x.e + 1, x.n).map((e) => ({ e, n: x.n })));
+      const thing = !is(x.e - 1, 'O') && !is(x.e - 1, 'S') && (is(x.e - 1, 'N') || is(x.e - 1, 'NS') || is(x.e - 1, 'U') || is(x.e - 1, 'PRON') || is(x.e - 1, 'NAME') || SUPERLATIVES.has(t(x.e - 1)));
+      if (thing && ['who', 'that', 'which'].includes(t(x.e))) out.push(...vp(x.e + 1, x.n).map((e) => ({ e, n: x.n })));
+      if (thing) for (const j of ['who', 'that', 'which'].includes(t(x.e)) ? [x.e + 1] : is(x.e, 'S') || (is(x.e, 'D') && ['my', 'our', 'his', 'her', 'their', 'your'].includes(t(x.e))) ? [x.e] : []) for (const y of core(j, 'S')) out.push(...relative(y.e, y.n).map((e) => ({ e, n: x.n })));
+      if (thing && t(x.e) === 'where') for (const y of core(x.e + 1, 'S')) out.push(...vp(y.e, y.n).map((e) => ({ e, n: x.n })));
     }
     for (const x of [...out]) {
       if (['and', 'or'].includes(t(x.e))) out.push(...np(x.e + 1, role).map((y) => ({ e: y.e, n: 'p' as Num })));
@@ -108,7 +111,7 @@ export function grammatical(tk: Tok[], asks: boolean, imperative: boolean): bool
 
   const time = (i: number): number[] => {
     const out: number[] = [];
-    if (['every', 'last', 'next', 'this', 'that', 'all', 'one', 'each', 'three', 'two', 'twice', 'once'].includes(t(i))) {
+    if (['every', 'last', 'next', 'this', 'that', 'all', 'one', 'each', 'three', 'two', 'twice', 'once', 'many', 'both', 'several'].includes(t(i))) {
       if (TIME.has(t(i + 1)) || is(i + 1, 'DAY')) out.push(i + 2);
       if (t(i) === 'all' && t(i + 1) === 'the' && t(i + 2) === 'time') out.push(i + 3);
       if (t(i) === 'all' && TIME.has(t(i + 1))) out.push(i + 2);
@@ -132,8 +135,8 @@ export function grammatical(tk: Tok[], asks: boolean, imperative: boolean): bool
     if (["o'clock", 'a.m', 'p.m', 'am', 'pm'].includes(t(j))) out.push(j + 1);
     return flat(out, (e) => [e, ...(t(e) === 'in' ? pp(e) : [])]);
   };
-  const PAIRS = ['next to', 'in front of', 'out of', 'because of', 'far from', 'close to', 'instead of', 'on top of', 'in the middle of', 'at the end of', 'near to', 'up to'];
-  const IDIOM = ['on foot', 'on time', 'in front', 'at first', 'at last', 'in time', 'for example', 'for ever', 'at least', 'of course', 'at once', 'on business', 'in general', 'in person', 'at night', 'at noon', 'in bed', 'on holiday', 'at sea', 'by the way', 'in the end', 'by heart', 'on sale', 'next door', 'at all', 'in total'];
+  const PAIRS = ['next to', 'in front of', 'out of', 'because of', 'far from', 'close to', 'instead of', 'on top of', 'in the middle of', 'at the end of', 'near to', 'up to', 'in spite of', 'according to', 'instead of', 'as well as'];
+  const IDIOM = ['on foot', 'on time', 'in front', 'at first', 'at last', 'in time', 'for example', 'for ever', 'at least', 'of course', 'at once', 'on business', 'in general', 'in person', 'at night', 'at noon', 'in bed', 'on holiday', 'at sea', 'by the way', 'in the end', 'by heart', 'on sale', 'next door', 'at all', 'in total', 'in addition', 'as a result', 'on the other hand', 'on the one hand', 'at the moment', 'at first', 'at least', 'in advance', 'in fact', 'at work', 'in case', 'in secret', 'in sales', 'for free', 'by hand', 'in danger', 'in pain'];
   const phrase = (i: number, p: string) => p.split(' ').every((w, k) => t(i + k) === w);
   const pp = (i: number): number[] => once(`p${i}`, [], () => {
     const out: number[] = [];
@@ -198,9 +201,11 @@ export function grammatical(tk: Tok[], asks: boolean, imperative: boolean): bool
       if (flags.be && !main && is(j, 'VN')) for (const e of tail('go', j + 1)) walk(e, nps, true);
       if (flags.be && !main && clock(j).length) for (const e of clock(j)) walk(e, nps, true);
       if (DOER.has(verb) && nps === 1) for (const e of vbase(j)) walk(e, 2, true);
+      // "have the house painted"
+      if (['have', 'get', 'want', 'need'].includes(verb) && nps === 1 && is(j, 'VN')) for (const e of tail('go', j + 1)) walk(e, 2, true);
       if (SAY.has(verb)) {
         for (const e of clause(t(j) === 'that' ? j + 1 : j)) walk(e, 9, true);
-        if (is(j, 'WH') || t(j) === 'if') { for (const e of clause(j + 1)) walk(e, 9, true); if (t(j + 1) === 'to') for (const e of vbase(j + 2)) walk(e, 9, true); if (['who', 'what'].includes(t(j))) for (const e of vp(j + 1, 's')) walk(e, 9, true); }
+        if (is(j, 'WH') || t(j) === 'if' || t(j) === 'whether') { for (const e of clause(j + 1)) walk(e, 9, true); if (t(j + 1) === 'to') for (const e of vbase(j + 2)) walk(e, 9, true); if (['who', 'what'].includes(t(j))) for (const e of vp(j + 1, 's')) walk(e, 9, true); }
       }
       if (flags.gap && is(j, 'PR')) walk(j + 1, nps, true);
     };
@@ -211,7 +216,7 @@ export function grammatical(tk: Tok[], asks: boolean, imperative: boolean): bool
   const verbTail = (i: number): number[] => once(`g${i}`, [], () => (is(i, 'VG') ? joined(tail(baseOf(i), i + 1, { be: t(i) === 'being' }), verbTail) : []));
   const vbase = (i: number): number[] => once(`v${i}`, [], () => {
     const m = mids(i);
-    return joined(flat(m, (j) => (t(j) === 'be' ? tail('be', j + 1, { be: true }) : is(j, 'V') ? uniq([...tail(t(j), j + 1), ...(t(j) === 'have' && is(j + 1, 'VN') ? tail(baseOf(j + 1), j + 2) : [])]) : [])), vbase);
+    return joined(flat(m, (j) => (t(j) === 'be' ? tail('be', j + 1, { be: true }) : is(j, 'V') ? uniq([...tail(t(j), j + 1), ...(t(j) === 'have' ? flat(notMids(j + 1), (k) => (is(k, 'VN') ? [...tail(baseOf(k), k + 1), ...(t(k) === 'been' ? tail('be', k + 1, { be: true }) : [])] : [])) : [])]) : [])), vbase);
   });
   const baseOf = (i: number) => bases.get(t(i)) ?? t(i);
   const beOk = (w: string, u: Num) => (u === 'I' ? w === 'am' || w === 'was' : u === 's' ? w === 'is' || w === 'was' : u === 'p' ? w === 'are' || w === 'were' : w !== 'am');
@@ -231,6 +236,8 @@ export function grammatical(tk: Tok[], asks: boolean, imperative: boolean): bool
     }
     return joined(uniq(out), (x) => vp(x, u));
   });
+  /** Nesnesi öne alınmış ilgi cümlesi: "the soup (that) I ordered" */
+  const relative = (i: number, u: Num): number[] => once(`r${i}${u}`, [], () => vp(i, u).flatMap((e) => (is(e, 'PR') ? [e, e + 1] : [e])));
   const intro = (i: number): number[] => {
     const seen = new Set([i]); const q = [i];
     while (q.length) { const j = q.pop()!; if (j - i > 14) continue; const next = [...pp(j), ...time(j), ...((is(j, 'ADV') && !NOT_LAST.has(t(j)) && !['there', 'here', 'home', 'well', 'much', 'more'].includes(t(j))) || FRONT.has(t(j)) ? [j + 1] : []), ...(phrase(j, 'thank you') ? [j + 2] : [])]; for (const e of next) if (!seen.has(e) && e < n) { seen.add(e); q.push(e); } }
@@ -240,6 +247,7 @@ export function grammatical(tk: Tok[], asks: boolean, imperative: boolean): bool
     const out: number[] = [];
     for (const j of [...intro(i), ...(i === 0 && FRONT.has(t(0)) && is(1, 'NAME') ? intro(2) : [])]) {
       for (const x of np(j, 'S')) out.push(...vp(x.e, x.n));
+      if (t(j) === 'there' && ['used', 'has', 'have', 'had'].includes(t(j + 1))) { const h = t(j + 1) === 'used' ? (t(j + 2) === 'to' && t(j + 3) === 'be' ? j + 4 : 0) : (() => { const k = notMids(j + 2).at(-1)!; return t(k) === 'been' ? k + 1 : 0; })(); if (h) for (const x of np(h, 'O')) out.push(...tail('go', x.e)); }
       if (t(j) === 'there') for (const b of [j + 1, ...(is(j + 1, 'M') ? [j + 2 + +(t(j + 2) === 'not')] : [])]) if (is(b, 'BE') || t(b) === 'be') {
         const s = t(b + 1) === 'not' ? b + 2 : b + 1;
         for (const x of np(s, 'O')) if (t(b) === 'be' || x.n === 'x' || t(b) === (x.n === 'p' ? 'are' : 'is') || t(b) === (x.n === 'p' ? 'were' : 'was') || ['a', 'an'].includes(t(s)) && ['is', 'was'].includes(t(b))) out.push(...tail('go', x.e), ...(is(x.e, 'VG') ? verbTail(x.e) : []));
@@ -249,12 +257,13 @@ export function grammatical(tk: Tok[], asks: boolean, imperative: boolean): bool
     }
     return uniq(out);
   });
-  const SUB = set('because when if while although though before after until since as so');
+  const SUB = set('because when if while although though before after until since as so unless whereas');
   const clause = (i: number): number[] => once(`l${i}`, [], () => {
     let out = [...single(i)];
-    if (SUB.has(t(i))) out.push(...flat(single(i + 1), (e) => single(e)));
+    if (SUB.has(t(i))) out.push(...flat(single(i + 1), (e) => [...single(e), ...(asks ? question(e) : []), ...(!asks && is(e, 'V') ? vbase(e) : [])]));
+    if (SUB.has(t(i)) && t(i) === 'if') out.push(...flat(flat(single(i + 1), (e) => (t(e) === 'or' || t(e) === 'and' ? single(e + 1) : [])), (e) => single(e)));
     for (let r = 0; r < 4; r++) {
-      const more = flat(out, (e) => (['and', 'but', 'or', 'so', 'because', 'when', 'if', 'while', 'although', 'before', 'after', 'until', 'since', 'then', 'where', 'than'].includes(t(e)) ? single(e + 1) : []));
+      const more = flat(out, (e) => (['and', 'but', 'or', 'so', 'because', 'when', 'if', 'while', 'although', 'before', 'after', 'until', 'since', 'then', 'where', 'than', 'unless', 'whereas', 'though'].includes(t(e)) ? single(e + 1) : []));
       // "I'm sorry, she isn't here."
       more.push(...flat(out, (e) => (e < n && tk[e - 1].stop && ['sorry', 'afraid', 'you', 'please', 'home', 'careful'].includes(t(e - 1)) ? single(e) : [])));
       const all = uniq([...out, ...more]); if (all.length === out.length) break; out = all;
@@ -279,7 +288,7 @@ export function grammatical(tk: Tok[], asks: boolean, imperative: boolean): bool
         if (is(j, 'BE') && beOk(t(j), x.n)) out.push(...flat(notMids(x.e), (k) => tail('be', k, { be: true, gap })));
         if (is(j, 'X') && (t(j) === 'did' || x.n === 'x' || (t(j) === 'does') === (x.n === 's'))) out.push(...flat(notMids(x.e), (k) => (gap ? flat(vbase(k), (e) => [e, ...(is(e, 'PR') ? [e + 1] : [])]) : vbase(k))));
         if (is(j, 'M')) out.push(...flat(notMids(x.e), vbase));
-        if (['have', 'has', 'had'].includes(t(j)) && is(x.e, 'VN')) out.push(...tail(baseOf(x.e), x.e + 1));
+        if (['have', 'has', 'had'].includes(t(j)) && (t(j) === 'had' || x.n === 'x' || (t(j) === 'has') === (x.n === 's'))) for (const k of notMids(x.e)) if (is(k, 'VN')) out.push(...tail(t(k) === 'been' ? 'go' : baseOf(k), k + 1, { gap }), ...(t(k) === 'been' ? tail('be', k + 1, { be: true, gap }) : []));
       }
       if (is(j, 'BE') && t(neg) === 'there') out.push(...flat(ends(np(neg + 1, 'O')), (e) => tail('go', e)), ...(gap ? tail('go', neg + 1) : []));
       if (is(j, 'BE') && gap && np(neg, 'S').length) out.push(...ends(np(neg, 'S').filter((x) => beOk(t(j), x.n))));

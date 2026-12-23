@@ -30,29 +30,27 @@ Yayın: https://semihamzfba-code.github.io/turist-rehber/ingilizce/
 6. **main'e birleştirmeden önce** kullanıcıya PR'ın içeriğini kısaca Türkçe özetle (ne var, hangi dosyalar, rehbere dokunuldu mu) ve onayını bekle. Onaysız birleştirme yok; faz sonu kuralından (3) önce gelir.
 
 ### Durum (22 Aralık 2026)
-**Yapılan – 1. aşama (PR #28) ve 2. aşama (PR #30), ikisi de yayında; kullanıcının denemesi bekleniyor:**
+**Yapılan – 1. aşama (PR #28), 2. aşama (PR #30) ve yazı kontrolü (PR #31) yayında. 3. aşama hazır, birleştirme onayı bekliyor:**
 - Uygulama iskeleti: React + Vite + TypeScript, PWA, çevrimdışı, JSON yedek alma ve geri yükleme.
 - 25 dakikalık ders akışı, geri sayım, duraklatma, "Bitir / 5 dk daha", mola, kaldığı yerden devam, "Bugün vaktim az".
-- 10 temel etkinlik; rol yapma (3 rol × 4 seviye = 12 diyalog), günlük, gölgeleme, resim anlatma (14 sahne: 8 A1, 6 A2), hız turu, hata defteri.
-- Aralıklı tekrar, günlük seri, haftalık özet, zayıf konular, deneme grafiği, isteğe bağlı seviye testi (A1–A2'de başlanacak günü önerir).
-- A1 ve A2'nin tamamı: 26 gün, 65 ders, 11 deneme, 2 seviye sonu sınavı, 364 kelime, yaklaşık 1400 yazılmış soru.
+- 10 temel etkinlik; rol yapma (3 rol × 4 seviye + B1 "Kaza sonrası" = 13 diyalog), günlük, gölgeleme, resim anlatma (21 sahne: 8 A1, 6 A2, 4 B1, 3 B2), hız turu, hata defteri.
+- Aralıklı tekrar, günlük seri, haftalık özet, zayıf konular, deneme grafiği, isteğe bağlı seviye testi (başlanacak günü önerir).
+- A1'den B2'ye programın tamamı: 40 gün, 100 ders, 16 deneme, 4 seviye sonu sınavı, 560 kelime, 2154 yazılmış soru.
 
 **Kalan:**
 - Kullanıcı geri bildirimi. Gerçek telefonda henüz denenmeyenler: İngilizce ses, konuşma tanıma, ses kaydı, 25 dk'nın ve günde 12–16 kelimenin uygunluğu.
-- 3. ve 4. aşamalar (aşağıda).
-- B1'den sonra İngilizce açıklamaların artması; 30 soruluk B1–B2 denemesinin gerçek içerikle denenmesi (süre ve soru sayısı kodda hazır).
-- B1 ve B2 için resim sahneleri.
+- 4. aşama: IELTS (aşağıda).
 
 ### Aşamalar
 | Aşama | İçerik | Durum |
 |---|---|---|
 | 1 | İskelet, tüm etkinlik türleri, A1'in ilk 6 günü (15 ders, 3 deneme) | Bitti, deneniyor |
 | 2 | A1'in kalanı ve A2 (7–26. günler), denemeleri ve seviye sonu sınavlarıyla | Bitti, deneniyor |
-| 3 | B1 ve B2, denemeleriyle | Onay bekliyor |
+| 3 | B1 ve B2 (27–40. günler), denemeleriyle | Bitti, birleştirme onayı bekliyor |
 | 4 | IELTS | Bekliyor |
 
 ### Ders programı
-Hazır olan 26 gün (`content/program.json`). Tek günler normal (16 kelime), çift günler sınav günü (12 kelime):
+Hazır olan 40 gün (`content/program.json`). Tek günler normal (16 kelime), çift günler sınav günü (12 kelime):
 
 | Gün | Konu | Pratik / sınav |
 |---|---|---|
@@ -82,8 +80,22 @@ Hazır olan 26 gün (`content/program.json`). Tek günler normal (16 kelime), ç
 | 24 | must, have to, mustn't – iş | Deneme |
 | 25 | because, so, but, when – banka | Vize memuru A2, banka resmi |
 | 26 | to / -ing kalıpları, zamanların karışımı – tanışma, aile | **A2 sonu sınavı** |
+| 27 | Present perfect: deneyimler (ever, never) – seyahat | Vize memuru B1, kamp resmi |
+| 28 | for, since, just, already, yet – iş | Deneme |
+| 29 | Past continuous, when / while – olay anlatma | Doktor B1 (kaza), fırtına resmi |
+| 30 | used to; present perfect / geçmiş zaman farkı – anılar | Deneme |
+| 31 | If 1, unless – sağlık | Doktor B1, hastane resmi |
+| 32 | If 2 – ev, para, hayaller | Deneme |
+| 33 | who, which, that, where – restoran | Garson B1, şef resmi |
+| 34 | Edilgen: is made, was built – ürünler | **B1 sonu sınavı** |
+| 35 | If 3, I wish – seyahat | Vize memuru B2, iptal edilen uçuş resmi |
+| 36 | Dolaylı anlatım – telefon, haberler | Deneme |
+| 37 | must / might / can't / should have – sağlık | Doktor B2, iş kazası resmi |
+| 38 | although, despite, however, therefore – iş | Deneme |
+| 39 | Phrasal verbs – günlük yaşam | Garson B2, evden çalışma resmi |
+| 40 | İleri edilgen, have something done – ev, banka | **B2 sonu sınavı** |
 
-Kalan müfredat:
+Müfredat hedefi:
 - **Ağırlık:** A1 %35, A2 %30, B1 %20, B2 %15 → toplam 40 gün: A1 14, A2 12, B1 8, B2 6.
 - **B1:** present perfect, if 1-2, passive, relative clauses, past continuous.
 - **B2:** if 3, reported speech, ileri modallar, bağlaçlar, phrasal verbs.
@@ -149,12 +161,13 @@ Kullanıcı aksini söylerse değiştir.
 - **Serbest yazı (resim, günlük, kendi cümlen):** "Kontrol et" ile çevrimdışı, kurallı kontrol yapılır. Üç sonuç var: "Doğru görünüyor" (yapısı tamamen tanındı), "Düzeltilecek yer var" (kesin kural; yanlış → doğru + Türkçe neden), "Bundan emin değilim" (örnek cevap gösterilir). Öncelik doğru cümleye yanlış dememek; şüphede kural susar. Büyük harf, nokta ve kesme işareti yalnızca uyarıdır.
 - **Yazıdaki kesin hatalar** hata defterine "Kendi cümleni düzelt" sorusu olarak girer; aynı gün yeniden kontrol sayıyı artırmaz. "Kendini kontrol et" maddelerini uygulama işaretler. "Claude'a gönder" isteğe bağlı küçük düğmedir.
 - **Ses kayıtları** saklanmaz.
+- **B1–B2'de dil:** B1'de gramer açıklaması önce İngilizce, altında Türkçe; B2'de Türkçesi "Türkçe açıklama"ya dokununca açılır. İki seviyede de dinleme ve okuma soruları İngilizcedir. Yanlışların nedeni her seviyede Türkçe kalır.
 - **Ek deneme:** Pratik menüsünden açılır, program sırasını değiştirmez.
 
 ### Kod yapısı
 - `content/`: `program.json` (günler), `lessons/` (konular), `roles/`, `pictures.json`, `placement.json`. Yeni gün eklemek için konu JSON'u ve `program.json` satırı yeterlidir; `scripts/check-content.mjs` cevap anahtarlarını denetler.
 - `src/lib/`: cevap kontrolü, tekrar, plan, sınav (arayüzden bağımsız, testli). `src/ui/`: ekranlar.
 - Konu JSON'unda `texts`: birkaç soruda geçen okuma metni; soruda `"text": "@a"` ile çağrılır. Programda `levelExam: true`: seviye sonu sınavı günü.
-- `src/lib/writing/`: yazı kontrolü. Ekranlar yalnızca `index.ts`teki `checkWriting`i bilir; yapay zekâ eklemek için `WritingChecker` arayüzünü uygulayıp `setChecker` ile takmak yeterli (hata verirse kurallı kontrole döner). `lexicon.ts` kelime türleri, `spell.ts` yazım, `rules.ts` kesin hatalar, `parse.ts` cümle yapısı, `tasks.ts` maddelerin kural dili (`pictures.json` → `checks`), `words.ts` SCOWL kelime listesi.
+- `src/lib/writing/`: yazı kontrolü. Ekranlar yalnızca `index.ts`teki `checkWriting`i bilir; yapay zekâ eklemek için `WritingChecker` arayüzünü uygulayıp `setChecker` ile takmak yeterli (hata verirse kurallı kontrole döner). `lexicon.ts` kelime türleri, `spell.ts` yazım, `rules.ts` kesin hatalar, `rules-b.ts` B1–B2 yapılarının kesin hataları, `parse.ts` cümle yapısı, `tasks.ts` maddelerin kural dili (`pictures.json` → `checks`), `words.ts` SCOWL kelime listesi.
 - `tests/data/`: yazı kontrolünün sınama cümleleri (`dogru`, `zor`, `yanlis`, `kacan`). Kural eklerken yeni cümleyi buraya da ekle.
-- `scripts/e2e.mjs`: tarayıcı testi (`program`, `pratik`, `seviye` parçaları). `scripts/sw.template.js`: çevrimdışı çalışma.
+- `scripts/e2e.mjs`: tarayıcı testi (`program`, `pratik`, `seviye`, `ileri` parçaları). `scripts/sw.template.js`: çevrimdışı çalışma.

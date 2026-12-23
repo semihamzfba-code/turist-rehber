@@ -19,7 +19,8 @@ export type Section = 'kelime' | 'gramer' | 'dinleme' | 'okuma' | 'yazma';
 
 /** [İngilizce, Türkçe, okunuş, örnek, örneğin Türkçesi] */
 export type Word = [string, string, string, string, string];
-export interface GrammarBlock { h: string; p: string; ex: [string, string][] }
+/** `en`: B1'den sonra İngilizce açıklama; B2'de Türkçesi isteyince açılır. */
+export interface GrammarBlock { h: string; p: string; en?: string; ex: [string, string][] }
 export interface Unit {
   id: string; level: string; title: string; topic: string; goal: string;
   /** İlk `split` kelime 1. derste, kalanı 2. derste öğretilir. */

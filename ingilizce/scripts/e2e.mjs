@@ -10,7 +10,7 @@ import { finishExam, makeExam } from '../src/lib/exam.ts';
 import { today } from '../src/lib/util.ts';
 const { chromium } = createRequire(import.meta.url)('playwright');
 const PART = process.argv[2] ?? 'program';
-const PORT = { program: 4179, pratik: 4180, seviye: 4181 }[PART];
+const PORT = { program: 4179, pratik: 4180, seviye: 4181, ileri: 4182 }[PART];
 const server = await preview({ preview: { port: PORT, strictPort: true }, logLevel: 'error' });
 const URL_ = `http://localhost:${PORT}/`;
 const browser = await chromium.launch();
@@ -121,7 +121,7 @@ function seeded() {
 }
 
 try {
-  await { program, pratik: practice, seviye: level }[PART]();
+  await { program, pratik: practice, seviye: level, ileri: later }[PART]();
   const p2 = problems.filter((x) => !/ERR_INTERNET|ERR_CONNECTION/.test(x));
   if (p2.length) { console.error([...new Set(p2)].join('\n')); process.exitCode = 1; } else console.log(`E2E tamam: ${PART}`);
 } catch (e) { await page.screenshot({ path: `${process.env.SHOTS ?? '.'}/HATA-${PART}.png` }).catch(() => {}); console.error(e, problems); process.exitCode = 1; }
@@ -252,7 +252,37 @@ async function level() {
   if (await page.getByText('Yine de şimdi devam et').count()) await page.getByText('Yine de şimdi devam et').click();
   await btn('Bugünkü derse başla').click(); await playLesson('d15', () => false); await btn('Ana ekrana dön').click();
   await page.goto(URL_ + '#/pratik/deneme'); await page.getByRole('button', { name: /A1 sonu sınavını yeniden çöz/ }).waitFor(); await look('seviye-tekrar');
-  await setSt((y) => { y.day = 26; y.slot = 0; }); await page.getByText('26 günlük program bitti').waitFor(); await look('bitti');
+  await setSt((y) => { y.day = 40; y.slot = 0; }); await page.getByText('40 günlük program bitti').waitFor(); await look('bitti');
+}
+
+/** B1–B2: 26. günde bitirmiş kullanıcı 27. günden sürer, B2 dersleri, 30 soruluk deneme, yeni resimler, B2 sonu sınavı. */
+async function later() {
+  const c = loadContent(), s = emptyState();
+  s.settings.started = true; s.day = 26; s.slot = 0;
+  for (const p of c.program.slice(0, 26)) for (const w of c.units[p.unit].words) { addWord(s, w[0], '2026-01-01'); s.words[w[0]].due = '2099-01-01'; }
+  await page.goto(URL_); await page.evaluate((x) => localStorage.setItem('ing.state.v1', JSON.stringify(x)), s); await page.reload();
+  await page.locator('.slots3').waitFor(); await page.getByText('27. gün').first().waitFor(); await look('gun27');
+  await playLesson2('d27', (n) => n % 8 === 3); await playLesson2('d27b', () => false);
+  // 28. gün: 30 soruluk, 35 dakikalık deneme
+  const learn = (upto) => { for (const p of c.program.slice(0, upto)) for (const w of c.units[p.unit].words) if (!s.words[w[0]]) { addWord(s, w[0], '2026-01-01'); s.words[w[0]].due = '2099-01-01'; } };
+  learn(28); await setSt((x) => { x.day = 27; x.slot = 2; x.words = s.words; x.log = {}; }); await btn('Bugünkü denemeye başla').click();
+  await page.locator('.q').waitFor(); let e = (await st()).exam; assert.deepEqual([e.items.length, Math.round(e.remain / 60)], [30, 35]);
+  for (let i = 0; i < 30; i++) { e = (await st()).exam; await look('b1-' + e.items[i].q.t); await answer(e.items[i].q, i % 5 !== 0, true); }
+  await page.getByRole('heading', { name: /Deneme \d+/ }).first().waitFor(); assert.equal((await st()).exams.at(-1).score, 80); await look('b1-sonuc'); await btn('Ana ekrana dön').click();
+  // B2 dersi: açıklama İngilizce, Türkçesi istenince açılır
+  learn(36); await setSt((x) => { x.day = 36; x.slot = 2; x.words = s.words; x.log = {}; });
+  await page.goto(URL_ + '#/pratik/konu/b2-01'); const tr = page.getByText('Türkçe açıklama').first(); await tr.waitFor(); await tr.click(); await look('b2-gramer');
+  await page.goto(URL_ + '#/'); await playLesson2('d37', () => false);
+  // Yeni resimler ve yazı kontrolü
+  for (const p of c.pictures.filter((x) => x.level > 'B')) {
+    await page.goto(URL_ + `#/pratik/resim/${p.id}`); await page.getByRole('heading', { name: p.title }).waitFor(); await page.locator('textarea').fill(p.samples.join(' ')); await btn('Kontrol et').click();
+    await page.locator('.sent').first().waitFor(); assert.equal(await page.locator('.sent.error').count(), 0, p.id); await look('resim-' + p.id);
+  }
+  // 40. gün: 40 soruluk B2 sonu sınavı
+  learn(40); await setSt((x) => { x.day = 39; x.slot = 2; x.words = s.words; x.log = {}; }); await btn('Seviye sonu sınavına başla').click(); await page.locator('.q').waitFor();
+  for (let i = 0; i < 40; i++) { e = (await st()).exam; assert.equal(e.items.length, 40); await answer(e.items[i].q, i % 10 !== 0, true); }
+  await page.getByRole('heading', { name: 'B2 sonu sınavı' }).waitFor(); const x = await st(); assert.equal(x.exams.at(-1).score, 90); assert.equal(x.day, 40); await look('b2-sonu');
+  await btn('Ana ekrana dön').click(); await page.getByText('40 günlük program bitti').waitFor(); await page.getByText('A1, A2, B1 ve B2 tamamlandı').waitFor(); await look('bitti40');
 }
 
 async function playLesson2(tag, wrong) {

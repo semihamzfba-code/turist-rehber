@@ -31,7 +31,10 @@ export function distance(a: string, b: string): number {
 
 export function check(given: string, accepted: string[]): CheckResult {
   const g = normalize(given);
-  const hit = accepted.find((a) => normalize(a) === g);
+  // “he's / she'd” iki anlama gelir: is ya da has, would ya da had. Doğru cevaba uyan okuma geçerlidir.
+  const had = given.replace(/[’‘`´]/g, "'").replace(/\b(i|you|he|she|it|we|they|who|there)'d\b/gi, '$1 had'), has = (x: string) => x.replace(/[’‘`´]/g, "'").replace(/\b(he|she|it|that|there|who|what|where|how)'s\b/gi, '$1 has');
+  const reads = new Set([g, normalize(had), normalize(has(given)), normalize(has(had))]);
+  const hit = accepted.find((a) => reads.has(normalize(a)));
   if (!hit || !g) {
     const near = g.length > 3 && accepted.some((a) => { const d = distance(g, normalize(a)); return d > 0 && d <= Math.max(1, Math.floor(normalize(a).length / 12)); });
     return { ok: false, near, notes: [] };

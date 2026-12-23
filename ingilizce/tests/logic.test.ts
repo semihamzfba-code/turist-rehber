@@ -90,7 +90,7 @@ function doLesson(s: State, date: string, ok: () => boolean) {
   return ses;
 }
 
-test('26 günlük program: 65 ders, 11 deneme, 2 seviye sonu sınavı; sınavlar tekrarsız ve oranlı', () => {
+test('40 günlük program: 100 ders, 16 deneme, 4 seviye sonu sınavı; sınavlar tekrarsız ve oranlı', () => {
   const s = emptyState();
   let lessons = 0, exams = 0, levels = 0, date = D;
   const used = new Set<string>();
@@ -99,9 +99,10 @@ test('26 günlük program: 65 ders, 11 deneme, 2 seviye sonu sınavı; sınavlar
       const errs = new Set(Object.keys(s.errors));
       const day = s.day;
       const e = makeDayExam(c, s, rng);
+      const B = c.units[c.program[day].unit].level.startsWith('B');
       if (e.level) {
-        assert.equal(e.items.length, 30); assert.equal(e.remain, 1800);
-        for (const sct of SECTIONS) assert.equal(e.items.filter((x) => x.s === sct).length, 6);
+        assert.equal(e.items.length, B ? 40 : 30); assert.equal(e.remain, B ? 2700 : 1800);
+        for (const sct of SECTIONS) assert.equal(e.items.filter((x) => x.s === sct).length, B ? 8 : 6);
         const all = c.program.map((p) => p.unit).filter((u) => c.units[u].level === e.level);
         for (const u of all) assert.ok(e.items.filter((x) => x.q.unit === u).length >= 1, `${e.level} sınavında konu yok: ${u}`);
         for (const x of e.items) { assert.ok(all.includes(x.q.unit!)); assert.ok(!used.has(x.q.id), 'tekrar: ' + x.q.id); used.add(x.q.id); }
@@ -112,34 +113,34 @@ test('26 günlük program: 65 ders, 11 deneme, 2 seviye sonu sınavı; sınavlar
         if (s.slot === 0) date = addDays(date, 1);
         continue;
       }
-      assert.equal(e.items.length, 20); assert.equal(e.remain, 1200);
-      for (const sct of SECTIONS) assert.equal(e.items.filter((x) => x.s === sct).length, 4);
-      assert.equal(new Set(e.items.map((x) => x.q.id)).size, 20);
+      const N = B ? 30 : 20; assert.equal(e.items.length, N); assert.equal(e.remain, B ? 2100 : 1200);
+      for (const sct of SECTIONS) assert.equal(e.items.filter((x) => x.s === sct).length, N / 5);
+      assert.equal(new Set(e.items.map((x) => x.q.id)).size, N);
       const fromErr = e.items.filter((x) => errs.has(x.q.id));
-      assert.equal(fromErr.length, 3);
+      assert.ok(Math.abs(fromErr.length - N * 0.15) <= 0.5, `hata defteri payı ${fromErr.length}/${N}`);
       for (const x of e.items) if (!errs.has(x.q.id)) { assert.ok(!used.has(x.q.id), 'tekrar: ' + x.q.id); used.add(x.q.id); }
       if (day > 1) {
         const recent = [c.program[day].unit, c.program[day - 1].unit];
-        assert.equal(e.items.filter((x) => !errs.has(x.q.id) && !recent.includes(x.q.unit!)).length, 5);
+        assert.equal(e.items.filter((x) => !errs.has(x.q.id) && !recent.includes(x.q.unit!)).length, Math.round(N * 0.25));
       }
       e.answers = e.items.map((_, i) => ({ ok: i % 2 === 0, given: 'x' }));
       const r = finishExam(c, s, date);
-      assert.equal(r.score, 50); assert.equal(r.wrong.length, 10); assert.ok(s.weak.length > 0);
+      assert.equal(r.score, 50); assert.equal(r.wrong.length, N / 2); assert.ok(s.weak.length > 0);
       exams++;
     } else { doLesson(s, date, () => rng() > 0.2); lessons++; }
     if (s.slot === 0) date = addDays(date, 1);
   }
-  assert.deepEqual([lessons, exams, levels], [65, 11, 2]);
-  assert.deepEqual(doneLevels(c, s), ['A1', 'A2']);
+  assert.deepEqual([lessons, exams, levels], [100, 16, 4]);
+  assert.deepEqual(doneLevels(c, s), ['A1', 'A2', 'B1', 'B2']);
   const learned = Object.keys(s.words).length;
   assert.equal(learned + s.waiting.length, Object.values(c.units).reduce((n, u) => n + u.words.length, 0));
   assert.ok(s.waiting.length < 40, `bekleyen kelime ${s.waiting.length}`);
   for (const [d, l] of Object.entries(s.log)) assert.ok(l.words <= 20, d);
-  assert.ok(streak(s, addDays(date, -1)) >= 26);
+  assert.ok(streak(s, addDays(date, -1)) >= 40);
   assert.equal(week(s, D).lessons, 21);
   const short = startShort(c, s, date, rng);
   assert.ok(short.steps.length > 10);
-  assert.ok(makeExam(c, s, true, rng).items.length === 20);
+  assert.ok(makeExam(c, s, true, rng).items.length === 30);
   // Seviye sınavı yeniden çözülebilir; program sırası değişmez
   const again = makeLevelExam(c, s, 'A1', true, rng);
   assert.equal(again.items.length, 30);
