@@ -20,6 +20,44 @@ export function speak(text: string, rate = 1): Promise<void> {
   u.rate = rate * 0.9 * state.settings.rate;
   return new Promise((done) => { u.onend = u.onerror = () => { if (current === u) current = undefined; done(); }; speechSynthesis.speak(u); });
 }
+const WOMEN = /female|woman|samantha|karen|zira|hazel|susan|libby|sonia|victoria|moira|tessa|kate|serena|jenny|aria/i, MEN = /\bmale|\bman\b|daniel|david|george|ryan|alex|fred|mark|james|guy|arthur|oliver/i;
+/** Dinleme sınavındaki konuşmacılar: W / M / M2. Cihazda uygun ses yoksa ses tonu değiştirilir. */
+function speakerVoice(who: string): { v?: SpeechSynthesisVoice; pitch: number } {
+  const main = pickVoice(), vs = englishVoices(), want = who[0] === 'W' ? WOMEN : MEN;
+  const fit = vs.filter((v) => want.test(v.name) && (who[0] === 'W' || !WOMEN.test(v.name)));
+  const v = fit[who.endsWith('2') ? 1 : 0];
+  return v ? { v, pitch: 1 } : { v: main, pitch: who[0] === 'W' ? 1.15 : who.endsWith('2') ? 0.95 : 0.75 };
+}
+/** Kaydı cümle cümle okur (uzun metinde tarayıcı sesi kesmesin). Dönen işlev okumayı durdurur. */
+export function speakScript(lines: [string, string, string][], from: number, rate: number, onLine: (next: number) => void, onEnd: () => void): () => void {
+  let stopped = false, timer = 0;
+  const sentences = lines.map((l) => l[2].match(/[^.!?]+[.!?]+["”]?\s*|[^.!?]+$/g) ?? [l[2]]);
+  const play = (i: number, j: number) => {
+    if (stopped) return;
+    if (i >= lines.length) { onEnd(); return; }
+    if (j >= sentences[i].length) { onLine(i + 1); timer = window.setTimeout(() => play(i + 1, 0), 350); return; }
+    const text = sentences[i][j].trim(), { v, pitch } = speakerVoice(lines[i][0]);
+    const u = (current = new SpeechSynthesisUtterance(text));
+    if (v) u.voice = v;
+    u.lang = v?.lang ?? 'en-GB'; u.pitch = pitch; u.rate = rate * 0.9 * state.settings.rate;
+    let gone = false;
+    const next = () => { if (gone) return; gone = true; clearTimeout(timer); play(i, j + 1); };
+    u.onend = u.onerror = next;
+    // Bazı tarayıcılar bitişi bildirmez; ses takılırsa sıradaki cümleye geçilir.
+    timer = window.setTimeout(next, 4000 + (text.length * 130) / u.rate);
+    speechSynthesis.speak(u);
+  };
+  speechSynthesis.cancel();
+  play(from, 0);
+  return () => { stopped = true; clearTimeout(timer); speechSynthesis.cancel(); };
+}
+/** Uzun konuşmayı yazıya döker: her duraklamadan sonra durdurulana kadar yeniden dinler. */
+export function listenLong(onText: (t: string) => void, onEnd: (error?: string) => void): () => void {
+  let on = true, stop = () => {};
+  const loop = () => { stop = listen(onText, (e) => { if (on && (!e || e.startsWith('Ses duyulmadı'))) { try { loop(); } catch { on = false; onEnd(); } } else { on = false; onEnd(e); } }); };
+  loop();
+  return () => { on = false; stop(); };
+}
 export const hush = () => { if (canSpeak) speechSynthesis.cancel(); };
 
 const Rec: any = (window as any).SpeechRecognition ?? (window as any).webkitSpeechRecognition;

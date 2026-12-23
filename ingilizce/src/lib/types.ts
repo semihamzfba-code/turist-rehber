@@ -20,7 +20,7 @@ export type Section = 'kelime' | 'gramer' | 'dinleme' | 'okuma' | 'yazma';
 /** [İngilizce, Türkçe, okunuş, örnek, örneğin Türkçesi] */
 export type Word = [string, string, string, string, string];
 /** `en`: B1'den sonra İngilizce açıklama; B2'de Türkçesi isteyince açılır. */
-export interface GrammarBlock { h: string; p: string; en?: string; ex: [string, string][] }
+export interface GrammarBlock { h: string; p: string; en?: string; ex: [string, string][]; /** Yalnız bu IELTS türünde gösterilir. */ mod?: IeltsMod }
 export interface Unit {
   id: string; level: string; title: string; topic: string; goal: string;
   /** İlk `split` kelime 1. derste, kalanı 2. derste öğretilir. */
@@ -42,9 +42,9 @@ export interface Picture {
   /** [madde, uygulamanın onu nasıl sınayacağı] – kural dili: src/lib/writing/tasks.ts */
   checks: [string, string][];
 }
-export interface ProgramDay { day: number; kind: 'normal' | 'sinav'; unit: string; role?: string; picture?: string; /** 3. ders seviye sonu sınavıdır. */ levelExam?: boolean }
+export interface ProgramDay { day: number; kind: 'normal' | 'sinav'; unit: string; role?: string; picture?: string; /** 3. ders seviye sonu sınavıdır. */ levelExam?: boolean; /** 3. dersteki IELTS çalışması */ practice?: string; /** 3. ders IELTS denemesidir. */ ielts?: { set: string; secs: IeltsSec[] } }
 export interface Content {
-  program: ProgramDay[]; units: Record<string, Unit>; roles: Role[]; pictures: Picture[]; placement: (Question & { level: string; day?: number })[];
+  program: ProgramDay[]; units: Record<string, Unit>; roles: Role[]; pictures: Picture[]; placement: (Question & { level: string; day?: number })[]; ielts: IeltsContent;
 }
 
 export type Phase = 0 | 1 | 2 | 3;
@@ -59,6 +59,7 @@ export type Step = { ph: Phase; rep?: boolean } & (
   | { k: 'role'; id: string }
   | { k: 'picture'; id: string }
   | { k: 'speed' }
+  | { k: 'ielts'; id: string }
 );
 export interface Session {
   kind: 'lesson' | 'short'; day: number; slot: number; title: string;
@@ -74,7 +75,7 @@ export interface ExamResult {
 }
 export interface WordState { stage: number; due: string; added: string; right: number; wrong: number }
 export interface ErrorItem { q: Question; dates: string[]; added: string; wrong: number }
-export interface DayLog { sec: number; lessons: number; words: number; exams: number[] }
+export interface DayLog { sec: number; lessons: number; words: number; exams: number[]; /** IELTS denemeleri: “Listening 6.5” */ bands?: string[] }
 export interface State {
   v: 1;
   day: number; slot: number;
@@ -87,6 +88,33 @@ export interface State {
   weak: { unit: string; s: Section }[];
   topics: Record<string, [number, number]>;
   speed: number; level?: string;
-  session?: Session; exam?: ExamSession;
+  session?: Session; exam?: ExamSession; ielts?: IeltsState;
   settings: { rate: number; voice?: string; big: boolean; started: boolean };
 }
+
+/** A: Academic, G: General Training */
+export type IeltsMod = 'A' | 'G';
+/** L: Listening, R: Reading, W: Writing, S: Speaking */
+export type IeltsSec = 'L' | 'R' | 'W' | 'S';
+/** gap: boşluk · tfng / ynng: doğru-yanlış-yok · mcq: seçenekli · match / headings / paramatch: listeden eşleştirme */
+export interface IeltsQ { id: string; q: string; a: string[] | number; o?: string[]; /** Cevabı veren cümle, metindeki hâliyle; başlık sorusunda '@A' = A paragrafı */ ev: string; w: string }
+export interface IeltsGroup { type: 'gap' | 'tfng' | 'ynng' | 'mcq' | 'match' | 'headings' | 'paramatch'; ins: string; opts?: string[]; qs: IeltsQ[] }
+export interface IeltsPart {
+  id: string; /** G: yalnız General Training okuma bölümleri */ sec: 'L' | 'R' | 'G'; set: string; n: number; title: string; about: string;
+  /** [ses, konuşan, cümle] */ script?: [string, string, string][]; /** [paragraf harfi ya da '#' (başlık), metin] */ text?: [string, string][]; groups: IeltsGroup[];
+}
+export interface IeltsChart { type: 'line' | 'bar' | 'table' | 'process'; unit?: string; x?: string[]; series?: [string, number[]][]; steps?: string[] }
+export interface IeltsTask { id: string; set: string; kind: '1A' | '1G' | '2'; title: string; q: string; points: string[]; tips: string[]; sample: string[]; chart?: IeltsChart }
+export interface IeltsTalk { id: string; set: string; part1: { topic: string; qs: [string, string][] }[]; cue: { topic: string; points: string[]; end: string; sample: string; follow: [string, string] }; part3: [string, string][] }
+export interface IeltsContent { parts: IeltsPart[]; writing: IeltsTask[]; speaking: IeltsTalk[] }
+export interface IeltsRun {
+  day: number; extra: boolean; set: string; mod: IeltsMod; secs: IeltsSec[]; /** Şu anki bölümün sırası */ i: number; /** Bölüm başlamadı: hazırlık ekranı */ wait: boolean;
+  remain: number; part: number; /** Dinlemede her kaydın kaçıncı cümlesinde kalındı */ played: Record<string, number>; ans: Record<string, string>;
+}
+export interface IeltsResult {
+  no: number; date: string; day: number; extra: boolean; set: string; mod: IeltsMod; secs: IeltsSec[]; ans: Record<string, string>;
+  /** Listening ve Reading doğru sayısı */ right: Partial<Record<IeltsSec, number>>;
+  /** Kendi değerlendirmen: W1, W2 ve S için dörder ölçüt */ rate: Record<string, number[]>;
+  /** Claude ya da öğretmenin verdiği puan */ given: Partial<Record<'W' | 'S', number>>;
+}
+export interface IeltsState { mod?: IeltsMod; run?: IeltsRun; results: IeltsResult[]; /** Alıştırmada yazılanlar */ draft: Record<string, string> }

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { canListen, canSpeak, listen, speak } from '../lib/speech.ts';
+import { canListen, canSpeak, listen, listenLong, speak } from '../lib/speech.ts';
 
 export const go = (path: string) => { location.hash = '#/' + path; };
 
@@ -14,10 +14,11 @@ export function Say({ text, slow, label }: { text: string; slow?: boolean; label
 }
 
 /** Konuşarak yazdırma düğmesi; desteklenmiyorsa hiç görünmez. */
-export function Mic({ onText }: { onText: (t: string) => void }) {
+export function Mic({ onText, long }: { onText: (t: string) => void; /** Durdurulana kadar dinler */ long?: boolean }) {
   const [on, setOn] = useState(false);
   const [err, setErr] = useState('');
   const stop = useRef<(() => void) | undefined>(undefined);
+  const latest = useRef(onText); latest.current = onText;
   useEffect(() => () => stop.current?.(), []);
   if (!canListen) return null;
   return (
@@ -25,10 +26,10 @@ export function Mic({ onText }: { onText: (t: string) => void }) {
       <button type="button" className={'say' + (on ? ' live' : '')} onClick={() => {
         if (on) { stop.current?.(); return; }
         setErr(''); setOn(true);
-        try { stop.current = listen(onText, (e) => { setOn(false); if (e) setErr(e); }); } catch { setOn(false); setErr('Konuşma tanıma açılamadı. Yazarak cevap verebilirsin.'); }
+        try { stop.current = (long ? listenLong : listen)((t) => latest.current(t), (e) => { setOn(false); if (e) setErr(e); }); } catch { setOn(false); setErr('Konuşma tanıma açılamadı. Yazarak cevap verebilirsin.'); }
       }}>
         <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor" /><path d="M6 11a6 6 0 0 0 12 0M12 17v4" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round" /></svg>
-        <span>{on ? 'Dinliyorum…' : 'Konuş'}</span>
+        <span>{on ? (long ? 'Dinliyorum… Bitince dokun' : 'Dinliyorum…') : 'Konuş'}</span>
       </button>
       {err && <p className="note" role="status">{err}</p>}
     </>

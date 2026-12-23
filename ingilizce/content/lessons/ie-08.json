@@ -1,0 +1,72 @@
+{"id":"ie-08","level":"IELTS","title":"Speaking 3: görüş, karşılaştırma ve tahmin","topic":"IELTS · İş ve teknoloji","goal":"Soyut sorularda görüşünü gerekçelendirmek, geçmişle bugünü karşılaştırmak, gelecek hakkında tahmin yürütmek.","split":12,
+"texts":{"a": "Will robots take our jobs? It is unlikely that they will take all of them. Machines have replaced people in many factories, but at the same time new kinds of work have appeared. Fifty years ago nobody earned a living by designing websites. The real challenge is that the new jobs often require different skills. A driver of fifty cannot become a programmer in a week. For this reason, many experts say that adults will have to go back to school several times in their lives. (earn a living: geçimini sağlamak, expert: uzman)"},
+"words":[
+["career", "meslek hayatı, kariyer", "kı-RİIR", "She has had a long career.", "Uzun bir meslek hayatı oldu."],
+["employee", "çalışan", "im-PLOY-ii", "Every employee has a card.", "Her çalışanın bir kartı var."],
+["unemployment", "işsizlik", "an-im-PLOY-mınt", "Unemployment is high among young people.", "Gençler arasında işsizlik yüksek."],
+["replace", "yerine geçmek; değiştirmek", "ri-PLEYS", "Can robots replace teachers?", "Robotlar öğretmenlerin yerini alabilir mi?"],
+["robot", "robot", "ROU-bot", "The robot cleans the floor.", "Robot yeri temizliyor."],
+["rely on", "-e güvenmek, bel bağlamak", "ri-LAY on", "We rely on our phones too much.", "Telefonlarımıza fazla bel bağlıyoruz."],
+["likely", "olası, muhtemel", "LAYK-li", "It is likely to rain.", "Yağmur yağması olası."],
+["tend to", "-me eğiliminde olmak", "TEND tu", "Young people tend to spend more.", "Gençler daha çok harcama eğiliminde."],
+["generation", "kuşak, nesil", "ce-nı-REY-şın", "My generation grew up with phones.", "Benim kuşağım telefonlarla büyüdü."],
+["challenge", "zorluk, meydan okuma", "ÇE-lınc", "Learning a language is a challenge.", "Dil öğrenmek zorlu bir iştir."],
+["improve", "geliştirmek, iyileşmek", "im-PRUUV", "I want to improve my English.", "İngilizcemi geliştirmek istiyorum."],
+["virtual", "sanal", "VÖR-çu-ıl", "We had a virtual meeting.", "Sanal bir toplantı yaptık."]],
+"grammar":{"blocks":[
+{"h": "Görüşünü gerekçelendir", "p": "Part 3'te kendinden değil, genelden konuş: people, most families, in my country. Görüş → neden → örnek → (varsa) karşı yön.", "ex": [["I'd say that it depends on the job.", "Bence işe bağlı."], ["On the one hand …, on the other hand …", "Bir yandan …, öte yandan …"]], "en": "In Part 3, talk about people in general, not only about yourself. Give your opinion, explain it, add an example, and mention the other side if you can."},
+{"h": "Geçmişle bugünü karşılaştır", "p": "used to, whereas, nowadays, compared with the past ile karşılaştır. tend to genel eğilimi anlatır.", "ex": [["People used to write letters, whereas now they send messages.", "İnsanlar eskiden mektup yazardı, şimdiyse mesaj gönderiyor."], ["Older people tend to read newspapers.", "Yaşlılar gazete okuma eğiliminde."]], "en": "Use “used to”, “whereas” and “nowadays” to compare the past with the present. Use “tend to” for things that are generally true."},
+{"h": "Tahmin yürüt", "p": "Geleceği kesin söyleme: is likely to, might, will probably, I doubt that.", "ex": [["Prices are likely to rise.", "Fiyatların artması olası."], ["I doubt that robots will replace doctors.", "Robotların doktorların yerini alacağını sanmıyorum."]], "en": "Nobody knows the future, so be careful. Say “it is likely to”, “it might” or “I doubt that”. This also shows a wider range of grammar."}],
+"compare":{"h": "Türkçeyle karşılaştır", "p": "“Bence değil” = I don't think so. “… olmayacağını düşünüyorum” yerine olumsuzluk başa gelir: I don't think that it will work. “Bana bağlı” = It's up to me; “-e bağlı” = It depends on.", "ex": [["I don't think it will happen.", "Olacağını sanmıyorum."], ["It depends on the person.", "Kişiye bağlı."]], "en": "In English we usually say “I don't think it will work”, not “I think it won't work”. Remember the preposition: “It depends on the person.”"},
+"summary":["Genel konuş: people, most families", "Karşılaştır: used to, whereas, nowadays", "Tahmin et: is likely to, might, I doubt that"]},
+"gram":[
+{"t": "choose", "q": "It depends ___ the situation.", "o": ["from", "on", "to"], "a": 1, "tr": "Duruma bağlı.", "w": "depend on."},
+{"t": "choose", "q": "House prices are likely ___ next year.", "o": ["rising", "rise", "to rise"], "a": 2, "tr": "Ev fiyatlarının gelecek yıl artması olası.", "w": "be likely to + fiil."},
+{"t": "choose", "q": "Children ___ play outside more than they do now.", "o": ["used to", "tend", "are likely"], "a": 0, "tr": "Çocuklar eskiden şimdikinden daha çok dışarıda oynardı.", "w": "Geçmişle karşılaştırma: used to."},
+{"t": "choose", "q": "I ___ that computers will replace artists. It seems impossible to me.", "o": ["rely", "doubt", "improve"], "a": 1, "tr": "Bilgisayarların sanatçıların yerini alacağından kuşkuluyum. Bana olanaksız görünüyor.", "w": "doubt = kuşku duymak."},
+{"t": "fill", "q": "We ___ on electricity for almost everything. (bel bağlamak)", "a": ["rely", "depend"], "tr": "Neredeyse her şey için elektriğe bağımlıyız.", "w": "rely on."},
+{"t": "fill", "q": "Older people ___ to get up earlier. (eğiliminde olmak)", "a": ["tend"], "tr": "Yaşlılar daha erken kalkma eğilimindedir.", "w": "tend to + fiil."},
+{"t": "fill", "q": "My grandparents' ___ worked harder than mine. (kuşak)", "a": ["generation"], "tr": "Büyükannemlerin kuşağı benimkinden daha çok çalıştı.", "w": "generation = kuşak."},
+{"t": "error", "q": "It depends of the job.", "wrong": "of", "fix": ["on"], "tr": "İşe bağlı.", "w": "depend on."},
+{"t": "error", "q": "Robots might replaced some workers.", "wrong": "replaced", "fix": ["replace"], "tr": "Robotlar bazı çalışanların yerini alabilir.", "w": "might + yalın fiil."},
+{"t": "order", "q": "İşe yarayacağını sanmıyorum.", "a": ["I don't think it will work."], "w": "Olumsuzluk think'te."}],
+"skill":[
+{"t": "read", "text": "@a", "q": "What is the writer's view?", "o": ["All jobs will be lost", "Robots are too expensive", "Some jobs will disappear, but new ones will appear"], "a": 2, "w": "“new kinds of work have appeared”."},
+{"t": "read", "text": "@a", "q": "What is the biggest difficulty?", "o": ["New jobs need other skills", "People work too much", "Websites are hard to use"], "a": 0, "w": "“the new jobs often require different skills”."},
+{"t": "read", "text": "@a", "q": "Statement: “Adults may need to study again during their careers.”", "o": ["False", "True", "Not given"], "a": 1, "w": "“adults will have to go back to school several times”."},
+{"t": "listen", "say": "My parents stayed in the same company for thirty years. People of my generation tend to change jobs every few years.", "q": "How is the speaker's generation different?", "o": ["They work longer hours", "They earn more", "They change jobs more often"], "a": 2, "w": "“tend to change jobs every few years”."},
+{"t": "dict", "a": ["Unemployment is likely to increase."], "tr": "İşsizliğin artması olası."},
+{"t": "dialog", "lines": [["Sınav görevlisi", "Will people work less in the future?"], ["Sen", "___"]], "o": ["I doubt it, but they might work from home more.", "I work in a bank.", "Yes, yesterday."], "a": 0, "w": "Genel bir tahmin isteniyor."},
+{"t": "order", "q": "Robotlar öğretmenlerin yerini alabilir mi?", "a": ["Can robots replace teachers?"], "w": "Can + özne + fiil."},
+{"t": "tr", "q": "Telefonlarımıza çok fazla bel bağlıyoruz.", "a": ["We rely on our phones too much.", "We rely too much on our phones.", "We depend on our phones too much.", "We depend too much on our phones."], "w": "rely on."}],
+"mini":[
+{"t": "choose", "q": "“Sanal” hangisi?", "o": ["likely", "virtual", "career"], "a": 1, "w": "virtual = sanal."},
+{"t": "choose", "q": "Which answer suits Part 3 best? “Is it important to have a hobby?”", "o": ["Yes, I like football.", "Hobbies are a noun.", "Yes, for most people it is, because it helps them to relax after work."], "a": 2, "w": "Genelden konuş ve neden göster."},
+{"t": "choose", "q": "Learning to drive was a real ___ for me.", "o": ["challenge", "employee", "generation"], "a": 0, "tr": "Araba kullanmayı öğrenmek benim için gerçekten zorluydu.", "w": "challenge = zorluk."},
+{"t": "fill", "q": "She wants to ___ her pronunciation. (geliştirmek)", "a": ["improve"], "tr": "Telaffuzunu geliştirmek istiyor.", "w": "improve = geliştirmek."},
+{"t": "fill", "q": "The company has two hundred ___. (çalışan, çoğul)", "a": ["employees", "workers"], "tr": "Şirketin iki yüz çalışanı var.", "w": "employee → employees."},
+{"t": "error", "q": "Young people tends to use social media more.", "wrong": "tends", "fix": ["tend"], "tr": "Gençler sosyal medyayı daha çok kullanma eğiliminde.", "w": "people çoğuldur: tend."},
+{"t": "tr", "q": "Kişiye bağlı.", "a": ["It depends on the person."], "w": "depend on."},
+{"t": "listen", "say": "Will we still have offices in twenty years? I imagine we will, but they'll probably be much smaller.", "q": "What does the speaker predict?", "o": ["No offices", "Smaller offices", "Bigger offices"], "a": 1, "w": "“they'll probably be much smaller”."},
+{"t": "listen", "say": "Virtual meetings save time, but I find it hard to improve ideas when we are not in the same room.", "q": "What is the problem with virtual meetings?", "o": ["Saving time", "The cost", "Developing ideas"], "a": 2, "w": "“hard to improve ideas”."},
+{"t": "dict", "a": ["It is likely to change."], "tr": "Değişmesi olası."}],
+"own":[
+{"prompt": "Bir konuda geçmişle bugünü karşılaştır.", "hint": "People used to … , whereas now …", "must": "\\bused to\\b", "mustNote": "used to kullan.", "samples": ["People used to write letters, whereas now they send messages.", "Children used to play outside more."]},
+{"prompt": "Gelecek hakkında bir tahmin yaz.", "hint": "It is likely that … / I doubt that …", "must": "\\b(likely|doubt|might|probably)\\b", "mustNote": "likely, doubt, might ya da probably kullan.", "samples": ["I doubt that robots will replace teachers.", "Prices are likely to rise next year."]}],
+"exam":{
+"gramer":[
+],
+"dinleme":[
+],
+"okuma":[
+],
+"yazma":[
+]},
+"journal":{"topic": "Gelecekte işler", "starters": ["In the past, people used to …", "In the future, … is likely to …", "The biggest challenge for me is …"], "samples": ["In the past, people used to work longer.", "In the future, unemployment is likely to increase.", "The biggest challenge for me is my pronunciation."]},
+"shadow":[
+["It depends on the person, I suppose.", "Sanırım kişiye bağlı."],
+["People tend to change jobs more often nowadays.", "Bugünlerde insanlar daha sık iş değiştirme eğiliminde."],
+["I doubt that robots will replace teachers.", "Robotların öğretmenlerin yerini alacağını sanmıyorum."],
+["It's likely to become more common.", "Daha yaygın hâle gelmesi olası."],
+["On the other hand, it can be stressful.", "Öte yandan stresli olabilir."],
+["My generation relies on technology.", "Benim kuşağım teknolojiye bel bağlıyor."]]}

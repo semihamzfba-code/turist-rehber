@@ -1,0 +1,72 @@
+{"id":"ie-04","level":"IELTS","title":"Reading: True / False / Not Given ve özet doldurma","topic":"IELTS · Bilim","goal":"“Yanlış” ile “metinde yok” ayrımını yapmak, özet boşluğunu metindeki kelimeyle doldurmak.","split":12,
+"texts":{"a": "Paper was first made in China around two thousand years ago. For centuries the method spread slowly along the trade routes to the west. Early paper was made from old cloth and plants, not from wood. When printing became common in Europe, the demand for paper grew so much that there was not enough cloth. In the nineteenth century, factories learned how to use wood instead, and paper finally became cheap. (cloth: kumaş, route: yol)", "b": "Many people believe that we use only ten per cent of our brain. This is not true. Brain scans show that all parts of the brain are active in the course of a day, even while we sleep. The origin of the myth is not clear. It may have survived because it is a pleasant idea: it suggests that each of us has a hidden talent. (scan: tarama, myth: yaygın yanlış inanış)"},
+"words":[
+["theory", "kuram, teori", "Tİ-ı-ri", "His theory was wrong.", "Onun kuramı yanlıştı."],
+["conduct", "yürütmek, yapmak (araştırma)", "kın-DAKT", "They conduct research in three countries.", "Üç ülkede araştırma yürütüyorlar."],
+["analyse", "incelemek, çözümlemek", "E-nı-layz", "We need to analyse the results.", "Sonuçları incelememiz gerekiyor."],
+["conclusion", "sonuç, varılan yargı", "kın-KLUU-jın", "I don't agree with your conclusion.", "Vardığın sonuca katılmıyorum."],
+["contradict", "çelişmek", "kon-trı-DİKT", "The two reports contradict each other.", "İki rapor birbiriyle çelişiyor."],
+["origin", "köken", "O-rı-cin", "The origin of the word is Greek.", "Kelimenin kökeni Yunanca."],
+["technology", "teknoloji", "tek-NO-lı-ci", "Technology changes very fast.", "Teknoloji çok hızlı değişiyor."],
+["device", "aygıt, cihaz", "di-VAYS", "This device measures heat.", "Bu aygıt ısıyı ölçer."],
+["measure", "ölçmek", "ME-jır", "How do you measure happiness?", "Mutluluğu nasıl ölçersin?"],
+["accurate", "doğru, kesin", "E-kyu-rıt", "The clock is very accurate.", "Saat çok doğru."],
+["gradually", "yavaş yavaş", "GRE-cu-ı-li", "It gradually became colder.", "Hava yavaş yavaş soğudu."],
+["demand", "talep", "di-MAAND", "There is a high demand for nurses.", "Hemşirelere talep yüksek."]],
+"grammar":{"blocks":[
+{"h": "TRUE, FALSE, NOT GIVEN", "p": "TRUE: metin aynı şeyi söylüyor. FALSE: metin tersini söylüyor. NOT GIVEN: metin bu konuda bir şey demiyor. Kendi bildiğini değil, yalnızca metni kullan.", "ex": [["The text says the opposite.", "Metin tersini söylüyor. (FALSE)"], ["The text doesn't say.", "Metin söylemiyor. (NOT GIVEN)"]], "en": "TRUE means that the text says the same thing. FALSE means that the text says the opposite. NOT GIVEN means that the text does not tell you. Use only the text, not your own knowledge."},
+{"h": "Tuzak kelimeler", "p": "all, always, only, never, most, some gibi kelimeler anlamı değiştirir. Metin “some” diyorsa, “all” diyen cümle FALSE'tur.", "ex": [["Some birds can't fly.", "Bazı kuşlar uçamaz."], ["All birds can fly.", "Bütün kuşlar uçabilir. (metne göre FALSE)"]], "en": "Watch small words such as “all”, “always”, “only” and “some”. One small word can change a true statement into a false one."},
+{"h": "Özet doldurma", "p": "Önce özeti oku ve boşluğun türünü belirle: isim mi, sıfat mı? Sonra metinde o bölümü bul. Kelimeyi metindeki biçimiyle, değiştirmeden yaz.", "ex": [["Paper was made from old ___.", "Kâğıt eski ___ yapılırdı. (isim: cloth)"], ["Paper finally became ___.", "Kâğıt sonunda ___ oldu. (sıfat: cheap)"]], "en": "Read the summary first and decide what kind of word is missing: a noun, a verb or an adjective. Then copy the word exactly as it is in the text."}],
+"compare":{"h": "Türkçeyle karşılaştır", "p": "Türkçede “yanlış” deyince her ikisi de anlaşılabilir. Sınavda FALSE demek için metinden tersini söyleyen cümleyi gösterebilmelisin. Gösteremiyorsan NOT GIVEN.", "ex": [["Can you show me the sentence?", "Cümleyi bana gösterebilir misin?"], ["If not, the answer is Not Given.", "Gösteremiyorsan cevap Not Given."]], "en": "Before you choose FALSE, put your finger on the sentence that proves it. If there is no such sentence, the answer is NOT GIVEN."},
+"summary":["TRUE = aynı · FALSE = tersi · NOT GIVEN = metin söylemiyor", "all, always, only, never kelimelerine dikkat", "Özette kelimeyi metindeki biçimiyle yaz"]},
+"gram":[
+{"t": "choose", "q": "Text: “Some students work at night.” Statement: “All students work at night.”", "o": ["True", "False", "Not Given"], "a": 1, "w": "some ≠ all: metinle çelişiyor."},
+{"t": "choose", "q": "Text: “Tom has a car.” Statement: “Tom's car is red.”", "o": ["True", "False", "Not Given"], "a": 2, "w": "Rengi söylenmiyor."},
+{"t": "choose", "q": "Text: “The museum is closed on Mondays.” Statement: “You can't visit the museum on Mondays.”", "o": ["True", "False", "Not Given"], "a": 0, "w": "Aynı bilgi, farklı kelimeler."},
+{"t": "choose", "q": "Text: “Few people understood the theory.” Statement: “Most people understood the theory.”", "o": ["True", "False", "Not Given"], "a": 1, "w": "few = az kişi: çelişiyor."},
+{"t": "fill", "q": "The new results ___ the old theory. They show the opposite. (çelişmek)", "a": ["contradict"], "tr": "Yeni sonuçlar eski kuramla çelişiyor. Tersini gösteriyorlar.", "w": "contradict = çelişmek."},
+{"t": "fill", "q": "The number is not ___. It is only an estimate. (kesin, doğru)", "a": ["accurate"], "tr": "Sayı kesin değil. Yalnızca bir tahmin.", "w": "accurate = doğru, kesin."},
+{"t": "fill", "q": "Prices rose ___, not suddenly. (yavaş yavaş)", "a": ["gradually", "slowly"], "tr": "Fiyatlar birden değil, yavaş yavaş arttı.", "w": "gradually = yavaş yavaş."},
+{"t": "error", "q": "They have conduct several experiments.", "wrong": "conduct", "fix": ["conducted"], "tr": "Birkaç deney yaptılar.", "w": "have + 3. hâl: conducted."},
+{"t": "error", "q": "This device is used for measure the temperature.", "wrong": "measure", "fix": ["measuring"], "tr": "Bu aygıt sıcaklığı ölçmek için kullanılır.", "w": "for + -ing."},
+{"t": "order", "q": "Sonuçları incelememiz gerekiyor.", "a": ["We need to analyse the results."], "w": "need to + fiil."}],
+"skill":[
+{"t": "read", "text": "@a", "q": "Statement: “The first paper was made from wood.”", "o": ["True", "Not given", "False"], "a": 2, "w": "“made from old cloth and plants, not from wood”."},
+{"t": "read", "text": "@a", "q": "Statement: “Chinese paper was more beautiful than European paper.”", "o": ["Not given", "True", "False"], "a": 0, "w": "Güzellik karşılaştırması yok."},
+{"t": "read", "text": "@a", "q": "Complete: Factories began to use wood because there was not enough ___", "o": ["printing", "cloth", "trade"], "a": 1, "w": "“there was not enough cloth”."},
+{"t": "read", "text": "@b", "q": "Statement: “Some parts of the brain never work.”", "o": ["True", "Not given", "False"], "a": 2, "w": "“all parts of the brain are active in the course of a day”."},
+{"t": "read", "text": "@b", "q": "Statement: “We know exactly where the myth comes from.”", "o": ["False", "True", "Not given"], "a": 0, "w": "“The origin of the myth is not clear.”"},
+{"t": "listen", "say": "We tested the device in ten homes. It was accurate in all of them, but most people found it hard to use.", "q": "What was the problem with the device?", "o": ["It gave wrong results", "It was difficult to use", "It was expensive"], "a": 1, "w": "“most people found it hard to use”."},
+{"t": "dict", "a": ["The two theories contradict each other."], "tr": "İki kuram birbiriyle çelişiyor."},
+{"t": "tr", "q": "Mutluluğu nasıl ölçebiliriz?", "a": ["How can we measure happiness?", "How could we measure happiness?"], "w": "How can we + fiil."}],
+"mini":[
+{"t": "choose", "q": "“Köken” hangisi?", "o": ["demand", "device", "origin"], "a": 2, "w": "origin = köken."},
+{"t": "choose", "q": "Text: “The film was made in 1995.” Statement: “The film won a prize.”", "o": ["Not Given", "True", "False"], "a": 0, "w": "Ödülden söz edilmiyor."},
+{"t": "choose", "q": "The ___ for electric cars is growing. More and more people want one.", "o": ["conclusion", "demand", "origin"], "a": 1, "tr": "Elektrikli arabalara talep artıyor. Giderek daha çok kişi istiyor.", "w": "demand = talep."},
+{"t": "fill", "q": "What ___ can we draw from this experiment? (varılan sonuç)", "a": ["conclusion", "conclusions"], "tr": "Bu deneyden hangi sonucu çıkarabiliriz?", "w": "draw a conclusion = sonuç çıkarmak."},
+{"t": "fill", "q": "Scientists ___ the data with a computer. (incelemek)", "a": ["analyse", "analyze", "analysed", "analyzed"], "tr": "Bilim insanları verileri bilgisayarla inceler.", "w": "analyse = incelemek."},
+{"t": "error", "q": "The device measure your blood pressure.", "wrong": "measure", "fix": ["measures"], "tr": "Aygıt tansiyonunu ölçer.", "w": "Tekil özne: measures."},
+{"t": "tr", "q": "Teknoloji çok hızlı değişiyor.", "a": ["Technology is changing very fast.", "Technology changes very fast.", "Technology is changing very quickly.", "Technology changes very quickly."], "w": "technology başına the gelmez."},
+{"t": "read", "text": "@b", "q": "Why has the myth survived, according to the writer?", "o": ["Doctors support it", "It is partly true", "People like the idea"], "a": 2, "w": "“because it is a pleasant idea”."},
+{"t": "listen", "say": "The report says that sales fell in spring. That's not accurate, I'm afraid: they fell in summer.", "q": "When did sales fall?", "o": ["In summer", "In spring", "They didn't fall"], "a": 0, "w": "Düzeltme: “they fell in summer”."},
+{"t": "dict", "a": ["The demand gradually increased."], "tr": "Talep yavaş yavaş arttı."}],
+"own":[
+{"prompt": "Yaygın ama yanlış bir inanışı yaz.", "hint": "Many people believe that … , but …", "must": "\\bbut\\b|\\bhowever\\b", "mustNote": "but ya da however kullan.", "samples": ["Many people believe that carrots improve your eyes, but this is not accurate.", "Some people think that English is easy. However, it takes time."]},
+{"prompt": "Teknolojinin hayatında değiştirdiği bir şeyi yaz.", "hint": "Technology has changed the way …", "must": "\\btechnology\\b", "mustNote": "technology kelimesini kullan.", "samples": ["Technology has changed the way I learn.", "Technology makes my life easier."]}],
+"exam":{
+"gramer":[
+],
+"dinleme":[
+],
+"okuma":[
+],
+"yazma":[
+]},
+"journal":{"topic": "Bilim ve ben", "starters": ["A device that I use every day is …", "I would like to know why …", "Technology has …"], "samples": ["A device that I use every day is my phone.", "I would like to know why we dream.", "Technology has made travelling easier."]},
+"shadow":[
+["The text doesn't say anything about the price.", "Metin fiyat hakkında bir şey söylemiyor."],
+["That contradicts the second paragraph.", "Bu, ikinci paragrafla çelişiyor."],
+["We need to analyse the results carefully.", "Sonuçları dikkatle incelememiz gerekiyor."],
+["The conclusion is not accurate.", "Varılan sonuç doğru değil."],
+["Technology has changed gradually.", "Teknoloji yavaş yavaş değişti."],
+["There is a high demand for this device.", "Bu aygıta talep yüksek."]]}

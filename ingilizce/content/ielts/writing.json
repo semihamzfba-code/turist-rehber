@@ -1,0 +1,384 @@
+[
+ {
+  "id": "W1-1A",
+  "set": "T1",
+  "kind": "1A",
+  "title": "Library visits",
+  "q": "The line graph below shows the number of visits to three public libraries in one town between 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "points": [],
+  "tips": [
+   "Giriş: grafiğin ne gösterdiğini kendi sözlerinle yaz.",
+   "Genel bakış (Overall): en belirgin iki eğilimi yaz, sayı verme.",
+   "İki ayrıntı paragrafı: artanı ayrı, azalanı ayrı anlat; birkaç sayı seç."
+  ],
+  "sample": [
+   "The line graph compares how many people visited three libraries in a town over a period of twenty years, from 2000 to 2020.",
+   "Overall, visits to the Central Library fell considerably, whereas the Riverside Library became more and more popular. The number of visits to Hill Library hardly changed.",
+   "In 2000, the Central Library was by far the busiest of the three, with 90,000 visits a year. This figure decreased steadily to 70,000 in 2010, and it had dropped to 45,000 by the end of the period, which was exactly half of the original number.",
+   "The Riverside Library shows the opposite trend. It received only 20,000 visits in 2000, but the number doubled in the first ten years. It then continued to rise and reached 65,000 in 2020, when Riverside was the most popular library in the town. In contrast, visits to Hill Library remained stable at around 30,000 throughout the period, with a small increase to 35,000 in 2010."
+  ],
+  "chart": {
+   "type": "line",
+   "unit": "thousand visits a year",
+   "x": [
+    "2000",
+    "2005",
+    "2010",
+    "2015",
+    "2020"
+   ],
+   "series": [
+    [
+     "Central",
+     [
+      90,
+      80,
+      70,
+      55,
+      45
+     ]
+    ],
+    [
+     "Riverside",
+     [
+      20,
+      30,
+      40,
+      55,
+      65
+     ]
+    ],
+    [
+     "Hill",
+     [
+      30,
+      30,
+      35,
+      30,
+      30
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "W2-1A",
+  "set": "T2",
+  "kind": "1A",
+  "title": "How glass bottles are recycled",
+  "q": "The diagram below shows how glass bottles are recycled. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "points": [],
+  "tips": [
+   "Süreçte zaman eğilimi yoktur: aşamaları sırayla anlat.",
+   "Edilgen kullan: is collected, are washed, is melted.",
+   "Sıra kelimeleri: first, then, after that, finally."
+  ],
+  "sample": [
+   "The diagram illustrates the process by which used glass bottles are turned into new ones.",
+   "Overall, the process has seven main stages. It begins when people return their empty bottles and ends when new bottles are sold in shops, so it can be repeated again and again.",
+   "In the first stage, used bottles are left in recycling bins. They are then collected by lorry and taken to a recycling plant. Once they arrive there, the bottles are sorted by colour into three groups: clear, green and brown. After that, they are washed so that any dirt and paper labels are removed.",
+   "In the next part of the process, the clean glass is broken into small pieces by a machine. These pieces are heated in an oven at a temperature of about 1,500 degrees until they melt. The liquid glass is then poured into moulds, where it is given the shape of new bottles. Finally, the bottles are filled and delivered to shops, where customers can buy them and the cycle starts once more."
+  ],
+  "chart": {
+   "type": "process",
+   "steps": [
+    "Used bottles are put in recycling bins",
+    "A lorry takes them to the plant",
+    "Bottles are sorted: clear, green, brown",
+    "Bottles are washed",
+    "A machine breaks the glass into pieces",
+    "The glass is melted at 1,500°C and shaped into new bottles",
+    "New bottles are filled and sold in shops"
+   ]
+  }
+ },
+ {
+  "id": "WP-1A",
+  "set": "P",
+  "kind": "1A",
+  "title": "How people travel to work",
+  "q": "The bar chart below shows how people in one city travelled to work in 2005 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "points": [],
+  "tips": [
+   "İki yılı karşılaştır: hangisi arttı, hangisi azaldı?",
+   "Overall paragrafını mutlaka yaz.",
+   "“a quarter”, “twice as many”, “fell from … to …” gibi kalıplar kullan."
+  ],
+  "sample": [
+   "The bar chart compares the four ways in which people in a city travelled to work in two different years, 2005 and 2025.",
+   "Overall, the car was the most common form of transport in both years, but its share fell sharply. Over the same period, trains and bicycles became much more popular.",
+   "In 2005, more than half of all workers, 55 per cent, went to work by car. Twenty years later this figure had fallen to 38 per cent. The bus also lost some of its passengers, although the change was smaller: its share decreased from 25 to 20 per cent.",
+   "In contrast, the percentage of people who took the train rose from 15 to 26 per cent, so that it overtook the bus as the second most popular choice. The most dramatic change can be seen in the figures for cycling. Only 5 per cent of workers cycled in 2005, whereas 16 per cent did so in 2025, which is more than three times as many."
+  ],
+  "chart": {
+   "type": "bar",
+   "unit": "% of workers",
+   "x": [
+    "Car",
+    "Bus",
+    "Train",
+    "Bicycle"
+   ],
+   "series": [
+    [
+     "2005",
+     [
+      55,
+      25,
+      15,
+      5
+     ]
+    ],
+    [
+     "2025",
+     [
+      38,
+      20,
+      26,
+      16
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "WX-1A",
+  "set": "P",
+  "kind": "1A",
+  "title": "Household spending",
+  "q": "The table below shows how an average family in three countries spent its money in one year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "points": [],
+  "tips": [
+   "Tabloda her sayıyı yazma; en yüksek, en düşük ve farklı olanı seç.",
+   "Benzerlikleri ve farkları ayrı paragraflarda ver."
+  ],
+  "sample": [
+   "The table gives information about the share of money that an average family in three countries spent on five areas in a single year.",
+   "Overall, housing and food were the two largest costs in all three countries. However, the figures for food and leisure were very different from one country to another.",
+   "Families in Country A spent the most on housing, at 35 per cent, compared with 30 per cent in Country B and only 22 per cent in Country C. For food, the order was the opposite. This took up 38 per cent of spending in Country C, which was more than twice the figure for Country A.",
+   "Leisure shows a similar contrast. Country A spent 18 per cent on it, whereas the figure was 12 per cent in Country B and just 6 per cent in Country C. Transport, on the other hand, was almost the same everywhere, at between 13 and 15 per cent. The remaining money, roughly a fifth in each country, was spent on other things."
+  ],
+  "chart": {
+   "type": "table",
+   "unit": "% of spending",
+   "x": [
+    "Housing",
+    "Food",
+    "Transport",
+    "Leisure",
+    "Other"
+   ],
+   "series": [
+    [
+     "Country A",
+     [
+      35,
+      16,
+      13,
+      18,
+      18
+     ]
+    ],
+    [
+     "Country B",
+     [
+      30,
+      24,
+      15,
+      12,
+      19
+     ]
+    ],
+    [
+     "Country C",
+     [
+      22,
+      38,
+      14,
+      6,
+      20
+     ]
+    ]
+   ]
+  }
+ },
+ {
+  "id": "W1-1G",
+  "set": "T1",
+  "kind": "1G",
+  "title": "Letter: a problem with a hotel",
+  "q": "You recently stayed at a hotel, and you had some problems during your stay. Write a letter to the hotel manager. Begin your letter: Dear Sir or Madam,",
+  "points": [
+   "say when you stayed at the hotel",
+   "describe the problems that you had",
+   "say what you would like the manager to do"
+  ],
+  "tips": [
+   "Resmî mektup: kısaltma (I'm, don't) kullanma.",
+   "Üç maddenin üçüne de birer paragraf ayır.",
+   "Adını bilmiyorsan Dear Sir or Madam → Yours faithfully."
+  ],
+  "sample": [
+   "Dear Sir or Madam,",
+   "I am writing to complain about my stay at your hotel. My wife and I were in Room 214 from 3 to 6 May, and I regret to say that we were very disappointed.",
+   "There were two main problems. First of all, the heating in our room did not work. I reported this at reception on the first evening, and I was told that somebody would repair it. However, nobody came until the last day, although I asked again twice. As a result, we had two very cold nights. In addition, the room was above the kitchen, so we were woken up by loud noise at five o'clock every morning. When we asked for a different room, we were told that the hotel was full.",
+   "I understand that problems can happen in any hotel. Nevertheless, we paid the full price for a service that we did not receive. I would therefore like you to return the cost of one night. I would also suggest that you check the heating before other guests use the room.",
+   "I look forward to hearing from you.",
+   "Yours faithfully,\nEmre Kaya"
+  ]
+ },
+ {
+  "id": "W2-1G",
+  "set": "T2",
+  "kind": "1G",
+  "title": "Letter: thanking a former colleague",
+  "q": "You have just started a new job. A former colleague helped you to get it. Write a letter to your former colleague. Begin your letter: Dear …,",
+  "points": [
+   "thank your colleague for the help",
+   "describe your new job",
+   "invite your colleague to do something with you"
+  ],
+  "tips": [
+   "Yarı samimi mektup: kısaltmalar serbest.",
+   "Dear + ad → Best wishes / Kind regards.",
+   "Davette gün ve yer öner."
+  ],
+  "sample": [
+   "Dear Helen,",
+   "I'm writing to thank you for everything you did for me last month. I got the job! I'm sure that I wouldn't have been so calm in the interview if you hadn't practised the questions with me. The letter that you wrote for me was also a great help, as the manager mentioned it twice.",
+   "I started two weeks ago, and I'm really enjoying it. The office is in the city centre, so I can walk to work. My team is small, but everybody is friendly and they've already taught me a lot. At the moment I'm learning how to use the new computer system, which is more complicated than our old one. The best thing is that I'll be able to work from home on Fridays.",
+   "I'd love to thank you properly. Would you like to have dinner with me next Saturday? There's a new Italian restaurant near the river, and I've heard that the food is excellent. If you're busy that evening, just tell me when you're free.",
+   "Please say hello to everybody in the office.",
+   "Best wishes,\nElif"
+  ]
+ },
+ {
+  "id": "WP-1G",
+  "set": "P",
+  "kind": "1G",
+  "title": "Letter: asking for information about a course",
+  "q": "You would like to do a short course at a college in another city. Write a letter to the college. Begin your letter: Dear Sir or Madam,",
+  "points": [
+   "explain why you are interested in the course",
+   "describe your experience",
+   "ask for some information about the course"
+  ],
+  "tips": [
+   "Mektubun ilk cümlesinde neden yazdığını söyle: I am writing to …",
+   "Dolaylı soru kibardır: I would like to know whether …",
+   "Kapanış: I look forward to hearing from you."
+  ],
+  "sample": [
+   "Dear Sir or Madam,",
+   "I am writing to ask about the two-week photography course that I saw on your website. I would like to join it this summer if there are still places.",
+   "I have been interested in photography since I was a teenager, and I would like to use this skill in my work. I am employed by a small travel company, and we often need good pictures for our website. At the moment we have to buy them, which is expensive.",
+   "As for my experience, I have owned a camera for about six years, and I have learned a great deal from books and videos. Some of my photographs were shown in a local café last year. However, I have never had a professional teacher, so there are probably many things that I do not do correctly.",
+   "I would be grateful if you could answer a few questions. Firstly, I would like to know whether I need to bring my own computer. Secondly, could you tell me how many students there are in each group? Finally, please let me know if you can help me to find a room near the college.",
+   "I look forward to hearing from you.",
+   "Yours faithfully,\nDeniz Arslan"
+  ]
+ },
+ {
+  "id": "WX-1G",
+  "set": "P",
+  "kind": "1G",
+  "title": "Letter: a problem with a neighbour",
+  "q": "You live in a flat. Your neighbour is often noisy in the evenings. Write a letter to your neighbour. Begin your letter: Dear …,",
+  "points": [
+   "introduce yourself",
+   "explain why the noise is a problem",
+   "suggest a solution"
+  ],
+  "tips": [
+   "Kibar ama açık ol: I was wondering if you could …",
+   "Suçlamak yerine durumunu anlat."
+  ],
+  "sample": [
+   "Dear Mr Harris,",
+   "My name is Selin, and I live in Flat 6, just below yours. We have met once or twice on the stairs, but I don't think that we have ever really talked. I hope you are enjoying your new home.",
+   "I'm writing because of the music that I can hear in the evenings. I'm sure you don't realise how thin the ceilings are in this old building. I'm a nurse, and I have to get up at five o'clock when I work the early shift. Last week I couldn't fall asleep before midnight on three nights, and I was exhausted at work.",
+   "I like music too, so I certainly don't want you to stop playing it. I was wondering if you could turn it down after ten o'clock on weekdays. A thick carpet under the speakers might also help. If you like, I can give you a copy of my work timetable, so that you know when I need to sleep.",
+   "Please come and have a cup of coffee with me one day. It would be nice to get to know you better.",
+   "Kind regards,\nSelin Demir"
+  ]
+ },
+ {
+  "id": "W1-2",
+  "set": "T1",
+  "kind": "2",
+  "title": "Essay: working from home",
+  "q": "Some people think that working from home is better for employees than working in an office. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "points": [],
+  "tips": [
+   "Giriş: konuyu kendi sözlerinle yaz ve görüşünü söyle.",
+   "Her gelişme paragrafı: ana fikir → açıklama → örnek.",
+   "Karşı görüşe de bir yer ver, sonra neden ikna olmadığını söyle."
+  ],
+  "sample": [
+   "In recent years, millions of people have started to work from home. Although this has some clear advantages for employees, I only partly agree that it is better than working in an office. In my view, a mixture of the two is best.",
+   "The main benefit of working at home is that it saves time. In large cities, many people spend two hours or more travelling to work every day. If they do not have to commute, they can use this time to sleep, exercise or be with their children. They also spend less money on transport and food. In addition, some tasks, such as writing a report, are easier to do in a quiet room than in a busy office.",
+   "On the other hand, an office offers things that a home cannot. The most important of these is contact with other people. Employees who work alone all week may feel lonely, and they find it harder to ask for help. This is a particular problem for young workers, who learn a great deal by watching their colleagues. When I started my first job, for example, I learned more from short conversations in the kitchen than from any training course. Furthermore, not everybody has a suitable place to work at home, and the line between work and private life can easily disappear.",
+   "For these reasons, I believe that employees should be able to do both. If they come to the office two or three days a week, they can meet their team and still enjoy the freedom of working at home.",
+   "In conclusion, working from home is a good option for some tasks and some people, but it is not better in every situation. The best solution is to give employees a choice."
+  ]
+ },
+ {
+  "id": "W2-2",
+  "set": "T2",
+  "kind": "2",
+  "title": "Essay: free public transport",
+  "q": "In some cities, public transport is free for everybody. What are the advantages and disadvantages of this policy? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "points": [],
+  "tips": [
+   "Soru iki yan istiyor: bir paragraf artılar, bir paragraf eksiler.",
+   "Kendi görüşünü sonuçta kısaca söyleyebilirsin.",
+   "Sayı uydurma; genel örnek ver."
+  ],
+  "sample": [
+   "Traffic is a serious problem in many cities, and some of them have decided to make buses and trains free. This essay will discuss the benefits of this policy as well as its drawbacks.",
+   "There are two main advantages. The first is that free transport helps people who do not have much money. Students, pensioners and workers with low salaries can travel to school, to the doctor or to a job interview without worrying about the cost. The second advantage is environmental. If travelling by bus costs nothing, some drivers will leave their cars at home. As a result, there will be less traffic, the air will be cleaner and the streets will be quieter.",
+   "However, the policy also has disadvantages. The most obvious one is the cost. Drivers must be paid and vehicles must be repaired, so if passengers do not pay, the money has to come from taxes. This means that people who never use the bus also have to pay for it. Another problem is that the system may become too crowded. If a city does not buy more buses, passengers may have to stand every day, and some of them may return to their cars. Finally, many people who use free transport are not drivers at all. They are people who used to walk or cycle, which is better for their health.",
+   "In my opinion, a city should improve its buses first and lower the price later. A service that is fast and reliable attracts more drivers than a service that is only cheap.",
+   "In conclusion, free public transport supports poorer people and can reduce pollution, but it is expensive and it may lead to crowded vehicles. It can work well only if the city also invests in a better service."
+  ]
+ },
+ {
+  "id": "WP-2",
+  "set": "P",
+  "kind": "2",
+  "title": "Essay: children and mobile phones",
+  "q": "Many children now have their own mobile phone. Do you think that this is a positive or a negative development? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "points": [],
+  "tips": [
+   "Olumlu mu olumsuz mu? Girişte net söyle, sonuna kadar aynı görüşte kal.",
+   "Her paragrafta tek ana fikir olsun.",
+   "For example, As a result, However gibi bağlaçlar kullan."
+  ],
+  "sample": [
+   "Nowadays it is common to see children of eight or nine with their own mobile phones. While phones can be useful in some situations, I believe that this is mostly a negative development for young children.",
+   "It is true that a phone can make family life easier. Parents can call their children after school and check that they are safe. If a child misses the bus, he or she can ask for help immediately. Phones can also be used for learning, because there are good applications for languages and mathematics.",
+   "Nevertheless, I think that the disadvantages are more serious. Firstly, phones take time away from other activities. A child who spends three hours a day looking at a screen has less time to play outside, read or talk to the family. Secondly, sleep can suffer. Many children keep their phones next to their beds and continue to use them late at night, so they are tired at school the next day. Finally, children may see things on the internet that are not suitable for their age, or they may receive unkind messages. They are often too young to deal with these problems alone.",
+   "This does not mean that phones should be banned completely. A simple phone without internet access gives parents the safety that they want without most of the risks. When children are older, their parents can teach them how to use a smartphone responsibly.",
+   "In conclusion, although mobile phones help families to stay in contact, I think that giving smartphones to young children does more harm than good. Parents should wait until their children are ready."
+  ]
+ },
+ {
+  "id": "WX-2",
+  "set": "P",
+  "kind": "2",
+  "title": "Essay: tourism",
+  "q": "Tourism brings money to many places, but it can also cause problems for the people who live there. Discuss both sides and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+  "points": [],
+  "tips": [
+   "“Discuss both sides”: iki yanı da anlat, sonra kendi görüşünü yaz.",
+   "Antalya gibi bildiğin bir yerden örnek verebilirsin."
+  ],
+  "sample": [
+   "Tourism is one of the most important industries in the world. It creates wealth, but it can also make life more difficult for local people. In my opinion, the benefits are greater if the number of visitors is controlled.",
+   "On the one hand, tourism is good for the economy. Hotels, restaurants and shops need workers, so many young people can find a job without leaving their home town. In the region where I live, for example, thousands of families depend on the summer season. Moreover, the money that visitors spend can be used to improve roads and hospitals, or to protect historical buildings that would otherwise be lost.",
+   "On the other hand, too many tourists can cause real problems. When flats are rented to visitors by the night, there are fewer homes for local people, and rents go up. Beaches and streets become crowded, and more rubbish has to be collected. In addition, many jobs in tourism last only for a few months, which means that workers have no income in winter.",
+   "I believe that these problems can be reduced with careful planning. A city could limit the number of holiday flats, for instance, and it could encourage people to visit in spring or autumn. If the season were longer, the crowds would be smaller and the jobs would be safer.",
+   "In conclusion, tourism offers great opportunities, but it also has a price. Governments should welcome visitors, but they should make sure that local people can still enjoy living in their own town."
+  ]
+ }
+]

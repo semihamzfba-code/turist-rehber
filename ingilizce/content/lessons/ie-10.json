@@ -1,0 +1,72 @@
+{"id":"ie-10","level":"IELTS","title":"Sınav günü: süre, sıra ve son kontrol","topic":"IELTS · Sınav günü","goal":"Dört bölümün süresini planlamak, son dakikaları kontrole ayırmak ve tam denemeye girmek.","split":12,
+"texts":{"a": "Test day advice. Eat something light in the morning, and arrive at the test centre at least half an hour before the test. You must bring the same identification that you used when you registered. Phones and watches have to stay outside the room, but there is a clock on the wall or on your screen. Do not leave any answer empty, because you do not lose marks for a wrong answer. In the writing test, start with the task that you find easier, but keep forty minutes for Task 2. (centre: merkez)"},
+"words":[
+["strategy", "strateji", "STRE-tı-ci", "You need a clear strategy.", "Açık bir stratejiye ihtiyacın var."],
+["candidate", "aday", "KEN-di-dıt", "Every candidate gets a number.", "Her aday bir numara alır."],
+["examiner", "sınav görevlisi, puanlayan", "ig-ZE-mı-nır", "The examiner was very friendly.", "Sınav görevlisi çok cana yakındı."],
+["mark", "not, puan", "MARK", "I got a good mark.", "İyi bir not aldım."],
+["guess", "tahmin etmek", "GES", "If you don't know, guess.", "Bilmiyorsan tahmin et."],
+["skip", "atlamak", "SKİP", "Skip the difficult questions.", "Zor soruları atla."],
+["revise", "tekrar etmek, gözden geçirmek", "ri-VAYZ", "I revise my notes every Sunday.", "Notlarımı her pazar tekrar ederim."],
+["confident", "kendinden emin", "KON-fi-dınt", "She felt confident before the test.", "Sınavdan önce kendinden emindi."],
+["nervous", "gergin, heyecanlı", "NÖR-vıs", "I am always nervous before exams.", "Sınavlardan önce hep heyecanlı olurum."],
+["achieve", "başarmak, elde etmek", "ı-ÇİİV", "You can achieve your goal.", "Hedefine ulaşabilirsin."],
+["fluent", "akıcı", "FLUU-ınt", "He is fluent in three languages.", "Üç dili akıcı konuşur."],
+["goal", "hedef", "GOL", "My goal is a band of seven.", "Hedefim yedi puan."]],
+"grammar":{"blocks":[
+{"h": "Süre planı", "p": "Listening 30 dk: her bölümden önce soruları oku. Reading 60 dk: metin başına 20 dk. Writing 60 dk: Görev 1'e 20, Görev 2'ye 40 dk. Speaking 11–14 dk.", "ex": [["Spend twenty minutes on each text.", "Her metne yirmi dakika ayır."], ["Keep five minutes to check.", "Kontrol için beş dakika bırak."]], "en": "Plan your time before you start: twenty minutes for each reading passage, twenty minutes for Writing Task 1 and forty minutes for Task 2."},
+{"h": "Boş bırakma", "p": "Yanlış cevap puan götürmez. Bilmiyorsan ele, tahmin et, işaretle ve devam et. Takıldığın soruda en çok bir dakika kal.", "ex": [["Never leave an answer empty.", "Hiçbir cevabı boş bırakma."], ["Skip it and come back later.", "Atla ve sonra dön."]], "en": "You do not lose marks for wrong answers, so never leave a question empty. If you are not sure, remove the impossible options and guess."},
+{"h": "Son beş dakikanın listesi", "p": "Kelime sınırını aştın mı? Çoğul -s unutuldu mu? Fiil özneye uyuyor mu? Yazıda kelime sayısı yeterli mi, her paragrafın ana fikri var mı?", "ex": [["Check plurals and verb endings.", "Çoğulları ve fiil eklerini kontrol et."], ["Count your words.", "Kelimelerini say."]], "en": "In the last five minutes, check the word limit, plural endings, verb forms and spelling. Small mistakes are easy to correct."}],
+"compare":{"h": "Türkçeyle karşılaştır", "p": "“Sınava girmek” = take an exam (enter değil). “Sınavı geçmek” = pass; “sınavdan kalmak” = fail. IELTS'te geçmek ya da kalmak yoktur, puan (band) vardır.", "ex": [["I'm taking the test in May.", "Sınava mayısta giriyorum."], ["There is no pass or fail.", "Geçme ya da kalma yok."]], "en": "We say “take an exam”, not “enter an exam”. In this test nobody passes or fails: you simply get a band."},
+"summary":["Reading: metin başına 20 dk · Writing: 20 + 40 dk", "Boş bırakma: yanlış puan götürmez", "Son 5 dakika: kelime sınırı, -s, fiil, yazım"]},
+"gram":[
+{"t": "choose", "q": "I'm going to ___ the test in June.", "o": ["enter", "take", "give"], "a": 1, "tr": "Sınava haziranda gireceğim.", "w": "take a test."},
+{"t": "choose", "q": "You don't lose marks for wrong answers, so you should ___.", "o": ["leave it empty", "stop reading", "guess"], "a": 2, "tr": "Yanlışlar puan götürmez, o yüzden tahmin etmelisin.", "w": "guess = tahmin etmek."},
+{"t": "choose", "q": "How long should you spend on Writing Task 2?", "o": ["About 40 minutes", "About 10 minutes", "The whole hour"], "a": 0, "w": "Görev 2 daha çok puan getirir."},
+{"t": "choose", "q": "If you ___ your notes regularly, you will remember more.", "o": ["will revise", "revise", "revised"], "a": 1, "tr": "Notlarını düzenli tekrar edersen daha çok hatırlarsın.", "w": "If 1: geniş zaman."},
+{"t": "fill", "q": "She speaks slowly, but she is very ___. (akıcı)", "a": ["fluent"], "tr": "Yavaş konuşuyor ama çok akıcı.", "w": "fluent = akıcı."},
+{"t": "fill", "q": "Don't be ___. The examiner wants to help you. (gergin)", "a": ["nervous"], "tr": "Gergin olma. Sınav görevlisi sana yardımcı olmak istiyor.", "w": "nervous = gergin."},
+{"t": "fill", "q": "What is your ___? Do you need a band of 6.5? (hedef)", "a": ["goal", "target", "aim"], "tr": "Hedefin ne? 6,5 puan mı gerekiyor?", "w": "goal = hedef."},
+{"t": "error", "q": "Each candidates must bring a passport.", "wrong": "candidates", "fix": ["candidate"], "tr": "Her aday pasaport getirmeli.", "w": "each + tekil isim."},
+{"t": "error", "q": "If I had time tomorrow, I will check my answers.", "wrong": "will", "fix": ["would"], "tr": "Yarın zamanım olsa cevaplarımı kontrol ederdim.", "w": "if + geçmiş → would."},
+{"t": "order", "q": "Zor soruları atla.", "a": ["Skip the difficult questions."], "w": "Emir cümlesi fiille başlar."}],
+"skill":[
+{"t": "read", "text": "@a", "q": "What must candidates bring?", "o": ["A watch", "Their own clock", "The identification used for registration"], "a": 2, "w": "“the same identification that you used when you registered”."},
+{"t": "read", "text": "@a", "q": "Why should you answer every question?", "o": ["Wrong answers do not cost marks", "There is extra time", "The examiner is friendly"], "a": 0, "w": "“you do not lose marks for a wrong answer”."},
+{"t": "read", "text": "@a", "q": "Statement: “You must do Task 1 before Task 2.”", "o": ["True", "False", "Not given"], "a": 1, "w": "“start with the task that you find easier”."},
+{"t": "listen", "say": "I was so nervous that I read the first text three times. After that I had only ten minutes for the last one.", "q": "What was the speaker's mistake?", "o": ["Skipping a text", "Arriving late", "Spending too long on one text"], "a": 2, "w": "İlk metinde çok zaman harcamış."},
+{"t": "dict", "a": ["Every candidate needs a clear strategy."], "tr": "Her adayın açık bir stratejiye ihtiyacı var."},
+{"t": "dialog", "lines": [["Arkadaş", "What should I do if I don't know the answer?"], ["Sen", "___"]], "o": ["Make a guess and move on.", "Leave the room.", "You are welcome."], "a": 0, "w": "Tahmin et ve devam et."},
+{"t": "order", "q": "Hedefine ulaşabilirsin.", "a": ["You can achieve your goal."], "w": "can + fiil."},
+{"t": "tr", "q": "Sınava mayısta giriyorum.", "a": ["I am taking the test in May.", "I am taking the exam in May.", "I am going to take the test in May.", "I am going to take the exam in May."], "w": "take the test."}],
+"mini":[
+{"t": "choose", "q": "“Aday” hangisi?", "o": ["examiner", "candidate", "strategy"], "a": 1, "w": "candidate = aday."},
+{"t": "choose", "q": "She felt ___ because she had practised a lot.", "o": ["nervous", "empty", "confident"], "a": 2, "tr": "Çok çalıştığı için kendinden emindi.", "w": "confident = kendinden emin."},
+{"t": "choose", "q": "“ONE WORD ONLY” yazıyor. Metinde “solid rubber tyres” geçiyor, boşluk: “tyres made of ___”.", "o": ["rubber", "solid rubber", "tyres"], "a": 0, "w": "Tek kelime ve anlam: rubber."},
+{"t": "fill", "q": "You can ___ your notes on the bus. (tekrar etmek)", "a": ["revise", "review"], "tr": "Notlarını otobüste tekrar edebilirsin.", "w": "revise = tekrar etmek."},
+{"t": "fill", "q": "The ___ asked me about my home town. (sınav görevlisi)", "a": ["examiner"], "tr": "Sınav görevlisi bana memleketimi sordu.", "w": "examiner = sınav görevlisi."},
+{"t": "error", "q": "I must checking my spelling.", "wrong": "checking", "fix": ["check"], "tr": "Yazımımı kontrol etmeliyim.", "w": "must + yalın fiil."},
+{"t": "tr", "q": "Bilmiyorsan tahmin et.", "a": ["If you don't know, guess.", "Guess if you don't know.", "If you don't know, make a guess."], "w": "Emir cümlesi: guess."},
+{"t": "listen", "say": "You have sixty minutes for three texts, but don't divide them equally. The last one is the hardest, so save some extra time for it.", "q": "Which text needs the most time?", "o": ["The first one", "The last one", "All the same"], "a": 1, "w": "“The last one is the hardest”."},
+{"t": "read", "text": "@a", "q": "How long should you keep for Task 2?", "o": ["Twenty minutes", "Half an hour", "Forty minutes"], "a": 2, "w": "“keep forty minutes for Task 2”."},
+{"t": "dict", "a": ["You will achieve your goal."], "tr": "Hedefine ulaşacaksın."}],
+"own":[
+{"prompt": "Sınav için kendi stratejini yaz.", "hint": "My strategy is to … First, …", "must": "\\b(strategy|plan|goal)\\b", "mustNote": "strategy, plan ya da goal kullan.", "samples": ["My strategy is to read the questions first.", "My goal is a band of six. I will practise every day."]},
+{"prompt": "Sınavdan önce kendine bir öğüt ver.", "hint": "If I feel nervous, I will …", "must": "\\bif\\b", "mustNote": "if ile kur.", "samples": ["If I feel nervous, I will breathe slowly.", "If I don't know an answer, I will guess."]}],
+"exam":{
+"gramer":[
+],
+"dinleme":[
+],
+"okuma":[
+],
+"yazma":[
+]},
+"journal":{"topic": "Hedefim", "starters": ["My goal is …", "My biggest challenge is …", "After the test, I am going to …"], "samples": ["My goal is a good result.", "My biggest challenge is writing.", "After the test, I am going to celebrate."]},
+"shadow":[
+["Skip it and come back later.", "Atla ve sonra geri dön."],
+["Never leave an answer empty.", "Hiçbir cevabı boş bırakma."],
+["I feel confident today.", "Bugün kendimden eminim."],
+["My goal is a band of seven.", "Hedefim yedi puan."],
+["Could you repeat the question, please?", "Soruyu tekrar eder misiniz, lütfen?"],
+["I've done my best.", "Elimden geleni yaptım."]]}

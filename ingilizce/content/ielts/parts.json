@@ -1,0 +1,3574 @@
+[
+ {
+  "id": "G1-1",
+  "sec": "G",
+  "set": "T1",
+  "n": 1,
+  "title": "Everyday texts: rooms to rent and a swimming pool",
+  "about": "Kiralık oda ilanları ve yüzme havuzu kuralları",
+  "groups": [
+   {
+    "type": "paramatch",
+    "ins": "Look at the five advertisements, A–E. Which advertisement is suitable for each person? You may use any letter more than once.",
+    "qs": [
+     {
+      "q": "someone who wants to rent for the summer only",
+      "a": 4,
+      "ev": "Available from June to the end of August only.",
+      "w": "Yalnız haziran–ağustos arası."
+     },
+     {
+      "q": "someone who wants meals to be provided",
+      "a": 2,
+      "ev": "The price includes breakfast and dinner on weekdays.",
+      "w": "Hafta içi iki öğün dâhil."
+     },
+     {
+      "q": "someone who owns a cat and a car",
+      "a": 3,
+      "ev": "Pets are welcome.",
+      "w": "Evcil hayvan serbest; araba da şart."
+     },
+     {
+      "q": "someone who does not want to share a bathroom",
+      "a": 1,
+      "ev": "Small modern studio with its own kitchen and shower.",
+      "w": "Kendi duşu ve mutfağı var."
+     },
+     {
+      "q": "someone who often travels by train",
+      "a": 1,
+      "ev": "Five minutes on foot from the railway station.",
+      "w": "İstasyona beş dakika."
+     },
+     {
+      "q": "someone who is quiet and out at work all day",
+      "a": 0,
+      "ev": "we are looking for someone who does not make noise during the day",
+      "w": "Gündüz uyuyan hemşireler için sessiz biri aranıyor."
+     },
+     {
+      "q": "someone who would like to improve their English with the people in the house",
+      "a": 2,
+      "ev": "Ideal for a student who wants to practise English at home.",
+      "w": "Aile yanında İngilizce pratiği."
+     }
+    ],
+    "opts": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ]
+   },
+   {
+    "type": "tfng",
+    "ins": "Do the statements agree with the information about the swimming pool? TRUE, FALSE or NOT GIVEN.",
+    "qs": [
+     {
+      "q": "The pool is closed on public holidays.",
+      "a": 1,
+      "ev": "except on public holidays, when we close at 5 p.m.",
+      "w": "Kapalı değil, 17.00'de kapanıyor."
+     },
+     {
+      "q": "Some children may swim before 9 a.m.",
+      "a": 0,
+      "ev": "Children may use the pool at that time only if they can swim fifty metres without stopping.",
+      "w": "Elli metre yüzebilen çocuklar girebilir."
+     },
+     {
+      "q": "One adult can take three six-year-old children into the pool.",
+      "a": 1,
+      "ev": "One adult may look after no more than two children of this age.",
+      "w": "En çok iki çocuk."
+     },
+     {
+      "q": "Everybody has to wear a swimming cap.",
+      "a": 1,
+      "ev": "Swimming caps are not required",
+      "w": "“not required” = zorunlu değil."
+     },
+     {
+      "q": "You get your money back when you return the locker key.",
+      "a": 0,
+      "ev": "The coin is returned when you give back the key.",
+      "w": "Bozuk para geri geliyor."
+     },
+     {
+      "q": "The swimming teachers speak several languages.",
+      "a": 2,
+      "ev": "Lessons are offered for all levels.",
+      "w": "Öğretmenlerin dilleri hakkında bilgi yok."
+     },
+     {
+      "q": "If you join a course, your trial lesson is free in the end.",
+      "a": 0,
+      "ev": "if you then join a course, this amount is taken off the price",
+      "w": "5 pound kurs ücretinden düşülüyor."
+     }
+    ]
+   }
+  ],
+  "text": [
+   [
+    "#",
+    "Rooms to Rent"
+   ],
+   [
+    "A",
+    "Large room in a quiet house near the park. You share the kitchen and bathroom with two nurses who work at night, so we are looking for someone who does not make noise during the day. No parking. £420 a month, bills included."
+   ],
+   [
+    "B",
+    "Small modern studio with its own kitchen and shower. Five minutes on foot from the railway station. The street is busy, but the windows are new. £610 a month plus electricity. Minimum stay: one year."
+   ],
+   [
+    "C",
+    "Room with a friendly family. The price includes breakfast and dinner on weekdays. We have two children and a dog. Ideal for a student who wants to practise English at home. £560 a month."
+   ],
+   [
+    "D",
+    "Two rooms in a farmhouse, seven miles from the town. Beautiful views and a large garden. There is no bus, so you will need a car. Pets are welcome. £380 a month for each room."
+   ],
+   [
+    "E",
+    "Bright room in a flat with three young professionals. Available from June to the end of August only. Fast internet, and a desk for people who work from home. £450 a month, bills included."
+   ],
+   [
+    "#",
+    "Marlow Street Swimming Pool: Information for Visitors"
+   ],
+   [
+    "",
+    "The pool is open every day from 7 a.m. to 9 p.m., except on public holidays, when we close at 5 p.m. Early mornings, before nine, are reserved for people who want to swim lengths. Children may use the pool at that time only if they can swim fifty metres without stopping."
+   ],
+   [
+    "",
+    "Children under eight must be with an adult in the water. One adult may look after no more than two children of this age. Swimming caps are not required, but long hair must be tied back. Please shower before you enter the pool."
+   ],
+   [
+    "",
+    "Lockers cost £1. The coin is returned when you give back the key. We are not responsible for things that are lost or stolen, so please leave valuable items at home. Lost property is kept at reception for two weeks and then given to charity."
+   ],
+   [
+    "",
+    "Lessons are offered for all levels. You can book a trial lesson for £5, and if you then join a course, this amount is taken off the price. Courses can be cancelled up to seven days before they begin. After that, we cannot return your money unless you have a letter from a doctor."
+   ]
+  ]
+ },
+ {
+  "id": "G1-2",
+  "sec": "G",
+  "set": "T1",
+  "n": 2,
+  "title": "Work texts: holidays, illness and working at a desk",
+  "about": "İş yeri: izin kuralları ve masa başı sağlığı",
+  "groups": [
+   {
+    "type": "gap",
+    "ins": "Complete the notes about holidays and illness. Write NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
+    "qs": [
+     {
+      "q": "Unused holiday from last year must be taken before the end of ___",
+      "a": [
+       "March"
+      ],
+      "ev": "you must use them before the end of March",
+      "w": "Devreden izin mart sonuna kadar kullanılmalı."
+     },
+     {
+      "q": "Book at least ___ weeks before your holiday.",
+      "a": [
+       "four",
+       "4"
+      ],
+      "ev": "at least four weeks before the first day you want to take",
+      "w": "En az dört hafta önce."
+     },
+     {
+      "q": "Do not buy ___ before your manager has said yes.",
+      "a": [
+       "tickets",
+       "any tickets"
+      ],
+      "ev": "Please do not buy any tickets until your request has been approved.",
+      "w": "Onay gelmeden bilet alınmaz."
+     },
+     {
+      "q": "In summer, only ___ people from a team can be away together.",
+      "a": [
+       "two",
+       "2"
+      ],
+      "ev": "no more than two people from the same team may be away at once",
+      "w": "Aynı anda en çok iki kişi."
+     },
+     {
+      "q": "If you are ill, contact your manager by ___",
+      "a": [
+       "telephone",
+       "phone"
+      ],
+      "ev": "telephone your manager before 9.30 a.m. on the first day",
+      "w": "Mesaj yetmez, telefon etmek gerekir."
+     },
+     {
+      "q": "For an illness of more than seven days, you need a doctor's ___",
+      "a": [
+       "certificate"
+      ],
+      "ev": "you will need a certificate from your doctor",
+      "w": "Yedi günü geçerse rapor gerekir."
+     },
+     {
+      "q": "After an illness, there is a short ___ with your manager.",
+      "a": [
+       "meeting"
+      ],
+      "ev": "you will have a short meeting with your manager",
+      "w": "Dönüşte kısa görüşme var."
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "ins": "Choose the correct letter, A, B or C.",
+    "qs": [
+     {
+      "q": "What should you do if your feet do not reach the floor?",
+      "o": [
+       "buy a new chair",
+       "ask for a footrest",
+       "sit on the edge of the chair"
+      ],
+      "a": 1,
+      "ev": "If they are not, ask the office team for a footrest.",
+      "w": "Ofis ekibinden ayak desteği istenir."
+     },
+     {
+      "q": "When should you use a separate keyboard?",
+      "o": [
+       "if you use a laptop for over an hour a day",
+       "only if you have pain",
+       "if your screen is small"
+      ],
+      "a": 0,
+      "ev": "If you use a laptop for more than an hour a day, a separate keyboard is strongly recommended.",
+      "w": "Günde bir saatten çok dizüstü kullanıyorsan."
+     },
+     {
+      "q": "Where should your screen be?",
+      "o": [
+       "in front of the window",
+       "far from the window",
+       "at the side of the window"
+      ],
+      "a": 2,
+      "ev": "Place your screen at a right angle to the window",
+      "w": "“right angle” = dik açı: pencere yanda kalır."
+     },
+     {
+      "q": "What should you do every twenty minutes?",
+      "o": [
+       "stand up",
+       "rest your eyes",
+       "make a phone call"
+      ],
+      "a": 1,
+      "ev": "To rest your eyes, look at something far away every twenty minutes.",
+      "w": "Saatte bir kalkmak, yirmi dakikada bir uzağa bakmak."
+     },
+     {
+      "q": "The writer suggests talking to colleagues in person because",
+      "o": [
+       "it makes you move.",
+       "emails are often unclear.",
+       "it is more polite."
+      ],
+      "a": 0,
+      "ev": "Finally, move.",
+      "w": "Amaç hareket etmek."
+     },
+     {
+      "q": "What is true about the nurse?",
+      "o": [
+       "You must book a time.",
+       "She comes every day.",
+       "You can visit without booking."
+      ],
+      "a": 2,
+      "ev": "you do not need an appointment",
+      "w": "Randevu gerekmiyor."
+     }
+    ]
+   }
+  ],
+  "text": [
+   [
+    "#",
+    "Brightwell Ltd: Holidays and Illness"
+   ],
+   [
+    "",
+    "All full-time employees have twenty-five days of paid holiday a year, in addition to public holidays. The holiday year runs from January to December. You may carry up to five unused days into the next year, but you must use them before the end of March."
+   ],
+   [
+    "",
+    "To book a holiday, fill in the online form at least four weeks before the first day you want to take. Your manager will reply within three working days. Please do not buy any tickets until your request has been approved. In July and August no more than two people from the same team may be away at once."
+   ],
+   [
+    "",
+    "If you are ill, telephone your manager before 9.30 a.m. on the first day. A text message is not enough. If you are away for more than seven days, you will need a certificate from your doctor. When you return, you will have a short meeting with your manager. The purpose is not to check up on you, but to find out whether you need any support."
+   ],
+   [
+    "#",
+    "Looking After Yourself at Your Desk"
+   ],
+   [
+    "",
+    "Many of us sit for seven or eight hours a day, and small problems can become serious over time. A few simple changes make a real difference."
+   ],
+   [
+    "",
+    "Start with your chair. Your feet should be flat on the floor. If they are not, ask the office team for a footrest. The top of the screen should be at the same height as your eyes, about an arm's length away. If you use a laptop for more than an hour a day, a separate keyboard is strongly recommended."
+   ],
+   [
+    "",
+    "Lighting matters too. Place your screen at a right angle to the window, so that the sun shines neither on it nor in your eyes. To rest your eyes, look at something far away every twenty minutes."
+   ],
+   [
+    "",
+    "Finally, move. No chair is good enough to replace walking. Stand up at least once an hour, take phone calls on your feet, and speak to a colleague in person instead of sending an email. If you already have pain, do not wait for it to pass. The company nurse is in Room 12 every Tuesday, and you do not need an appointment."
+   ]
+  ]
+ },
+ {
+  "id": "G2-1",
+  "sec": "G",
+  "set": "T2",
+  "n": 1,
+  "title": "Everyday texts: recycling and day trips",
+  "about": "Geri dönüşüm kuralları ve günlük geziler",
+  "groups": [
+   {
+    "type": "tfng",
+    "ins": "Do the statements agree with the information about recycling? TRUE, FALSE or NOT GIVEN.",
+    "qs": [
+     {
+      "q": "Glass and paper go into the same bin.",
+      "a": 1,
+      "ev": "a green bin for paper and cardboard, a blue bin for glass, metal and plastic bottles",
+      "w": "Kâğıt yeşile, cam maviye."
+     },
+     {
+      "q": "Food waste will be collected more often than paper.",
+      "a": 0,
+      "ev": "The food bin will be emptied every week.",
+      "w": "Yemek her hafta, kâğıt iki haftada bir."
+     },
+     {
+      "q": "You can put your bins outside at any time on the day before.",
+      "a": 1,
+      "ev": "not earlier than 6 p.m. the evening before",
+      "w": "Bir gün önce ancak 18.00'den sonra."
+     },
+     {
+      "q": "The new service will cost more than the old one.",
+      "a": 2,
+      "ev": "From Monday 4 March, the way we collect your rubbish is changing.",
+      "w": "Maliyetten söz edilmiyor."
+     },
+     {
+      "q": "Labels must be taken off bottles.",
+      "a": 1,
+      "ev": "You do not need to remove the labels.",
+      "w": "Etiketi çıkarmak gerekmiyor."
+     },
+     {
+      "q": "People who live in flats will share containers.",
+      "a": 0,
+      "ev": "You will share larger containers with your neighbours",
+      "w": "Komşularla ortak konteyner."
+     },
+     {
+      "q": "Older people can get help without paying.",
+      "a": 0,
+      "ev": "This service is free",
+      "w": "Yardım ücretsiz."
+     }
+    ]
+   },
+   {
+    "type": "paramatch",
+    "ins": "Look at the six trips, A–F. For which trip are the following statements true? You may use any letter more than once.",
+    "qs": [
+     {
+      "q": "This trip starts very early.",
+      "a": 2,
+      "ev": "We leave at 6 a.m.",
+      "w": "Sabah altıda çıkılıyor."
+     },
+     {
+      "q": "This trip may not take place if the weather is bad.",
+      "a": 4,
+      "ev": "In bad weather the trip may be cancelled",
+      "w": "Kötü havada iptal olabilir."
+     },
+     {
+      "q": "This trip is a good choice for families with young children.",
+      "a": 3,
+      "ev": "Children receive a free activity book",
+      "w": "Çocuk kitabı ve oyun alanı var."
+     },
+     {
+      "q": "You will see a performance on this trip.",
+      "a": 5,
+      "ev": "followed by a musical at the Grand Theatre",
+      "w": "Müzikal = gösteri."
+     },
+     {
+      "q": "This trip would be difficult for people who cannot climb steps.",
+      "a": 1,
+      "ev": "There are many stairs, so this trip is not suitable for wheelchairs.",
+      "w": "Çok merdiven var."
+     },
+     {
+      "q": "You should take something to dry yourself with.",
+      "a": 0,
+      "ev": "Bring your own towel.",
+      "w": "towel = havlu."
+     },
+     {
+      "q": "You will need special footwear for this trip.",
+      "a": 4,
+      "ev": "You need strong boots",
+      "w": "Sağlam bot gerekiyor."
+     }
+    ],
+    "opts": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E",
+     "F"
+    ]
+   }
+  ],
+  "text": [
+   [
+    "#",
+    "Your New Recycling Service"
+   ],
+   [
+    "",
+    "From Monday 4 March, the way we collect your rubbish is changing. Every home will receive three containers: a green bin for paper and cardboard, a blue bin for glass, metal and plastic bottles, and a small brown bin for food waste."
+   ],
+   [
+    "",
+    "The food bin will be emptied every week. The green and blue bins will be emptied every second week, in turn. Please put your bins outside before 7 a.m. on the day of collection, but not earlier than 6 p.m. the evening before. You will find your collection day on the calendar that comes with the bins."
+   ],
+   [
+    "",
+    "Please wash bottles and cans quickly before you put them in the blue bin. You do not need to remove the labels. Pizza boxes with food on them cannot be recycled and should go into your normal rubbish."
+   ],
+   [
+    "",
+    "If you live in a flat, you will not receive your own bins. You will share larger containers with your neighbours, and the building manager will tell you where they are. If you need help to carry your bins because of your age or health, please call us. This service is free, and our team will collect the bins from your door."
+   ],
+   [
+    "#",
+    "Great Days Out by Coach"
+   ],
+   [
+    "A",
+    "Seaside Special. A relaxed day at Port Ellen. Swim, eat fish and chips on the beach, or do nothing at all. Bring your own towel. No guide."
+   ],
+   [
+    "B",
+    "Castle and Gardens. A guided tour of Harwood Castle in the morning and free time in the famous rose gardens after lunch. There are many stairs, so this trip is not suitable for wheelchairs."
+   ],
+   [
+    "C",
+    "Market Day. Visit the largest outdoor market in the region, with more than two hundred stalls. We leave at 6 a.m. so that you can find the best bargains."
+   ],
+   [
+    "D",
+    "Steam Railway. Travel through the valley on a train from 1925. Children receive a free activity book, and there is a playground at the last station."
+   ],
+   [
+    "E",
+    "Mountain Walk. A six-mile walk with an experienced leader. You need strong boots and a good level of fitness. In bad weather the trip may be cancelled, and you will get your money back."
+   ],
+   [
+    "F",
+    "City Lights. An afternoon of shopping followed by a musical at the Grand Theatre. We return after midnight. The ticket for the show is included in the price."
+   ]
+  ]
+ },
+ {
+  "id": "G2-2",
+  "sec": "G",
+  "set": "T2",
+  "n": 2,
+  "title": "Work texts: a job interview and business travel",
+  "about": "İş yeri: iş görüşmesi ve iş seyahati",
+  "groups": [
+   {
+    "type": "gap",
+    "ins": "Complete the notes about interviews. Choose NO MORE THAN TWO WORDS from the text for each answer.",
+    "qs": [
+     {
+      "q": "Study the company's ___ and look for recent news.",
+      "a": [
+       "website"
+      ],
+      "ev": "Read the company's website carefully",
+      "w": "Önce internet sitesi."
+     },
+     {
+      "q": "Prepare a short ___ for each skill in the advertisement.",
+      "a": [
+       "example"
+      ],
+      "ev": "For each skill, prepare a short example from your own experience.",
+      "w": "Her beceri için bir örnek."
+     },
+     {
+      "q": "Employers remember ___ better than lists.",
+      "a": [
+       "stories"
+      ],
+      "ev": "Employers remember stories better than lists.",
+      "w": "story = hikâye."
+     },
+     {
+      "q": "Practise aloud, perhaps with a ___",
+      "a": [
+       "friend"
+      ],
+      "ev": "Ask a friend to play the part of the interviewer.",
+      "w": "Arkadaşın görüşmeci rolü yapabilir."
+     },
+     {
+      "q": "Try to arrive ten minutes ___",
+      "a": [
+       "early"
+      ],
+      "ev": "plan to arrive ten minutes early",
+      "w": "On dakika erken."
+     },
+     {
+      "q": "You can ask about the team or about ___",
+      "a": [
+       "training"
+      ],
+      "ev": "Good questions are about the team or about training.",
+      "w": "training = eğitim."
+     },
+     {
+      "q": "Do not ask about ___ before you have an offer.",
+      "a": [
+       "salary"
+      ],
+      "ev": "It is better to leave questions about salary until you have received an offer.",
+      "w": "salary = maaş."
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "ins": "Choose the correct letter, A, B or C.",
+    "qs": [
+     {
+      "q": "Which journey does the company NOT pay for?",
+      "o": [
+       "a trip to meet a customer",
+       "the way from home to the office",
+       "a long train journey"
+      ],
+      "a": 1,
+      "ev": "It does not pay for your daily journey between home and the office.",
+      "w": "Ev–iş yolu ödenmiyor."
+     },
+     {
+      "q": "Why should trains be booked a week in advance?",
+      "o": [
+       "to save money",
+       "to get a better seat",
+       "because trains are often full"
+      ],
+      "a": 0,
+      "ev": "because early tickets are much cheaper",
+      "w": "Erken bilet daha ucuz."
+     },
+     {
+      "q": "When can you travel first class?",
+      "o": [
+       "when you travel with a manager",
+       "when no other seats are free",
+       "when the journey takes over four hours"
+      ],
+      "a": 2,
+      "ev": "First-class tickets are allowed only for journeys of more than four hours.",
+      "w": "Dört saatten uzun yolculukta."
+     },
+     {
+      "q": "Which of these can you claim?",
+      "o": [
+       "a parking fine",
+       "a glass of wine",
+       "the cost of parking"
+      ],
+      "a": 2,
+      "ev": "Parking is also paid, but parking fines are not.",
+      "w": "Otopark ödeniyor, ceza ödenmiyor."
+     },
+     {
+      "q": "Why should you photograph your receipts?",
+      "o": [
+       "Paper can get lost.",
+       "The company does not accept paper.",
+       "It is required by law."
+      ],
+      "a": 0,
+      "ev": "take a photograph of it, since paper is easily lost",
+      "w": "Kâğıt kolay kaybolur."
+     },
+     {
+      "q": "What happens if you send your form after two months?",
+      "o": [
+       "You get half of the money.",
+       "You will probably get nothing.",
+       "You have to speak to the travel team."
+      ],
+      "a": 1,
+      "ev": "Claims that arrive later will be refused, except in special cases.",
+      "w": "Otuz günden sonra genelde reddedilir."
+     }
+    ]
+   }
+  ],
+  "text": [
+   [
+    "#",
+    "How to Prepare for a Job Interview"
+   ],
+   [
+    "",
+    "A good interview begins long before you enter the room. Read the company's website carefully, and look for recent news about it. If you know what the company is proud of, and what it is worried about, your answers will be more interesting."
+   ],
+   [
+    "",
+    "Look again at the job advertisement and underline the skills that it asks for. For each skill, prepare a short example from your own experience. Employers remember stories better than lists. If you are applying for your first job, examples from school, sport or voluntary work are perfectly acceptable."
+   ],
+   [
+    "",
+    "Practise your answers aloud, but do not learn them by heart. A memorised answer sounds cold, and you will be lost if the question is slightly different. Ask a friend to play the part of the interviewer."
+   ],
+   [
+    "",
+    "On the day, plan to arrive ten minutes early. If you arrive much earlier, wait in a café nearby, because the staff may not be ready for you. At the end, you will probably be asked if you have any questions. Always have at least two. Good questions are about the team or about training. It is better to leave questions about salary until you have received an offer."
+   ],
+   [
+    "#",
+    "Travelling for Work: What You Can Claim"
+   ],
+   [
+    "",
+    "The company pays for journeys that are necessary for your work. It does not pay for your daily journey between home and the office."
+   ],
+   [
+    "",
+    "Trains should be booked through the travel team at least one week in advance, because early tickets are much cheaper. First-class tickets are allowed only for journeys of more than four hours. If you drive your own car, you can claim 40p a mile. Parking is also paid, but parking fines are not."
+   ],
+   [
+    "",
+    "For hotels, the limit is £110 a night, including breakfast. You can spend up to £25 on dinner. Alcoholic drinks cannot be claimed."
+   ],
+   [
+    "",
+    "Keep every receipt and take a photograph of it, since paper is easily lost. Upload the photographs with your form within thirty days of your trip. Claims that arrive later will be refused, except in special cases. The money will be paid with your next salary."
+   ]
+  ]
+ },
+ {
+  "id": "L1-1",
+  "sec": "L",
+  "set": "T1",
+  "n": 1,
+  "title": "Cookery course enquiry",
+  "about": "Bir kadın, aşçılık kursu için bir merkezi arıyor.",
+  "groups": [
+   {
+    "type": "gap",
+    "ins": "Complete the form. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+    "qs": [
+     {
+      "q": "Name of student: Anna ___",
+      "a": [
+       "Whitlock"
+      ],
+      "ev": "That's W-H-I-T-L-O-C-K.",
+      "w": "Soyadını harf harf söylüyor: Whitlock."
+     },
+     {
+      "q": "Day of the class: ___",
+      "a": [
+       "Thursday",
+       "Thursdays",
+       "Thursday evening",
+       "Thursday evenings"
+      ],
+      "ev": "The course runs on Thursday evenings.",
+      "w": "Salı eski gündü; kurs artık perşembe."
+     },
+     {
+      "q": "The class begins at ___",
+      "a": [
+       "6.45",
+       "6:45",
+       "quarter to seven",
+       "a quarter to seven",
+       "18.45",
+       "6.45 pm"
+      ],
+      "ev": "the class itself begins at a quarter to seven",
+      "w": "Kapı 6.30'da açılıyor, ders 6.45'te başlıyor."
+     },
+     {
+      "q": "Length of the course: ___ weeks",
+      "a": [
+       "8",
+       "eight"
+      ],
+      "ev": "It lasts eight weeks.",
+      "w": "On hafta eskidendi; şimdi sekiz hafta."
+     },
+     {
+      "q": "Price for people who live in the town: £ ___",
+      "a": [
+       "95",
+       "ninety-five"
+      ],
+      "ev": "if you live in the town, you pay only ninety-five pounds",
+      "w": "Tam fiyat 120; kasabada oturanlar 95 pound öder."
+     },
+     {
+      "q": "Students must bring an apron and a ___",
+      "a": [
+       "container"
+      ],
+      "ev": "an apron, and a container so that you can take your food home",
+      "w": "Yemeği eve götürmek için bir kap gerekiyor."
+     },
+     {
+      "q": "The student is allergic to ___",
+      "a": [
+       "nuts"
+      ],
+      "ev": "I can't eat nuts.",
+      "w": "Alerjisi kuruyemişe."
+     },
+     {
+      "q": "The teacher used to work as a chef in a ___",
+      "a": [
+       "hotel"
+      ],
+      "ev": "She was a chef in a hotel for many years.",
+      "w": "Öğretmen eskiden otelde şefmiş."
+     },
+     {
+      "q": "The kitchen is behind the ___",
+      "a": [
+       "car park",
+       "carpark"
+      ],
+      "ev": "the kitchen is in the building behind the car park",
+      "w": "Mutfak otoparkın arkasındaki binada."
+     },
+     {
+      "q": "Pay on the website by ___ September",
+      "a": [
+       "14",
+       "14th",
+       "fourteenth",
+       "the 14th",
+       "the fourteenth"
+      ],
+      "ev": "You need to do that by the fourteenth of September",
+      "w": "Son ödeme günü 14 Eylül."
+     }
+    ]
+   }
+  ],
+  "script": [
+   [
+    "M",
+    "Paul",
+    "Good morning, Riverside Community Centre, Paul speaking. How can I help?"
+   ],
+   [
+    "W",
+    "Anna",
+    "Hello. I'm calling about your evening cookery courses. I saw a poster at the library, but it didn't give many details."
+   ],
+   [
+    "M",
+    "Paul",
+    "Of course. We have two courses starting this term. One is baking, and the other is called World Kitchen. Which one are you interested in?"
+   ],
+   [
+    "W",
+    "Anna",
+    "I was thinking about baking at first, but I bake quite a lot already. So World Kitchen, please."
+   ],
+   [
+    "M",
+    "Paul",
+    "Good choice. I'll take some details first, if that's all right. Could I have your full name?"
+   ],
+   [
+    "W",
+    "Anna",
+    "Yes, it's Anna Whitlock. That's W-H-I-T-L-O-C-K."
+   ],
+   [
+    "M",
+    "Paul",
+    "Thank you. And a phone number?"
+   ],
+   [
+    "W",
+    "Anna",
+    "My mobile is 07700 900 416."
+   ],
+   [
+    "M",
+    "Paul",
+    "Lovely. The course runs on Thursday evenings. It used to be on Tuesdays, so please ignore the date on the old poster."
+   ],
+   [
+    "W",
+    "Anna",
+    "Thursday is fine. What time does it start?"
+   ],
+   [
+    "M",
+    "Paul",
+    "The doors open at half past six, and the class itself begins at a quarter to seven. It finishes at nine."
+   ],
+   [
+    "W",
+    "Anna",
+    "And how long is the course?"
+   ],
+   [
+    "M",
+    "Paul",
+    "It lasts eight weeks. We used to do ten weeks, but people found that too long."
+   ],
+   [
+    "W",
+    "Anna",
+    "I see. And what does it cost?"
+   ],
+   [
+    "M",
+    "Paul",
+    "The full price is a hundred and twenty pounds. However, if you live in the town, you pay only ninety-five pounds."
+   ],
+   [
+    "W",
+    "Anna",
+    "I do live here, so that's good news. Does that include the food?"
+   ],
+   [
+    "M",
+    "Paul",
+    "It includes all the ingredients. You need to bring two things: an apron, and a container so that you can take your food home."
+   ],
+   [
+    "W",
+    "Anna",
+    "That's easy. Oh, I should tell you that I have an allergy. I can't eat nuts."
+   ],
+   [
+    "M",
+    "Paul",
+    "Thank you for telling me. I'll write that down, and the teacher will call you before the first class. Her name is Mrs Rossi. She was a chef in a hotel for many years."
+   ],
+   [
+    "W",
+    "Anna",
+    "Great. Where exactly are the classes? Is it the main building?"
+   ],
+   [
+    "M",
+    "Paul",
+    "No, the kitchen is in the building behind the car park. It has a green door, so it's easy to find."
+   ],
+   [
+    "W",
+    "Anna",
+    "Perfect. And how can I pay?"
+   ],
+   [
+    "M",
+    "Paul",
+    "You can't pay over the phone, I'm afraid. The easiest way is to pay on our website. You need to do that by the fourteenth of September to keep your place."
+   ],
+   [
+    "W",
+    "Anna",
+    "I'll do it tonight. Thank you very much for your help."
+   ]
+  ]
+ },
+ {
+  "id": "L1-2",
+  "sec": "L",
+  "set": "T1",
+  "n": 2,
+  "title": "Volunteering at Hillcrest Farm Museum",
+  "about": "Bir müze görevlisi, yeni gönüllülere bilgi veriyor.",
+  "groups": [
+   {
+    "type": "mcq",
+    "ins": "Choose the correct letter, A, B or C.",
+    "qs": [
+     {
+      "q": "The owners sold the farm because",
+      "o": [
+       "they needed money.",
+       "nobody could take it over.",
+       "the council asked them to."
+      ],
+      "a": 1,
+      "ev": "their children had all moved to the city, and there was nobody to run it",
+      "w": "Çocuklar şehre taşınmış; çiftliği işletecek kimse kalmamış."
+     },
+     {
+      "q": "The museum's largest group of visitors is",
+      "o": [
+       "tourists.",
+       "families.",
+       "schoolchildren."
+      ],
+      "a": 2,
+      "ev": "our largest group is schoolchildren",
+      "w": "Aileler de geliyor ama en büyük grup öğrenciler."
+     },
+     {
+      "q": "What is new at the museum this year?",
+      "o": [
+       "a garden",
+       "a mill",
+       "a café"
+      ],
+      "a": 0,
+      "ev": "the thing I'm most proud of is our new garden, which opened in April",
+      "w": "Değirmen onarılmış, yeni açılan şey bahçe."
+     },
+     {
+      "q": "Volunteers must",
+      "o": [
+       "have some experience.",
+       "be on time.",
+       "work every weekend."
+      ],
+      "a": 1,
+      "ev": "The only thing we insist on is that you arrive on time",
+      "w": "“insist on”: şart koştukları tek şey zamanında gelmek."
+     },
+     {
+      "q": "What do volunteers get now?",
+      "o": [
+       "free lunches",
+       "free clothes",
+       "free visits"
+      ],
+      "a": 2,
+      "ev": "volunteers can visit for free with their families",
+      "w": "Ücretsiz öğle yemeği eskidenmiş."
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "ins": "What does the speaker say about working in each area? Choose the correct letter, A–F.",
+    "qs": [
+     {
+      "q": "the farmhouse",
+      "a": 3,
+      "ev": "they answer questions as if they lived in the past",
+      "w": "Geçmişte yaşıyormuş gibi rol yapıyorlar."
+     },
+     {
+      "q": "the mill",
+      "a": 2,
+      "ev": "you need to be fit to work there",
+      "w": "“fit”: formda."
+     },
+     {
+      "q": "the animal yard",
+      "a": 1,
+      "ev": "The animals eat at seven, so this job is not for you if you like to sleep late!",
+      "w": "Hayvanlar yedide yiyor; erken kalkmak gerek."
+     },
+     {
+      "q": "the workshop",
+      "a": 0,
+      "ev": "You'll work with small groups of children there, so you need to be patient.",
+      "w": "Çocuk gruplarıyla sabırlı çalışmak gerek."
+     },
+     {
+      "q": "the shop",
+      "a": 5,
+      "ev": "you'll handle money, so we ask you to be careful with numbers",
+      "w": "Para işi olduğu için sayılara dikkat gerek."
+     }
+    ],
+    "opts": [
+     "You need to be good with children",
+     "You must get up early",
+     "You need to be physically fit",
+     "You play a role",
+     "You work outdoors all day",
+     "You need to be careful with numbers"
+    ]
+   }
+  ],
+  "script": [
+   [
+    "W",
+    "Guide",
+    "Good afternoon, everyone, and welcome to Hillcrest Farm Museum. My name is Judith, and I look after our volunteers. I'm going to tell you a little about the museum, and then about the jobs you can do here."
+   ],
+   [
+    "W",
+    "Guide",
+    "Hillcrest was a working farm until nineteen seventy-eight. Many people think that the owners sold it because they needed money. In fact, their children had all moved to the city, and there was nobody to run it. The town council bought the farm, and it opened as a museum six years later."
+   ],
+   [
+    "W",
+    "Guide",
+    "Most of our visitors are not tourists, as you might expect. Families come at the weekend, of course, but our largest group is schoolchildren. We had more than nine thousand of them last year."
+   ],
+   [
+    "W",
+    "Guide",
+    "This year is an exciting one. We have repaired the old mill, and we've improved the car park. But the thing I'm most proud of is our new garden, which opened in April. It grows only vegetables that people ate here two hundred years ago."
+   ],
+   [
+    "W",
+    "Guide",
+    "Now, some rules. We ask every volunteer to work at least two days a month. You don't need any experience, because we give everyone a day of training. The only thing we insist on is that you arrive on time, because visitors are waiting."
+   ],
+   [
+    "W",
+    "Guide",
+    "As a thank you, volunteers can visit for free with their families, and you get a discount in the shop. We used to offer free lunches too, but sadly we can't do that any more."
+   ],
+   [
+    "W",
+    "Guide",
+    "Let me now describe the different areas, so that you can think about where you would like to work."
+   ],
+   [
+    "W",
+    "Guide",
+    "First, the farmhouse. Volunteers there wear clothes from the nineteenth century, and they answer questions as if they lived in the past. It's great fun if you enjoy acting."
+   ],
+   [
+    "W",
+    "Guide",
+    "Next, the mill. The stairs are steep and the machines are loud, so you need to be fit to work there."
+   ],
+   [
+    "W",
+    "Guide",
+    "In the animal yard, we need people early in the morning. The animals eat at seven, so this job is not for you if you like to sleep late!"
+   ],
+   [
+    "W",
+    "Guide",
+    "The workshop is where we teach old skills, such as making baskets. You'll work with small groups of children there, so you need to be patient."
+   ],
+   [
+    "W",
+    "Guide",
+    "Finally, the shop. It's busy in summer, and you'll handle money, so we ask you to be careful with numbers."
+   ],
+   [
+    "W",
+    "Guide",
+    "Right, let's take a walk around, and you can ask me questions on the way."
+   ]
+  ]
+ },
+ {
+  "id": "L1-3",
+  "sec": "L",
+  "set": "T1",
+  "n": 3,
+  "title": "Two students plan a project on food waste",
+  "about": "İki öğrenci, yemek israfı projesini öğretmenleriyle konuşuyor.",
+  "groups": [
+   {
+    "type": "mcq",
+    "ins": "Choose the correct letter, A, B or C.",
+    "qs": [
+     {
+      "q": "What was the main problem with the articles?",
+      "o": [
+       "They were too long.",
+       "They were hard to understand.",
+       "Their numbers were old."
+      ],
+      "a": 2,
+      "ev": "most of the numbers were quite old",
+      "w": "Asıl sorun sayıların eski olması."
+     },
+     {
+      "q": "Why did the students decide not to interview people?",
+      "o": [
+       "People might not be honest.",
+       "It would take too long.",
+       "They were too shy."
+      ],
+      "a": 0,
+      "ev": "people might not tell the truth about what they throw away",
+      "w": "“might not tell the truth” = dürüst olmayabilirler."
+     },
+     {
+      "q": "The tutor thinks the students should",
+      "o": [
+       "choose a different cafeteria.",
+       "collect data for a longer time.",
+       "ask for a new menu."
+      ],
+      "a": 1,
+      "ev": "I'd suggest at least two.",
+      "w": "Bir hafta yerine en az iki hafta öneriyor."
+     },
+     {
+      "q": "The cafeteria manager was",
+      "o": [
+       "interested in the results.",
+       "worried about the cost.",
+       "too busy to help."
+      ],
+      "a": 0,
+      "ev": "She even wants to see our results",
+      "w": "Sonuçları kendisi de görmek istiyor."
+     },
+     {
+      "q": "Maya thinks that students waste more food when",
+      "o": [
+       "the portions are big.",
+       "the food is cheap.",
+       "they are in a hurry."
+      ],
+      "a": 2,
+      "ev": "When people have only twenty minutes for lunch, they leave more food.",
+      "w": "Porsiyon Daniel'in fikri; Maya zamana bağlıyor."
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "ins": "Who will do each task? Choose A, B or C.",
+    "qs": [
+     {
+      "q": "the introduction",
+      "a": 0,
+      "ev": "I can write the introduction, since I made notes on all the articles.",
+      "w": "Bunu söyleyen Maya."
+     },
+     {
+      "q": "the charts",
+      "a": 1,
+      "ev": "And I'll make the charts.",
+      "w": "Bunu söyleyen Daniel."
+     },
+     {
+      "q": "the slides",
+      "a": 0,
+      "ev": "All right, I'll do those too.",
+      "w": "Maya slaytları da üstleniyor."
+     },
+     {
+      "q": "the conclusion",
+      "a": 2,
+      "ev": "Let's both do it.",
+      "w": "Sonucu birlikte yazacaklar."
+     },
+     {
+      "q": "the list of sources",
+      "a": 1,
+      "ev": "I'll do the list.",
+      "w": "Kaynak listesini Daniel yapacak."
+     }
+    ],
+    "opts": [
+     "Maya",
+     "Daniel",
+     "both of them"
+    ]
+   }
+  ],
+  "script": [
+   [
+    "M",
+    "Tutor",
+    "Come in, Maya, come in, Daniel. So, how is your project on food waste going?"
+   ],
+   [
+    "W",
+    "Maya",
+    "Quite well, I think. We've finished reading the articles that you recommended."
+   ],
+   [
+    "M",
+    "Tutor",
+    "And were they useful?"
+   ],
+   [
+    "W",
+    "Maya",
+    "The one about supermarkets was interesting, but most of the numbers were quite old. That was the main problem for us."
+   ],
+   [
+    "M2",
+    "Daniel",
+    "Yes, some of them were from the nineteen nineties. So we decided to collect our own data."
+   ],
+   [
+    "M",
+    "Tutor",
+    "Good. How are you going to do that?"
+   ],
+   [
+    "M2",
+    "Daniel",
+    "At first we wanted to interview people in the street. But we thought that people might not tell the truth about what they throw away."
+   ],
+   [
+    "W",
+    "Maya",
+    "So we've decided to look at the university cafeteria instead. We're going to weigh the food that students leave on their plates."
+   ],
+   [
+    "M",
+    "Tutor",
+    "That's a much better idea. You'll get real numbers. How long will you do it for?"
+   ],
+   [
+    "M2",
+    "Daniel",
+    "One week, we thought."
+   ],
+   [
+    "M",
+    "Tutor",
+    "Hmm. The menu changes every week, doesn't it? If you measure for only one week, a single unpopular dish could change your results. I'd suggest at least two."
+   ],
+   [
+    "W",
+    "Maya",
+    "That makes sense. We'll do two weeks, then."
+   ],
+   [
+    "M",
+    "Tutor",
+    "Have you spoken to the cafeteria manager?"
+   ],
+   [
+    "W",
+    "Maya",
+    "Yes, yesterday. I was worried that she would say no, but she was really helpful. She even wants to see our results, because she hopes to save money."
+   ],
+   [
+    "M",
+    "Tutor",
+    "Excellent. Now, what do you expect to find?"
+   ],
+   [
+    "M2",
+    "Daniel",
+    "I think that students waste more when the portions are big."
+   ],
+   [
+    "W",
+    "Maya",
+    "I'm not so sure. I think that it depends on time. When people have only twenty minutes for lunch, they leave more food."
+   ],
+   [
+    "M",
+    "Tutor",
+    "Well, both are possible. You could record the time as well, so you can test both ideas."
+   ],
+   [
+    "M2",
+    "Daniel",
+    "OK. Now, about the presentation. We need to divide the work."
+   ],
+   [
+    "W",
+    "Maya",
+    "I can write the introduction, since I made notes on all the articles."
+   ],
+   [
+    "M2",
+    "Daniel",
+    "Fine. And I'll make the charts. I enjoy working with numbers."
+   ],
+   [
+    "W",
+    "Maya",
+    "What about the slides?"
+   ],
+   [
+    "M2",
+    "Daniel",
+    "You're better at design than I am."
+   ],
+   [
+    "W",
+    "Maya",
+    "All right, I'll do those too. But then you should write the conclusion."
+   ],
+   [
+    "M2",
+    "Daniel",
+    "Can't we do that together? It's the most important part."
+   ],
+   [
+    "W",
+    "Maya",
+    "Yes, good point. Let's both do it."
+   ],
+   [
+    "M",
+    "Tutor",
+    "And don't forget the list of sources. Many students lose marks there."
+   ],
+   [
+    "M2",
+    "Daniel",
+    "I'll do the list. I have a program that makes it easy."
+   ],
+   [
+    "M",
+    "Tutor",
+    "Very good. Send me your first results by the end of the month."
+   ]
+  ]
+ },
+ {
+  "id": "L1-4",
+  "sec": "L",
+  "set": "T1",
+  "n": 4,
+  "title": "Lecture: the design of everyday objects",
+  "about": "Bir ders: Sıradan eşyalar nasıl tasarlanır?",
+  "groups": [
+   {
+    "type": "gap",
+    "ins": "Complete the notes. Write ONE WORD ONLY for each answer.",
+    "qs": [
+     {
+      "q": "A door with a handle tells people to ___",
+      "a": [
+       "pull"
+      ],
+      "ev": "If it has a handle, you pull it.",
+      "w": "Kulp “çek” demektir; düz levha “it”."
+     },
+     {
+      "q": "Good design matters because most people do not read ___",
+      "a": [
+       "instructions"
+      ],
+      "ev": "most people never read instructions",
+      "w": "Çoğu insan kullanma talimatını okumaz."
+     },
+     {
+      "q": "A paper clip is made of bent ___",
+      "a": [
+       "wire"
+      ],
+      "ev": "It is only a piece of bent wire",
+      "w": "Ataş bükülmüş telden yapılır."
+     },
+     {
+      "q": "New versions of the paper clip were often more ___",
+      "a": [
+       "expensive"
+      ],
+      "ev": "the improved versions were usually more expensive to make",
+      "w": "Geliştirilmiş hâlleri daha pahalıydı."
+     },
+     {
+      "q": "In the past, travellers paid somebody to carry their ___",
+      "a": [
+       "bags"
+      ],
+      "ev": "most travellers paid somebody to carry their bags",
+      "w": "Yolcular çantalarını taşıtırdı."
+     },
+     {
+      "q": "Some people thought that pulling a suitcase looked ___",
+      "a": [
+       "weak"
+      ],
+      "ev": "Some people thought that pulling a bag looked weak.",
+      "w": "Çanta çekmek zayıflık gibi görülüyordu."
+     },
+     {
+      "q": "Stage 1: designers ___ people",
+      "a": [
+       "watch",
+       "observe"
+      ],
+      "ev": "In the first stage, they watch people.",
+      "w": "İlk aşama insanları izlemek."
+     },
+     {
+      "q": "Stage 3: they build a model, often from ___",
+      "a": [
+       "cardboard"
+      ],
+      "ev": "which is often made of cardboard",
+      "w": "Model çoğunlukla kartondan yapılır."
+     },
+     {
+      "q": "Stage 4: users test the model and designers look for ___",
+      "a": [
+       "mistakes"
+      ],
+      "ev": "look for mistakes",
+      "w": "Son aşamada hatalar aranır."
+     },
+     {
+      "q": "Today, more products are designed so that people can have them ___",
+      "a": [
+       "repaired"
+      ],
+      "ev": "more and more products are designed so that they can be repaired",
+      "w": "Ürünler onarılabilecek biçimde tasarlanıyor."
+     }
+    ]
+   }
+  ],
+  "script": [
+   [
+    "W",
+    "Lecturer",
+    "Good morning. In today's lecture I want to talk about the design of everyday objects, and in particular about why good designs often look simple."
+   ],
+   [
+    "W",
+    "Lecturer",
+    "Let's start with something that all of you have used today: a door. A well-designed door tells you what to do. If it has a flat plate, you push it. If it has a handle, you pull it. When a door needs a sign that says push, the design has already failed."
+   ],
+   [
+    "W",
+    "Lecturer",
+    "Designers say that a good object gives us signals. We notice these signals without thinking. This is important because most people never read instructions."
+   ],
+   [
+    "W",
+    "Lecturer",
+    "My second example is the paper clip. It is only a piece of bent wire, and it has hardly changed for more than a century. Many people have tried to improve it, but the improved versions were usually more expensive to make. So the first lesson is that price matters as much as quality."
+   ],
+   [
+    "W",
+    "Lecturer",
+    "The third example is the wheeled suitcase. Suitcases have existed for a very long time, and so have wheels. But suitcases with wheels only became common in the nineteen seventies and eighties. Why did it take so long? One reason is that, in the past, most travellers paid somebody to carry their bags. Another reason was social. Some people thought that pulling a bag looked weak. So the second lesson is that the technology can be ready long before society is."
+   ],
+   [
+    "W",
+    "Lecturer",
+    "Now, how do designers work today? The process usually has four stages. In the first stage, they watch people. They don't ask many questions, because people often can't explain their own habits. They simply observe."
+   ],
+   [
+    "W",
+    "Lecturer",
+    "In the second stage, they produce as many ideas as possible, including bad ones. In the third stage, they build a simple model, which is often made of cardboard. It is cheap, and nobody is upset when it breaks. In the last stage, they give the model to real users and look for mistakes."
+   ],
+   [
+    "W",
+    "Lecturer",
+    "Finally, a word about the future. Until recently, designers thought mainly about how an object is used. Now they must also think about what happens when we throw it away. For this reason, more and more products are designed so that they can be repaired. In some countries, the law now requires this for large machines such as washing machines."
+   ],
+   [
+    "W",
+    "Lecturer",
+    "For next week, please choose one object from your kitchen, and write a short report on its design. Thank you."
+   ]
+  ]
+ },
+ {
+  "id": "L2-1",
+  "sec": "L",
+  "set": "T2",
+  "n": 1,
+  "title": "Renting a holiday cottage",
+  "about": "Bir adam, tatil evi kiralamak için arıyor.",
+  "groups": [
+   {
+    "type": "gap",
+    "ins": "Complete the booking form. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+    "qs": [
+     {
+      "q": "Arrival date: ___ August",
+      "a": [
+       "3",
+       "3rd",
+       "third",
+       "the third",
+       "the 3rd"
+      ],
+      "ev": "I do have something from the third of August.",
+      "w": "Temmuz dolu; 3 Ağustos'ta anlaşıyorlar."
+     },
+     {
+      "q": "Number of nights: ___",
+      "a": [
+       "10",
+       "ten"
+      ],
+      "ev": "We'd like to stay for ten nights.",
+      "w": "On gece kalacaklar."
+     },
+     {
+      "q": "Number of people: ___",
+      "a": [
+       "7",
+       "seven"
+      ],
+      "ev": "Four adults and three children, so seven in total.",
+      "w": "4 yetişkin + 3 çocuk = 7."
+     },
+     {
+      "q": "Name of the cottage: ___ Cottage",
+      "a": [
+       "Willow"
+      ],
+      "ev": "It's W-I-L-L-O-W.",
+      "w": "Harf harf söyleniyor: Willow."
+     },
+     {
+      "q": "The cottage is next to the ___",
+      "a": [
+       "lake"
+      ],
+      "ev": "The cottage is right next to the lake",
+      "w": "Ev gölün hemen yanında."
+     },
+     {
+      "q": "Guests can use two ___ for free",
+      "a": [
+       "bikes",
+       "bicycles"
+      ],
+      "ev": "there are two bikes in the garage that you can use for free",
+      "w": "Garajdaki iki bisiklet ücretsiz."
+     },
+     {
+      "q": "Price per night: £ ___",
+      "a": [
+       "140",
+       "a hundred and forty",
+       "one hundred and forty"
+      ],
+      "ev": "for stays of more than a week it's a hundred and forty",
+      "w": "160 normal fiyat; bir haftadan uzun kalana 140."
+     },
+     {
+      "q": "Extra cost: ___",
+      "a": [
+       "firewood"
+      ],
+      "ev": "The only extra is firewood",
+      "w": "Tek ek ücret odun için."
+     },
+     {
+      "q": "Dogs are not allowed in the ___",
+      "a": [
+       "bedrooms"
+      ],
+      "ev": "they are not allowed in the bedrooms",
+      "w": "Köpek yatak odalarına giremez."
+     },
+     {
+      "q": "The key is in a box; guests get a ___ by text message",
+      "a": [
+       "code"
+      ],
+      "ev": "We'll send you a code by text message",
+      "w": "Kutunun şifresi mesajla geliyor."
+     }
+    ]
+   }
+  ],
+  "script": [
+   [
+    "W",
+    "Agent",
+    "Hello, Lakeside Cottages. This is Priya. How can I help you?"
+   ],
+   [
+    "M",
+    "Mark",
+    "Hi there. I'd like to rent a cottage for a family holiday this summer."
+   ],
+   [
+    "W",
+    "Agent",
+    "Certainly. When would you like to come?"
+   ],
+   [
+    "M",
+    "Mark",
+    "We were hoping for the second week of July, but we can be flexible."
+   ],
+   [
+    "W",
+    "Agent",
+    "Let me check. I'm sorry, July is completely full. I do have something from the third of August."
+   ],
+   [
+    "M",
+    "Mark",
+    "The third of August? Yes, that would work. We'd like to stay for ten nights."
+   ],
+   [
+    "W",
+    "Agent",
+    "Fine. And how many people are there in your group?"
+   ],
+   [
+    "M",
+    "Mark",
+    "Four adults and three children, so seven in total."
+   ],
+   [
+    "W",
+    "Agent",
+    "Then I'd suggest Willow Cottage. It has four bedrooms, and it's very popular with families."
+   ],
+   [
+    "M",
+    "Mark",
+    "How do you spell that? I want to look at the pictures."
+   ],
+   [
+    "W",
+    "Agent",
+    "It's W-I-L-L-O-W. The cottage is right next to the lake, so please be careful with small children."
+   ],
+   [
+    "M",
+    "Mark",
+    "Is there a garden with a fence?"
+   ],
+   [
+    "W",
+    "Agent",
+    "Yes, there is. And there are two bikes in the garage that you can use for free."
+   ],
+   [
+    "M",
+    "Mark",
+    "Fantastic. How much is it?"
+   ],
+   [
+    "W",
+    "Agent",
+    "It's normally a hundred and sixty pounds a night, but for stays of more than a week it's a hundred and forty."
+   ],
+   [
+    "M",
+    "Mark",
+    "That sounds reasonable. Is there anything else to pay?"
+   ],
+   [
+    "W",
+    "Agent",
+    "You pay a deposit of two hundred pounds, which we return after your stay. Electricity is included. The only extra is firewood, if you'd like to use the fireplace."
+   ],
+   [
+    "M",
+    "Mark",
+    "In August? I don't think we'll need that! We have a dog, by the way. Is that a problem?"
+   ],
+   [
+    "W",
+    "Agent",
+    "Dogs are welcome downstairs, but they are not allowed in the bedrooms."
+   ],
+   [
+    "M",
+    "Mark",
+    "No problem. How do we get the key?"
+   ],
+   [
+    "W",
+    "Agent",
+    "There's a small box beside the front door. We'll send you a code by text message on the morning that you arrive."
+   ],
+   [
+    "M",
+    "Mark",
+    "Good. And is there a shop nearby?"
+   ],
+   [
+    "W",
+    "Agent",
+    "There's a village shop about two miles away. It sells the basics, but it closes at five. For a proper supermarket, you need to drive to the town."
+   ],
+   [
+    "M",
+    "Mark",
+    "OK. Could I have your email address, so I can send you my details?"
+   ],
+   [
+    "W",
+    "Agent",
+    "Of course. It's bookings at lakeside dot com. My surname is Kapoor, K-A-P-double O-R, if you need to ask for me."
+   ],
+   [
+    "M",
+    "Mark",
+    "Thank you, Priya. I'll write to you this afternoon."
+   ]
+  ]
+ },
+ {
+  "id": "L2-2",
+  "sec": "L",
+  "set": "T2",
+  "n": 2,
+  "title": "Changes to the city bus network",
+  "about": "Radyoda, şehir otobüslerindeki değişiklikler anlatılıyor.",
+  "groups": [
+   {
+    "type": "mcq",
+    "ins": "Choose the correct letter, A, B or C.",
+    "qs": [
+     {
+      "q": "What did passengers complain about most?",
+      "o": [
+       "high prices",
+       "buses that were not reliable",
+       "dirty buses"
+      ],
+      "a": 1,
+      "ev": "They complained that the buses were unreliable.",
+      "w": "Fiyattan değil, güvenilmez olmasından yakınmışlar."
+     },
+     {
+      "q": "From October, passengers will change buses",
+      "o": [
+       "in Bridge Street.",
+       "in Market Square.",
+       "near the hospital."
+      ],
+      "a": 0,
+      "ev": "you'll change at the new station on Bridge Street",
+      "w": "Otobüsler artık meydana girmeyecek."
+     },
+     {
+      "q": "How can passengers NOT pay in the new system?",
+      "o": [
+       "with a phone",
+       "with a bank card",
+       "with cash to the driver"
+      ],
+      "a": 2,
+      "ev": "You won't be able to pay the driver in cash any more.",
+      "w": "Şoföre nakit ödeme kalkıyor."
+     },
+     {
+      "q": "Who will travel free from October?",
+      "o": [
+       "all students",
+       "everyone under sixteen",
+       "only children under eleven"
+      ],
+      "a": 1,
+      "ev": "From October, this will be true for everyone under sixteen.",
+      "w": "11 yaş sınırı eskidendi."
+     },
+     {
+      "q": "During the first two weeks, there will be",
+      "o": [
+       "free maps.",
+       "free tickets.",
+       "staff to help people."
+      ],
+      "a": 2,
+      "ev": "there will be helpers in yellow jackets at the station",
+      "w": "Sarı yelekli görevliler yardım edecek."
+     }
+    ]
+   },
+   {
+    "type": "match",
+    "ins": "What is special about each route? Choose the correct letter, A–F.",
+    "qs": [
+     {
+      "q": "Route 1",
+      "a": 1,
+      "ev": "This bus will now run all night",
+      "w": "Gece boyunca çalışacak."
+     },
+     {
+      "q": "Route 4",
+      "a": 3,
+      "ev": "It will be the most frequent service, with a bus every six minutes.",
+      "w": "“most frequent”: en sık."
+     },
+     {
+      "q": "Route 7",
+      "a": 0,
+      "ev": "will only run in summer from now on",
+      "w": "Yalnızca yazın çalışacak."
+     },
+     {
+      "q": "Route 9",
+      "a": 2,
+      "ev": "It will have the first electric buses in the city.",
+      "w": "İlk elektrikli otobüsler bu hatta."
+     },
+     {
+      "q": "Route 12",
+      "a": 5,
+      "ev": "it won't stop between the station and the park",
+      "w": "Arada durmayacak."
+     }
+    ],
+    "opts": [
+     "It will run only in one season",
+     "It will run through the night",
+     "It will use electric buses",
+     "It will have the most buses per hour",
+     "It will be cheaper",
+     "It will not stop on the way"
+    ]
+   }
+  ],
+  "script": [
+   [
+    "M",
+    "Presenter",
+    "Good evening. This is City Radio, and I'm here with some news about the buses. From the first of October, the whole network is going to change, so listen carefully if you travel by bus."
+   ],
+   [
+    "M",
+    "Presenter",
+    "Why is this happening? The bus company did a large survey last winter. Passengers did not complain about the price, which surprised everybody. They complained that the buses were unreliable. So the company has decided to run fewer routes, but with more buses on each one."
+   ],
+   [
+    "M",
+    "Presenter",
+    "The biggest change is in the centre. At the moment, almost every bus stops in Market Square. From October, buses will no longer enter the square at all. Instead, you'll change at the new station on Bridge Street, which is about three minutes away on foot."
+   ],
+   [
+    "M",
+    "Presenter",
+    "Tickets are changing too. You won't be able to pay the driver in cash any more. You can use a bank card or the company's phone app. If you prefer a paper ticket, you can still buy one from the machines at the station."
+   ],
+   [
+    "M",
+    "Presenter",
+    "Now, some good news for young people. Until now, children under eleven travelled free. From October, this will be true for everyone under sixteen. Students at the university will still pay half price."
+   ],
+   [
+    "M",
+    "Presenter",
+    "Let me go through the main routes, because each one is a little different."
+   ],
+   [
+    "M",
+    "Presenter",
+    "Route one goes to the airport. This bus will now run all night, which is great news if you have an early flight."
+   ],
+   [
+    "M",
+    "Presenter",
+    "Route four goes to the hospital. It will be the most frequent service, with a bus every six minutes."
+   ],
+   [
+    "M",
+    "Presenter",
+    "Route seven, to the beach, will only run in summer from now on. In winter there were often just two or three passengers."
+   ],
+   [
+    "M",
+    "Presenter",
+    "Route nine goes to the university. It will have the first electric buses in the city. They are quieter and cleaner."
+   ],
+   [
+    "M",
+    "Presenter",
+    "Finally, route twelve, which goes to the business park. This one will be faster, because it won't stop between the station and the park."
+   ],
+   [
+    "M",
+    "Presenter",
+    "If you are not sure which bus to take, there will be helpers in yellow jackets at the station during the first two weeks. And of course there's a new map on the website. Now, back to the music."
+   ]
+  ]
+ },
+ {
+  "id": "L2-3",
+  "sec": "L",
+  "set": "T2",
+  "n": 3,
+  "title": "Choosing a work placement",
+  "about": "Bir öğrenci, staj seçimi için danışmanıyla görüşüyor.",
+  "groups": [
+   {
+    "type": "mcq",
+    "ins": "Choose the correct letter, A, B or C.",
+    "qs": [
+     {
+      "q": "What is Leo's main reason for doing a placement?",
+      "o": [
+       "to earn money",
+       "to please his parents",
+       "to see if the career suits him"
+      ],
+      "a": 2,
+      "ev": "the most important thing is to find out whether I really want to be an engineer",
+      "w": "Para ailesinin fikri; o mesleği denemek istiyor."
+     },
+     {
+      "q": "What did Leo learn from his last job?",
+      "o": [
+       "He likes working with others.",
+       "He is good with computers.",
+       "He dislikes easy work."
+      ],
+      "a": 0,
+      "ev": "I realised that I need to work in a team.",
+      "w": "Yalnız çalışmak ona uygun değilmiş."
+     },
+     {
+      "q": "What is the disadvantage of Barton Bridges?",
+      "o": [
+       "The people are unfriendly.",
+       "The tasks are too simple.",
+       "It is too far away."
+      ],
+      "a": 1,
+      "ev": "I would mostly make copies and answer the phone",
+      "w": "Yalnızca fotokopi ve telefon işi olacaktı."
+     },
+     {
+      "q": "Why can't Leo accept the offer from Green Power?",
+      "o": [
+       "The project is dull.",
+       "The company is too small.",
+       "Getting there or living there is difficult."
+      ],
+      "a": 2,
+      "ev": "the office is two hours from here, and I don't have a car",
+      "w": "Uzak, arabası yok, kiralar da yüksek."
+     },
+     {
+      "q": "What changed Leo's mind about the water department?",
+      "o": [
+       "talking to another student",
+       "visiting the office",
+       "the high pay"
+      ],
+      "a": 0,
+      "ev": "But then I spoke to a student who worked there last year.",
+      "w": "Orada çalışmış bir öğrenciyle konuşmuş."
+     }
+    ]
+   },
+   {
+    "type": "gap",
+    "ins": "Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+    "qs": [
+     {
+      "q": "Accept the offer ___",
+      "a": [
+       "today"
+      ],
+      "ev": "Do it today, because other students are waiting.",
+      "w": "Bekleyenler olduğu için bugün yazmalı."
+     },
+     {
+      "q": "Download the ___ form from the website",
+      "a": [
+       "safety"
+      ],
+      "ev": "Then fill in the safety form.",
+      "w": "Doldurulacak form: güvenlik formu."
+     },
+     {
+      "q": "Ask your ___ to sign the form",
+      "a": [
+       "tutor"
+      ],
+      "ev": "your tutor has to sign it",
+      "w": "Formu danışman öğretmen (tutor) imzalayacak."
+     },
+     {
+      "q": "Write a ___ every week",
+      "a": [
+       "diary"
+      ],
+      "ev": "You keep a diary every week.",
+      "w": "Her hafta bir sayfa günlük."
+     },
+     {
+      "q": "Give a talk of ___ minutes in September",
+      "a": [
+       "10",
+       "ten"
+      ],
+      "ev": "It's only ten minutes",
+      "w": "Konuşma on dakika."
+     }
+    ]
+   }
+  ],
+  "script": [
+   [
+    "W",
+    "Adviser",
+    "Hello, Leo. Take a seat. You wanted to talk about your work placement, didn't you?"
+   ],
+   [
+    "M",
+    "Leo",
+    "Yes. I have to decide by Friday, and I still can't choose."
+   ],
+   [
+    "W",
+    "Adviser",
+    "Don't worry, that's normal. Let's look at it together. First of all, what do you want to get out of it?"
+   ],
+   [
+    "M",
+    "Leo",
+    "Well, my parents think that I should earn some money. But for me, the most important thing is to find out whether I really want to be an engineer."
+   ],
+   [
+    "W",
+    "Adviser",
+    "That's a very good reason. And what did you learn from your job last summer?"
+   ],
+   [
+    "M",
+    "Leo",
+    "I worked in an office, and the work was easy. But I sat alone in front of a screen all day. I realised that I need to work in a team."
+   ],
+   [
+    "W",
+    "Adviser",
+    "That's useful to know. So, let's look at your three offers. The first one is from Barton Bridges."
+   ],
+   [
+    "M",
+    "Leo",
+    "They build bridges, as the name says. I visited them last week. They were friendly, but they told me that I would mostly make copies and answer the phone."
+   ],
+   [
+    "W",
+    "Adviser",
+    "Hmm, you wouldn't learn much there. What about the second one, Green Power?"
+   ],
+   [
+    "M",
+    "Leo",
+    "They design wind turbines. The project sounds amazing. The problem is that the office is two hours from here, and I don't have a car."
+   ],
+   [
+    "W",
+    "Adviser",
+    "Could you find a room there for the summer?"
+   ],
+   [
+    "M",
+    "Leo",
+    "I looked, but the rents are very high."
+   ],
+   [
+    "W",
+    "Adviser",
+    "And the third one is the city water department."
+   ],
+   [
+    "M",
+    "Leo",
+    "Yes. To be honest, I thought that it would be boring. But then I spoke to a student who worked there last year. She said that she visited a different site every week, and that she was allowed to solve real problems."
+   ],
+   [
+    "W",
+    "Adviser",
+    "That surprises me too! It sounds like the best way to answer your question about being an engineer."
+   ],
+   [
+    "M",
+    "Leo",
+    "I think you're right. The pay isn't great, but I can live at home."
+   ],
+   [
+    "W",
+    "Adviser",
+    "So is that your decision?"
+   ],
+   [
+    "M",
+    "Leo",
+    "Yes, I think it is. What do I have to do next?"
+   ],
+   [
+    "W",
+    "Adviser",
+    "First, write to the department and accept the offer. Do it today, because other students are waiting. Then fill in the safety form. You can download it from the university website."
+   ],
+   [
+    "M",
+    "Leo",
+    "Do I need a signature on it?"
+   ],
+   [
+    "W",
+    "Adviser",
+    "Yes, your tutor has to sign it. After that, bring it back to this office, not to the department. We keep all the forms here."
+   ],
+   [
+    "M",
+    "Leo",
+    "And during the placement? Is there a report to write?"
+   ],
+   [
+    "W",
+    "Adviser",
+    "You keep a diary every week. Just a page is enough. Then in September you give a short talk to the first-year students about your experience."
+   ],
+   [
+    "M",
+    "Leo",
+    "A talk? I'm not very good at speaking in public."
+   ],
+   [
+    "W",
+    "Adviser",
+    "You'll be fine. It's only ten minutes, and everyone is friendly."
+   ]
+  ]
+ },
+ {
+  "id": "L2-4",
+  "sec": "L",
+  "set": "T2",
+  "n": 4,
+  "title": "Lecture: how cities use rainwater",
+  "about": "Bir ders: Şehirler yağmur suyunu nasıl yönetir?",
+  "groups": [
+   {
+    "type": "gap",
+    "ins": "Complete the notes. Write ONE WORD ONLY for each answer.",
+    "qs": [
+     {
+      "q": "In cities, rain runs quickly into drains and then into ___",
+      "a": [
+       "rivers"
+      ],
+      "ev": "It runs quickly into drains, and from there into rivers.",
+      "w": "Su önce kanala, oradan nehirlere gidiyor."
+     },
+     {
+      "q": "Replacing pipes is slow and it stops the ___",
+      "a": [
+       "traffic"
+      ],
+      "ev": "replacing them is slow, and it stops the traffic",
+      "w": "Boru değiştirmek trafiği durdurur."
+     },
+     {
+      "q": "A city that holds water is called a “___ city”",
+      "a": [
+       "sponge"
+      ],
+      "ev": "This idea is sometimes called the sponge city",
+      "w": "Suyu sünger gibi tutan şehir."
+     },
+     {
+      "q": "Green roofs: they keep the rooms below ___",
+      "a": [
+       "cool"
+      ],
+      "ev": "in summer, the rooms below stay cool",
+      "w": "Yazın alttaki odalar serin kalır."
+     },
+     {
+      "q": "Green roofs: a disadvantage is their ___",
+      "a": [
+       "weight"
+      ],
+      "ev": "The disadvantage is weight.",
+      "w": "Sakıncası ağırlığı."
+     },
+     {
+      "q": "Rain gardens: they stop working if people leave ___ in them",
+      "a": [
+       "rubbish"
+      ],
+      "ev": "If people leave rubbish in them, they stop working.",
+      "w": "Çöp bırakılırsa işe yaramaz."
+     },
+     {
+      "q": "New road surface: heavy ___ damage it",
+      "a": [
+       "lorries"
+      ],
+      "ev": "heavy lorries damage it",
+      "w": "Ağır kamyonlar yüzeye zarar verir."
+     },
+     {
+      "q": "Some cities collect rain in ___",
+      "a": [
+       "tanks"
+      ],
+      "ev": "Some cities collect rain in large tanks",
+      "w": "Yağmur büyük depolarda toplanır."
+     },
+     {
+      "q": "Collected rain is used in parks and to clean ___",
+      "a": [
+       "streets"
+      ],
+      "ev": "to clean the streets",
+      "w": "Sokakları yıkamakta da kullanılıyor."
+     },
+     {
+      "q": "The real difficulty is that many ___ must work together",
+      "a": [
+       "departments"
+      ],
+      "ev": "many different departments have to work together",
+      "w": "Asıl zorluk birçok birimin birlikte çalışması."
+     }
+    ]
+   }
+  ],
+  "script": [
+   [
+    "M",
+    "Lecturer",
+    "Today we continue our series on cities and climate. My topic is rain, and what cities do with it."
+   ],
+   [
+    "M",
+    "Lecturer",
+    "In a forest, most of the rain goes into the ground. In a city, the ground is covered with roads and buildings, so the water stays on the surface. It runs quickly into drains, and from there into rivers. When the rain is very heavy, the drains can't carry it all, and the streets are flooded."
+   ],
+   [
+    "M",
+    "Lecturer",
+    "For a long time, engineers had only one answer: bigger pipes. The trouble is that pipes are hidden under the streets, so replacing them is slow, and it stops the traffic. For this reason, many cities are now trying to copy nature instead. This idea is sometimes called the sponge city, because the city holds water, like a sponge, and lets it go slowly."
+   ],
+   [
+    "M",
+    "Lecturer",
+    "Let me describe three methods. The first is the green roof. A layer of soil and plants covers the top of a building. It keeps a large part of the rain, and it has another advantage: in summer, the rooms below stay cool. The disadvantage is weight. Old buildings are often not strong enough."
+   ],
+   [
+    "M",
+    "Lecturer",
+    "The second method is the rain garden. This is a small area beside the road, a little lower than the street. Water flows into it and disappears into the soil within a day or two. The plants also clean the water. However, rain gardens must be looked after. If people leave rubbish in them, they stop working."
+   ],
+   [
+    "M",
+    "Lecturer",
+    "The third method is a new kind of road surface that lets water pass through. It works well in car parks and on quiet streets. It is not suitable for motorways, because heavy lorries damage it."
+   ],
+   [
+    "M",
+    "Lecturer",
+    "Of course, water is not only a danger. It is also a resource. Some cities collect rain in large tanks and use it to water parks, or to clean the streets. You can't drink it without treatment, but it saves a lot of drinking water."
+   ],
+   [
+    "M",
+    "Lecturer",
+    "So why doesn't every city do this? People often say that the reason is money. In fact, studies suggest that these methods can be cheaper than pipes over thirty years. The real difficulty is that many different departments have to work together: parks, roads, housing and water. That takes time, and it takes good communication."
+   ],
+   [
+    "M",
+    "Lecturer",
+    "In next week's lecture, we'll look at the opposite problem, which is drought."
+   ]
+  ]
+ },
+ {
+  "id": "LP-1",
+  "sec": "L",
+  "set": "P",
+  "n": 1,
+  "title": "Joining a library",
+  "about": "Alıştırma: Bir öğrenci kütüphaneye üye oluyor.",
+  "groups": [
+   {
+    "type": "gap",
+    "ins": "Complete the form. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+    "qs": [
+     {
+      "q": "Surname: ___",
+      "a": [
+       "Novak"
+      ],
+      "ev": "It's Novak. N-O-V-A-K.",
+      "w": "Harf harf söylüyor."
+     },
+     {
+      "q": "Address: ___ Mill Road",
+      "a": [
+       "15",
+       "fifteen"
+      ],
+      "ev": "It's fifteen Mill Road.",
+      "w": "Önce eski adresini söyleyip düzeltiyor: tuzak buydu."
+     },
+     {
+      "q": "Identification: ___",
+      "a": [
+       "passport",
+       "a passport",
+       "his passport"
+      ],
+      "ev": "I have my passport here.",
+      "w": "Yanındaki belge pasaport."
+     },
+     {
+      "q": "Cost of a new card: £ ___",
+      "a": [
+       "4",
+       "four"
+      ],
+      "ev": "if you lose your card, a new one costs four pounds",
+      "w": "Üyelik ücretsiz, yeni kart 4 pound."
+     },
+     {
+      "q": "Books can be kept for ___ weeks",
+      "a": [
+       "3",
+       "three"
+      ],
+      "ev": "You can keep them for three weeks.",
+      "w": "On iki kitap, üç hafta."
+     },
+     {
+      "q": "The computers are on the ___ floor",
+      "a": [
+       "second",
+       "2nd"
+      ],
+      "ev": "they're on the second floor",
+      "w": "İkinci katta."
+     },
+     {
+      "q": "The library is open until eight on ___",
+      "a": [
+       "Wednesday",
+       "Wednesdays"
+      ],
+      "ev": "we're open until eight on Wednesdays",
+      "w": "Yalnız çarşamba günleri sekize kadar."
+     },
+     {
+      "q": "The conversation group meets in the ___",
+      "a": [
+       "café",
+       "cafe"
+      ],
+      "ev": "It meets in the café every Monday",
+      "w": "Grup kafede toplanıyor."
+     }
+    ]
+   }
+  ],
+  "script": [
+   [
+    "W",
+    "Librarian",
+    "Good morning. Can I help you?"
+   ],
+   [
+    "M",
+    "Student",
+    "Yes, please. I've just moved here, and I'd like to join the library."
+   ],
+   [
+    "W",
+    "Librarian",
+    "Welcome to the town! Let me open a new form. What's your surname, please?"
+   ],
+   [
+    "M",
+    "Student",
+    "It's Novak. N-O-V-A-K."
+   ],
+   [
+    "W",
+    "Librarian",
+    "And your address?"
+   ],
+   [
+    "M",
+    "Student",
+    "Forty-two Garden Street. No, sorry, that's my old address. It's fifteen Mill Road."
+   ],
+   [
+    "W",
+    "Librarian",
+    "Fifteen Mill Road. Thank you. Do you have any identification with you? A passport or a driving licence?"
+   ],
+   [
+    "M",
+    "Student",
+    "I have my passport here."
+   ],
+   [
+    "W",
+    "Librarian",
+    "Perfect. Membership is free, but if you lose your card, a new one costs four pounds."
+   ],
+   [
+    "M",
+    "Student",
+    "I'll be careful. How many books can I borrow?"
+   ],
+   [
+    "W",
+    "Librarian",
+    "Up to twelve books at a time. You can keep them for three weeks."
+   ],
+   [
+    "M",
+    "Student",
+    "And can I use the computers?"
+   ],
+   [
+    "W",
+    "Librarian",
+    "Yes, they're on the second floor. You have to book them in the morning, because they're very popular."
+   ],
+   [
+    "M",
+    "Student",
+    "Great. Is the library open on Sundays?"
+   ],
+   [
+    "W",
+    "Librarian",
+    "No, but we're open until eight on Wednesdays. On the other days we close at six."
+   ],
+   [
+    "M",
+    "Student",
+    "One last question. Do you have any groups? I'd like to practise my English."
+   ],
+   [
+    "W",
+    "Librarian",
+    "We have a conversation group. It meets in the café every Monday, and there's free coffee."
+   ]
+  ]
+ },
+ {
+  "id": "R1-1",
+  "sec": "R",
+  "set": "T1",
+  "n": 1,
+  "title": "From Running Machine to Safety Bicycle",
+  "about": "Bisikletin tarihi",
+  "groups": [
+   {
+    "type": "tfng",
+    "ins": "Do the statements agree with the information in the text? TRUE, FALSE or NOT GIVEN.",
+    "qs": [
+     {
+      "q": "Drais's machine was moved by pushing the feet against the ground.",
+      "a": 0,
+      "ev": "The rider sat on it and pushed against the ground with his feet",
+      "w": "Pedal yok; ayakla itiliyor."
+     },
+     {
+      "q": "Drais became rich because of his invention.",
+      "a": 2,
+      "ev": "Drais's invention was popular for a short time",
+      "w": "Yalnızca kısa süre sevildiği yazıyor; zengin olup olmadığı söylenmiyor."
+     },
+     {
+      "q": "The velocipede was comfortable to ride.",
+      "a": 1,
+      "ev": "Comfort, however, was not one of its strengths.",
+      "w": "Metin tam tersini söylüyor."
+     },
+     {
+      "q": "High-wheel bicycles were ridden by people of all ages.",
+      "a": 1,
+      "ev": "it was mainly young men with money and courage who rode it",
+      "w": "Daha çok parası ve cesareti olan genç erkekler biniyordu."
+     },
+     {
+      "q": "The Rover was more expensive than earlier bicycles.",
+      "a": 2,
+      "ev": "In 1885 the English manufacturer John Kemp Starley introduced the Rover, which had two wheels of similar size.",
+      "w": "Rover'ın fiyatı hakkında bilgi yok."
+     },
+     {
+      "q": "Dunlop first tested his tyres on a child's vehicle.",
+      "a": 0,
+      "ev": "fitted tyres filled with air to his son's tricycle",
+      "w": "Oğlunun üç tekerlekli bisikletinde denemiş."
+     }
+    ]
+   },
+   {
+    "type": "gap",
+    "ins": "Complete the notes. Choose ONE WORD ONLY from the text for each answer.",
+    "qs": [
+     {
+      "q": "Early riders preferred the ___ because the roads were rough.",
+      "a": [
+       "pavements"
+      ],
+      "ev": "riders preferred the smooth pavements used by people on foot",
+      "w": "Yol bozuk olduğu için kaldırımı seçiyorlardı."
+     },
+     {
+      "q": "The velocipede had an iron ___ and wooden wheels.",
+      "a": [
+       "frame"
+      ],
+      "ev": "With an iron frame and wooden wheels",
+      "w": "iron frame = demir gövde."
+     },
+     {
+      "q": "On a high-wheel bicycle, a ___ on the road could cause a serious fall.",
+      "a": [
+       "stone"
+      ],
+      "ev": "If the wheel hit a stone, he could be thrown forward over the handlebars.",
+      "w": "Taşa çarpınca sürücü öne savruluyordu."
+     },
+     {
+      "q": "On the Rover, a ___ connected the pedals to the back wheel.",
+      "a": [
+       "chain"
+      ],
+      "ev": "were connected to the back wheel by a chain",
+      "w": "chain = zincir."
+     },
+     {
+      "q": "Before Dunlop, tyres were made of solid ___",
+      "a": [
+       "rubber"
+      ],
+      "ev": "the solid rubber tyres of the time did little to help",
+      "w": "Eski lastikler dolu kauçuktu."
+     },
+     {
+      "q": "In the 1890s, ordinary people who could not keep a ___ were able to buy a bicycle.",
+      "a": [
+       "horse"
+      ],
+      "ev": "people who could never have kept a horse were able to buy their own transport",
+      "w": "At besleyemeyenler bisiklet alabildi."
+     },
+     {
+      "q": "Bicycle-making methods were later used to produce ___",
+      "a": [
+       "cars"
+      ],
+      "ev": "Many of the methods developed for bicycles were later used to build cars",
+      "w": "Yöntemler sonra otomobilde kullanıldı."
+     }
+    ]
+   }
+  ],
+  "text": [
+   [
+    "A",
+    "The bicycle is such a familiar object that it is easy to imagine it was invented in a single moment. In fact, it took most of the nineteenth century to reach the form we know today. The story begins in 1817, when a German official named Karl von Drais presented a wooden vehicle with two wheels in a line. It had no pedals. The rider sat on it and pushed against the ground with his feet, which is why it was often called a running machine. Drais's invention was popular for a short time, but the roads of the period were rough, and riders preferred the smooth pavements used by people on foot. Several cities soon banned the machine from them."
+   ],
+   [
+    "B",
+    "For the next few decades there was little progress. Then, in the 1860s, French makers attached pedals directly to the front wheel. The new machine, known as the velocipede, was a commercial success, and riding schools opened in several cities. Comfort, however, was not one of its strengths. With an iron frame and wooden wheels, it shook so badly on stone streets that the English gave it the nickname “boneshaker”."
+   ],
+   [
+    "C",
+    "Because the pedals were fixed to the front wheel, each turn of the pedals moved the bicycle forward by exactly one turn of that wheel. The only way to go faster was to make the wheel bigger. During the 1870s this simple fact led to one of the strangest vehicles ever produced: the high-wheel bicycle, with an enormous front wheel and a tiny one at the back. It was light and fast, and its rubber tyres made the ride smoother. But the rider sat high above the ground, almost directly over the wheel. If the wheel hit a stone, he could be thrown forward over the handlebars. As a result, it was mainly young men with money and courage who rode it."
+   ],
+   [
+    "D",
+    "The solution came from a different arrangement of parts. In 1885 the English manufacturer John Kemp Starley introduced the Rover, which had two wheels of similar size. The pedals were placed between them and were connected to the back wheel by a chain. Since the chain could turn the wheel more than once for each turn of the pedals, a huge front wheel was no longer necessary. The rider's feet could reach the ground, and stopping was far less dangerous. For this reason the new design became known as the safety bicycle. A modern cyclist who saw a Rover today would recognise it at once."
+   ],
+   [
+    "E",
+    "One problem remained. Smaller wheels felt every hole in the road, and the solid rubber tyres of the time did little to help. In 1888 John Boyd Dunlop, a Scottish vet living in Belfast, fitted tyres filled with air to his son's tricycle. The boy's ride became both more comfortable and faster. Racing cyclists laughed at the fat tyres at first, but they stopped laughing when riders who used them began to win. Within a few years, air-filled tyres were standard."
+   ],
+   [
+    "F",
+    "The safety bicycle and the new tyres created a boom in the 1890s. Factories produced bicycles in large numbers and prices fell, so that people who could never have kept a horse were able to buy their own transport. Workers could live further from their jobs, and young people could meet others from distant villages. For women in particular, the bicycle offered a freedom of movement that had rarely been possible before, and it encouraged more practical clothing. The industry also left a technical legacy. Many of the methods developed for bicycles were later used to build cars, and the Wright brothers, who made the first successful powered aeroplane, ran a bicycle shop."
+   ]
+  ]
+ },
+ {
+  "id": "R1-2",
+  "sec": "R",
+  "set": "T1",
+  "n": 2,
+  "title": "Trees Against the Heat",
+  "about": "Şehirlerde ağaçlar ve sıcaklık",
+  "groups": [
+   {
+    "type": "headings",
+    "ins": "Choose the correct heading for each paragraph from the list.",
+    "qs": [
+     {
+      "q": "Paragraph A",
+      "a": 1,
+      "ev": "@A",
+      "w": "A paragrafı ısı adasının nedenlerini anlatıyor."
+     },
+     {
+      "q": "Paragraph B",
+      "a": 4,
+      "ev": "@B",
+      "w": "Ağacın iki soğutma yolu: gölge ve buharlaşma."
+     },
+     {
+      "q": "Paragraph C",
+      "a": 7,
+      "ev": "@C",
+      "w": "Dikmek yetmiyor; asıl iş sonraki bakım."
+     },
+     {
+      "q": "Paragraph D",
+      "a": 5,
+      "ev": "@D",
+      "w": "Köklere yer yok: sorun toprağın altında."
+     },
+     {
+      "q": "Paragraph E",
+      "a": 3,
+      "ev": "@E",
+      "w": "Tek tür dikilirse tek hastalık hepsini yok eder."
+     },
+     {
+      "q": "Paragraph F",
+      "a": 2,
+      "ev": "@F",
+      "w": "Yoksul semtlerde gölge az: adalet sorunu."
+     },
+     {
+      "q": "Paragraph G",
+      "a": 6,
+      "ev": "@G",
+      "w": "Ağaç tek başına yetmez; birçok önlemden biri."
+     }
+    ],
+    "opts": [
+     "A question of money for schools",
+     "Why cities are hotter than their surroundings",
+     "Unequal access to shade",
+     "The danger of relying on one type of tree",
+     "How trees lower the temperature",
+     "Problems below the ground",
+     "One solution among several",
+     "Planting is only the beginning",
+     "Trees that need no water"
+    ]
+   },
+   {
+    "type": "gap",
+    "ins": "Complete the summary. Choose ONE WORD ONLY from the text for each answer.",
+    "qs": [
+     {
+      "q": "Dark surfaces take in energy during the day and give it back at ___",
+      "a": [
+       "night"
+      ],
+      "ev": "absorb the energy of the sun during the day and release it slowly at night",
+      "w": "Gündüz emilen ısı gece yavaşça yayılır."
+     },
+     {
+      "q": "Trees release water as ___, which uses heat from the air.",
+      "a": [
+       "vapour",
+       "vapor"
+      ],
+      "ev": "release it through their leaves as vapour",
+      "w": "vapour = buhar."
+     },
+     {
+      "q": "Underground boxes give more space to the ___ of a tree.",
+      "a": [
+       "roots"
+      ],
+      "ev": "leaving room for the roots",
+      "w": "Kutular köklere yer bırakıyor."
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "ins": "Choose the correct letter, A, B, C or D.",
+    "qs": [
+     {
+      "q": "What does the writer suggest about city officials in paragraph C?",
+      "o": [
+       "They plant trees in the wrong season.",
+       "They spend too much money on care.",
+       "They prefer to talk about good news.",
+       "They count the trees incorrectly."
+      ],
+      "a": 2,
+      "ev": "How many are still alive five years later is a figure that is mentioned much less often.",
+      "w": "Dikilen sayısını duyuruyor, yaşayan sayısını pek söylemiyorlar."
+     },
+     {
+      "q": "Why does the writer mention elms?",
+      "o": [
+       "to give an example of a disease destroying many trees",
+       "to recommend a strong species",
+       "to show that old trees are beautiful",
+       "to explain how trees use water"
+      ],
+      "a": 0,
+      "ev": "a single disease can destroy nearly all of them, as happened to the elms",
+      "w": "Karaağaçlar tek hastalıkla yok oldu; örnek bunun için."
+     },
+     {
+      "q": "According to paragraph F, local people should help to decide because they",
+      "o": [
+       "know the climate better.",
+       "will take better care of the trees.",
+       "can pay for the trees.",
+       "have more free time."
+      ],
+      "a": 1,
+      "ev": "they are more likely to look after a tree that they have asked for",
+      "w": "Kendi istedikleri ağaca daha iyi bakarlar."
+     }
+    ]
+   }
+  ],
+  "text": [
+   [
+    "A",
+    "On a summer afternoon, the centre of a large city is often several degrees warmer than the countryside around it. The reason is partly the materials that cities are made of. Dark roads and roofs absorb the energy of the sun during the day and release it slowly at night, so that the city has little chance to cool down. Traffic, factories and air conditioners add heat of their own. Scientists call this effect the urban heat island, and it is more than a matter of comfort. During long periods of extreme heat, more people fall ill, especially the very old and the very young."
+   ],
+   [
+    "B",
+    "One of the oldest ways to reduce this effect is also one of the simplest: plant trees. A tree cools its surroundings in two ways. The first is obvious to anyone who has parked a car in the sun: shade. A surface that is protected by leaves can be far cooler than one that is not. The second is less visible. Trees take water from the soil and release it through their leaves as vapour, and this process uses heat from the air. A large tree can in this way release hundreds of litres of water on a hot day."
+   ],
+   [
+    "C",
+    "It might seem, then, that cities should simply plant as many trees as possible. Experience shows that the matter is more complicated. A young tree needs regular watering for its first few years, and many programmes pay for planting but not for the care that follows. As a result, a large number of new trees die before they are big enough to give any shade. City officials like to announce how many trees have been planted. How many are still alive five years later is a figure that is mentioned much less often."
+   ],
+   [
+    "D",
+    "The place where a tree stands matters as much as the tree itself. Under a typical street there is little space for roots, because the soil is hard and full of pipes and cables. A tree in such a position rarely grows to its full size. Some cities now build special underground boxes, filled with loose soil, that support the pavement while leaving room for the roots. They are expensive to install, but the trees that grow in them live longer and are less likely to damage the surface above."
+   ],
+   [
+    "E",
+    "The choice of species is another difficult question. If a city plants only one kind of tree, a single disease can destroy nearly all of them, as happened to the elms that once lined the streets of many European and North American towns. Mixed planting reduces this danger. Planners must also think about the future: a tree planted today may still be standing in eighty years, when summers are likely to be hotter and drier. A species that is comfortable in the present climate may not be the best choice."
+   ],
+   [
+    "F",
+    "There is also a question of fairness. In many cities, wealthy districts have broad streets with old trees, while poorer districts have narrow streets and few parks. The people who suffer most from the heat are therefore often those who have the least shade. Several cities have begun to use maps of temperature and income to decide where new trees are needed most. Residents should be part of this decision, since they are more likely to look after a tree that they have asked for."
+   ],
+   [
+    "G",
+    "Trees will not solve the problem of hot cities alone. Lighter roofs, better insulated buildings and less traffic are needed too. But few other measures offer so many benefits at once. Trees clean the air, slow down the wind, give birds a place to live, and make streets more pleasant to walk along. The best time to plant them, as the saying goes, was twenty years ago. The second best time is now."
+   ]
+  ]
+ },
+ {
+  "id": "R1-3",
+  "sec": "R",
+  "set": "T1",
+  "n": 3,
+  "title": "Why Forgetting Helps Us Learn",
+  "about": "Unutmak ve öğrenmek",
+  "groups": [
+   {
+    "type": "mcq",
+    "ins": "Choose the correct letter, A, B, C or D.",
+    "qs": [
+     {
+      "q": "What is the writer's main point in paragraph A?",
+      "o": [
+       "Most people read too quickly.",
+       "Forgetting can support learning.",
+       "Memory gets worse with age.",
+       "Researchers cannot explain forgetting."
+      ],
+      "a": 1,
+      "ev": "it is one of the things that makes learning last",
+      "w": "Unutmak, öğrenmenin kalıcı olmasına yardım eder."
+     },
+     {
+      "q": "What was unusual about Ebbinghaus's research?",
+      "o": [
+       "He studied very young children.",
+       "He used real texts.",
+       "He worked with a large team.",
+       "He tested only himself."
+      ],
+      "a": 3,
+      "ev": "Ebbinghaus used himself as his only subject.",
+      "w": "Tek denek kendisiydi."
+     },
+     {
+      "q": "According to paragraph C, immediate repetition has little effect because",
+      "o": [
+       "it requires no effort.",
+       "it is boring.",
+       "it takes too much time.",
+       "it causes stress."
+      ],
+      "a": 0,
+      "ev": "If we repeat something immediately, while it is still fresh, the brain has nothing to do.",
+      "w": "Beyin çaba harcamayınca iz güçlenmiyor."
+     },
+     {
+      "q": "In the 2006 experiment, students who only read the text",
+      "o": [
+       "remembered more after a week.",
+       "refused to take a test.",
+       "had an advantage for a short time.",
+       "read more slowly."
+      ],
+      "a": 2,
+      "ev": "After five minutes, the students who had only read did slightly better.",
+      "w": "Üstünlükleri yalnızca beş dakika sonraydı."
+     }
+    ]
+   },
+   {
+    "type": "ynng",
+    "ins": "Do the statements agree with the views of the writer? YES, NO or NOT GIVEN.",
+    "qs": [
+     {
+      "q": "Students often confuse familiarity with real knowledge.",
+      "a": 0,
+      "ev": "we easily mistake this feeling for knowledge",
+      "w": "Tanıdık gelmesini bilmek sanıyoruz."
+     },
+     {
+      "q": "Teachers always choose better methods than learners.",
+      "a": 1,
+      "ev": "learners, and sometimes their teachers, judge a method by how well it goes today",
+      "w": "Öğretmenler de aynı hataya düşebiliyor."
+     },
+     {
+      "q": "Making a task harder is always helpful.",
+      "a": 1,
+      "ev": "It would be wrong to conclude that difficulty is always good.",
+      "w": "Yazar bunun yanlış bir sonuç olacağını söylüyor."
+     },
+     {
+      "q": "Phones have made people's memories weaker.",
+      "a": 2,
+      "ev": "There is little point in fighting to remember a telephone number that is stored in a device in our pocket.",
+      "w": "Telefonun belleği zayıflattığı söylenmiyor."
+     },
+     {
+      "q": "It would be a disadvantage to remember everything.",
+      "a": 0,
+      "ev": "A mind that kept every detail of every day would not be a better mind.",
+      "w": "Her şeyi hatırlayan zihin daha iyi olmazdı."
+     }
+    ]
+   },
+   {
+    "type": "gap",
+    "ins": "Complete the summary. Choose ONE WORD ONLY from the text for each answer.",
+    "qs": [
+     {
+      "q": "Ebbinghaus learned lists of meaningless ___",
+      "a": [
+       "syllables"
+      ],
+      "ev": "He learned long lists of meaningless syllables",
+      "w": "syllable = hece."
+     },
+     {
+      "q": "He found that most ___ happens soon after learning.",
+      "a": [
+       "forgetting"
+      ],
+      "ev": "most forgetting happens soon after learning",
+      "w": "En hızlı unutma ilk zamanda olur."
+     },
+     {
+      "q": "Practice spread over several days needs fewer ___",
+      "a": [
+       "repetitions"
+      ],
+      "ev": "he needed fewer repetitions than when he did it all at once",
+      "w": "Aralıklı çalışınca daha az tekrar yetiyor."
+     },
+     {
+      "q": "Robert Bjork writes about “desirable ___”.",
+      "a": [
+       "difficulties"
+      ],
+      "ev": "has used the phrase “desirable difficulties”",
+      "w": "“Yararlı zorluklar” kavramı."
+     },
+     {
+      "q": "The writer advises readers to close the ___ early and then try to remember.",
+      "a": [
+       "book"
+      ],
+      "ev": "close the book earlier than feels comfortable",
+      "w": "Kitabı erken kapatıp hatırlamaya çalış."
+     }
+    ]
+   }
+  ],
+  "text": [
+   [
+    "A",
+    "Few things are more frustrating than reading a chapter carefully and discovering a week later that almost nothing of it remains. Most of us see forgetting as a failure of the mind, a hole through which our efforts disappear. Yet many researchers who study memory have come to a different view. Forgetting, they argue, is not the enemy of learning. Under the right conditions, it is one of the things that makes learning last."
+   ],
+   [
+    "B",
+    "The scientific study of forgetting began with the German psychologist Hermann Ebbinghaus, who published his results in 1885. Ebbinghaus used himself as his only subject. He learned long lists of meaningless syllables, waited for different periods of time, and then measured how much work he needed to learn them again. He found that most forgetting happens soon after learning, and that the loss then becomes slower. He also noticed something more hopeful. When he spread his practice over several days, he needed fewer repetitions than when he did it all at once."
+   ],
+   [
+    "C",
+    "This second finding, now called the spacing effect, has been confirmed many times since, with children and adults, and with material from vocabulary to surgical skills. One common explanation is that a memory which has begun to fade must be rebuilt, and that this effort strengthens it. If we repeat something immediately, while it is still fresh, the brain has nothing to do. The repetition feels easy, and for exactly that reason it has little effect."
+   ],
+   [
+    "D",
+    "A similar logic explains why tests are useful. In a well-known experiment published in 2006, the American psychologists Henry Roediger and Jeffrey Karpicke asked students to learn short texts. Some students read a text again and again. Others read it once and then tried to recall it. After five minutes, the students who had only read did slightly better. After a week, the result was reversed: those who had tried to recall the text remembered considerably more. Looking for an answer in our memory, it seems, does not simply measure what we know. It changes it."
+   ],
+   [
+    "E",
+    "If spacing and testing work so well, why do so few students use them? The main reason is that they do not feel effective. Reading a page for the third time gives us a pleasant sense of familiarity, and we easily mistake this feeling for knowledge. Trying to remember something and failing, by contrast, is uncomfortable. The psychologist Robert Bjork has used the phrase “desirable difficulties” for conditions that slow us down during practice but help us in the long term. The trouble is that learners, and sometimes their teachers, judge a method by how well it goes today."
+   ],
+   [
+    "F",
+    "It would be wrong to conclude that difficulty is always good. A text in a language that the reader hardly understands is difficult, but the effort leads nowhere. A difficulty is desirable only if the learner has a reasonable chance of overcoming it. Nor should every fact be learned in this way. There is little point in fighting to remember a telephone number that is stored in a device in our pocket."
+   ],
+   [
+    "G",
+    "This brings us back to forgetting itself. A mind that kept every detail of every day would not be a better mind. It would be full of old passwords, former addresses and the prices of last year's shopping. By letting go of what we do not use, the brain keeps what matters within reach. The practical advice that follows is simple, though it requires some courage: close the book earlier than feels comfortable, wait a little, and then try to remember. What you have half forgotten is exactly what is ready to be learned."
+   ]
+  ]
+ },
+ {
+  "id": "R2-1",
+  "sec": "R",
+  "set": "T2",
+  "n": 1,
+  "title": "Lights Along the Shore",
+  "about": "Deniz fenerlerinin tarihi",
+  "groups": [
+   {
+    "type": "tfng",
+    "ins": "Do the statements agree with the information in the text? TRUE, FALSE or NOT GIVEN.",
+    "qs": [
+     {
+      "q": "The Pharos of Alexandria was destroyed by a war.",
+      "a": 1,
+      "ev": "before earthquakes destroyed it",
+      "w": "Savaş değil, depremler yıkmış."
+     },
+     {
+      "q": "The designer of an early Eddystone lighthouse died in a storm.",
+      "a": 0,
+      "ev": "swept away by a great storm in 1703, together with the man who had designed it",
+      "w": "Tasarımcısı da fırtınada kulesiyle birlikte ölmüş."
+     },
+     {
+      "q": "Smeaton was paid more than earlier engineers.",
+      "a": 2,
+      "ev": "The task then passed to the engineer John Smeaton.",
+      "w": "Ücreti hakkında bilgi yok."
+     },
+     {
+      "q": "Smeaton's tower was replaced because the building had become weak.",
+      "a": 1,
+      "ev": "not because the building was weak, but because the sea had begun to wear away the rock beneath it",
+      "w": "Bina değil, altındaki kaya aşınmış."
+     },
+     {
+      "q": "A Fresnel lens was heavier than an ordinary lens of the same power.",
+      "a": 1,
+      "ev": "a Fresnel lens was much thinner and lighter than an ordinary lens of the same power",
+      "w": "Tam tersi: daha hafifti."
+     },
+     {
+      "q": "Some lighthouses are now used as places to stay.",
+      "a": 0,
+      "ev": "Other lighthouses have found a second life as museums, hotels or private homes.",
+      "w": "Bazıları otel ya da ev olmuş."
+     }
+    ]
+   },
+   {
+    "type": "gap",
+    "ins": "Complete the notes. Choose ONE WORD ONLY from the text for each answer.",
+    "qs": [
+     {
+      "q": "Smeaton's design was based on the shape of an ___ tree.",
+      "a": [
+       "oak"
+      ],
+      "ev": "taken the shape of his tower from an oak tree",
+      "w": "oak = meşe."
+     },
+     {
+      "q": "Smeaton found a type of ___ that became hard under water.",
+      "a": [
+       "lime"
+      ],
+      "ev": "he found a type of lime that became hard even under water",
+      "w": "lime burada “kireç” demek."
+     },
+     {
+      "q": "Early lighthouses burned ___ or candles.",
+      "a": [
+       "coal"
+      ],
+      "ev": "many lighthouses still burned coal or candles",
+      "w": "coal = kömür."
+     },
+     {
+      "q": "Fresnel's lens was made of separate ___ of glass.",
+      "a": [
+       "rings"
+      ],
+      "ev": "a lens made of many separate rings of glass",
+      "w": "ring = halka."
+     },
+     {
+      "q": "Each lighthouse had its own pattern of ___",
+      "a": [
+       "flashes"
+      ],
+      "ev": "a particular series of flashes",
+      "w": "Her fenerin kendine özgü yanıp sönüşü vardı."
+     },
+     {
+      "q": "The patterns were printed on ___",
+      "a": [
+       "charts"
+      ],
+      "ev": "These patterns were printed on charts",
+      "w": "chart = deniz haritası."
+     },
+     {
+      "q": "Many towers are painted with ___ so that they can be recognised by day.",
+      "a": [
+       "stripes"
+      ],
+      "ev": "many are painted with bold stripes",
+      "w": "stripe = çizgi, şerit."
+     }
+    ]
+   }
+  ],
+  "text": [
+   [
+    "A",
+    "For as long as people have travelled by sea, they have needed to know where the land is, especially at night. The earliest signals were probably fires on hills and beaches. A fire on a tower can be seen from further away, and the most famous tower of the ancient world was built for exactly this purpose. The Pharos of Alexandria, in Egypt, was completed in the third century BC and stood for well over a thousand years before earthquakes destroyed it. In several modern languages, including French and Italian, the word for a lighthouse still comes from its name."
+   ],
+   [
+    "B",
+    "Building a tower on land is one thing. Building one on a rock in the open sea is quite another. The Eddystone Rocks, off the south coast of England, had destroyed so many ships that a lighthouse was considered essential, but the first towers there did not last. One was swept away by a great storm in 1703, together with the man who had designed it. Another, made largely of wood, burned down in 1755."
+   ],
+   [
+    "C",
+    "The task then passed to the engineer John Smeaton. He is said to have taken the shape of his tower from an oak tree, which is wide at the bottom and resists the wind. He cut the stones so that each one locked into its neighbours, and he experimented until he found a type of lime that became hard even under water. His tower, first lit in 1759, stood for more than a century. It was finally replaced not because the building was weak, but because the sea had begun to wear away the rock beneath it. Local people were so fond of the tower that its upper part was taken down and rebuilt on land in Plymouth, where it can still be visited."
+   ],
+   [
+    "D",
+    "A strong tower is of little use if its light is weak. In the eighteenth century many lighthouses still burned coal or candles, and much of the light was lost because it shone in every direction, including up into the sky. The great improvement came in the 1820s from the French scientist Augustin-Jean Fresnel. He designed a lens made of many separate rings of glass, which collected the light and sent it out in a single powerful beam. Because it was made in sections, a Fresnel lens was much thinner and lighter than an ordinary lens of the same power. Lenses of this type were soon used all over the world."
+   ],
+   [
+    "E",
+    "As the number of lights grew, a new problem appeared. A captain who saw a light in the dark had to know which one it was. The solution was to give each lighthouse its own pattern. By turning the lens, or by covering the light for a moment, keepers could produce a particular series of flashes. These patterns were printed on charts, so that a sailor with a watch could work out his position. During the day the towers themselves did the same job, which is why many are painted with bold stripes."
+   ],
+   [
+    "F",
+    "The work of a lighthouse keeper was often lonely and always repetitive. The lamp had to be cleaned, filled and watched through the night. On rocks far from the coast, bad weather could delay the boat that brought food and letters for weeks. During the twentieth century, electricity and automatic equipment slowly made this work unnecessary. In the United Kingdom the last lighthouse with a keeper became automatic in 1998."
+   ],
+   [
+    "G",
+    "Today a ship's position can be found by satellite, and some people ask whether lighthouses are needed at all. Many sailors would answer that they are. Electronic systems can fail, and a light on the coast can be seen by anybody, with no equipment and at no cost. Other lighthouses have found a second life as museums, hotels or private homes. They no longer guide ships, but they continue to attract people to the shore."
+   ]
+  ]
+ },
+ {
+  "id": "R2-2",
+  "sec": "R",
+  "set": "T2",
+  "n": 2,
+  "title": "The Language of the Hive",
+  "about": "Bal arılarının iletişimi",
+  "groups": [
+   {
+    "type": "paramatch",
+    "ins": "Which paragraph contains the following information? Choose the correct letter, A–G.",
+    "qs": [
+     {
+      "q": "a description of how a group chooses where to live",
+      "a": 5,
+      "ev": "Several hundred experienced bees search the area for a suitable hole.",
+      "w": "Yeni yuva seçimi F paragrafında."
+     },
+     {
+      "q": "a way of recognising individual bees",
+      "a": 1,
+      "ev": "marked the bees that visited them with small spots of paint",
+      "w": "Arılar boyayla işaretlenmiş."
+     },
+     {
+      "q": "a comparison between the dance and human speech",
+      "a": 6,
+      "ev": "Like human words, the dance refers to something that is not present.",
+      "w": "İnsan sözcükleriyle karşılaştırma G'de."
+     },
+     {
+      "q": "an experiment with an artificial insect",
+      "a": 4,
+      "ev": "researchers built a small mechanical bee that could dance",
+      "w": "“artificial insect” = mekanik arı."
+     },
+     {
+      "q": "an explanation of how bees show direction in the dark",
+      "a": 3,
+      "ev": "They use “up” to mean the direction of the sun.",
+      "w": "Karanlıkta yön gösterme D'de."
+     }
+    ],
+    "opts": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E",
+     "F",
+     "G"
+    ]
+   },
+   {
+    "type": "gap",
+    "ins": "Complete the summary. Choose ONE WORD ONLY from the text for each answer.",
+    "qs": [
+     {
+      "q": "Von Frisch gave the bees dishes of ___ water.",
+      "a": [
+       "sugar"
+      ],
+      "ev": "He placed dishes of sugar water at different distances from a hive",
+      "w": "Şekerli su kullanmış."
+     },
+     {
+      "q": "One wall of the hive was made of ___",
+      "a": [
+       "glass"
+      ],
+      "ev": "they returned to a hive with a glass wall",
+      "w": "Cam duvardan izlemiş."
+     },
+     {
+      "q": "If food is near, the bee runs in small ___",
+      "a": [
+       "circles"
+      ],
+      "ev": "When the food was near, the bee ran in small circles.",
+      "w": "Yakındaki yiyecek için daireler çiziyor."
+     },
+     {
+      "q": "The waggle dance looks like the number ___",
+      "a": [
+       "eight",
+       "8"
+      ],
+      "ev": "The figure looks like the number eight.",
+      "w": "Şekil sekize benziyor."
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "ins": "Choose the correct letter, A, B, C or D.",
+    "qs": [
+     {
+      "q": "What does a longer shaking run mean?",
+      "o": [
+       "There is more food.",
+       "The food is better.",
+       "The food is further away.",
+       "The bee is tired."
+      ],
+      "a": 2,
+      "ev": "the longer it lasts, the greater the distance",
+      "w": "Uzun koşu = uzak mesafe."
+     },
+     {
+      "q": "In the 1960s, some scientists believed that bees found food by",
+      "o": [
+       "watching the sun.",
+       "using their sense of smell.",
+       "following the queen.",
+       "remembering old places."
+      ],
+      "a": 1,
+      "ev": "they simply followed the smell of the flowers on the dancer's body",
+      "w": "Kokuyu izlediklerini savunuyorlardı."
+     },
+     {
+      "q": "When a colony looks for a new home, the final choice is made by",
+      "o": [
+       "the old queen.",
+       "the oldest bee.",
+       "the first bee that finds a hole.",
+       "the group as a whole."
+      ],
+      "a": 3,
+      "ev": "No single bee, not even the queen, makes the decision.",
+      "w": "Karar tek arının değil, grubun."
+     },
+     {
+      "q": "What does the writer say about the dance in the last paragraph?",
+      "o": [
+       "It has less power than human language.",
+       "It is exactly like human language.",
+       "It should be taught in schools.",
+       "It has changed over time."
+      ],
+      "a": 0,
+      "ev": "But there are clear limits.",
+      "w": "İnsan dilinden sınırlı: soru soramıyorlar."
+     }
+    ]
+   }
+  ],
+  "text": [
+   [
+    "A",
+    "A honeybee that finds a field of flowers does not keep the discovery to herself. She flies home, and within minutes other bees leave the hive and head for the same place. How do they know where to go? The question interested the Austrian scientist Karl von Frisch for most of his life, and his answer, which was at first received with doubt, helped to win him a Nobel Prize in 1973."
+   ],
+   [
+    "B",
+    "Von Frisch's method was simple and patient. He placed dishes of sugar water at different distances from a hive, and marked the bees that visited them with small spots of paint. Then he watched what the marked bees did when they returned to a hive with a glass wall. He saw that they moved in a regular way on the surface of the honeycomb, while other bees followed them closely."
+   ],
+   [
+    "C",
+    "When the food was near, the bee ran in small circles. When it was further away, she performed what is now called the waggle dance. She runs in a straight line while shaking her body from side to side, then turns back to the starting point and repeats the run, turning left and right in turn. The figure looks like the number eight. The length of the shaking run tells the others how far away the food is: the longer it lasts, the greater the distance."
+   ],
+   [
+    "D",
+    "Direction is a harder problem, because it is dark inside a hive and the honeycomb hangs vertically. The bees solve it in a remarkable way. They use “up” to mean the direction of the sun. If the dancer runs straight up, the food lies towards the sun. If she runs at an angle to the right, the bees must fly at the same angle to the right of the sun. Because the sun moves across the sky, a bee who dances for a long time slowly changes the angle of her dance, although she cannot see the sun from where she is."
+   ],
+   [
+    "E",
+    "Not everyone was convinced. In the 1960s some scientists argued that the bees did not understand the dance at all, and that they simply followed the smell of the flowers on the dancer's body. Smell does play a part, as von Frisch himself had shown. But later experiments supported his main idea. In one of them, researchers built a small mechanical bee that could dance. Real bees that followed the machine then flew to the area it had described, although no bee had ever brought food from there."
+   ],
+   [
+    "F",
+    "The dance is not used only for food. When a colony grows too large, a part of it leaves with the old queen and hangs from a branch, waiting for a new home. Several hundred experienced bees search the area for a suitable hole. Each one that finds a good place dances for it, and the better the place, the longer she dances. Others visit the places that are being advertised and may begin to dance for them too. Little by little, support for the weaker choices disappears, until nearly all the dancers agree. Only then does the whole group fly away. No single bee, not even the queen, makes the decision."
+   ],
+   [
+    "G",
+    "It is tempting to call all this a language, and von Frisch often did. Like human words, the dance refers to something that is not present. But there are clear limits. Bees can report a distance and a direction, but they cannot ask a question or discuss yesterday's weather. Perhaps the most useful lesson is a different one. An animal with a brain smaller than a grain of rice can share exact information with its neighbours. It makes one wonder what else is being said around us that we have not yet learned to read."
+   ]
+  ]
+ },
+ {
+  "id": "R2-3",
+  "sec": "R",
+  "set": "T2",
+  "n": 3,
+  "title": "In Defence of Boredom",
+  "about": "Can sıkıntısının yararı",
+  "groups": [
+   {
+    "type": "ynng",
+    "ins": "Do the statements agree with the views of the writer? YES, NO or NOT GIVEN.",
+    "qs": [
+     {
+      "q": "People today have fewer empty moments than in the past.",
+      "a": 0,
+      "ev": "Today such empty moments have almost disappeared.",
+      "w": "Boş anların neredeyse kaybolduğunu söylüyor."
+     },
+     {
+      "q": "All kinds of boredom are harmful.",
+      "a": 1,
+      "ev": "The occasional boredom that everybody feels is another matter.",
+      "w": "Ara sıra sıkılmak ayrı bir konu, zararlı değil."
+     },
+     {
+      "q": "The telephone book study is enough to prove that boredom makes people creative.",
+      "a": 1,
+      "ev": "A single experiment of this kind proves little",
+      "w": "Tek deneyin pek bir şey kanıtlamadığını söylüyor."
+     },
+     {
+      "q": "Artists have more free time than scientists.",
+      "a": 2,
+      "ev": "what many artists and scientists have reported",
+      "w": "Boş zamanları karşılaştırılmıyor."
+     },
+     {
+      "q": "Parents should immediately give a bored child something to do.",
+      "a": 1,
+      "ev": "It may be wiser to wait.",
+      "w": "Beklemenin daha akıllıca olabileceğini söylüyor."
+     }
+    ]
+   },
+   {
+    "type": "mcq",
+    "ins": "Choose the correct letter, A, B, C or D.",
+    "qs": [
+     {
+      "q": "Why does the writer compare boredom to hunger?",
+      "o": [
+       "Both are bad for our health.",
+       "Both are more common today.",
+       "Both tell us that we need something.",
+       "Both can be ignored safely."
+      ],
+      "a": 2,
+      "ev": "It is better understood as a signal, rather like hunger.",
+      "w": "İkisi de bir ihtiyacı haber veren işaret."
+     },
+     {
+      "q": "According to paragraph D, when we are not concentrating, the brain",
+      "o": [
+       "becomes completely inactive.",
+       "continues to do useful work.",
+       "needs more sleep.",
+       "forgets the past."
+      ],
+      "a": 1,
+      "ev": "the mind that seems to be doing nothing may be putting its house in order",
+      "w": "Beyin kapanmıyor; düzenleme yapıyor."
+     },
+     {
+      "q": "What surprised researchers in the 2014 studies?",
+      "o": [
+       "Some people chose an unpleasant experience over silence.",
+       "People enjoyed being alone.",
+       "People fell asleep quickly.",
+       "Nobody pressed the button."
+      ],
+      "a": 0,
+      "ev": "a surprising number of them did so rather than sit quietly",
+      "w": "Sessiz oturmaktansa hafif elektrik şokunu seçtiler."
+     },
+     {
+      "q": "What does the writer recommend in the last paragraph?",
+      "o": [
+       "giving up phones",
+       "travelling by train more often",
+       "eating with friends",
+       "leaving small breaks unfilled"
+      ],
+      "a": 3,
+      "ev": "It is enough to leave a few gaps in the day",
+      "w": "Telefonu atmak değil, gün içinde küçük boşluklar bırakmak."
+     }
+    ]
+   },
+   {
+    "type": "gap",
+    "ins": "Complete the summary. Choose ONE WORD ONLY from the text for each answer.",
+    "qs": [
+     {
+      "q": "Frequent boredom has been linked with overeating, gambling and ___ at work.",
+      "a": [
+       "accidents"
+      ],
+      "ev": "with overeating, with gambling and with accidents at work",
+      "w": "accident = kaza."
+     },
+     {
+      "q": "In the British study, volunteers copied ___ from a telephone book.",
+      "a": [
+       "numbers"
+      ],
+      "ev": "copy numbers from a telephone book",
+      "w": "Telefon rehberinden numara yazmışlar."
+     },
+     {
+      "q": "Then they had to think of uses for plastic ___",
+      "a": [
+       "cups"
+      ],
+      "ev": "as many uses as possible for a pair of plastic cups",
+      "w": "Plastik bardaklara kullanım bulmuşlar."
+     },
+     {
+      "q": "Boring work is harmful when workers have no ___ over it.",
+      "a": [
+       "control"
+      ],
+      "ev": "when the worker has no control over it",
+      "w": "İş üzerinde denetimi olmayınca zararlı."
+     },
+     {
+      "q": "With enough time, most children will find their own ___",
+      "a": [
+       "solution"
+      ],
+      "ev": "most children will find a solution of their own",
+      "w": "Çocuklar kendi çözümünü bulur."
+     }
+    ]
+   }
+  ],
+  "text": [
+   [
+    "A",
+    "A generation ago, waiting was a normal part of life. People waited for buses, for letters and for the kettle to boil, and while they waited they had little to do except look around and think. Today such empty moments have almost disappeared. The instant a queue forms, a dozen phones come out. We have become very good at avoiding boredom, and we rarely ask whether anything has been lost."
+   ],
+   [
+    "B",
+    "Boredom has a bad reputation, and not without reason. Most of us remember endless afternoons at school or meetings that seemed to have no purpose. Studies have linked frequent boredom with overeating, with gambling and with accidents at work. But psychologists who study the subject make an important distinction. People who are bored easily and often, in almost any situation, do tend to have problems. The occasional boredom that everybody feels is another matter. It is better understood as a signal, rather like hunger. Hunger tells us that we need food. Boredom tells us that what we are doing no longer has meaning for us, and that it is time to look for something else."
+   ],
+   [
+    "C",
+    "What happens when we do not answer the signal at once? In one British study, volunteers were asked to copy numbers from a telephone book, a task chosen because it is extremely dull. Afterwards they had to think of as many uses as possible for a pair of plastic cups. They produced more ideas than a group that had not done the dull task first. A single experiment of this kind proves little, and others have had mixed results. Still, the idea agrees with what many artists and scientists have reported: that their best thoughts arrived in the bath, on a walk, or while they were washing the dishes."
+   ],
+   [
+    "D",
+    "Brain research offers a possible explanation. When we are not concentrating on the world outside, the brain does not switch off. A particular network of regions becomes more active. It appears to be involved in remembering the past, imagining the future and understanding other people. In other words, the mind that seems to be doing nothing may be putting its house in order. If every pause is filled with messages and short videos, this work has to compete for time."
+   ],
+   [
+    "E",
+    "None of this means that boredom should be forced on people. A child who is left with nothing to do, day after day, does not become an artist. Boring work, in particular, can do real harm when the worker has no control over it. The argument is a smaller one: that we should stop treating every empty moment as an emergency. Parents sometimes feel guilty when a child says “I'm bored”, and they rush to offer an activity. It may be wiser to wait. Given half an hour and a cardboard box, most children will find a solution of their own, and the solution will belong to them."
+   ],
+   [
+    "F",
+    "Adults may need more practice. In a series of American studies published in 2014, participants were asked to sit alone in a room for between six and fifteen minutes with only their thoughts for company. Many did not enjoy it. In one version of the experiment they could press a button that gave them a mild electric shock, and a surprising number of them did so rather than sit quietly. The researchers did not claim that we prefer pain to thinking. But the results suggest how unfamiliar our own company has become."
+   ],
+   [
+    "G",
+    "The remedy is not to throw away our phones. It is enough to leave a few gaps in the day: to eat one meal without a screen, to look out of the window of a train, or to stand in a queue and simply stand there. At first the minutes will feel long. That is the point. Boredom is not empty time. It is time that has not yet decided what it wants to be."
+   ]
+  ]
+ },
+ {
+  "id": "RP-1",
+  "sec": "R",
+  "set": "P",
+  "n": 1,
+  "title": "Harvesting the Fog",
+  "about": "Alıştırma: Sisten su toplamak",
+  "groups": [
+   {
+    "type": "tfng",
+    "ins": "Do the statements agree with the information in the text? TRUE, FALSE or NOT GIVEN.",
+    "qs": [
+     {
+      "q": "It rains every winter in all parts of the Atacama.",
+      "a": 1,
+      "ev": "In some parts of it, rain may not fall for years.",
+      "w": "Bazı yerlerde yıllarca yağmur yağmıyor."
+     },
+     {
+      "q": "The system needs electricity to move the water.",
+      "a": 1,
+      "ev": "No electricity is needed, because the water flows downhill by itself.",
+      "w": "Su kendiliğinden aşağı akıyor."
+     },
+     {
+      "q": "Some new nets collect much more water than old ones.",
+      "a": 0,
+      "ev": "some of these collect several times more water than older ones",
+      "w": "Yeni ağlar birkaç kat fazla topluyor."
+     },
+     {
+      "q": "Fog water tastes better than rain water.",
+      "a": 2,
+      "ev": "Today, some villages collect it.",
+      "w": "Tadından söz edilmiyor."
+     }
+    ]
+   },
+   {
+    "type": "gap",
+    "ins": "Complete the notes. Choose ONE WORD ONLY from the text for each answer.",
+    "qs": [
+     {
+      "q": "The net is stretched between two ___",
+      "a": [
+       "poles"
+      ],
+      "ev": "is stretched between two poles on a hill",
+      "w": "pole = direk."
+     },
+     {
+      "q": "A pipe takes the water to a ___",
+      "a": [
+       "tank"
+      ],
+      "ev": "which carries the water to a tank",
+      "w": "Su depoya gidiyor."
+     },
+     {
+      "q": "Nets must be cleaned because of ___",
+      "a": [
+       "dust"
+      ],
+      "ev": "dust must be washed off regularly",
+      "w": "dust = toz."
+     },
+     {
+      "q": "Some projects failed because nobody could ___ the equipment.",
+      "a": [
+       "repair"
+      ],
+      "ev": "nobody in the village had been trained to repair the equipment",
+      "w": "Onaracak kimse eğitilmemişti."
+     }
+    ]
+   }
+  ],
+  "text": [
+   [
+    "A",
+    "On the coast of northern Chile lies the Atacama, one of the driest places on Earth. In some parts of it, rain may not fall for years. Yet the air is not always dry. On many mornings, thick fog moves in from the Pacific Ocean and covers the hills. For a long time nobody was able to use this water. Today, some villages collect it."
+   ],
+   [
+    "B",
+    "The method is surprisingly simple. A large net, made of plastic, is stretched between two poles on a hill. As the wind pushes the fog through the net, tiny drops of water stay on the threads. They join together, become heavier and run down into a pipe, which carries the water to a tank. No electricity is needed, because the water flows downhill by itself."
+   ],
+   [
+    "C",
+    "The idea was not invented by engineers. Trees and desert plants have always caught fog on their leaves, and people in several dry regions have collected the water that drips from them. What is new is the material. Researchers are testing nets with finer threads and special surfaces, and some of these collect several times more water than older ones."
+   ],
+   [
+    "D",
+    "There are limits, of course. The method works only where fog is frequent and there is enough wind. Strong storms can tear the nets, and dust must be washed off regularly. Several early projects failed for a simple reason: when the experts went home, nobody in the village had been trained to repair the equipment. The projects that have lasted are those that local people manage themselves."
+   ]
+  ]
+ }
+]

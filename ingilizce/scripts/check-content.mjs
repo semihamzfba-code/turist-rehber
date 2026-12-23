@@ -2,6 +2,7 @@
 import { ruleChecker } from '../src/lib/writing/index.ts';
 import { loadContent } from './load-content.mjs';
 import { check, normalize, tokens, matchOption } from '../src/lib/check.ts';
+import { asQuestion, evidence, isRight, optionsOf, partsOf, questionsOf, talkOf, talkSteps, tasksOf, textStats } from '../src/lib/ielts.ts';
 import { canGap } from '../src/lib/plan.ts';
 
 const c = loadContent();
@@ -52,18 +53,18 @@ for (const u of Object.values(c.units)) {
   if (u.mini.length !== 10 || u.own.length !== 2 || u.shadow.length < 5 || u.journal.starters.length !== 3 || u.journal.samples.length !== 3) bad(u.id, 'bölüm eksik');
   for (const o of u.own) for (const s of o.samples) if (!new RegExp(o.must, 'i').test(normalize(s))) bad(u.id, `örnek cevap kendi koşulunu sağlamıyor: ${s}`);
   const min = { gramer: 8, dinleme: 5, okuma: 4, yazma: 5 };
-  for (const [k, n] of Object.entries(min)) if (u.exam[k].length < n) bad(u.id, `sınav havuzu küçük: ${k}`);
+  if (u.level !== 'IELTS') for (const [k, n] of Object.entries(min)) if (u.exam[k].length < n) bad(u.id, `sınav havuzu küçük: ${k}`);
 }
 for (const q of c.placement) question(q);
 for (const u of Object.values(c.units)) for (const [k, t] of Object.entries(u.texts ?? {})) if (!t || ![...u.skill, ...u.exam.okuma].some((q) => q.text === t)) bad(u.id, `metin boş ya da kullanılmıyor: ${k}`);
 c.program.forEach((p, i) => { if (p.day !== i + 1 || (p.kind === 'sinav') !== (i % 2 === 1)) bad(`gün ${p.day}`, 'gün sırası ya da türü yanlış'); });
 const levels = [...new Set(c.program.map((p) => c.units[p.unit]?.level))];
-for (const l of levels) { const last = c.program.filter((p) => c.units[p.unit]?.level === l).at(-1); if (!last.levelExam || last.kind !== 'sinav') bad(l, 'seviye sonu sınavı yok'); }
+for (const l of levels.filter((x) => x !== 'IELTS')) { const last = c.program.filter((p) => c.units[p.unit]?.level === l).at(-1); if (!last.levelExam || last.kind !== 'sinav') bad(l, 'seviye sonu sınavı yok'); }
 if (Object.keys(c.units).length !== c.program.length) bad('program', 'programda olmayan konu var');
 for (const q of c.placement) if (levels.includes(q.level) && c.units[c.program[q.day - 1]?.unit]?.level !== q.level) bad(q.id, 'gün etiketi seviyeye uymuyor');
 for (const p of c.program) {
   if (!c.units[p.unit]) bad(`gün ${p.day}`, 'konu yok');
-  if (p.kind === 'normal' && !(c.roles.some((r) => r.id === p.role) && c.pictures.some((x) => x.id === p.picture))) bad(`gün ${p.day}`, 'rol ya da resim yok');
+  if (p.kind === 'normal' && !p.practice && !(c.roles.some((r) => r.id === p.role) && c.pictures.some((x) => x.id === p.picture))) bad(`gün ${p.day}`, 'rol ya da resim yok');
 }
 for (const role of ['garson', 'doktor', 'vize']) for (const l of ['A1', 'A2', 'B1', 'B2']) if (!c.roles.some((r) => r.role === role && r.level === l)) bad(role, `${l} sürümü yok`);
 for (const r of c.roles) {
@@ -86,5 +87,49 @@ for (const p of c.pictures) {
   for (const k of r.checks) if (!k.ok) bad(p.id, `örnek cevap şu maddeyi sağlamıyor: ${k.label}`);
   for (const s of r.sentences) if (s.status !== 'ok') bad(p.id, `yazı kontrolü örnek cevabı doğru bulmuyor: ${s.text}`);
 }
+// IELTS: her cevap, metinde birebir geçen bir cümleye dayanmalı.
+const I = c.ielts;
+const errorIn = async (id, lines) => { const r = await ruleChecker.check({ kind: 'cumle', lines, samples: lines }); for (const s of r.sentences) if (s.status === 'error') bad(id, `yazı kontrolü örnekte hata buluyor: ${s.text} → ${s.fixed[0]}`); };
+for (const p of I.parts) {
+  const whole = (p.script ?? p.text).map((x) => x.at(-1)).join('\n');
+  const seenQ = new Set();
+  for (const { g, q } of questionsOf(p)) {
+    if (!q.w || !q.ev) bad(q.id, 'açıklama ya da kanıt yok');
+    if (seenQ.has(q.q) && g.type !== 'headings') bad(q.id, 'aynı soru iki kez'); seenQ.add(q.q);
+    const ev = evidence(p, q);
+    if (!whole.includes(ev)) bad(q.id, `kanıt metinde geçmiyor: ${ev}`);
+    if (g.type === 'gap') {
+      const max = /ONE WORD ONLY/.test(g.ins) ? 1 : /NO MORE THAN TWO/.test(g.ins) ? 2 : 0;
+      if (!max) bad(q.id, 'kelime sınırı yazmıyor');
+      if (q.q.split('___').length !== 2) bad(q.id, 'tek boşluk olmalı');
+      if (q.a[0].replace(/\d[\d.]*/g, '').trim().split(/\s+/).filter(Boolean).length > max) bad(q.id, `cevap sınırı aşıyor: ${q.a[0]}`);
+      if (!q.a.some((a) => ` ${normalize(ev)} `.includes(` ${normalize(a)} `) || ev.replace(/-/g, '').toLowerCase().includes(a.toLowerCase()))) bad(q.id, `cevap kanıtta geçmiyor: ${q.a[0]}`);
+      for (const a of q.a) if (!isRight(q, a)) bad(q.id, `cevap kabul edilmiyor: ${a}`);
+    } else {
+      const o = optionsOf(g, q);
+      if (!(q.a >= 0 && q.a < o.length) || o.length < 3 || new Set(o).size !== o.length) bad(q.id, 'seçenekler bozuk');
+    }
+    const e = asQuestion(p, g, q);
+    if (e.o.length !== 3 || new Set(e.o).size !== 3 || !e.o[e.a]) bad(q.id, `hata defteri sorusu bozuk: ${e.o.join(' | ')}`);
+  }
+}
+for (const set of ['T1', 'T2']) {
+  for (const [sec, mod] of [['L', 'A'], ['R', 'A'], ['R', 'G']]) { const n = partsOf(c, set, sec, mod).flatMap(questionsOf).length; if (n !== 40) bad(set, `${sec}${mod}: ${n} soru (40 olmalı)`); }
+  for (const m of ['A', 'G']) if (tasksOf(c, set, m).some((t) => !t)) bad(set, `yazma görevi eksik: ${m}`);
+  if (talkSteps(talkOf(c, set)).length < 12) bad(set, 'konuşma eksik');
+}
+for (const t of I.writing) {
+  const st = textStats(t.sample.join('\n\n'), t.kind);
+  if (st.words < st.min) bad(t.id, `örnek cevap kısa: ${st.words}`);
+  if (t.kind === '1A' ? !t.chart || !st.overview : t.kind === '1G' && t.points.length !== 3) bad(t.id, 'görev eksik');
+  if (t.kind !== '1G' && st.short.length) bad(t.id, `örnekte kısaltma: ${st.short}`);
+  if (t.chart?.series?.some(([, v]) => v.length !== t.chart.x.length)) bad(t.id, 'grafik verisi eksik');
+  await errorIn(t.id, t.sample.filter((x) => !/^(Dear|Yours|Best|Kind)\b/.test(x)));
+}
+for (const t of I.speaking) await errorIn(t.id, talkSteps(t).map((q) => q.sample));
+for (const p of c.program) {
+  if (p.practice && !(p.practice === 'WP-1' || [...I.parts, ...I.writing, ...I.speaking].some((x) => x.id === p.practice && x.set === 'P'))) bad(`gün ${p.day}`, `alıştırma yok: ${p.practice}`);
+  if (!c.units[p.unit]) bad(`gün ${p.day}`, 'konu yok');
+}
 if (errors.length) { console.error(`${errors.length} içerik hatası:\n` + errors.join('\n')); process.exit(1); }
-console.log(`İçerik tamam: ${Object.keys(c.units).length} konu, ${allWords.size} kelime, ${seenKeys.size} yazılmış soru, ${c.roles.length} rol, ${c.pictures.length} resim.`);
+console.log(`İçerik tamam: ${Object.keys(c.units).length} konu, ${allWords.size} kelime, ${seenKeys.size} yazılmış soru, ${c.roles.length} rol, ${c.pictures.length} resim; IELTS: ${I.parts.reduce((n, p) => n + questionsOf(p).length, 0)} soru, ${I.writing.length} yazma, ${I.speaking.length} konuşma.`);

@@ -1,6 +1,7 @@
 /** Ders planı: hangi gün, hangi ders, hangi adımlar. */
 import type { Content, Phase, ProgramDay, Question, Section, Session, State, Step, Unit, Word } from './types.ts';
 import { dueWords, errorQuestions, logOf, wordAllowance } from './progress.ts';
+import { ieltsName } from './ielts.ts';
 import { shuffle, type Rng } from './util.ts';
 
 export const LESSON_SEC = 25 * 60;
@@ -11,8 +12,8 @@ export const LESSONS_PER_DAY = 3;
 export const dayOf = (c: Content, s: State) => c.program[s.day];
 export const programDone = (c: Content, s: State) => s.day >= c.program.length;
 export const isExamSlot = (c: Content, s: State) => dayOf(c, s)?.kind === 'sinav' && s.slot === 2;
-export const slotTitles = (p: Pick<ProgramDay, 'kind' | 'levelExam'>) =>
-  p.kind === 'normal' ? ['Kelime ve gramer', 'Dinleme, okuma, cümle kurma', 'Pratik'] : ['Kelime ve gramer', 'Tekrar ve hata defteri', p.levelExam ? 'Seviye sonu sınavı' : 'Deneme sınavı'];
+export const slotTitles = (p: Pick<ProgramDay, 'kind' | 'levelExam' | 'ielts'>) =>
+  p.kind === 'normal' ? ['Kelime ve gramer', 'Dinleme, okuma, cümle kurma', 'Pratik'] : ['Kelime ve gramer', 'Tekrar ve hata defteri', p.ielts ? `IELTS: ${ieltsName(p.ielts.secs)}` : p.levelExam ? 'Seviye sonu sınavı' : 'Deneme sınavı'];
 
 export function seenUnits(c: Content, s: State): Unit[] {
   return c.program.filter((_, i) => i < s.day || (i === s.day && s.slot > 0)).map((p) => c.units[p.unit]);
@@ -109,7 +110,7 @@ export function startLesson(c: Content, s: State, date: string, rng: Rng = Math.
   if (s.slot === 0) {
     const { take, defer } = takeWords(s, names.slice(0, u.split), date);
     s.waiting = defer;
-    main = [...wordSteps(c, take, rng), ...[...u.grammar.blocks, u.grammar.compare].map((_, b): Step => ({ ph: 1, k: 'grammar', unit: u.id, b }))];
+    main = [...wordSteps(c, take, rng), ...[...u.grammar.blocks, u.grammar.compare].flatMap((g, b): Step[] => (g.mod && g.mod !== (s.ielts?.mod ?? 'A') ? [] : [{ ph: 1, k: 'grammar', unit: u.id, b }]))];
     const pool = take.length ? take : names.slice(0, u.split).filter((e) => s.words[e]);
     ex = [...qs(2, mix(shuffle(u.gram, rng), wq(pool, 14, ['en', 'gap', 'spell']))), { ph: 2, k: 'own', unit: u.id, i: 0 }];
     mini = [...u.mini.slice(0, 5), ...wq(pool, 3, ['mean', 'spell'])];
@@ -134,7 +135,7 @@ export function startLesson(c: Content, s: State, date: string, rng: Rng = Math.
     ex = [];
     if (p.role) ex.push({ ph: 2, k: 'role', id: p.role });
     if (p.picture) ex.push({ ph: 2, k: 'picture', id: p.picture });
-    ex.push({ ph: 2, k: 'speed' }, ...qs(2, errorQuestions(s).slice(0, 8)), { ph: 2, k: 'journal', unit: u.id });
+    ex.push(p.practice ? { ph: 2, k: 'ielts', id: p.practice } : { ph: 2, k: 'speed' }, ...qs(2, errorQuestions(s).slice(0, 8)), { ph: 2, k: 'journal', unit: u.id });
     mini = [...shuffle([...u.gram, ...u.skill], rng).slice(0, 5), ...wq(known(c, s, u), 3, ['mean', 'spell'])];
   }
   // Kalan süre, tekrar günü gelen kelimelere gider. Cümle kurma ve günlük en sonda kalır.

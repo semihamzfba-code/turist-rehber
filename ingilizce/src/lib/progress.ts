@@ -76,11 +76,11 @@ export function streak(s: State, date: string): number {
 export function week(s: State, date: string) {
   const start = weekStart(date);
   const days = Array.from({ length: 7 }, (_, i) => addDays(start, i));
-  const sum = { start, sec: 0, lessons: 0, words: 0, exams: [] as number[], days: [] as { date: string; min: number }[] };
+  const sum = { start, sec: 0, lessons: 0, words: 0, exams: [] as number[], bands: [] as string[], days: [] as { date: string; min: number }[] };
   for (const d of days) {
     const l = s.log[d];
     sum.days.push({ date: d, min: Math.round((l?.sec ?? 0) / 60) });
-    if (l) { sum.sec += l.sec; sum.lessons += l.lessons; sum.words += l.words; sum.exams.push(...l.exams); }
+    if (l) { sum.sec += l.sec; sum.lessons += l.lessons; sum.words += l.words; sum.exams.push(...l.exams); sum.bands.push(...(l.bands ?? [])); }
   }
   return sum;
 }

@@ -8,6 +8,7 @@ import { save, state, update, useStore } from '../lib/store.ts';
 import { clock, today } from '../lib/util.ts';
 import { go, Say } from './bits.tsx';
 import { Feedback, QuestionView, type Answer } from './Question.tsx';
+import { IeltsPractice } from './Ielts.tsx';
 import { Journal, OwnSentence, PictureTalk, RolePlay, Shadowing, SpeedRound } from './Activities.tsx';
 
 const PHASES = (slot: number) => ['Önceki dersin tekrarı', slot === 2 ? 'Isınma ve örnekler' : 'Konu ve kelimeler', 'Alıştırmalar', 'Mini test'];
@@ -78,6 +79,7 @@ function StepView({ step, onDone }: { step: Step; onDone: () => void }) {
     case 'shadow': return <Shadowing unit={content.units[step.unit]} onDone={onDone} />;
     case 'role': return <><RolePlay role={content.roles.find((r) => r.id === step.id)!} onDone={onDone} /><button className="link" onClick={onDone}>Bu etkinliği atla</button></>;
     case 'picture': return <><PictureTalk pic={content.pictures.find((p) => p.id === step.id)!} onDone={onDone} /><button className="link" onClick={onDone}>Bu etkinliği atla</button></>;
+    case 'ielts': return <><IeltsPractice id={step.id} onDone={onDone} /><button className="link" onClick={onDone}>Bu etkinliği atla</button></>;
     case 'speed': return <SpeedRound onDone={onDone} />;
   }
 }
@@ -100,7 +102,7 @@ export function GrammarCard({ unit, b, onDone }: { unit: string; b: number; onDo
   const x = u.grammar.blocks[b] ?? u.grammar.compare;
   return <section className="stack"><h2>{x.h}</h2>
     {x.en && <p className="lead en" lang="en">{x.en} <Say text={x.en.replace(/[“”]/g, '')} /></p>}
-    {u.level === 'B2' && x.en ? <details className="card" key={x.h}><summary>Türkçe açıklama</summary><p>{x.p}</p></details> : <p className={x.en ? '' : 'lead'}>{x.p}</p>}
+    {u.level !== 'B1' && x.en ? <details className="card" key={x.h}><summary>Türkçe açıklama</summary><p>{x.p}</p></details> : <p className={x.en ? '' : 'lead'}>{x.p}</p>}
     <Examples list={x.ex} />{onDone && <button className="btn" onClick={onDone}>Anladım</button>}</section>;
 }
 
