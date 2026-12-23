@@ -1,0 +1,298 @@
+[
+ {
+  "id": "S1",
+  "set": "T1",
+  "part1": [
+   {
+    "topic": "Home",
+    "qs": [
+     [
+      "Do you live in a house or a flat?",
+      "I live in a flat on the third floor of a quite modern building. I share it with my family."
+     ],
+     [
+      "What do you like most about your home?",
+      "I think it's the balcony. It gets the sun in the morning, so I often have breakfast there."
+     ],
+     [
+      "Is there anything you would like to change?",
+      "Yes, I'd like a bigger kitchen. At the moment, two people can hardly cook at the same time."
+     ]
+    ]
+   },
+   {
+    "topic": "Food",
+    "qs": [
+     [
+      "What kind of food do you usually eat?",
+      "Mostly home-made food, such as soup, vegetables and rice. We only eat meat once or twice a week."
+     ],
+     [
+      "Do you prefer eating at home or in restaurants?",
+      "It depends. During the week I prefer eating at home because it's cheaper, but I enjoy going out at the weekend."
+     ],
+     [
+      "Did you like the same food when you were a child?",
+      "Not really. I used to hate vegetables, whereas now I actually enjoy them."
+     ]
+    ]
+   }
+  ],
+  "cue": {
+   "topic": "Describe a person who has taught you something important.",
+   "points": [
+    "who this person is",
+    "what this person taught you",
+    "how he or she taught you"
+   ],
+   "end": "and explain why it was important to you.",
+   "sample": "I'd like to talk about my grandfather, who taught me how to repair things. He was a carpenter, and he had a small workshop behind his house. When I was about ten, I used to spend every summer there. One day my bike broke, and I asked him for a new one. Instead of buying one, he gave me a box of tools and said, “Let's find out what is wrong.” He didn't do the work for me. He just asked questions and waited, even when I made mistakes. It took us two whole days, but in the end the bike worked again. I still remember how proud I was. It was important to me because I learned more than how to fix a bike. I learned that I shouldn't give up when something looks difficult. Even now, when I have a problem at work, I try to do what he did. I stay calm, and I look at it step by step.",
+   "follow": [
+    "Are you still in contact with this person?",
+    "Sadly not, because he died a few years ago, but we talk about him very often."
+   ]
+  },
+  "part3": [
+   [
+    "What makes a good teacher?",
+    "I think that patience is the most important quality. A good teacher knows the subject, of course, but he or she also gives students time to make mistakes."
+   ],
+   [
+    "Do you think that people learn better alone or in a group?",
+    "It depends on what they are learning. For a language, a group is probably better, because you need somebody to talk to. For something like mathematics, some people may prefer to study alone."
+   ],
+   [
+    "How has technology changed the way people learn?",
+    "It has changed a lot. In the past you had to go to a library, whereas now you can watch a lesson on your phone. The problem is that there is so much information that it can be hard to choose."
+   ],
+   [
+    "Should schools teach practical skills, such as cooking?",
+    "Yes, definitely. Many young people leave school without knowing how to cook a simple meal or manage their money, and these are skills that everybody needs."
+   ],
+   [
+    "Do you think teachers will be replaced by computers one day?",
+    "I doubt it. Computers might do some of the work, such as checking exercises. However, children need somebody who understands how they feel, and I don't think that a machine can do that."
+   ]
+  ]
+ },
+ {
+  "id": "S2",
+  "set": "T2",
+  "part1": [
+   {
+    "topic": "Work or studies",
+    "qs": [
+     [
+      "Do you work, or are you a student?",
+      "I work. I'm employed by a small company that organises holidays."
+     ],
+     [
+      "What do you like about it?",
+      "I meet people from many different countries, so no two days are the same."
+     ],
+     [
+      "Would you like to do something different in the future?",
+      "Possibly. I've always been interested in design, so I might take a course next year."
+     ]
+    ]
+   },
+   {
+    "topic": "Weather",
+    "qs": [
+     [
+      "What is the weather like where you live?",
+      "It's hot and dry in summer, and it rains quite a lot in winter. It hardly ever snows."
+     ],
+     [
+      "What do you usually do on rainy days?",
+      "I tend to stay at home and watch a film, or I cook something that takes a long time."
+     ],
+     [
+      "Which season do you like best?",
+      "I like spring best, since it's warm enough to be outside but it isn't too hot."
+     ]
+    ]
+   }
+  ],
+  "cue": {
+   "topic": "Describe a journey that did not go as you had planned.",
+   "points": [
+    "where you were going",
+    "who you were with",
+    "what went wrong"
+   ],
+   "end": "and explain how you felt about it.",
+   "sample": "I'm going to talk about a trip that I made two years ago with my best friend. We were going to fly to Berlin for a long weekend, and we had been looking forward to it for months. When we got to the airport, everything seemed fine. But then we saw on the board that our flight had been cancelled because of a storm. There were hundreds of people, and nobody could tell us what was going to happen. We waited for about six hours. In the end the airline offered us a flight on the next day, but that meant losing half of our holiday. At first I was really angry. Then my friend said, “We're already on holiday, so let's enjoy it.” We found a small hotel near the sea, and we had one of the best dinners of my life. If the flight hadn't been cancelled, we would never have discovered that place. So although it was stressful, I look back on it with a smile. It taught me that plans are not everything.",
+   "follow": [
+    "Did you get to Berlin in the end?",
+    "Yes, we did. We only had two days there, but we enjoyed every minute."
+   ]
+  },
+  "part3": [
+   [
+    "Why do people like travelling?",
+    "There are many reasons. Some people want to relax, while others are curious about different cultures. I think that travelling also helps us to see our own country in a new way."
+   ],
+   [
+    "Is it better to plan a trip carefully or to be flexible?",
+    "I'd say that a mixture is best. You should book the important things, like a place to stay, but if you plan every hour, you can't enjoy surprises."
+   ],
+   [
+    "How has tourism changed in your country?",
+    "It has grown enormously. When my parents were young, there were only a few hotels in our area. Now there are hundreds, which has created jobs but has also made the coast more crowded."
+   ],
+   [
+    "Do you think that people travel too much nowadays?",
+    "In some ways, yes. Flying is bad for the environment, and people often go abroad just for a weekend. If trains were cheaper, more people would probably use them."
+   ],
+   [
+    "What might travel be like in fifty years?",
+    "It's hard to say, but I imagine that there will be more fast trains and fewer planes. People may also visit some places with virtual reality instead of going there."
+   ]
+  ]
+ },
+ {
+  "id": "SP1",
+  "set": "P",
+  "part1": [
+   {
+    "topic": "Your home town",
+    "qs": [
+     [
+      "Where do you come from?",
+      "I come from a city on the south coast of Turkey. It's famous for its beaches and its old town."
+     ],
+     [
+      "What do you like about your home town?",
+      "The best thing is the weather. You can spend time outside for most of the year."
+     ],
+     [
+      "Has it changed much since you were a child?",
+      "Yes, it has grown a lot. There used to be orange gardens where there are tall buildings now."
+     ]
+    ]
+   },
+   {
+    "topic": "Free time",
+    "qs": [
+     [
+      "What do you do in your free time?",
+      "I usually read or go for a walk by the sea. I've also started to learn the guitar."
+     ],
+     [
+      "Do you prefer to spend your free time alone or with friends?",
+      "I like both, but after a busy week I prefer being alone for a while."
+     ],
+     [
+      "Is there a hobby you would like to start?",
+      "I'd love to learn how to take good photographs, since I travel quite often."
+     ]
+    ]
+   }
+  ],
+  "cue": {
+   "topic": "Describe a place that you like to visit in your free time.",
+   "points": [
+    "where it is",
+    "how often you go there",
+    "what you do there"
+   ],
+   "end": "and explain why you like it.",
+   "sample": "The place I'd like to describe is a small café near the old harbour in my city. It's about twenty minutes from my flat on foot, and I go there almost every Sunday morning. It's not a famous place, and tourists hardly ever find it, because it's hidden behind a bookshop. I usually order a coffee and sit in the garden with a book. Sometimes I meet a friend there, and we talk for hours. The owner is an old lady who knows everybody by name, and she makes the best lemon cake I've ever eaten. There are several reasons why I like it. First of all, it's quiet, which is rare in the city centre. Secondly, nobody hurries you, so you can stay as long as you want. But the main reason is that it reminds me of my grandmother's garden. When I'm there, I forget about work, and I feel completely relaxed.",
+   "follow": [
+    "Would you recommend this place to a visitor?",
+    "Yes, I would, but only to someone who likes peace and quiet."
+   ]
+  },
+  "part3": [
+   [
+    "Why do people need free time?",
+    "I think that everybody needs a break from work. If people never rest, they become stressed, and in the long run they work less well."
+   ],
+   [
+    "Do people have more free time now than in the past?",
+    "In theory, yes, because machines do a lot of the housework. However, many of us answer emails in the evening, so it doesn't always feel that way."
+   ],
+   [
+    "Should cities build more parks?",
+    "Yes, I believe they should. Parks give children a safe place to play, and they also keep the city cooler in summer."
+   ],
+   [
+    "How do young and old people spend their free time differently?",
+    "Young people tend to spend more time online, whereas older people often prefer to meet face to face. Of course, there are many exceptions."
+   ]
+  ]
+ },
+ {
+  "id": "SP2",
+  "set": "P",
+  "part1": [
+   {
+    "topic": "Mobile phones",
+    "qs": [
+     [
+      "How often do you use your phone?",
+      "Too often, to be honest. I check it as soon as I wake up."
+     ],
+     [
+      "What do you use it for most?",
+      "Mostly for messages and music. I also use it to practise English on the bus."
+     ],
+     [
+      "Could you live without it for a week?",
+      "I think I could, but the first two days would be very hard."
+     ]
+    ]
+   },
+   {
+    "topic": "Shopping",
+    "qs": [
+     [
+      "Do you enjoy shopping?",
+      "Not very much. I only enjoy it when I'm looking for a present."
+     ],
+     [
+      "Do you prefer shops or the internet?",
+      "I prefer real shops for clothes because I like to try them on, but I buy books online."
+     ],
+     [
+      "What was the last thing you bought?",
+      "I bought a pair of running shoes last week, as my old ones were worn out."
+     ]
+    ]
+   }
+  ],
+  "cue": {
+   "topic": "Describe something you own that is very useful to you.",
+   "points": [
+    "what it is",
+    "how long you have had it",
+    "what you use it for"
+   ],
+   "end": "and explain why it is so useful.",
+   "sample": "I'm going to tell you about my bicycle. I've had it for about five years. I bought it from a neighbour who was moving abroad, so it was quite cheap. It's blue, it's not very modern, and it makes a strange noise when it rains. But I use it almost every day. I ride it to work, which takes me about fifteen minutes. If I took the bus, it would take twice as long because of the traffic. I also use it to do the shopping, since it has a large basket at the front. At the weekend, I sometimes ride along the coast with my sister. It's useful for several reasons. It saves me money, and I don't have to look for a parking space. It also keeps me fit, so I don't need to go to the gym. If somebody stole it, I would be really sad, not because it's expensive, but because it has become a part of my life.",
+   "follow": [
+    "Do many people cycle in your city?",
+    "More and more people do, especially since the new cycle paths were built."
+   ]
+  },
+  "part3": [
+   [
+    "Do people today own too many things?",
+    "I think so. Many of us have clothes that we have never worn. It might be better to buy fewer things of higher quality."
+   ],
+   [
+    "Why do some people always want the newest model?",
+    "Advertising plays a big part. People are told that their old phone is not good enough, although it still works perfectly."
+   ],
+   [
+    "Is it better to repair things or to replace them?",
+    "Repairing is better for the environment. Unfortunately, it is sometimes more expensive than buying something new, which doesn't make sense."
+   ],
+   [
+    "Will people share more things in the future?",
+    "I hope so. In big cities, sharing cars and bikes is already common, and I expect that it will become normal for tools and other things as well."
+   ]
+  ]
+ }
+]

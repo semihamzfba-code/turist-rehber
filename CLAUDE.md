@@ -29,28 +29,29 @@ Yayın: https://semihamzfba-code.github.io/turist-rehber/ingilizce/
 5. Göndermeden önce `ingilizce/` içinde: `npm test`, `npm run build`, `npm run test:e2e`. Zamanlama hatası aramak için `LAG=200 npm run test:e2e`.
 6. **main'e birleştirmeden önce** kullanıcıya PR'ın içeriğini kısaca Türkçe özetle (ne var, hangi dosyalar, rehbere dokunuldu mu) ve onayını bekle. Onaysız birleştirme yok; faz sonu kuralından (3) önce gelir.
 
-### Durum (22 Aralık 2026)
-**Yapılan – 1. aşama (PR #28), 2. aşama (PR #30) ve yazı kontrolü (PR #31) yayında. 3. aşama hazır, birleştirme onayı bekliyor:**
+### Durum (23 Aralık 2026)
+**Yapılan – 1. aşama (PR #28), 2. aşama (PR #30), yazı kontrolü (PR #31) ve 3. aşama (PR #32) yayında. 4. aşama hazır, birleştirme onayı bekliyor:**
 - Uygulama iskeleti: React + Vite + TypeScript, PWA, çevrimdışı, JSON yedek alma ve geri yükleme.
 - 25 dakikalık ders akışı, geri sayım, duraklatma, "Bitir / 5 dk daha", mola, kaldığı yerden devam, "Bugün vaktim az".
 - 10 temel etkinlik; rol yapma (3 rol × 4 seviye + B1 "Kaza sonrası" = 13 diyalog), günlük, gölgeleme, resim anlatma (21 sahne: 8 A1, 6 A2, 4 B1, 3 B2), hız turu, hata defteri.
 - Aralıklı tekrar, günlük seri, haftalık özet, zayıf konular, deneme grafiği, isteğe bağlı seviye testi (başlanacak günü önerir).
 - A1'den B2'ye programın tamamı: 40 gün, 100 ders, 16 deneme, 4 seviye sonu sınavı, 560 kelime, 2154 yazılmış soru.
+- IELTS: 10 gün (41–50), 25 ders, 140 kelime; 4 bölüm denemesi, 1 tam deneme; Academic / General Training; 230 soru, 12 yazma görevi, 4 konuşma seti.
 
 **Kalan:**
 - Kullanıcı geri bildirimi. Gerçek telefonda henüz denenmeyenler: İngilizce ses, konuşma tanıma, ses kaydı, 25 dk'nın ve günde 12–16 kelimenin uygunluğu.
-- 4. aşama: IELTS (aşağıda).
+- İstenirse yeni IELTS deneme setleri: şu an iki set (T1, T2) ve tek 10 günlük tur var.
 
 ### Aşamalar
 | Aşama | İçerik | Durum |
 |---|---|---|
 | 1 | İskelet, tüm etkinlik türleri, A1'in ilk 6 günü (15 ders, 3 deneme) | Bitti, deneniyor |
 | 2 | A1'in kalanı ve A2 (7–26. günler), denemeleri ve seviye sonu sınavlarıyla | Bitti, deneniyor |
-| 3 | B1 ve B2 (27–40. günler), denemeleriyle | Bitti, birleştirme onayı bekliyor |
-| 4 | IELTS | Bekliyor |
+| 3 | B1 ve B2 (27–40. günler), denemeleriyle | Bitti, deneniyor |
+| 4 | IELTS (41–50. günler) | Bitti, birleştirme onayı bekliyor |
 
 ### Ders programı
-Hazır olan 40 gün (`content/program.json`). Tek günler normal (16 kelime), çift günler sınav günü (12 kelime):
+Hazır olan 50 gün (`content/program.json`). Tek günler normal (16 kelime), çift günler sınav günü (12 kelime):
 
 | Gün | Konu | Pratik / sınav |
 |---|---|---|
@@ -94,6 +95,16 @@ Hazır olan 40 gün (`content/program.json`). Tek günler normal (16 kelime), ç
 | 38 | although, despite, however, therefore – iş | Deneme |
 | 39 | Phrasal verbs – günlük yaşam | Garson B2, evden çalışma resmi |
 | 40 | İleri edilgen, have something done – ev, banka | **B2 sonu sınavı** |
+| 41 | IELTS: Listening 1–2, form ve not doldurma | Dinleme alıştırması |
+| 42 | IELTS: Listening 3–4, aynı fikir, başka kelime | **Listening denemesi** |
+| 43 | IELTS: Reading, hızlı okuma ve başlık | Okuma alıştırması |
+| 44 | IELTS: Reading, True / False / Not Given ve özet | **Reading denemesi** |
+| 45 | IELTS: Writing Görev 1 (grafik ya da mektup) | Görev 1 yazma |
+| 46 | IELTS: Writing Görev 2 (kompozisyon) | **Writing denemesi** |
+| 47 | IELTS: Speaking 1–2 | Konuşma alıştırması |
+| 48 | IELTS: Speaking 3, fikir belirtme | **Speaking denemesi** |
+| 49 | IELTS: cümle çeşitliliği, sık yapılan yanlışlar | Görev 2 yazma |
+| 50 | IELTS: sınav günü, süre ve son kontrol | **Tam deneme** |
 
 Müfredat hedefi:
 - **Ağırlık:** A1 %35, A2 %30, B1 %20, B2 %15 → toplam 40 gün: A1 14, A2 12, B1 8, B2 6.
@@ -162,12 +173,19 @@ Kullanıcı aksini söylerse değiştir.
 - **Yazıdaki kesin hatalar** hata defterine "Kendi cümleni düzelt" sorusu olarak girer; aynı gün yeniden kontrol sayıyı artırmaz. "Kendini kontrol et" maddelerini uygulama işaretler. "Claude'a gönder" isteğe bağlı küçük düğmedir.
 - **Ses kayıtları** saklanmaz.
 - **B1–B2'de dil:** B1'de gramer açıklaması önce İngilizce, altında Türkçe; B2'de Türkçesi "Türkçe açıklama"ya dokununca açılır. İki seviyede de dinleme ve okuma soruları İngilizcedir. Yanlışların nedeni her seviyede Türkçe kalır.
+- **IELTS süresi:** 10 günlük tek tur, her bölüme 2 gün ve son 2 gün genel tekrar. Denemeler 42, 44, 46, 48. günlerde L, R, W, S; 50. gün tam deneme. Süreler: 32, 60, 60, 14 dk; tam denemede bölümler arasında ara verilebilir, uygulama kapanınca kaldığı yerden sürer.
+- **IELTS türü** 41. günde sorulur, Ayarlar'dan değişir. General Training okuma ve mektup ayrıdır.
+- **Listening:** kayıt cihazın sesiyle, denemede bir kez okunur; konuşmacılar ayrı seslidir. Ses yoksa metin açılabilir. Alıştırmada tekrar ve yavaş okuma vardır.
+- **IELTS puanı:** dinleme ve okuma yaklaşık tablodan. Yazma ve konuşmaya uygulama puan vermez; kullanıcı dört ölçütte kendini değerlendirir ya da Claude'un verdiği puanı girer. Her yerde resmî olmadığı yazar.
+- **IELTS yanlışları** kanıt cümlesiyle hata defterine girer; boş bırakılanlardan yalnızca ilk 5'i. %70 altında o bölümün konuları sonraki derse eklenir.
+- **Çözülmemiş IELTS denemesi** Pratik menüsünde görünmez; biten deneme yeniden çözülebilir.
 - **Ek deneme:** Pratik menüsünden açılır, program sırasını değiştirmez.
 
 ### Kod yapısı
-- `content/`: `program.json` (günler), `lessons/` (konular), `roles/`, `pictures.json`, `placement.json`. Yeni gün eklemek için konu JSON'u ve `program.json` satırı yeterlidir; `scripts/check-content.mjs` cevap anahtarlarını denetler.
+- `content/`: `program.json` (günler), `lessons/` (konular), `roles/`, `pictures.json`, `placement.json`, `ielts/` (`parts.json` dinleme ve okuma, `writing.json`, `speaking.json`; `set`: T1, T2 deneme, P alıştırma). Yeni gün eklemek için konu JSON'u ve `program.json` satırı yeterlidir; `scripts/check-content.mjs` cevap anahtarlarını denetler.
 - `src/lib/`: cevap kontrolü, tekrar, plan, sınav (arayüzden bağımsız, testli). `src/ui/`: ekranlar.
 - Konu JSON'unda `texts`: birkaç soruda geçen okuma metni; soruda `"text": "@a"` ile çağrılır. Programda `levelExam: true`: seviye sonu sınavı günü.
+- `src/lib/ielts.ts`: IELTS puanı, süre, sonuç (testi `tests/ielts.test.ts`). `src/ui/Ielts.tsx` ekranları, `Chart.tsx` Görev 1 grafikleri.
 - `src/lib/writing/`: yazı kontrolü. Ekranlar yalnızca `index.ts`teki `checkWriting`i bilir; yapay zekâ eklemek için `WritingChecker` arayüzünü uygulayıp `setChecker` ile takmak yeterli (hata verirse kurallı kontrole döner). `lexicon.ts` kelime türleri, `spell.ts` yazım, `rules.ts` kesin hatalar, `rules-b.ts` B1–B2 yapılarının kesin hataları, `parse.ts` cümle yapısı, `tasks.ts` maddelerin kural dili (`pictures.json` → `checks`), `words.ts` SCOWL kelime listesi.
 - `tests/data/`: yazı kontrolünün sınama cümleleri (`dogru`, `zor`, `yanlis`, `kacan`). Kural eklerken yeni cümleyi buraya da ekle.
-- `scripts/e2e.mjs`: tarayıcı testi (`program`, `pratik`, `seviye`, `ileri` parçaları). `scripts/sw.template.js`: çevrimdışı çalışma.
+- `scripts/e2e.mjs`: tarayıcı testi (`program`, `pratik`, `seviye`, `ileri`, `ielts`, `tam` parçaları). `scripts/sw.template.js`: çevrimdışı çalışma.

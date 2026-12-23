@@ -51,7 +51,7 @@ export function makeLevelExam(c: Content, s: State, level: string, extra: boolea
 }
 
 export function makeExam(c: Content, s: State, extra: boolean, rng: Rng = Math.random): ExamSession {
-  const seen = seenUnits(c, s);
+  const seen = seenUnits(c, s).filter((u) => u.level !== 'IELTS');
   const recent = seen.slice(-2), old = seen.slice(0, -2);
   const { count, sec } = examSize(recent.at(-1)!.level);
   const per = count / SECTIONS.length;

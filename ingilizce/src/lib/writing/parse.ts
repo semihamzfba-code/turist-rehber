@@ -22,7 +22,7 @@ city town family water wine beer vegetable fruit science history english math ma
 credit ticket plane flight airport passport job work weekend monday friday saturday sunday morning evening night day world email pocket hand head tooth sun weather news language uniform onion potato rice milk ice cheese ham egg dog cat horse customer safety power sales project department ear nut house owner blood travel insurance customer lift report washing alarm dentist family side toilet business company phone exam test video film cinema theatre art
 credit identity id sore cash card fire tram metro ferry boat camp picnic mobile front back side sports battery`);
 const FRONT = set('yes no hello hi okay ok well please sorry thanks then and but so also first now oh hey however therefore moreover furthermore otherwise nevertheless unfortunately luckily actually');
-const COLLECTIVE = set('family team police class staff group fish sheep');
+const COLLECTIVE = set('family team police class staff group fish sheep species');
 const ORDINAL = set('first second third last other same');
 const WHICH: Record<string, Tag[]> = { this: ['N', 'U'], that: ['N', 'U'], these: ['NS'], those: ['NS'], every: ['N'], each: ['N'], another: ['N'], a: ['N'], an: ['N'], many: ['NS'], few: ['NS'], several: ['NS'], both: ['NS'], much: ['U'], little: ['U'], neither: ['N'], either: ['N'], some: ['NS', 'U'], any: ['NS', 'U', 'N'], enough: ['NS', 'U'], more: ['NS', 'U'], most: ['NS', 'U'], all: ['NS', 'U'] };
 

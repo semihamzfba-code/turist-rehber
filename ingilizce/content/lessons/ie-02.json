@@ -1,0 +1,72 @@
+{"id":"ie-02","level":"IELTS","title":"Listening 3–4: aynı fikir, başka kelime","topic":"IELTS · Araştırma","goal":"Kayıttaki kelimeyle sorudaki kelimenin farklı olabileceğini görmek; çeldiricileri elemek.","split":12,
+"texts":{"a": "Good notes are not a copy of the lecture. Research suggests that students who write down every word understand less than those who select the main points. One reason is simple: it is impossible to listen carefully and write quickly at the same time. A useful technique is to divide the page into two columns. Write key ideas on the right during the lecture. Later, add questions on the left and try to answer them without looking. (column: sütun, technique: yöntem)"},
+"words":[
+["evidence", "kanıt", "E-vı-dıns", "There is no evidence for this idea.", "Bu fikir için kanıt yok."],
+["researcher", "araştırmacı", "ri-SÖR-çır", "The researcher asked fifty people.", "Araştırmacı elli kişiye sordu."],
+["survey", "anket", "SÖR-vey", "We did a survey at the station.", "İstasyonda bir anket yaptık."],
+["data", "veri", "DEY-tı", "The data was collected last year.", "Veriler geçen yıl toplandı."],
+["assignment", "ödev, görev", "ı-SAYN-mınt", "I have to finish my assignment tonight.", "Ödevimi bu gece bitirmem gerek."],
+["source", "kaynak", "SORS", "What is the source of this number?", "Bu sayının kaynağı ne?"],
+["method", "yöntem", "ME-tıd", "This method is slow but safe.", "Bu yöntem yavaş ama güvenli."],
+["outcome", "sonuç", "AUT-kam", "Nobody expected this outcome.", "Bu sonucu kimse beklemiyordu."],
+["reliable", "güvenilir", "ri-LAY-ı-bıl", "We need reliable information.", "Güvenilir bilgiye ihtiyacımız var."],
+["concentrate", "odaklanmak, dikkatini vermek", "KON-sın-treyt", "I can't concentrate in a noisy room.", "Gürültülü bir odada odaklanamıyorum."],
+["summary", "özet", "SA-mı-ri", "Write a short summary of the text.", "Metnin kısa bir özetini yaz."],
+["distinguish", "ayırt etmek", "dis-TİN-guiş", "It is hard to distinguish the two voices.", "İki sesi ayırt etmek zor."]],
+"grammar":{"blocks":[
+{"h": "Paraphrase: başka kelimeyle söyleme", "p": "Soruda geçen kelime kayıtta çoğunlukla aynen geçmez. Anlamı aynı, kelimesi farklı olanı ara: cheap → it doesn't cost much; children → kids, young people.", "ex": [["It was hard to understand.", "Anlaması zordu."], ["I had trouble following it.", "Takip etmekte zorlandım. (aynı anlam)"]], "en": "The question and the recording often use different words for the same idea. This is called paraphrasing. Listen for the meaning, not for the exact word."},
+{"h": "Çoktan seçmeli sorular ve çeldiriciler", "p": "Kayıtta genellikle üç seçeneğin üçünden de söz edilir. Aynı kelimeyi duymak yetmez; konuşanın onu reddedip reddetmediğine dikkat et: “I thought about…, but…”.", "ex": [["I thought about a car, but I bought a bike.", "Araba düşündüm ama bisiklet aldım."], ["We could meet at six, or rather at seven.", "Altıda, daha doğrusu yedide buluşabiliriz."]], "en": "In multiple choice questions, you usually hear words from all the options. Two of them are traps. Listen for “but”, “however” and “instead”, because the real answer often follows."},
+{"h": "Ders dinlerken yol işaretleri", "p": "Part 4'te tek kişi konuşur, ara verilmez. Konu değişimini şu sözler gösterir: First of all…, Now let's turn to…, The main reason is…, To sum up…", "ex": [["Now let's turn to the second method.", "Şimdi ikinci yönteme geçelim."], ["The main reason is money.", "Asıl neden para."]], "en": "In Part 4 one person gives a lecture without a break. Signal words such as “first of all”, “now let's turn to” and “finally” show you where the speaker is."}],
+"compare":{"h": "Türkçeyle karşılaştır", "p": "Türkçede önemli bilgi çoğunlukla sonda gelir ve yüklemle biter; İngilizcede vurgu, cümlenin neresinde olursa olsun sesle verilir. Vurgulu kelimeyi yakala: I wanted the BLUE one.", "ex": [["I wanted the blue one, not the green one.", "Mavisini istemiştim, yeşilini değil."], ["He didn't fail; he passed.", "Kalmadı; geçti."]], "en": "In English, speakers make the important word louder and longer. Follow the stress, and you will find the answer."},
+"summary":["Kelimeyi değil anlamı ara (paraphrase)", "but, however, instead sonrasına dikkat: cevap çoğunlukla orada", "First, now let's turn to, finally = yol işaretleri"]},
+"gram":[
+{"t": "choose", "q": "“The exam was easier than I expected.” Aynı anlam hangisi?", "o": ["I thought it would be easier.", "I thought it would be harder.", "I didn't expect an exam."], "a": 1, "w": "Beklediğimden kolaydı = daha zor sanmıştım."},
+{"t": "choose", "q": "“Hardly anyone came.” ne demek?", "o": ["Everybody came.", "Many people came.", "Almost nobody came."], "a": 2, "w": "hardly anyone = neredeyse hiç kimse."},
+{"t": "choose", "q": "I was going to take the train, ___ in the end I drove.", "o": ["but", "because", "so"], "a": 0, "tr": "Trene binecektim ama sonunda arabayla gittim.", "w": "but: ilk plan değişti."},
+{"t": "choose", "q": "“Now let's turn to the results.” Konuşan ne yapıyor?", "o": ["Giving an example", "Starting a new topic", "Ending the lecture"], "a": 1, "w": "turn to = -e geçmek."},
+{"t": "fill", "q": "The information is not ___. The website is ten years old. (güvenilir)", "a": ["reliable"], "tr": "Bilgi güvenilir değil. Site on yıllık.", "w": "reliable = güvenilir."},
+{"t": "fill", "q": "We did a ___ and asked two hundred students. (anket)", "a": ["survey"], "tr": "Bir anket yaptık ve iki yüz öğrenciye sorduk.", "w": "survey = anket."},
+{"t": "fill", "q": "Please write the ___ of your information. (kaynak)", "a": ["source"], "tr": "Lütfen bilginin kaynağını yazın.", "w": "source = kaynak."},
+{"t": "error", "q": "There is a lot of evidences for this.", "wrong": "evidences", "fix": ["evidence"], "tr": "Bunun için çok kanıt var.", "w": "evidence sayılamaz; çoğul olmaz."},
+{"t": "error", "q": "The researchers was surprised by the outcome.", "wrong": "was", "fix": ["were"], "tr": "Araştırmacılar sonuca şaşırdı.", "w": "Çoğul özne: were."},
+{"t": "order", "q": "Gürültülü bir odada odaklanamıyorum.", "a": ["I can't concentrate in a noisy room."], "w": "can't + fiil."}],
+"skill":[
+{"t": "listen", "say": "At first I wanted to write about music, and my friend suggested sport. In the end I chose food, because I found much better sources.", "q": "What is the assignment about?", "o": ["Music", "Sport", "Food"], "a": 2, "w": "“In the end I chose food”."},
+{"t": "listen", "say": "The first survey had only twenty participants, so we couldn't trust the results. The second one was much larger.", "q": "What was wrong with the first survey?", "o": ["It was too small", "It was too long", "It was too expensive"], "a": 0, "w": "“only twenty participants”."},
+{"t": "listen", "say": "I'd say the lecture was useful rather than exciting. I nearly fell asleep, but I did learn a lot.", "q": "What did the speaker think of the lecture?", "o": ["It was exciting", "It was helpful but dull", "It was a waste of time"], "a": 1, "w": "“useful rather than exciting”."},
+{"t": "dict", "a": ["The outcome was not what the researcher expected."], "tr": "Sonuç araştırmacının beklediği gibi değildi."},
+{"t": "read", "text": "@a", "q": "What is said about students who write down every word?", "o": ["They get better marks", "They write more slowly", "They understand less"], "a": 2, "w": "“understand less than those who select the main points”."},
+{"t": "read", "text": "@a", "q": "What should students do after the lecture?", "o": ["Test themselves with questions", "Copy the notes again", "Throw the notes away"], "a": 0, "w": "“add questions on the left and try to answer them”."},
+{"t": "dialog", "lines": [["Hoca", "How did you collect your data?"], ["Sen", "___"]], "o": ["It was last summer's assignment.", "We did a survey in two schools.", "Yes, I collect stamps."], "a": 1, "w": "Yöntem soruluyor."},
+{"t": "tr", "q": "Bu kaynak güvenilir mi?", "a": ["Is this source reliable?"], "w": "reliable = güvenilir."}],
+"mini":[
+{"t": "choose", "q": "“Sonuç” hangisi?", "o": ["method", "source", "outcome"], "a": 2, "w": "outcome = sonuç."},
+{"t": "choose", "q": "“I'm afraid the hall is fully booked.” Aynı anlam hangisi?", "o": ["There are no places left.", "The hall is full of books.", "You can still book the hall."], "a": 0, "w": "fully booked = yer kalmamış."},
+{"t": "choose", "q": "We changed our ___ because the first one took too much time.", "o": ["evidence", "method", "data"], "a": 1, "tr": "Yöntemimizi değiştirdik çünkü ilki çok zaman alıyordu.", "w": "method = yöntem."},
+{"t": "fill", "q": "It is difficult to ___ between facts and opinions. (ayırt etmek)", "a": ["distinguish"], "tr": "Gerçeklerle görüşleri ayırt etmek zor.", "w": "distinguish between = ayırt etmek."},
+{"t": "fill", "q": "I have to give in my ___ on Friday. (ödev)", "a": ["assignment"], "tr": "Ödevimi cuma günü teslim etmem gerek.", "w": "assignment = ödev."},
+{"t": "error", "q": "She is very good in distinguishing voices.", "wrong": "in", "fix": ["at"], "tr": "Sesleri ayırt etmekte çok iyi.", "w": "good at + -ing."},
+{"t": "tr", "q": "Verileri nasıl topladınız?", "a": ["How did you collect the data?", "How did you collect your data?"], "w": "did + yalın fiil."},
+{"t": "listen", "say": "The library is open all night. Actually, that's only true in the exam period; normally it closes at ten.", "q": "When does the library normally close?", "o": ["At midnight", "It never closes", "At ten"], "a": 2, "w": "“normally it closes at ten”."},
+{"t": "listen", "say": "I used to study in the library, but now I prefer the café. The noise helps me to concentrate.", "q": "Why does the speaker study in the café?", "o": ["The noise helps", "It is quieter", "The coffee is good"], "a": 0, "w": "“The noise helps me to concentrate.”"},
+{"t": "dict", "a": ["This method is more reliable."], "tr": "Bu yöntem daha güvenilir."}],
+"own":[
+{"prompt": "Bir araştırma fikri yaz: neyi, nasıl öğrenmek istersin?", "hint": "I would like to find out … I could do a survey …", "must": "\\b(survey|data|method|evidence)\\b", "mustNote": "survey, data, method ya da evidence kullan.", "samples": ["I would like to find out how people travel to work. I could do a survey at the station.", "We need more data because the first survey was too small."]},
+{"prompt": "Aynı fikri iki farklı cümleyle anlat.", "hint": "The film was boring. In other words, …", "must": "\\bin other words\\b", "mustNote": "In other words kullan.", "samples": ["The film was boring. In other words, I nearly fell asleep.", "The flat is cheap. In other words, it does not cost much."]}],
+"exam":{
+"gramer":[
+],
+"dinleme":[
+],
+"okuma":[
+],
+"yazma":[
+]},
+"journal":{"topic": "Nasıl öğreniyorum?", "starters": ["I can concentrate best when …", "A method that works for me is …", "It is hard for me to …"], "samples": ["I can concentrate best when it is quiet.", "A method that works for me is reading aloud.", "It is hard for me to understand fast speakers."]},
+"shadow":[
+["First of all, let's look at the method.", "Önce yönteme bakalım."],
+["Now let's turn to the results.", "Şimdi sonuçlara geçelim."],
+["In other words, it didn't work.", "Başka bir deyişle, işe yaramadı."],
+["I was going to drive, but I took the train instead.", "Arabayla gidecektim ama onun yerine trene bindim."],
+["There is no evidence for this idea.", "Bu fikir için kanıt yok."],
+["To sum up, we need more data.", "Özetle, daha çok veriye ihtiyacımız var."]]}

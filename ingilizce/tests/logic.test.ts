@@ -2,8 +2,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { check, matchOption, normalize } from '../src/lib/check.ts';
 import { addWord, dueWords, emptyState, INTERVALS, parseBackup, recordAnswer, streak, week, wordAllowance } from '../src/lib/progress.ts';
-import { advance, answerInSession, finishLesson, isExamSlot, programDone, skipToMini, startLesson, startShort } from '../src/lib/plan.ts';
+import { advance, answerInSession, finishLesson, isExamSlot, nextSlot, programDone, skipToMini, startLesson, startShort } from '../src/lib/plan.ts';
 import { doneLevels, finishExam, makeDayExam, makeExam, makeLevelExam, SECTIONS } from '../src/lib/exam.ts';
+import { endSection, finishIelts, startIelts } from '../src/lib/ielts.ts';
 import { addDays, weekStart } from '../src/lib/util.ts';
 import type { Question, State } from '../src/lib/types.ts';
 // @ts-ignore düz JS yardımcı
@@ -90,14 +91,23 @@ function doLesson(s: State, date: string, ok: () => boolean) {
   return ses;
 }
 
-test('40 günlük program: 100 ders, 16 deneme, 4 seviye sonu sınavı; sınavlar tekrarsız ve oranlı', () => {
+test('50 günlük program: 125 ders, 16 deneme, 4 seviye sonu sınavı, 5 IELTS denemesi; sınavlar tekrarsız ve oranlı', () => {
   const s = emptyState();
-  let lessons = 0, exams = 0, levels = 0, date = D;
+  let lessons = 0, exams = 0, levels = 0, ielts = 0, date = D;
   const used = new Set<string>();
   while (!programDone(c, s)) {
     if (isExamSlot(c, s)) {
       const errs = new Set(Object.keys(s.errors));
-      const day = s.day;
+      const day = s.day, plan = c.program[day].ielts;
+      if (plan) {
+        const run = startIelts(s, plan.set, plan.secs, false);
+        while (!endSection(run)) assert.equal(run.wait, true);
+        const r = finishIelts(c, s, date);
+        assert.equal(r.no, ++ielts); assert.equal(s.ielts!.run, undefined);
+        nextSlot(c, s);
+        if (s.slot === 0) date = addDays(date, 1);
+        continue;
+      }
       const e = makeDayExam(c, s, rng);
       const B = c.units[c.program[day].unit].level.startsWith('B');
       if (e.level) {
@@ -130,7 +140,8 @@ test('40 günlük program: 100 ders, 16 deneme, 4 seviye sonu sınavı; sınavla
     } else { doLesson(s, date, () => rng() > 0.2); lessons++; }
     if (s.slot === 0) date = addDays(date, 1);
   }
-  assert.deepEqual([lessons, exams, levels], [100, 16, 4]);
+  assert.deepEqual([lessons, exams, levels, ielts], [125, 16, 4, 5]);
+  assert.deepEqual(s.ielts!.results.map((r) => r.secs.join('')), ['L', 'R', 'W', 'S', 'LRWS']);
   assert.deepEqual(doneLevels(c, s), ['A1', 'A2', 'B1', 'B2']);
   const learned = Object.keys(s.words).length;
   assert.equal(learned + s.waiting.length, Object.values(c.units).reduce((n, u) => n + u.words.length, 0));

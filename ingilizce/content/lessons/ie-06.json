@@ -1,0 +1,72 @@
+{"id":"ie-06","level":"IELTS","title":"Writing Task 2: görüş yazısı","topic":"IELTS · Toplum","goal":"40 dakikada en az 250 kelimelik, dört paragraflı bir görüş yazısı kurmak.","split":12,
+"texts":{"a": "Some people argue that museums should be free for everyone. I largely agree with this view. The main argument in favour of free museums is equality. If a family has to pay forty pounds for one afternoon, it will probably choose something else. As a result, children from poorer homes may never see the history of their own country. On the other hand, museums need money to preserve their collections. One solution would be to ask tourists to pay, while local people could enter free of charge. (equality: eşitlik)"},
+"words":[
+["society", "toplum", "sı-SAY-ı-ti", "Society has changed a lot.", "Toplum çok değişti."],
+["government", "hükûmet, devlet", "GA-vırn-mınt", "The government should invest in schools.", "Devlet okullara yatırım yapmalı."],
+["argue", "savunmak; tartışmak", "AR-gyuu", "Some people argue that cars are essential.", "Bazıları arabaların çok gerekli olduğunu savunuyor."],
+["opinion", "görüş", "ı-PİN-yın", "In my opinion, this is wrong.", "Bence bu yanlış."],
+["consequence", "sonuç (bir şeyin yol açtığı)", "KON-sı-kuıns", "Every decision has a consequence.", "Her kararın bir sonucu vardır."],
+["solution", "çözüm", "sı-LUU-şın", "There is no simple solution.", "Basit bir çözüm yok."],
+["advantage", "avantaj, üstünlük", "ıd-VAAN-tic", "The main advantage is the price.", "Asıl avantajı fiyatı."],
+["disagree", "katılmamak", "dis-ı-GRİİ", "I disagree with this opinion.", "Bu görüşe katılmıyorum."],
+["furthermore", "ayrıca, dahası", "för-dhır-MOR", "It is cheap. Furthermore, it is safe.", "Ucuz. Ayrıca güvenli."],
+["encourage", "teşvik etmek", "in-KA-ric", "Parents should encourage their children.", "Anne babalar çocuklarını teşvik etmeli."],
+["crime", "suç", "KRAYM", "Crime is a problem in big cities.", "Suç, büyük şehirlerde bir sorun."],
+["poverty", "yoksulluk", "PO-vır-ti", "Poverty affects millions of children.", "Yoksulluk milyonlarca çocuğu etkiliyor."]],
+"grammar":{"blocks":[
+{"h": "Dört paragraflık yapı", "p": "1) Giriş: konu + görüşün. 2) Birinci ana fikir. 3) İkinci ana fikir ya da karşı görüş. 4) Sonuç: görüşünü tekrar söyle, yeni fikir ekleme. En az 250 kelime. Görev 2, Görev 1'in iki katı değerindedir.", "ex": [["This essay will discuss both sides.", "Bu yazı iki yanı da ele alacak."], ["In conclusion, I believe that …", "Sonuç olarak inanıyorum ki …"]], "en": "Write an introduction, two body paragraphs and a conclusion. Give a clear answer to the question in the introduction, and keep the same opinion to the end."},
+{"h": "Gelişme paragrafı", "p": "İlk cümle ana fikri söyler. Sonra açıkla (This means that …), örnek ver (For example, …) ve sonuca bağla (As a result, …). Bir paragrafta tek ana fikir olsun.", "ex": [["The main advantage is time. This means that …", "Asıl avantaj zaman. Bu demektir ki …"], ["For example, many parents …", "Örneğin birçok anne baba …"]], "en": "Start each body paragraph with its main idea. Then explain it, give an example and show the result. Keep one main idea in each paragraph."},
+{"h": "Görüş bildirme ve yumuşatma", "p": "Kesin konuşmak yerine yumuşat: may, might, tend to, in many cases. Resmî yazıda don't yerine do not yaz.", "ex": [["Children tend to copy their parents.", "Çocuklar anne babalarını örnek alma eğilimindedir."], ["This may cause problems.", "Bu sorunlara yol açabilir."]], "en": "Good writers are careful. Instead of “always” or “everybody”, use “may”, “tend to” or “in many cases”. Do not use short forms such as “don't” in an essay."}],
+"compare":{"h": "Türkçeyle karşılaştır", "p": "“Bence” = In my opinion ya da I think that; ikisi birlikte kullanılmaz. Genel konuşurken çoğul isme the gelmez: Children need sleep. “Toplum” genel anlamda society'dir, the society değil.", "ex": [["In my opinion, children need sleep.", "Bence çocukların uykuya ihtiyacı var."], ["Society has changed.", "Toplum değişti."]], "en": "Do not write “In my opinion, I think”. Choose one of them. When you talk about people or things in general, do not use “the”: “Children need sleep.”"},
+"summary":["Giriş (görüş) → 2 gelişme → sonuç", "Paragraf: ana fikir + açıklama + örnek + sonuç", "may, tend to ile yumuşat; don't yerine do not"]},
+"gram":[
+{"t": "choose", "q": "Which sentence belongs in a conclusion?", "o": ["For example, my school has two libraries.", "In conclusion, I believe that the benefits are greater.", "Firstly, buses are cheap."], "a": 1, "w": "Sonuç, görüşü tekrar söyler."},
+{"t": "choose", "q": "___ my opinion, cities need more parks.", "o": ["At", "For", "In"], "a": 2, "tr": "Bence şehirlerin daha çok parka ihtiyacı var.", "w": "In my opinion."},
+{"t": "choose", "q": "Which sentence is the most careful?", "o": ["Phones may affect our sleep.", "Phones always destroy our sleep.", "Everybody sleeps badly because of phones."], "a": 0, "w": "may ile yumuşatılmış."},
+{"t": "choose", "q": "Unemployment often leads ___ poverty. (unemployment: işsizlik)", "o": ["at", "to", "for"], "a": 1, "tr": "İşsizlik çoğu zaman yoksulluğa yol açar.", "w": "lead to = yol açmak."},
+{"t": "fill", "q": "Some people ___ that zoos should be closed. (savunmak)", "a": ["argue"], "tr": "Bazıları hayvanat bahçelerinin kapatılması gerektiğini savunuyor.", "w": "argue that = savunmak."},
+{"t": "fill", "q": "One ___ of living in a city is the choice of jobs. (avantaj)", "a": ["advantage", "benefit"], "tr": "Şehirde yaşamanın bir avantajı iş seçeneği.", "w": "advantage of + -ing."},
+{"t": "fill", "q": "Teachers should ___ children to read. (teşvik etmek)", "a": ["encourage"], "tr": "Öğretmenler çocukları okumaya teşvik etmeli.", "w": "encourage someone to."},
+{"t": "error", "q": "Poverty is one of the main cause of crime.", "wrong": "cause", "fix": ["causes"], "tr": "Yoksulluk suçun başlıca nedenlerinden biri.", "w": "one of the + çoğul isim."},
+{"t": "error", "q": "The government should building more hospitals.", "wrong": "building", "fix": ["build"], "tr": "Devlet daha çok hastane yapmalı.", "w": "should + yalın fiil."},
+{"t": "order", "q": "Basit bir çözüm yok.", "a": ["There is no simple solution."], "w": "There is no + isim."}],
+"skill":[
+{"t": "read", "text": "@a", "q": "What is the writer's opinion?", "o": ["Museums should be closed", "Tourists should not visit museums", "Museums should mostly be free"], "a": 2, "w": "“I largely agree with this view.”"},
+{"t": "read", "text": "@a", "q": "What example does the writer use?", "o": ["A family that has to pay", "A school in a poor area", "A famous painting"], "a": 0, "w": "“If a family has to pay forty pounds …”"},
+{"t": "read", "text": "@a", "q": "What solution does the writer suggest?", "o": ["Nobody pays", "Only visitors from outside pay", "Children pay less"], "a": 1, "w": "“ask tourists to pay, while local people could enter free”."},
+{"t": "listen", "say": "Personally, I don't think that longer prison sentences reduce crime. Education is a far better solution.", "q": "What does the speaker believe in?", "o": ["Longer sentences", "More police", "Education"], "a": 2, "w": "“Education is a far better solution.”"},
+{"t": "dict", "a": ["Poverty is a serious problem in our society."], "tr": "Yoksulluk toplumumuzda ciddi bir sorun."},
+{"t": "dialog", "lines": [["Arkadaş", "Do you think that homework is useful?"], ["Sen", "___"]], "o": ["It depends. In my opinion, a little is enough.", "Yes, I am agree with.", "My homework is in my bag."], "a": 0, "w": "Görüş soruluyor: In my opinion …"},
+{"t": "order", "q": "Bu görüşe kesinlikle katılmıyorum.", "a": ["I definitely disagree with this opinion.", "I disagree with this opinion definitely."], "w": "disagree with."},
+{"t": "tr", "q": "Devlet okullara daha çok para harcamalı.", "a": ["The government should spend more money on schools.", "The government should spend more on schools."], "w": "spend money on."}],
+"mini":[
+{"t": "choose", "q": "“Ayrıca, dahası” hangisi?", "o": ["however", "furthermore", "consequence"], "a": 1, "w": "furthermore = ayrıca."},
+{"t": "choose", "q": "Task 2 için en az kaç kelime gerekir?", "o": ["150", "100", "250"], "a": 2, "w": "Task 1: 150, Task 2: 250."},
+{"t": "choose", "q": "Which one is better in an essay?", "o": ["It does not work.", "It doesn't work, right?", "It ain't working."], "a": 0, "w": "Resmî yazıda kısaltma yok."},
+{"t": "fill", "q": "Every action has a ___. (sonuç)", "a": ["consequence"], "tr": "Her eylemin bir sonucu vardır.", "w": "consequence = sonuç."},
+{"t": "fill", "q": "___ has changed since my grandparents were young. (toplum)", "a": ["society"], "tr": "Büyükannemlerin gençliğinden beri toplum değişti.", "w": "Genel anlamda society; the gelmez."},
+{"t": "error", "q": "In my opinion, the children needs more free time.", "wrong": "needs", "fix": ["need"], "tr": "Bence çocukların daha çok boş zamana ihtiyacı var.", "w": "Çoğul özne: need."},
+{"t": "tr", "q": "Bence asıl avantajı fiyatı.", "a": ["In my opinion, the main advantage is the price.", "In my opinion, the main advantage is its price.", "I think the main advantage is the price.", "I think that the main advantage is the price.", "I think the main advantage is its price."], "w": "In my opinion ya da I think; ikisi birlikte olmaz."},
+{"t": "listen", "say": "Many people argue that technology makes us lonely. I see it differently. I talk to my family abroad every day because of it.", "q": "What does the speaker think?", "o": ["Technology makes us lonely", "Technology can bring people together", "Families should live together"], "a": 1, "w": "“I see it differently.”"},
+{"t": "read", "text": "@a", "q": "Why does the writer mention poorer homes?", "o": ["To compare two countries", "To show that museums are dull", "To explain why free entry matters"], "a": 2, "w": "Eşitlik savının açıklaması."},
+{"t": "dict", "a": ["I disagree with this opinion."], "tr": "Bu görüşe katılmıyorum."}],
+"own":[
+{"prompt": "Şu konuda görüşünü yaz: Should school lunches be free?", "hint": "In my opinion, … because …", "must": "\\b(opinion|think|believe)\\b", "mustNote": "In my opinion ya da I think kullan.", "samples": ["In my opinion, school lunches should be free because every child needs good food.", "I believe that school lunches should be free."]},
+{"prompt": "Bir fikri açıkla ve örnek ver.", "hint": "One advantage is … For example, …", "must": "\\bfor example\\b", "mustNote": "For example kullan.", "samples": ["One advantage of cycling is that it is cheap. For example, I save fifty pounds a month.", "Big cities offer more choice. For example, there are many theatres."]}],
+"exam":{
+"gramer":[
+],
+"dinleme":[
+],
+"okuma":[
+],
+"yazma":[
+]},
+"journal":{"topic": "Bir konuda görüşüm", "starters": ["In my opinion, …", "One advantage is that …", "However, some people …"], "samples": ["In my opinion, children should read more.", "One advantage is that they learn new words.", "However, some people prefer films."]},
+"shadow":[
+["In my opinion, there is no simple solution.", "Bence basit bir çözüm yok."],
+["Some people argue that cars should be banned.", "Bazıları arabaların yasaklanması gerektiğini savunuyor."],
+["Furthermore, it saves time.", "Ayrıca zaman kazandırır."],
+["This may have serious consequences.", "Bunun ciddi sonuçları olabilir."],
+["I agree to some extent.", "Bir dereceye kadar katılıyorum."],
+["In conclusion, the advantages are greater.", "Sonuç olarak avantajları daha büyük."]]}

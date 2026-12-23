@@ -10,7 +10,7 @@ interface Subj { i: number; e: number; n: Num; pron: string; sure: boolean; head
 
 const set = (s: string) => new Set(s.split(' '));
 const CLAUSE = set('and but so because when while if although though that or before after until then since');
-const COLLECTIVE = set('family team police class staff group fish sheep lot number couple pair half rest');
+const COLLECTIVE = set('family team police class staff group fish sheep species lot number couple pair half rest');
 const MEASURE = set('years year hours hour minutes minute days day weeks week months month kilos kilo euros euro pounds pound dollars dollar lira liras miles metres meters kilometres');
 const JOB = PERSON;
 const POSSESSIVE: Record<string, string> = { i: 'my', he: 'his', she: 'her', we: 'our', they: 'their', you: 'your' };
@@ -21,7 +21,7 @@ const PRONS = set('i you he she we they not');
 const TO_VERB = set('want need hope decide plan promise');
 const SAME_PAST = set('put cut read let hit cost set shut hurt');
 const UNCOUNT_A = set('advice information homework furniture luggage baggage money bread weather news music traffic butter rice cheese milk housework equipment');
-const NO_THE = set('school work bed home church university college hospital prison town class market sea');
+const NO_THE = set('school work bed home church university college hospital prison town class market sea order');
 const TIME_LAST = set('week month year night summer winter spring autumn weekend monday tuesday wednesday thursday friday saturday sunday');
 const PLACE_PR = set('in on under at near behind');
 
@@ -176,7 +176,7 @@ export function findErrors(s: Sent): { hits: Hit[]; doubts: Doubt[] } {
       if (['this', 'that'].includes(u.pron) && next === 'are' && countOf(k + 1) === 'p') { put('be-uyum', at, k, [[u.pron === 'this' ? 'these' : 'those', 'are']], `Çoğul bir şeyi gösterirken “${u.pron === 'this' ? 'these' : 'those'} are” kullanılır.`); return; }
       if (u.n !== 'x' && u.sure && next !== want && !wish) { put('be-uyum', at, k, [[...lead, want]], past ? `${who} ile “${want}” kullanılır.` : `${who} ile “${want}” kullanılır (I am, he/she/it is, we/you/they are).`); return; }
       let v = k + 1;
-      const neg = t(v) === 'not'; if (neg) v++;
+      const neg = t(v) === 'not'; if (neg) { if (stop(v)) return; v++; }
       while (MID_ADV.has(t(v))) v++;
       const human = ['i', 'he', 'she', 'we', 'they', 'you'].includes(u.pron) || (!u.pron && u.sure && (PERSON.has(u.head) || PERSON.has(SING.get(u.head) ?? '') || NAMES.has(u.head) || ['ve', 'family'].includes(u.head)));
       if (['i', 'he', 'she', 'we', 'they'].includes(u.pron) && PLACES.has(t(v)) && is(v, 'NAME') && stop(v)) { put('edat', at, v, [[...lead, ...tk.slice(k, v).map((x) => x.t), 'from', same(v)], [...lead, ...tk.slice(k, v).map((x) => x.t), 'in', same(v)]], 'Yer adından önce “from” (-li, -den) ya da “in” (-de) gerekir.'); return; }
@@ -216,6 +216,7 @@ export function findErrors(s: Sent): { hits: Hit[]; doubts: Doubt[] } {
     const missing = (end: number) => put('be-eksik', at, end, [[...lead, b, ...raw(k, end)], [...lead, pb, ...raw(k, end)]], `Türkçedeki “-im, -dir” ekleri için İngilizcede am/is/are yazılır: ${who} + ${b}.`);
 
     // -ing önünde be yok
+    if (t(k) === 'speaking' && !u.pron && stop(k)) return; // telefonda: Paul speaking.
     if (only(k, 'VG', 'U', 'N', 'A') && u.n !== 'x' && (u.pron || (u.sure && !otherVerb(u.i, k)))) { missing(k); return; }
     // am/is/are eksik: sıfat, a/an, my …
     let a = k;
@@ -453,7 +454,7 @@ export function findErrors(s: Sent): { hits: Hit[]; doubts: Doubt[] } {
       else if (only(p + 1, 'VG', 'U', 'N')) put('soru-sirasi', p, p + 1, [[pr === 'i' ? 'am' : ['he', 'she', 'it'].includes(pr) ? 'is' : 'are', pr, t(p + 1)]], 'Soruda am/is/are eksik ve özneden önce gelir.');
     }
   }
-  if (t(0) === 'how' && ['much', 'many'].includes(t(1)) && ['is', 'are'].includes(t(2))) {
+  if (t(0) === 'how' && ['much', 'many'].includes(t(1)) && ['is', 'are'].includes(t(2)) && !(t(1) === 'many' && is(3, 'A', 'ADV', 'VG'))) {
     if (t(1) === 'many') { const c = countOf(3); put('much-many', 0, 2, [['How', 'much', c === 'p' ? 'are' : 'is']], 'Fiyat sorarken “how much” kullanılır.'); }
     else { const c = countOf(3); if (c !== 'x' && (c === 'p') !== (t(2) === 'are')) put('be-uyum', 2, 2, [[c === 'p' ? 'are' : 'is']], c === 'p' ? 'Çoğul isimle “are” kullanılır.' : 'Tekil isimle “is” kullanılır.'); }
   }
@@ -501,7 +502,7 @@ export function findErrors(s: Sent): { hits: Hit[]; doubts: Doubt[] } {
     const nx = t(1) === 'not' ? 2 : 1;
     const thin = is(nx, 'VG') || is(nx, 'A') && !(noun(nx + 1)) || is(nx, 'VN') || ['very', 'so', 'really'].includes(t(nx)) || (['a', 'an'].includes(t(nx)) && stop(is(nx + 1, 'A') ? nx + 2 : nx + 1)) || (['from', 'in', 'at'].includes(t(nx)));
     if (isBe(0) && thin) put('ozne-eksik', 0, 0, all([t(0)], { am: ['I'], is: ['It', 'He', 'She'], are: ['They', 'We', 'You'], was: ['It', 'I', 'He', 'She'], were: ['They', 'We', 'You'] }[t(0)]!), 'İngilizcede özne söylenmeden cümle kurulmaz; kim ya da ne olduğunu yaz.');
-    else if (only(0, 'VZ') && t(0) !== 'does') put('ozne-eksik', 0, 0, all([t(0)], ['He', 'She', 'It']), 'İngilizcede özne söylenmeden cümle kurulmaz: He / She …');
+    else if (only(0, 'VZ') && t(0) !== 'does' && !is(1, 'M', 'BE') && !['have', 'had'].includes(t(1))) put('ozne-eksik', 0, 0, all([t(0)], ['He', 'She', 'It']), 'İngilizcede özne söylenmeden cümle kurulmaz: He / She …');
     else if (is(0, 'VD') && !is(0, 'VN', 'V', 'A') && !noun(0) && !isBe(0) && t(0) !== 'did') put('ozne-eksik', 0, 0, all([t(0)], ['I', 'He', 'She', 'We', 'They']), 'İngilizcede özne söylenmeden cümle kurulmaz: I / He / She …');
     else if (because >= 0) put('ozne-eksik', because, because + 1, (/^(ill|sick|tired|hungry|thirsty|late|busy|sad|happy|angry|bored|afraid)$/.test(t(because + 2)) && tk.some((x) => x.t === 'i') ? t(because + 1) === 'was' ? ['I', 'he', 'she', 'it'] : ['he', 'she', 'it'] : ['it', 'he', 'she']).map((f) => [t(because), f, t(because + 1)]), '“because” sonrasında da özne gerekir.');
     else if (is(0, 'V') && !noun(0) && !is(0, 'M', 'BE', 'A') && t(0) !== 'let') doubts.push({ rule: 'emir', wrong: tk[0].raw, right: [`I ${t(0)}`], why: 'Özne yok. Emir ya da rica cümlesiyse doğru; kendinden söz ediyorsan başına “I” yaz.' });

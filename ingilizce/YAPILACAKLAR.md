@@ -27,6 +27,10 @@ Kural: Her aşama bitince DUR, kullanıcı denesin. Boş ya da "yakında" yazan 
 - [ ] Kullanıcı denemesi ve onayı
 
 ## 4. Aşama – IELTS
-- [ ] Listening, Reading, Writing 1-2, Speaking 1-2-3; Academic / General; süreli; 4 bölüm denemesinden sonra 1 tam deneme
+- [x] 10 gün (41–50), 25 ders, 140 kelime: dört bölümün taktikleri, gerekli gramer ve kelimeler
+- [x] Süreli Listening, Reading, Writing 1-2, Speaking 1-2-3; Academic / General Training seçimi
+- [x] 4 bölüm denemesi (42, 44, 46, 48. günler) ve 1 tam deneme (50. gün); yaklaşık bant puanı, yanlışların kanıtı ve nedeni
+- [x] Pratik → IELTS: yazma ve konuşma görevleri, dinleme ve okuma alıştırması, biten denemeyi yeniden çözme
+- [ ] Kullanıcı denemesi ve onayı
 
 Ağırlık hedefi: A1 %35, A2 %30, B1 %20, B2 %15.
